@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Policy_TianDaoShenDan">
+      <DisplayName>收集天道</DisplayName>
+      <Desc>可观测星象或风水，每隔一段时间便生成天道神丹。</Desc>
+    </Text>
+    <Text Name="Policy_TreasureHunt">
+      <DisplayName>寻珍</DisplayName>
+      <Desc>前往未开辟过的地方寻找稀世珍宝。不同珍宝需要的悟性高低和方法不尽相同。</Desc>
+    </Text>
+    <Text Name="Policy_Acceleration">
+      <DisplayName>劳作</DisplayName>
+      <Desc>让代理人和弟子去监督劳作，不定期会有额外产出。农田产出受到农耕属性影响，矿场和灵石广场产出受到金石影响，伐木场产出受到人数影响。</Desc>
+    </Text>
+    <Text Name="Policy_Discipline">
+      <DisplayName>受戒</DisplayName>
+      <Desc>警醒世人切莫放纵为恶。不同情况下，需要采取不同的戒律。成功与否受到战斗影响。</Desc>
+    </Text>
+    <Text Name="Policy_Secret">
+      <DisplayName>密谋</DisplayName>
+      <Desc>让信奉其他代理势力的人转投我方，或是干扰其他代理势力的行为，或是扰乱常人生活。想要成功需要一定的悟性，或是某种特殊方法。</Desc>
+    </Text>
+    <Text Name="Policy_Sermon">
+      <DisplayName>传道</DisplayName>
+      <Desc>向世人宣传我们教的好处。过程中需要应对各种问题，结果受到魅力、吸引力、稳定度影响。</Desc>
+    </Text>
+    <Text Name="Policy_Give">
+      <DisplayName>布施</DisplayName>
+      <Desc>以我们所有送给有需要的人，过程中需要应对各种问题。能收获少量信众，吸引力，或是影响值。</Desc>
+    </Text>
+    <Text Name="Policy_Missionary">
+      <DisplayName>布施</DisplayName>
+      <Desc>以我们所有送给有需要的人，过程中需要应对各种问题。能收获少量信众，吸引力，或是影响值。</Desc>
+    </Text>
+    <Text Name="Policy_Submiss">
+      <DisplayName>收编</DisplayName>
+      <Desc>成为此地的唯一代理。期间，需要通过各种事件的重重考验，获取收编进度，达到20即可完成收编。做原本能增加信众、稳定度、吸引力的事，或者做原本能减少别派吸引力、信众的事情，都会增加1~2收编进度。如中途一步疏漏，凡人便对我们心有余悸，必须重新开始。如中途采取了其他政策，收编也会中断。</Desc>
+    </Text>
+    <Text Name="Policy_God">
+      <DisplayName>神迹</DisplayName>
+      <Desc>让神修弟子在此地展现神迹。</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="ZhenSheild">
+      <DisplayName>护盾</DisplayName>
+      <TargetDesc>请选择一个建筑或者道具</TargetDesc>
+    </Text>
+    <Text Name="ZhenAddModifier">
+      <DisplayName>加modifier</DisplayName>
+      <TargetDesc>请选择一个建筑或者道具</TargetDesc>
+    </Text>
+    <Text Name="ZhenAura">
+      <DisplayName>人造光环</DisplayName>
+      <TargetDesc>请选择一个建筑或者道具</TargetDesc>
+    </Text>
+  </List>
+</Texts>

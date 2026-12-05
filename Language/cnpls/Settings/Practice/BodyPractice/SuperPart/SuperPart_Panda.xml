@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Panda_1">
+      <Prefix>混元</Prefix>
+      <Suffix>体</Suffix>
+      <Desc>上古貊妖血脉中流传下的秘体，以阴阳之力淬炼身躯，统合周身真炁，合形而撞，万物皆碎。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+500
+秘体灵气护盾穿透率+0.05</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体威力根本值+1500
+秘体灵气护盾穿透率+0.1</Levels.1.Desc>
+    </Text>
+    <Text Name="SuperPart_Panda_2">
+      <Prefix>阴阳</Prefix>
+      <Suffix>抱</Suffix>
+      <Desc>上古貊妖血脉中流传下的秘体，极为擅长镇压法宝。以阴之力淬炼左臂，阳之力淬炼右臂，阴阳之力运转双臂如天地磨盘绞合，将敌人化为齑粉。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+800
+秘体法宝镇压几率+0.3</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体威力根本值+1600
+秘体法宝镇压几率+0.5</Levels.1.Desc>
+    </Text>
+  </List>
+</Texts>

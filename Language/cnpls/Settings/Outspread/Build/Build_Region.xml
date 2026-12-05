@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="MainHall_Base">
+      <DisplayName>初级主殿</DisplayName>
+    </Text>
+    <Text Name="MainHall1">
+      <Desc>主殿是我们代理势力的代表，百姓可以在此认识和了解我们。解锁布施政策，以我方所有展示仁德。</Desc>
+    </Text>
+    <Text Name="MainHall2">
+      <DisplayName>中级主殿</DisplayName>
+      <Desc>主殿是我们代理势力的代表，百姓可以在此认识和了解我们。解锁布施政策，以我方所有展示仁德。中级主殿拥有更大的面积，可以建设更多建筑。并可以设立神像，可直接将信仰转移给神修者。</Desc>
+    </Text>
+    <Text Name="MainHall3">
+      <DisplayName>高级主殿</DisplayName>
+      <Desc>主殿是我们代理势力的代表，百姓可以在此认识和了解我们。解锁布施政策，以我方所有展示仁德。高级主殿扩大我们的影响，使得此地可建设民间奇观。</Desc>
+    </Text>
+    <Text Name="MainHall4">
+      <DisplayName>高级主殿</DisplayName>
+      <Desc>主殿是我们代理势力的代表，百姓可以在此认识和了解我们。解锁布施政策，以我方所有展示仁德。高级主殿扩大我们的影响，使得此地可建设民间奇观。</Desc>
+    </Text>
+  </List>
+</Texts>

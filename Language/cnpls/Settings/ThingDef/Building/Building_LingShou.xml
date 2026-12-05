@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="LingShouShitPlace" sParam="Building">
+      <ThingName>灵宠排泄点</ThingName>
+      <Desc>指定一个地点，供灵宠排泄用。</Desc>
+    </Text>
+    <Text Name="LSEnemyCarryPlace" sParam="Building">
+      <ThingName>敌人搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将昏迷的敌人搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSWaiCarryPlace" sParam="Building">
+      <ThingName>外门搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将昏迷的外门搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSNeiCarryPlace" sParam="Building">
+      <ThingName>内门搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将昏迷的内门搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSVistorCarryPlace" sParam="Building">
+      <ThingName>访客搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将昏迷的访客搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSIncomingCarryPlace" sParam="Building">
+      <ThingName>来者搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将昏迷的来客搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSEnemyBodyCarryPlace" sParam="Building">
+      <ThingName>敌人尸体搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将敌人的尸体搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSWaiBodyCarryPlace" sParam="Building">
+      <ThingName>外门尸体搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将外门的尸体搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSNeiBodyCarryPlace" sParam="Building">
+      <ThingName>内门尸体搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将内门的尸体搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSVistorBodyCarryPlace" sParam="Building">
+      <ThingName>访客尸体搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将访客的尸体搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSIncomingBodyCarryPlace" sParam="Building">
+      <ThingName>来客尸体搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将来客的尸体搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSMortalBodyCarryPlace" sParam="Building">
+      <ThingName>陌生凡人尸体搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将凡人的尸体搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LSMortalCarryPlace" sParam="Building">
+      <ThingName>陌生凡人搬运点</ThingName>
+      <Desc>灵宠通过搬运行为可以将昏迷的凡人搬运至此。不会把人堆叠起来，并且会优先挑选距离灵宠最近的点。</Desc>
+    </Text>
+    <Text Name="LsDogHouse" sParam="Building">
+      <ThingName>灵宠的巢</ThingName>
+      <Desc>灵宠的巢，灵宠会在此睡觉。</Desc>
+    </Text>
+    <Text Name="LsDog_Carve" sParam="Building">
+      <ThingName>神犬雕像</ThingName>
+      <Desc>神犬的雕像。可用来复活或召唤神犬。</Desc>
+    </Text>
+    <Text Name="LsFox_Carve" sParam="Building">
+      <ThingName>灵狐雕像</ThingName>
+      <Desc>灵狐的雕像。可用来复活或召唤灵狐。</Desc>
+    </Text>
+    <Text Name="LsDragon_Carve" sParam="Building">
+      <ThingName>浮龙雕像</ThingName>
+      <Desc>浮龙雕像。可用来复活或召唤浮龙。</Desc>
+    </Text>
+    <Text Name="LsPhoenix_Carve" sParam="Building">
+      <ThingName>玄凤雕像</ThingName>
+      <Desc>玄凤雕像，可用来复活或召唤玄凤。</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="GoodsAnimal">
+      <IVNUMBER.0.Animal.DisplayName>精美的兔笼</IVNUMBER.0.Animal.DisplayName>
+      <IVNUMBER.0.Animal.Tip>里面装了一只开智期的兔子，已获得三点灵智碎片。</IVNUMBER.0.Animal.Tip>
+      <IVNUMBER.1.Animal.DisplayName>精美的鸡笼</IVNUMBER.1.Animal.DisplayName>
+      <IVNUMBER.1.Animal.Tip>里面装了一只开智期的鸡，已获得三点灵智碎片。</IVNUMBER.1.Animal.Tip>
+      <IVNUMBER.2.Animal.DisplayName>精美的狼笼</IVNUMBER.2.Animal.DisplayName>
+      <IVNUMBER.2.Animal.Tip>里面装了一只开智期的狼，已获得三点灵智碎片。</IVNUMBER.2.Animal.Tip>
+      <IVNUMBER.3.Animal.DisplayName>精美的蛇笼</IVNUMBER.3.Animal.DisplayName>
+      <IVNUMBER.3.Animal.Tip>里面装了一只开智期的蛇，已获得三点灵智碎片。</IVNUMBER.3.Animal.Tip>
+      <IVNUMBER.4.Animal.DisplayName>精美的野猪笼</IVNUMBER.4.Animal.DisplayName>
+      <IVNUMBER.4.Animal.Tip>里面装了一只开智期的野猪，已获得三点灵智碎片。</IVNUMBER.4.Animal.Tip>
+      <IVNUMBER.5.Animal.DisplayName>精美的熊笼</IVNUMBER.5.Animal.DisplayName>
+      <IVNUMBER.5.Animal.Tip>里面装了一只开智期的熊，已获得三点灵智碎片。</IVNUMBER.5.Animal.Tip>
+      <IVNUMBER.6.Animal.DisplayName>精美的龟笼</IVNUMBER.6.Animal.DisplayName>
+      <IVNUMBER.6.Animal.Tip>里面装了一只开智期的龟，已获得三点灵智碎片。</IVNUMBER.6.Animal.Tip>
+      <IVNUMBER.7.Animal.DisplayName>精美的蛙笼</IVNUMBER.7.Animal.DisplayName>
+      <IVNUMBER.7.Animal.Tip>里面装了一只开智期的蛙，已获得三点灵智碎片。</IVNUMBER.7.Animal.Tip>
+      <IVNUMBER.8.Animal.DisplayName>精美的猫笼</IVNUMBER.8.Animal.DisplayName>
+      <IVNUMBER.8.Animal.Tip>里面装了一只开智期的猫，已获得三点灵智碎片。</IVNUMBER.8.Animal.Tip>
+      <IVNUMBER.9.Animal.DisplayName>精美的牛笼</IVNUMBER.9.Animal.DisplayName>
+      <IVNUMBER.9.Animal.Tip>里面装了一只开智期的牛，已获得三点灵智碎片。</IVNUMBER.9.Animal.Tip>
+      <IVNUMBER.10.Animal.DisplayName>精美的虎笼</IVNUMBER.10.Animal.DisplayName>
+      <IVNUMBER.10.Animal.Tip>里面装了一只开智期的虎，已获得三点灵智碎片。</IVNUMBER.10.Animal.Tip>
+    </Text>
+  </List>
+</Texts>

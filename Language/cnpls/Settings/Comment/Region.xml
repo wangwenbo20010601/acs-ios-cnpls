@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="AgentConstructionHeYin">
+      <Title>代理建设 - 河阴城</Title>
+      <Desc>建立在大江沿岸的巨大城池，得益于其物产丰富，居民不愁吃穿，故而发展出浓郁的文化氛围。也因此，此处居民往往思维灵动，不拘一格。</Desc>
+    </Text>
+    <Text Name="AgentManagementHeYin">
+      <Title>代理人管理 - 河阴城</Title>
+      <Desc>建立在大江沿岸的巨大城池，得益于其物产丰富，居民不愁吃穿，故而发展出浓郁的文化氛围。也因此，此处居民往往思维灵动，不拘一格。</Desc>
+    </Text>
+    <Text Name="BeliefManagementHeYin">
+      <Title>信仰管理 - 河阴城</Title>
+      <Desc>建立在大江沿岸的巨大城池，得益于其物产丰富，居民不愁吃穿，故而发展出浓郁的文化氛围。也因此，此处居民往往思维灵动，不拘一格。</Desc>
+    </Text>
+    <Text Name="AgentConstructionGuanHai">
+      <Title>代理建设 - 观海城</Title>
+      <Desc>建立于东海之畔的城池，交通发达，商业繁茂，人口非常稠密。观海城之人大多从商，这些经历让他们精于察言观色，神识过人。
+[color=#007700]秘闻“异界动荡”：第25天出现秘闻后，来此历练，解锁地点异界裂缝，在春节或国庆节期间可以从中得到秘籍。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementGuanHai">
+      <Title>代理人管理 - 观海城</Title>
+      <Desc>建立于东海之畔的城池，交通发达，商业繁茂，人口非常稠密。观海城之人大多从商，这些经历让他们精于察言观色，神识过人。
+[color=#007700]秘闻“异界动荡”：第25天出现秘闻后，来此历练，解锁地点异界裂缝，在春节或国庆节期间可以从中得到秘籍。[/color]</Desc>
+    </Text>
+    <Text Name="BeliefManagementGuanhai">
+      <Title>信仰管理 - 观海城</Title>
+      <Desc>建立于东海之畔的城池，交通发达，商业繁茂，人口非常稠密。观海城之人大多从商，这些经历让他们精于察言观色，神识过人。
+[color=#007700]秘闻“异界动荡”：第25天出现秘闻后，来此历练，解锁地点异界裂缝，在春节或国庆节期间可以从中得到秘籍。[/color]</Desc>
+    </Text>
+    <Text Name="AgentConstructionPanShe">
+      <Title>代理建设 - 盘蛇寨</Title>
+      <Desc>南荒丛林的门户，也是南荒第一大城。盘蛇寨风俗敬畏厚土苍天，其居民往往也更具福缘。</Desc>
+    </Text>
+    <Text Name="AgentManagementPanShe">
+      <Title>代理人管理 - 盘蛇寨</Title>
+      <Desc>南荒丛林的门户，也是南荒第一大城。盘蛇寨风俗敬畏厚土苍天，其居民往往也更具福缘。</Desc>
+    </Text>
+    <Text Name="BeliefManagementPanShe">
+      <Title>信仰管理 - 盘蛇寨</Title>
+      <Desc>南荒丛林的门户，也是南荒第一大城。盘蛇寨风俗敬畏厚土苍天，其居民往往也更具福缘。</Desc>
+    </Text>
+    <Text Name="AgentConstructionFeng">
+      <Title>代理建设 - 丰城</Title>
+      <Desc>中南部的大城，其地处要道，依山而建，靠货运而繁荣。丰城人待人爽朗，很容易得到他人好感，具有独特的魅力。
+	  [color=#000077]周围地点有大竹林，无需探索即可解锁。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementFeng">
+      <Title>代理人管理 - 丰城</Title>
+      <Desc>中南部的大城，其地处要道，依山而建，靠货运而繁荣。丰城人待人爽朗，很容易得到他人好感，具有独特的魅力。</Desc>
+    </Text>
+    <Text Name="BeliefManagementFeng">
+      <Title>信仰管理 - 丰城</Title>
+      <Desc>中南部的大城，其地处要道，依山而建，靠货运而繁荣。丰城人待人爽朗，很容易得到他人好感，具有独特的魅力。</Desc>
+    </Text>
+    <Text Name="AgentConstructionDaLiang">
+      <Title>代理建设 - 大凉城</Title>
+      <Desc>西部边陲的大城，建立在中原与大沙漠交接的戈壁之上。此地盛产矿物，石料，自古民风彪悍，其居民往往身体健硕。</Desc>
+    </Text>
+    <Text Name="AgentManagementDaLiang">
+      <Title>代理人管理 - 大凉城</Title>
+      <Desc>西部边陲的大城，建立在中原与大沙漠交接的戈壁之上。此地盛产矿物，石料，自古民风彪悍，其居民往往身体健硕。</Desc>
+    </Text>
+    <Text Name="BeliefManagementDaLiang">
+      <Title>信仰管理 - 大凉城</Title>
+      <Desc>西部边陲的大城，建立在中原与大沙漠交接的戈壁之上。此地盛产矿物，石料，自古民风彪悍，其居民往往身体健硕。</Desc>
+    </Text>
+    <Text Name="AgentConstructionZhongYuan">
+      <Title>代理建设 - 中原</Title>
+      <Desc>中部高原，人口密集，盛产各类农作物，名山圣地众多，其中有一山曰炼丹峰，乃是医仙昔日培植天地灵根赭黄精之地。
+[color=#D06508]此地居民麦棉兼作，出产面粉、棉花。[/color]
+[color=#000077]周围地点有五华村、芦墟村、云台山、平顶山、炼丹峰。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementZhongYuan">
+      <Title>代理人管理 - 中原</Title>
+      <Desc>中部高原，人口密集，盛产各类农作物，名山圣地众多，其中有一山曰炼丹峰，乃是医仙昔日培植天地灵根赭黄精之地。
+[color=#D06508]此地居民麦棉兼作，出产面粉、棉花。[/color]
+[color=#000077]周围地点有五华村、芦墟村、云台山、平顶山、炼丹峰。[/color]</Desc>
+    </Text>
+    <Text Name="BeliefManagementZhongYuan">
+      <Title>信仰管理 - 中原</Title>
+      <Desc>中部高原，人口密集，盛产各类农作物，名山圣地众多，其中有一山曰炼丹峰，乃是医仙昔日培植天地灵根赭黄精之地。
+[color=#D06508]此地居民麦棉兼作，出产面粉、棉花。[/color]
+[color=#000077]周围地点有五华村、芦墟村、云台山、平顶山、炼丹峰。[/color]</Desc>
+    </Text>
+    <Text Name="AgentConstructionJiangAnWoYe">
+      <Title>代理建设 - 江岸沃野</Title>
+      <Desc>大江沿岸肥沃的平原，人口密集，粮食产量丰富。沃野其东有一山名卢山，山势奇绝，传闻绝壁之上有天地灵根琅琊果生长，不知真假。
+[color=#D06508]此地居民大多种麦务农，出产面粉。[/color]
+[color=#000077]周围地点有稻香村、落霞镇、寒山镇、卢山、桂山。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementJiangAnWoYe">
+      <Title>代理人管理 - 江岸沃野</Title>
+      <Desc>大江沿岸肥沃的平原，人口密集，粮食产量丰富。沃野其东有一山名卢山，山势奇绝，传闻绝壁之上有天地灵根琅琊果生长，不知真假。
+[color=#D06508]此地居民大多种麦务农，出产面粉。[/color]
+[color=#000077]周围地点有稻香村、落霞镇、寒山镇、卢山、桂山。[/color]</Desc>
+    </Text>
+    <Text Name="BeliefManagementJiangAnWoYe">
+      <Title>信仰管理 - 江岸沃野</Title>
+      <Desc>大江沿岸肥沃的平原，人口密集，粮食产量丰富。沃野其东有一山名卢山，山势奇绝，传闻绝壁之上有天地灵根琅琊果生长，不知真假。
+[color=#D06508]此地居民大多种麦务农，出产面粉。[/color]
+[color=#000077]周围地点有稻香村、落霞镇、寒山镇、卢山、桂山。[/color]</Desc>
+    </Text>
+    <Text Name="AgentConstructionDaXueYuan">
+      <Title>代理建设 - 大雪原</Title>
+      <Desc>北境一望无际的大雪原，冰天雪地中均为大片的人迹罕至的山脉松林，多产老参美玉，但是开采艰难。据说雪原深处有一永不冻结的灵泉玉晶潭，其中有天地灵根五色金莲生长。
+[color=#D06508]此地的松林中盛产原木和人参，也有赤参出产，山脉中有灵石出产，甚至还有人挖出过几颗千棱神玉。[/color]
+[color=#000077]周围地点有玉晶潭、雪风原、天螺峪。[/color]
+[color=#007700]来此历练可能会有奇遇，得到一些好处。
+据说大雪原附近的玉晶潭有三只装有无上异宝的金匣，将会依次出世，不想错过的门派应在第二百八十五天之前寻出玉晶潭的位置。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementDaXueYuan">
+      <Title>代理人管理 - 大雪原</Title>
+      <Desc>北境一望无际的大雪原，冰天雪地中均为大片的人迹罕至的山脉松林，多产老参美玉，但是开采艰难。据说雪原深处有一永不冻结的灵泉玉晶潭，其中有天地灵根五色金莲生长。
+[color=#D06508]此地的松林中盛产原木和人参，也有赤参出产，山脉中有灵石出产，甚至还有人挖出过几颗千棱神玉。[/color]
+[color=#000077]周围地点有玉晶潭、雪风原、天螺峪。[/color]
+[color=#007700]来此历练可能会有奇遇，得到一些好处。
+据说大雪原附近的玉晶潭有三只装有无上异宝的金匣，将会依次出世，不想错过的门派应在第二百八十五天之前寻出玉晶潭的位置。[/color]</Desc>
+    </Text>
+    <Text Name="BeliefManagementDaXueYuan">
+      <Title>信仰管理 - 大雪原</Title>
+      <Desc>北境一望无际的大雪原，冰天雪地中均为大片的人迹罕至的山脉松林，多产老参美玉，但是开采艰难。据说雪原深处有一永不冻结的灵泉玉晶潭，其中有天地灵根五色金莲生长。
+[color=#D06508]此地的松林中盛产原木和人参，也有赤参出产，山脉中有灵石出产，甚至还有人挖出过几颗千棱神玉。[/color]
+[color=#000077]周围地点有玉晶潭、雪风原、天螺峪。[/color]
+[color=#007700]来此历练可能会有奇遇，得到一些好处。
+据说大雪原附近的玉晶潭有三只装有无上异宝的金匣，将会依次出世，不想错过的门派应在第二百八十五天之前寻出玉晶潭的位置。[/color]</Desc>
+    </Text>
+    <Text Name="AgentConstructionDaMo">
+      <Title>代理建设 - 大漠</Title>
+      <Desc>万里无垠的大沙漠，无尽黄沙下藏有数不尽的秘闻遗迹，传说神秘的万妖殿就在西荒大漠深处。
+[color=#D06508]据说此地的黄沙之中埋藏着散落的灵晶。[/color]
+[color=#000077]周围地点有鸣沙村、幻沙原、火穴。[/color]
+[color=#007700]秘闻“龙崖石刻”：第114天出现秘闻后，来此历练，解锁门派地点万妖殿。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementDaMo">
+      <Title>代理人管理 - 大漠</Title>
+      <Desc>万里无垠的大沙漠，无尽黄沙下藏有数不尽的秘闻遗迹，传说神秘的万妖殿就在西荒大漠深处。
+[color=#D06508]据说此地的黄沙之中埋藏着散落的灵晶。[/color]
+[color=#000077]周围地点有鸣沙村、幻沙原、火穴。[/color]
+[color=#007700]秘闻“龙崖石刻”：第114天出现秘闻后，来此历练，解锁门派地点万妖殿。[/color]</Desc>
+    </Text>
+    <Text Name="BeliefManagementDaMo">
+      <Title>信仰管理 - 大漠</Title>
+      <Desc>万里无垠的大沙漠，无尽黄沙下藏有数不尽的秘闻遗迹，传说神秘的万妖殿就在西荒大漠深处。
+[color=#D06508]据说此地的黄沙之中埋藏着散落的灵晶。[/color]
+[color=#000077]周围地点有鸣沙村、幻沙原、火穴。[/color]
+[color=#007700]秘闻“龙崖石刻”：第114天出现秘闻后，来此历练，解锁门派地点万妖殿。[/color]</Desc>
+    </Text>
+    <Text Name="AgentConstructionNanHuang">
+      <Title>代理建设 - 南荒</Title>
+      <Desc>神州南部的蛮荒，终年毒瘴弥漫，蛇虫鼠蚁横行。传说南荒有一绝地，称为虫谷，其中虫豸毒障弥漫，十分凶险，但其湿热之环境特别适合神药木枯藤生长。另有传闻，千年前南方魔教教祖邪帝的陵寝就藏在南荒深处。
+[color=#D06508]此地的雨林中盛产原木，也有金丝坚木出产，甚至还有人在此发现过几株梧桐神木。[/color]
+[color=#000077]周围地点有虫谷、万古桃花瘴、邪帝陵。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementNanHuang">
+      <Title>代理人管理 - 南荒</Title>
+      <Desc>神州南部的蛮荒，终年毒瘴弥漫，蛇虫鼠蚁横行。传说南荒有一绝地，称为虫谷，其中虫豸毒障弥漫，十分凶险，但其湿热之环境特别适合神药木枯藤生长。另有传闻，千年前南方魔教教祖邪帝的陵寝就藏在南荒深处。
+[color=#D06508]此地的雨林中盛产原木，也有金丝坚木出产，甚至还有人在此发现过几株梧桐神木。[/color]
+[color=#000077]周围地点有虫谷、万古桃花瘴、邪帝陵。[/color]</Desc>
+    </Text>
+    <Text Name="BeliefManagementNanHuang">
+      <Title>信仰管理 - 南荒</Title>
+      <Desc>神州南部的蛮荒，终年毒瘴弥漫，蛇虫鼠蚁横行。传说南荒有一绝地，称为虫谷，其中虫豸毒障弥漫，十分凶险，但其湿热之环境特别适合神药木枯藤生长。另有传闻，千年前南方魔教教祖邪帝的陵寝就藏在南荒深处。
+[color=#D06508]此地的雨林中盛产原木，也有金丝坚木出产，甚至还有人在此发现过几株梧桐神木。[/color]
+[color=#000077]周围地点有虫谷、万古桃花瘴、邪帝陵。[/color]</Desc>
+    </Text>
+    <Text Name="AgentConstructionOurPlace">
+      <Title>代理建设 - 岭南</Title>
+      <Desc>岭南位于南部，人烟稀少，有很多未被开发的资源。原太一门位于这里，大部分百姓也都信奉他们。
+[color=#D06508]此地居民打猎种棉，出产野猪肉、牛肉和棉花。[/color]
+[color=#007700]秘闻“失传之法”：主殿升级到中级后出现秘闻，出现后99天内来此历练，得到神道修行功法《九天应元雷声普化玉书》。[/color]</Desc>
+    </Text>
+    <Text Name="AgentManagementOurPlace">
+      <Title>代理人管理 - 岭南</Title>
+      <Desc>岭南位于南部，人烟稀少，有很多未被开发的资源。原太一门位于这里，大部分百姓也都信奉他们。
+[color=#D06508]此地居民打猎种棉，出产野猪肉、牛肉和棉花。[/color]
+[color=#007700]秘闻“失传之法”：主殿升级到中级后出现秘闻，出现后99天内来此历练，得到神道修行功法《九天应元雷声普化玉书》。[/color]</Desc>
+    </Text>
+    <Text Name="BeliefManagementOurPlace">
+      <Title>信仰管理 - 岭南</Title>
+      <Desc>岭南位于南部，人烟稀少，有很多未被开发的资源。原太一门位于这里，大部分百姓也都信奉他们。
+[color=#D06508]此地居民打猎种棉，出产野猪肉、牛肉和棉花。[/color]
+[color=#007700]秘闻“失传之法”：主殿升级到中级后出现秘闻，出现后99天内来此历练，得到神道修行功法《九天应元雷声普化玉书》。[/color]</Desc>
+    </Text>
+  </List>
+</Texts>

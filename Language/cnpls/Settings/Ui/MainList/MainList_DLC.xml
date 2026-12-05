@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="BambooBed">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="BambooLight">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_BambooScreen1">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_BambooScreen2">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_WaterWheel">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_BambooPavilion">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="LsPanda_Carve">
+      <Type>灵宠</Type>
+    </Text>
+  </List>
+</Texts>

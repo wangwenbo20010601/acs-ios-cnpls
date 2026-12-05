@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_QuenchingLabel_ChiYi">
+      <DisplayName>斥异</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Base_Organ">
+      <DisplayName>基础百炼器官</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Base_Bone">
+      <DisplayName>基础百炼骨骼</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Base_Flesh">
+      <DisplayName>基础百炼血肉</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv1_O01_All">
+      <DisplayName>机能活化</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_O01_All">
+      <DisplayName>绝境潜能</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_O02_All">
+      <DisplayName>先天返照</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_O01_All">
+      <DisplayName>原祖化（脏器）</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv2_O01_Xia">
+      <DisplayName>机能激化</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv2_O01_DaYaoYuanJing">
+      <DisplayName>妖蚀脏器</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_O01_SiHunZhiXi">
+      <DisplayName>潜默冥息</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv2_B01_WuHuiJingHua">
+      <DisplayName>邪生骨纹</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv2_O01_WuHuiJingHua">
+      <DisplayName>内体激变</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_O01_WuXingZhiJing">
+      <DisplayName>空化之力</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_O01_ZhuLongYuanJing">
+      <DisplayName>幽明轮转</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_TaiYangJingHua">
+      <DisplayName>太阳精华系列</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_TaiYinJingHua">
+      <DisplayName>太阴精华系列</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_A03_JieMieJingHua">
+      <DisplayName>天地之光尘</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_A01_TaiXuJingHua">
+      <DisplayName>太虚神元</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_A02_TaiXuJingHua">
+      <DisplayName>八极真力</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_A03_TaiXuJingHua">
+      <DisplayName>五行万化</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_A01_XuanTianZiQi">
+      <DisplayName>周天星辉</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_A02_XuanTianZiQi">
+      <DisplayName>三垣尊力</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv4_A03_XuanTianZiQi">
+      <DisplayName>五德辟劫</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv2_F01_Dong">
+      <DisplayName>沉眠之血</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv2_B01_Dong">
+      <DisplayName>封绝之骨</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv2_O01_Dong">
+      <DisplayName>机能归藏</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv3_O01_TaiYangJingHua">
+      <DisplayName>太阳之息</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Brain">
+      <DisplayName>百炼脑</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Eye">
+      <DisplayName>百炼眼</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Ear">
+      <DisplayName>百炼耳</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Nose">
+      <DisplayName>百炼鼻</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Mouth">
+      <DisplayName>百炼嘴</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Throat">
+      <DisplayName>百炼喉</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Heart">
+      <DisplayName>百炼心</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Liver">
+      <DisplayName>百炼肝</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Spleen">
+      <DisplayName>百炼脾</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Lung">
+      <DisplayName>百炼肺</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Kidney">
+      <DisplayName>百炼肾</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Stomach">
+      <DisplayName>百炼胃</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Intestines">
+      <DisplayName>百炼肠</DisplayName>
+    </Text>
+    <Text Name="Modifier_QuenchingLabel_Lv0_Genitals">
+      <DisplayName>百炼阳根</DisplayName>
+    </Text>
+  </List>
+</Texts>

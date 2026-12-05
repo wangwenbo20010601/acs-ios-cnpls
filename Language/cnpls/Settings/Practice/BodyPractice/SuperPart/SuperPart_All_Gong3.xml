@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Gong_3_1">
+      <Prefix>妖毒</Prefix>
+      <Suffix>牙</Suffix>
+      <Desc>将双牙淬炼，使之带上毒素腐蚀之气，擅长击破修行者的灵气护盾。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+150
+秘体攻击命中率+0.1
+秘体灵气护盾穿透率+0.15</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体攻击命中率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体威力根本值+500</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_2">
+      <Prefix>妖影裂风</Prefix>
+      <Suffix>尾</Suffix>
+      <Desc>将长尾淬炼至如臂指使，可断影裂空，善于镇压法宝。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+100
+秘体攻击命中率+0.1
+秘体法宝镇压几率+0.05</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体法宝镇压几率+0.05</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体威力根本值+500</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_3">
+      <Prefix>洞虚</Prefix>
+      <Suffix>爪</Suffix>
+      <Desc>将四爪淬炼到锋锐无匹，一旦练成，其威能可洞穿虚空，轮番使出让人无法躲避。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体攻击命中率+0.1</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体攻击命中率+0.2</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体威力根本值+500</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_4">
+      <Prefix>凌霄</Prefix>
+      <Suffix>踏</Suffix>
+      <Desc>威力无比的秘体，以阴阳之力炼入身躯，传闻远古时妖族大圣以此踏碎凌霄，横扫诸仙家无敌，因此得名。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+500</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_5">
+      <Prefix>千芒妖</Prefix>
+      <Suffix>鬃</Suffix>
+      <Desc>以秘法淬炼脖颈部的硬鬃，以真炁催动便好似千万银芒攒射而出，专破护体罡气。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体灵气护盾穿透率+0.05</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体灵气护盾穿透率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体灵气护盾穿透率+0.2</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_6">
+      <Prefix>蚀骨</Prefix>
+      <Suffix>神风</Suffix>
+      <Desc>以秘法淬炼羽翼，可以发出具有强烈侵蚀力的真炁，擅长穿透灵气护盾。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体灵气护盾穿透率+0.1</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体灵气护盾穿透率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体灵气护盾穿透率+0.1</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_7">
+      <Prefix>浑天妖</Prefix>
+      <Suffix>甲</Suffix>
+      <Desc>将全身皮毛淬炼为浑然一体，可抵御周身侵害。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体防御成功率+0.5</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_8">
+      <Prefix>妖御</Prefix>
+      <Suffix>玄鳞</Suffix>
+      <Desc>将身体肌肉进化为类似龙鳞的存在，十分擅长抵御强大的冲击。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体坚韧根本值+500</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体防御成功率+0.2</Levels.1.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_9">
+      <Prefix>万化</Prefix>
+      <Suffix>羽衣</Suffix>
+      <Desc>传闻孔雀妖圣所传护身秘体，以万化之力淬炼羽毛，妙用无穷。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体坚韧根本值+1000
+秘体法宝镇压几率+0.15</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体坚韧根本值+1500
+秘体法宝镇压几率+0.2</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体防御成功率+0.2</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_10">
+      <Prefix>太虚妖</Prefix>
+      <Suffix>识</Suffix>
+      <Desc>以无上妖力淬炼大脑，凝练太虚妖识。以此淬炼可有效提高淬炼效果，若是淬炼大脑，更可使大脑发生异变，开发出全身器官的进化潜力。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>习得淬炼法：太虚妖识</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_11">
+      <Prefix>万兽归</Prefix>
+      <Suffix>息</Suffix>
+      <Desc>集合万兽呼吸吐纳的奥妙，最终修成的秘体。可以大幅提高真炁恢复力。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体真炁恢复速度+15</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体真炁恢复速度+30</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体真炁恢复速度+90</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_3_12">
+      <Prefix>定星</Prefix>
+      <Suffix>尾</Suffix>
+      <Desc>别出机杼的秘体之法，以特殊手法淬炼尾巴，使之具备呼应周天星斗的力量，大幅提高炼体者的平衡力，继而提升全局的准确度。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体攻击命中率全局加值+0.075
+秘体防御成功率全局加值+0.075
+秘体法宝镇压概率全局加值+0.075
+战斗闪避+0.04</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

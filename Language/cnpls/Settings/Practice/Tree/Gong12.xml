@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong12_a0">
+      <DisplayName>清心咒</DisplayName>
+    </Text>
+    <Text Name="Gong12_a4">
+      <DisplayName>通符书</DisplayName>
+    </Text>
+    <Text Name="Gong12_a8">
+      <DisplayName>云气汇流</DisplayName>
+    </Text>
+    <Text Name="Gong12_b0">
+      <DisplayName>灵息诀</DisplayName>
+    </Text>
+    <Text Name="Gong12_b3">
+      <DisplayName>剑符录</DisplayName>
+    </Text>
+    <Text Name="Gong12_b3_1">
+      <DisplayName>神剑符</DisplayName>
+    </Text>
+    <Text Name="Gong12_b4">
+      <DisplayName>玄符录</DisplayName>
+    </Text>
+    <Text Name="Gong12_b4_1">
+      <DisplayName>天玄符</DisplayName>
+    </Text>
+    <Text Name="Gong12_b5">
+      <DisplayName>咒符录</DisplayName>
+    </Text>
+    <Text Name="Gong12_b5_1">
+      <DisplayName>神咒符</DisplayName>
+    </Text>
+    <Text Name="Gong12_b8">
+      <DisplayName>结云经</DisplayName>
+    </Text>
+    <Text Name="Gong12_c0">
+      <DisplayName>入定之术</DisplayName>
+    </Text>
+    <Text Name="Gong12_c1">
+      <DisplayName>祈天经</DisplayName>
+    </Text>
+    <Text Name="Gong12_c4">
+      <DisplayName>通天符法</DisplayName>
+    </Text>
+    <Text Name="Gong12_c8">
+      <DisplayName>天真论</DisplayName>
+    </Text>
+    <Text Name="Gong12_d3">
+      <DisplayName>无上神符</DisplayName>
+    </Text>
+    <Text Name="Gong12_d4">
+      <DisplayName>借天符</DisplayName>
+    </Text>
+    <Text Name="Gong12_d4_1">
+      <DisplayName>遮天符</DisplayName>
+    </Text>
+    <Text Name="Gong12_d5">
+      <DisplayName>云行法</DisplayName>
+    </Text>
+    <Text Name="Gong12_d8">
+      <DisplayName>东木分神书</DisplayName>
+    </Text>
+    <Text Name="Gong12_d8_1">
+      <DisplayName>东木分神书</DisplayName>
+    </Text>
+    <Text Name="Gong12_d8_2">
+      <DisplayName>东木分神书</DisplayName>
+    </Text>
+    <Text Name="Gong12_d8_3">
+      <DisplayName>东木分神书</DisplayName>
+    </Text>
+    <Text Name="Gong12_d10">
+      <DisplayName>分神之法</DisplayName>
+    </Text>
+    <Text Name="Gong1_e4">
+      <DisplayName>天道神丹</DisplayName>
+    </Text>
+    <Text Name="Gong1_e8">
+      <DisplayName>天道神器</DisplayName>
+    </Text>
+  </List>
+</Texts>

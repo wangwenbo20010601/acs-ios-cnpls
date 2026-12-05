@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="School_13">
+      <DisplayName>门派外交-武当派</DisplayName>
+      <Desc>在与武当派打交道时，我派弟子采取的态度。</Desc>
+      <Selection.0.DisplayName>善意</Selection.0.DisplayName>
+      <Selection.0.Desc>用友善的态度与他们打交道。</Selection.0.Desc>
+      <Selection.1.DisplayName>恶意</Selection.1.DisplayName>
+      <Selection.1.Desc>用仇视的态度与他们打交道。</Selection.1.Desc>
+      <Selection.2.DisplayName>勿生事端</Selection.2.DisplayName>
+      <Selection.2.Desc>遇到他们的人主动退避，尽量躲开。</Selection.2.Desc>
+    </Text>
+  </List>
+</Texts>

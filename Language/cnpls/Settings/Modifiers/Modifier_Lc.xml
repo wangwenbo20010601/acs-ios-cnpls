@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LcForbidFabao">
+      <DisplayName>禁用法宝</DisplayName>
+      <Desc>受到浮龙的反噬，无法使用法宝。</Desc>
+    </Text>
+    <Text Name="LcForbidSkill">
+      <DisplayName>禁用术法</DisplayName>
+      <Desc>被玄凤的熔断影响，无法使用术法。</Desc>
+    </Text>
+    <Text Name="LcConfuse">
+      <DisplayName>迷惑</DisplayName>
+      <Desc>迷惑</Desc>
+    </Text>
+    <Text Name="LcTrainEffect">
+      <DisplayName>普通训练特效</DisplayName>
+      <Desc>普通训练特效</Desc>
+    </Text>
+  </List>
+</Texts>

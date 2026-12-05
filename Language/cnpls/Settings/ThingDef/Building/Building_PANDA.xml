@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="LsPanda_Carve" sParam="Building">
+      <ThingName>天貊雕像</ThingName>
+      <Desc>天貊的雕像。可用来复活或召唤天貊。</Desc>
+    </Text>
+    <Text Name="BambooBed" sParam="Building">
+      <ThingName>竹床</ThingName>
+      <Desc>一张可以供单人使用的清凉竹床，可以让你睡个好觉。</Desc>
+    </Text>
+    <Text Name="Building_BambooScreen1" sParam="Building">
+      <ThingName>竹屏风</ThingName>
+    </Text>
+    <Text Name="Building_WaterWheel" sParam="Building">
+      <ThingName>水车</ThingName>
+    </Text>
+    <Text Name="Building_BambooScreen2" sParam="Building">
+      <ThingName>竹屏风</ThingName>
+    </Text>
+    <Text Name="BambooLight" sParam="Building">
+      <ThingName>竹灯柱</ThingName>
+      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_BambooPavilion" sParam="Building">
+      <ThingName>竹亭</ThingName>
+    </Text>
+  </List>
+</Texts>

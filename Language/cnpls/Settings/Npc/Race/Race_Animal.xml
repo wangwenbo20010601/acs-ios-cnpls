@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Rabbit">
+      <DisplayName>兔子</DisplayName>
+      <Desc>普通的动物：兔子</Desc>
+      <TalkBefore>咕咕，</TalkBefore>
+      <TalkAfter>，咕呜!</TalkAfter>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="Chicken">
+      <DisplayName>鸡</DisplayName>
+      <Desc>普通的动物：鸡</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+      <TalkBefore>咯咯哒，</TalkBefore>
+      <TalkAfter>，咯咯!</TalkAfter>
+    </Text>
+    <Text Name="Wolf">
+      <DisplayName>狼</DisplayName>
+      <Desc>普通的动物：狼</Desc>
+      <TalkBefore>嗷呜，</TalkBefore>
+      <TalkAfter>，嗷呜嗷呜!</TalkAfter>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="Snake">
+      <DisplayName>蛇</DisplayName>
+      <Desc>普通的动物：蛇</Desc>
+      <TalkBefore>嘶嘶，</TalkBefore>
+      <TalkAfter>，嘶嘶!</TalkAfter>
+      <MaleName>雄</MaleName>
+      <FemaleName>雌</FemaleName>
+    </Text>
+    <Text Name="Boar">
+      <DisplayName>野猪</DisplayName>
+      <Desc>普通的动物：野猪</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+      <TalkBefore>哼哼，</TalkBefore>
+      <TalkAfter>，哼!</TalkAfter>
+    </Text>
+    <Text Name="Bear">
+      <DisplayName>熊</DisplayName>
+      <Desc>普通的动物：熊</Desc>
+      <TalkBefore>嚎嚎，</TalkBefore>
+      <TalkAfter>，嚎!</TalkAfter>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="Turtle">
+      <DisplayName>龟</DisplayName>
+      <Desc>普通的动物：龟</Desc>
+      <TalkBefore>卡拉，</TalkBefore>
+      <TalkAfter>，卡拉!</TalkAfter>
+      <MaleName>雄</MaleName>
+      <FemaleName>雌</FemaleName>
+    </Text>
+    <Text Name="Frog">
+      <DisplayName>青蛙</DisplayName>
+      <Desc>普通的动物：青蛙</Desc>
+      <TalkBefore>呱呱，</TalkBefore>
+      <TalkAfter>，呱!</TalkAfter>
+      <MaleName>雄</MaleName>
+      <FemaleName>雌</FemaleName>
+    </Text>
+    <Text Name="Fei">
+      <DisplayName>蜚</DisplayName>
+      <Desc>普通的异兽：蜚</Desc>
+    </Text>
+    <Text Name="Lushu">
+      <DisplayName>鹿蜀</DisplayName>
+      <Desc>普通的异兽：鹿蜀</Desc>
+    </Text>
+    <Text Name="Cat">
+      <DisplayName>猫</DisplayName>
+      <Desc>普通的动物：猫</Desc>
+      <TalkBefore>喵，</TalkBefore>
+      <TalkAfter>，喵!</TalkAfter>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="Cattle">
+      <DisplayName>牛</DisplayName>
+      <Desc>普通的动物：牛</Desc>
+      <TalkBefore>哞哞，</TalkBefore>
+      <TalkAfter>，哞哞!</TalkAfter>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="Tiger">
+      <DisplayName>老虎</DisplayName>
+      <Desc>普通的动物：老虎</Desc>
+      <TalkBefore>吼吼，</TalkBefore>
+      <TalkAfter>，吼!</TalkAfter>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="JobAIPathMove">
+      <DisplayName>移动</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIFree">
+      <DisplayName>闲逛</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIStay">
+      <DisplayName>停留</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIRoute">
+      <DisplayName>巡逻</DisplayName>
+    </Text>
+    <Text Name="JobRPGAIPatrol">
+      <DisplayName>游荡</DisplayName>
+    </Text>
+    <Text Name="JobRPGPlayerMove">
+      <DisplayName>移动</DisplayName>
+    </Text>
+    <Text Name="JobRPGOpt">
+      <DisplayName>移动</DisplayName>
+    </Text>
+    <Text Name="JobRPGMine">
+      <DisplayName>挖矿</DisplayName>
+    </Text>
+    <Text Name="JobRPGCutoff">
+      <DisplayName>砍树</DisplayName>
+    </Text>
+    <Text Name="JobRPGPickup">
+      <DisplayName>拾取</DisplayName>
+    </Text>
+    <Text Name="JobRPGEat">
+      <DisplayName>食用</DisplayName>
+    </Text>
+    <Text Name="JobRPGDialog">
+      <DisplayName>对话</DisplayName>
+    </Text>
+    <Text Name="JobRPGEquip">
+      <DisplayName>装备</DisplayName>
+    </Text>
+    <Text Name="JobRPGPassiveMove">
+      <DisplayName>移动</DisplayName>
+    </Text>
+    <Text Name="JobRPGMoveTo">
+      <DisplayName>移动到</DisplayName>
+    </Text>
+    <Text Name="JobRPGSlaughter">
+      <DisplayName>屠宰</DisplayName>
+    </Text>
+  </List>
+</Texts>

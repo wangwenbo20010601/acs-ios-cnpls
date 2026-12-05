@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LsXuanWu">
+      <PossibleMagic.0.DisplayName>化气</PossibleMagic.0.DisplayName>
+      <PossibleMagic.0.Desc>玄武能够成倍吸收食物中的营养，并把其中的杂质化为灵石。</PossibleMagic.0.Desc>
+      <PossibleMagic.1.DisplayName>静心纳气</PossibleMagic.1.DisplayName>
+      <PossibleMagic.1.Desc>对一个友方角色释放，使其三日内无需进食饮水，也不会疲劳，但移动变缓慢。\n[color=#FF0000]需要成长度达到成年期。[/color]</PossibleMagic.1.Desc>
+      <PossibleMagic.2.DisplayName>遮天道意</PossibleMagic.2.DisplayName>
+      <PossibleMagic.2.Desc>延缓一个友方角色的化形天劫，但需消耗其寿元。\n[color=#FF0000]需要灵智达到50。[/color]</PossibleMagic.2.Desc>
+      <PossibleMagic.3.DisplayName>先天灵土</PossibleMagic.3.DisplayName>
+      <PossibleMagic.3.Desc>以自身的成长和营养作为代价，将一片区域化为灵土，但周围也会化为普通水域。\n[color=#FF0000]需要灵气达到100。[/color]</PossibleMagic.3.Desc>
+      <PossibleSkill.0.Desc>[color=#FF0000]需要灵煞倾向达到灵性隐隐。[/color]</PossibleSkill.0.Desc>
+      <PossibleSkill.1.Desc>[color=#FF0000]需要灵煞倾向达到煞性隐隐。[/color]</PossibleSkill.1.Desc>
+      <PossibleSkill.2.Desc>[color=#FF0000]需要灵煞倾向达到灵性充沛。[/color]</PossibleSkill.2.Desc>
+      <PossibleSkill.3.Desc>[color=#FF0000]需要灵煞倾向达到煞性凝练。[/color]</PossibleSkill.3.Desc>
+      <PossibleSkill.4.Desc>[color=#FF0000]需要灵煞倾向达到灵性澎湃。[/color]</PossibleSkill.4.Desc>
+      <PossibleSkill.5.Desc>[color=#FF0000]需要灵煞倾向达到煞性凌冽。[/color]</PossibleSkill.5.Desc>
+    </Text>
+  </List>
+</Texts>

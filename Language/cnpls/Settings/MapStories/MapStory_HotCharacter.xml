@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="HotStory_Fun_LingWu">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+      <Selections.1.Display>有所领悟</Selections.1.Display>
+    </Text>
+    <Text Name="HotStory_Fun_LingWu_DuShu">
+      <DisplayName>发现</DisplayName>
+      <Desc>[NAME]在翻阅古书时，突然发现了一丝异常。</Desc>
+      <Selections.0.Display>有所发现</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Make_LingWu">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Make_LingGan">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Work_LingWu">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Work_LingWu_Feed">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Make_LingWu_CookingFailed">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Make_LingWu_CookingSucceed">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_LingWu">
+      <DisplayName>领悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_Brokening">
+      <DisplayName>突破感悟</DisplayName>
+      <Desc>[NAME]在突破时感悟到天地间某种大道。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_BrokenSucceed">
+      <DisplayName>感悟</DisplayName>
+      <Desc>[NAME]在突破成功时感悟到天地间某种大道。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_BrokenFailed">
+      <DisplayName>感悟</DisplayName>
+      <Desc>[NAME]在突破失败后感悟到天地间某种大道。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_Golding">
+      <DisplayName>结丹感悟</DisplayName>
+      <Desc>[NAME]在结丹时进入天人合一的境界。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_GoldSucceed">
+      <DisplayName>感悟</DisplayName>
+      <Desc>[NAME]在结丹成功时捕捉到了一丝灵光。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_ThunderSucceed">
+      <DisplayName>渡劫感悟</DisplayName>
+      <Desc>[NAME]在渡劫成功时偷得一丝天机。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_RefiningDan">
+      <DisplayName>炼丹感悟</DisplayName>
+      <Desc>[NAME]在炼丹时突然福至心灵，有所感悟。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_RefiningDanFailed">
+      <DisplayName>炼丹感悟</DisplayName>
+      <Desc>[NAME]在炼丹失败后却若有所悟。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_Refining">
+      <DisplayName>炼器感悟</DisplayName>
+      <Desc>[NAME]在炼器时突然福至心灵，有所感悟。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_RefiningGod">
+      <DisplayName>炼器感悟</DisplayName>
+      <Desc>[NAME]灵光一闪！</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Practice_RefiningFailed">
+      <DisplayName>炼器感悟</DisplayName>
+      <Desc>[NAME]在炼器失败后却若有所悟。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_Fei_LingWu">
+      <DisplayName>突然灵感</DisplayName>
+      <Desc>[NAME]在与蜚玩耍时，突然有所感悟，竟然从蜚身上领悟到什么。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+    <Text Name="HotStory_LuShu_LingWu">
+      <DisplayName>突然灵感</DisplayName>
+      <Desc>[NAME]在与鹿蜀玩耍时，突然有所感悟，竟然从鹿蜀身上领悟到什么。</Desc>
+      <Selections.0.Display>有所领悟</Selections.0.Display>
+    </Text>
+  </List>
+</Texts>

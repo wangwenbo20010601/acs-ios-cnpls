@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="OutSpread_TreeEXP">
+      <DisplayName>收集天道事件</DisplayName>
+      <Desc>天道收集已满，可凝结成丹。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="ZhenMainNode_Lv3_2_1">
+      <DisplayName>日月盈缺</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv3_2_2">
+      <DisplayName>阴阳消涨</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv3_2_3">
+      <DisplayName>宇宙开辟</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv3_2_4">
+      <DisplayName>始终轮转</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv3_2_5">
+      <DisplayName>生灭万物</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv3_2_6">
+      <DisplayName>造化玄机</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_1">
+      <DisplayName>日中天</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_2">
+      <DisplayName>日中雷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_3">
+      <DisplayName>日中水</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_4">
+      <DisplayName>日中山</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_5">
+      <DisplayName>月中地</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_6">
+      <DisplayName>月中风</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_7">
+      <DisplayName>月中火</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_8">
+      <DisplayName>月中泽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_9">
+      <DisplayName>阳生天</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_10">
+      <DisplayName>阳生雷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_11">
+      <DisplayName>阳生水</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_12">
+      <DisplayName>阳生山</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_13">
+      <DisplayName>阴生地</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_14">
+      <DisplayName>阴生风</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_15">
+      <DisplayName>阴生火</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_16">
+      <DisplayName>阴生泽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_17">
+      <DisplayName>宇化天</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_18">
+      <DisplayName>宇化雷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_19">
+      <DisplayName>宇化水</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_20">
+      <DisplayName>宇化山</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_21">
+      <DisplayName>宙化地</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_22">
+      <DisplayName>宙化风</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_23">
+      <DisplayName>宙化火</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_24">
+      <DisplayName>宙化泽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_25">
+      <DisplayName>始于天</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_26">
+      <DisplayName>始于雷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_27">
+      <DisplayName>始于水</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_28">
+      <DisplayName>始于山</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_29">
+      <DisplayName>终于地</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_30">
+      <DisplayName>终于风</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_31">
+      <DisplayName>终于火</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_32">
+      <DisplayName>终于泽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_33">
+      <DisplayName>生同天</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_34">
+      <DisplayName>生同雷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_35">
+      <DisplayName>生同水</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_36">
+      <DisplayName>生同山</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_37">
+      <DisplayName>灭同地</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_38">
+      <DisplayName>灭同风</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_39">
+      <DisplayName>灭同火</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_40">
+      <DisplayName>灭同泽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_41">
+      <DisplayName>造为天</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_42">
+      <DisplayName>造为雷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_43">
+      <DisplayName>造为水</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_44">
+      <DisplayName>造为山</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_45">
+      <DisplayName>化为地</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_46">
+      <DisplayName>化为风</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_47">
+      <DisplayName>化为火</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv3_3_48">
+      <DisplayName>化为泽</DisplayName>
+    </Text>
+  </List>
+</Texts>

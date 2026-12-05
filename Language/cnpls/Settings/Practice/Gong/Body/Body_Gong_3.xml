@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Body_Gong_3">
+      <DisplayName>妖祖圣体</DisplayName>
+      <Desc>传闻是妖祖所传的体修之术。此法极其擅长淬炼器官，认为生灵五脏六腑之中蕴含无穷宝藏，开发出其中的奥妙便可肉身成圣，破碎虚空。需要注意，此功法中包含许多为各类妖族量身打造的秘体，如身体结构不同，很难发挥此功法的威力。</Desc>
+      <SelectDesc>踏上体修之路意味着与精气神三者彻底合一，与灵气绝缘，无法使用任何玄妙之物，从此行走天地只凭肉身，确定要走上这条路么？</SelectDesc>
+      <Stages.0.DisplayName>淬体期</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>血肉新生</Stages.0.Necks.0.DisplayName>
+      <Stages.1.DisplayName>洗髓期</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>洗髓换骨</Stages.1.Necks.0.DisplayName>
+      <Stages.2.DisplayName>脱胎期</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>内外合一</Stages.2.Necks.0.DisplayName>
+      <Stages.3.DisplayName>混元期</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>天刑</Stages.3.Necks.0.DisplayName>
+    </Text>
+  </List>
+</Texts>

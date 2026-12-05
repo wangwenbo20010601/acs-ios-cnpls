@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Gong_2_1">
+      <Prefix>撼渊</Prefix>
+      <Suffix>腿·左</Suffix>
+      <Desc>一种以进攻狂野著称的基础秘体，其独特的运劲技巧可以一定程度上穿透灵气护盾。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+150
+秘体攻击命中率+0.1
+秘体灵气护盾穿透率+0.01</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体攻击命中率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体威力根本值+200</Levels.2.Desc>
+      <Levels.3.Title>第四重</Levels.3.Title>
+      <Levels.3.Desc>秘体灵气护盾穿透率+0.1</Levels.3.Desc>
+      <Levels.4.Title>第五重</Levels.4.Title>
+      <Levels.4.Desc>秘体威力根本值+500</Levels.4.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_1_1">
+      <Prefix>撼渊</Prefix>
+      <Suffix>腿·右</Suffix>
+      <Desc>一种以进攻狂野著称的基础秘体，其独特的运劲技巧可以一定程度上穿透灵气护盾。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+150
+秘体攻击命中率+0.1
+秘体灵气护盾穿透率+0.01</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体攻击命中率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体威力根本值+200</Levels.2.Desc>
+      <Levels.3.Title>第四重</Levels.3.Title>
+      <Levels.3.Desc>秘体灵气护盾穿透率+0.1</Levels.3.Desc>
+      <Levels.4.Title>第五重</Levels.4.Title>
+      <Levels.4.Desc>秘体威力根本值+500</Levels.4.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_2">
+      <Prefix>两界通圣</Prefix>
+      <Suffix>手·左</Suffix>
+      <Desc>借助妖力淬炼手臂，使之拥有超越常理的力量，此法极其擅长穿透防御护盾，甚至有可以贯穿两界的灵效。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体灵气护盾穿透率+0.05</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体灵气护盾穿透率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体灵气护盾穿透率+0.15</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_2_1">
+      <Prefix>两界通圣</Prefix>
+      <Suffix>手·右</Suffix>
+      <Desc>借助妖力淬炼手臂，使之拥有超越常理的力量，此法极其擅长穿透防御护盾，甚至有可以贯穿两界的灵效。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体灵气护盾穿透率+0.05</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体灵气护盾穿透率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体灵气护盾穿透率+0.15</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_3">
+      <Prefix>九岳御天</Prefix>
+      <Suffix>顶</Suffix>
+      <Desc>自双足汲取大地之力，以身为桥，直贯天灵。一旦练成就拥有强大的破坏力。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力+200</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体威力+500</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体威力根本值+1000</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_4">
+      <Prefix>天盾</Prefix>
+      <Suffix>腿·左</Suffix>
+      <Desc>炼体者中广为流传的入门秘体，以秘法淬炼腿骨，使其拥有超绝的抗打击能力，能十分敏捷的防御进攻。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+100
+秘体坚韧根本值+150
+秘体攻击命中率+0.1
+秘体防御成功率+0.3</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体防御成功率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体坚韧根本值+500</Levels.2.Desc>
+      <Levels.3.Title>第四重</Levels.3.Title>
+      <Levels.3.Desc>秘体防御成功率+0.2</Levels.3.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_4_1">
+      <Prefix>天盾</Prefix>
+      <Suffix>腿·右</Suffix>
+      <Desc>炼体者中广为流传的入门秘体，以秘法淬炼腿骨，使其拥有超绝的抗打击能力，能十分敏捷的防御进攻。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+100
+秘体坚韧根本值+150
+秘体攻击命中率+0.1
+秘体防御成功率+0.3</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体防御成功率+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体坚韧根本值+200</Levels.2.Desc>
+      <Levels.3.Title>第四重</Levels.3.Title>
+      <Levels.3.Desc>秘体防御成功率+0.2</Levels.3.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_5">
+      <Prefix>吞灵灭劫</Prefix>
+      <Suffix>圈</Suffix>
+      <Desc>将双手骨骼淬炼为吞灵之质，与周身抱形为圈。能破人护体灵气，也可御临体之攻击。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体灵气护盾穿透率+0.2</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体金属性抗性+0.1
+秘体木属性抗性+0.1
+秘体水属性抗性+0.1
+秘体火属性抗性+0.1
+秘体土属性抗性+0.1</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体灵气护盾穿透率+0.15
+秘体金属性抗性+0.06
+秘体木属性抗性+0.06
+秘体水属性抗性+0.06
+秘体火属性抗性+0.06
+秘体土属性抗性+0.06</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_6">
+      <Prefix>蛮极不灭</Prefix>
+      <Suffix>体</Suffix>
+      <Desc>将全身主要骨骼淬炼为一个整体，受到伤害时也以全身承担。修炼到深处，几乎不可磨灭。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体坚韧根本值+200</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体坚韧根本值+500</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体坚韧根本值+1200</Levels.2.Desc>
+      <Levels.3.Title>第四重</Levels.3.Title>
+      <Levels.3.Desc>秘体坚韧根本值+2000</Levels.3.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_7">
+      <Prefix>九烈神</Prefix>
+      <Suffix>血</Suffix>
+      <Desc>以秘法淬炼心脏，使之可以产生出九烈神血。以此淬炼可有效提高淬炼效果，若是以此淬炼脊柱，有较低概率使脊柱发生异变，进一步开发出全身骨骼的进化潜力。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>习得淬炼法：九烈淬体法</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_8">
+      <Prefix>蛮神</Prefix>
+      <Suffix>心</Suffix>
+      <Desc>将心脏淬炼返祖，大幅提高真炁恢复。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体真炁恢复速度+20</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体真炁恢复速度+40</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体真炁恢复速度+60</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_9">
+      <Prefix>蛮极</Prefix>
+      <Suffix>战意</Suffix>
+      <Desc>以淬炼大脑，在炼体者集中意念时可以进入蛮极战意之中，大幅提高进攻能力。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>解锁战斗姿态：蛮极战意</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_10">
+      <Prefix>八极</Prefix>
+      <Suffix>之眼</Suffix>
+      <Desc>以秘法淬炼眼部，使之与天地八极沟通，可洞察敌人行动，大幅提高攻击命中率。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体攻击命中率全局加值+0.1</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Gong_2_11">
+      <Prefix>吞尽</Prefix>
+      <Suffix>之口</Suffix>
+      <Desc>效法饕餮之口而成的秘体，施展此秘体可直接吞吸天地间的养分补益自身。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>获得神通：吞尽之口</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

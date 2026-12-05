@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="FoodToHuman">
+      <DisplayName>食物精怪</DisplayName>
+      <Desc>天生拥有高饮气能力。</Desc>
+    </Text>
+    <Text Name="LingStoneToHuman">
+      <DisplayName>灵石精怪</DisplayName>
+      <Desc>根本灵气天生很高。</Desc>
+    </Text>
+    <Text Name="FabaoToHuman">
+      <DisplayName>法宝精怪</DisplayName>
+      <Desc>法宝灵气恢复速度和转换比率天生超强。</Desc>
+    </Text>
+    <Text Name="DanToHuman">
+      <DisplayName>丹药成灵</DisplayName>
+      <Desc>下一次服用的灵丹药物没有耐药性。</Desc>
+    </Text>
+    <Text Name="PlantToHuman">
+      <DisplayName>自我成长</DisplayName>
+      <Desc>每天都会缓慢的成长。</Desc>
+    </Text>
+    <Text Name="BuildToHuman">
+      <DisplayName>自我修复</DisplayName>
+      <Desc>当前修复度：{0}\n 当修复度满100后，就会修复所有失去的肢体，并使累积的修复度归零。</Desc>
+    </Text>
+  </List>
+</Texts>

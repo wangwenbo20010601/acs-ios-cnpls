@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="NpcFight_SneakValue">
+      <DisplayName>潜行值</DisplayName>
+      <Desc>潜行状态下隐匿程度，潜行值越高，越不容易被发现，最低1。与神识、根骨有关。</Desc>
+      <FunctionKind>基础属性</FunctionKind>
+    </Text>
+    <Text Name="PotentialOfBasepracticeAddValue">
+      <DisplayName>潜力加值</DisplayName>
+      <Desc>人物的潜力值，影响筑基速度，影响炼精化气的效率。</Desc>
+    </Text>
+    <Text Name="GodPenaltyAddV">
+      <DisplayName>天谴加值</DisplayName>
+      <Desc>人物的天谴加值。</Desc>
+    </Text>
+    <Text Name="MaxAccumulativeLingAddV">
+      <DisplayName>鼎炉之限加值</DisplayName>
+      <Desc>鼎炉之限的加值</Desc>
+    </Text>
+    <Text Name="BasepracticeSpeedCoefficient">
+      <DisplayName>筑基速度加成系数</DisplayName>
+      <Desc>外门弟子筑基的速度。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="DeepPracticeSpeedSpecialCoefficient">
+      <DisplayName>修炼速度加成系数</DisplayName>
+      <Desc>金丹法修行者获得修为的速度，最低50%。与气感有关。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="MindStateBaseValue">
+      <DisplayName>心境的基础值</DisplayName>
+      <Desc>内门弟子心境的基础值。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="SpeedOfMindStateCoefficient">
+      <DisplayName>心境波动系数</DisplayName>
+      <Desc>内门弟子心境的变化速度。</Desc>
+    </Text>
+    <Text Name="SpeedOfMindStateCoefficientByMoods">
+      <DisplayName>心情影响心境改变速度</DisplayName>
+    </Text>
+    <Text Name="SpeedOfMindStateCoefficientByMoods_Easy">
+      <DisplayName>心情影响心境改变速度</DisplayName>
+    </Text>
+    <Text Name="InspirationCoefficient">
+      <DisplayName>领悟悟性倍率</DisplayName>
+      <Desc>悟性越高的人越容易在生活中发生领悟。与悟性有关。</Desc>
+    </Text>
+    <Text Name="LingAbsorbSpeed">
+      <DisplayName>灵气吸收速度加成</DisplayName>
+    </Text>
+    <Text Name="_SPECIAL_NOADD_NpcLingMaxValue">
+      <DisplayName>根本灵气</DisplayName>
+      <Desc>修行者的根本灵气值。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="NpcLingMaxValue">
+      <DisplayName>灵气最大值</DisplayName>
+      <Desc>角色的灵气最大值，最低99，最高99999999。与气感、神识、根骨、悟性有关。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_SpeedAddV">
+      <DisplayName>法宝炼制速度加值</DisplayName>
+      <Desc>炼制法宝时，炼制速度加值，最低-50%，最高99999900%。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_SuccessRateAddV">
+      <DisplayName>法宝炼制成功率加值</DisplayName>
+      <Desc>炼制法宝时，成功率加值。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_LingInheritRateAddV">
+      <DisplayName>法宝炼制品阶加成</DisplayName>
+      <Desc>炼制法宝时，原材料灵气对法宝品阶加成的幅度。与巧匠有关。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_QualityAddV">
+      <DisplayName>法宝炼制品质加值</DisplayName>
+      <Desc>炼制法宝时，成品品质的加值。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="FabaoMake_TwelveRateChance">
+      <DisplayName>神器炼成基础几率</DisplayName>
+      <Desc>神器炼成基础几率</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="DanMake_Speed">
+      <DisplayName>丹药炼制速度</DisplayName>
+      <Desc>炼制丹药时，炼丹技能带来的炼制速度。与炼丹有关。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="DanMake_SpeedAddV">
+      <DisplayName>丹药炼制速度加值</DisplayName>
+      <Desc>炼制丹药时，额外的炼制速度加值。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="DanMake_SuccessRate">
+      <DisplayName>炼丹技能炼制成功率</DisplayName>
+      <Desc>炼制丹药时，炼丹技能带来的成功率。与炼丹有关。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="DanMake_SuccessRateAddV">
+      <DisplayName>丹药炼制成功率加值</DisplayName>
+      <Desc>炼制丹药时，额外的成功率加值。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="DanMake_Yield">
+      <DisplayName>炼丹技能炼制产量加成</DisplayName>
+      <Desc>炼制丹药时，炼丹技能带来的产量加成。与炼丹有关。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="DanMake_YieldAddP">
+      <DisplayName>丹药炼制产量加成系数</DisplayName>
+      <Desc>炼制丹药时，额外的产量加成系数。</Desc>
+      <FunctionKind>生产属性</FunctionKind>
+    </Text>
+    <Text Name="PracticeRateAddPFromDan">
+      <DisplayName>瓶颈突破概率加成系数</DisplayName>
+      <Desc>瓶颈突破概率加成系数。</Desc>
+    </Text>
+    <Text Name="WorldMapFlySpeed">
+      <DisplayName>历练飞行速度</DisplayName>
+      <DisplayValue>{0:N1}百里/息</DisplayValue>
+      <Desc>下山历练赶路时，御剑飞行的最大速度，最低1百里/息。与御器有关。</Desc>
+      <FunctionKind>基础属性</FunctionKind>
+    </Text>
+    <Text Name="WorldMapFlySpeedAddP">
+      <DisplayName>历练飞行速度加成系数</DisplayName>
+      <Desc>下山历练赶路时，御剑飞行的速度加成系数。</Desc>
+      <FunctionKind>基础属性</FunctionKind>
+    </Text>
+    <Text Name="ExperienceNeckTimeCostCoefficient">
+      <DisplayName>历练型瓶颈时间放大系数</DisplayName>
+      <Desc>突破瓶颈下山历练时，所花的时间的放大系数。与处世、魅力、机缘有关。</Desc>
+    </Text>
+    <Text Name="NeckCountdownAddV">
+      <DisplayName>瓶颈倒计时推迟时间</DisplayName>
+      <DisplayValue>{0:N0}秒</DisplayValue>
+      <Desc>瓶颈倒计时推迟时间，最高99999999秒。</Desc>
+    </Text>
+    <Text Name="EsotericaNum">
+      <DisplayName>秘籍数量限制</DisplayName>
+      <Desc>秘籍的最大数量。</Desc>
+    </Text>
+    <Text Name="AbilityLvAddV">
+      <DisplayName>道行加值</DisplayName>
+      <Desc>真实道行的附加值。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="ExperiencePrestigeAddP">
+      <DisplayName>历练声望放大系数</DisplayName>
+      <Desc>历练时，门派声望获取时加成倍率，最低-95%，最高150%。</Desc>
+      <FunctionKind>基础属性</FunctionKind>
+    </Text>
+    <Text Name="ExperienceFindSpeedAddV">
+      <DisplayName>历练探索速度</DisplayName>
+      <Desc>历练时探索新地点的速度加成。</Desc>
+      <FunctionKind>基础属性</FunctionKind>
+    </Text>
+    <Text Name="NutritionToJingYuanK">
+      <DisplayName>精元获得率</DisplayName>
+      <Desc>每点饱食度转化的精元值。与根骨有关。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="NutritionWaterAutoRecover">
+      <DisplayName>饮气效率</DisplayName>
+      <DisplayValue>{0:N2}点/秒</DisplayValue>
+      <Desc>从天地间直接获取能量维持饥饿和饮水度的能力。</Desc>
+      <FunctionKind>修炼属性</FunctionKind>
+    </Text>
+    <Text Name="YaoShou_BaseLing">
+      <DisplayName>妖兽灵气值壳属性</DisplayName>
+      <Desc>妖兽灵气值壳属性</Desc>
+    </Text>
+    <Text Name="YaoShou_BaseAttack">
+      <DisplayName>妖兽攻击力壳属性</DisplayName>
+      <Desc>妖兽攻击力壳属性</Desc>
+    </Text>
+    <Text Name="YaoShou_BaseFabaoNum">
+      <DisplayName>妖兽法宝数量壳属性</DisplayName>
+      <Desc>妖兽法宝数量壳属性</Desc>
+    </Text>
+    <Text Name="GongMatch_JinAddV">
+      <DisplayName>金属性功法匹配度加成</DisplayName>
+    </Text>
+    <Text Name="GongMatch_MuAddV">
+      <DisplayName>木属性功法匹配度加成</DisplayName>
+    </Text>
+    <Text Name="GongMatch_ShuiAddV">
+      <DisplayName>水属性功法匹配度加成</DisplayName>
+    </Text>
+    <Text Name="GongMatch_HuoAddV">
+      <DisplayName>火属性功法匹配度加成</DisplayName>
+    </Text>
+    <Text Name="GongMatch_TuAddV">
+      <DisplayName>土属性功法匹配度加成</DisplayName>
+    </Text>
+    <Text Name="GongMatch_NoneAddV">
+      <DisplayName>无属性功法匹配度加成</DisplayName>
+    </Text>
+  </List>
+</Texts>

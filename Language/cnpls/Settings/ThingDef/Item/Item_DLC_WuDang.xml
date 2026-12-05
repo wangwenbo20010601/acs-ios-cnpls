@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_WuDang_HuangJing" sParam="Item">
+      <ThingName>黄精</ThingName>
+      <Desc>一种灵药，口感甘甜爽口，服用既可充饥，又可补充精元。仙家以为芝草之类，以其得坤土之精粹，故谓之黄精。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+      <Item.FabaoSuffix>果,珠,丸,球</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WuDang_HuangJingFen" sParam="Item">
+      <ThingName>黄精粉</ThingName>
+      <Desc>黄精晒干后磨制成粉，本身也有一定药性，但更多用来制作丹药。
+炼宝物理标签：[color=#000077]砂砾[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WeaponFuChen" sParam="Item">
+      <ThingName>拂尘</ThingName>
+      <Desc>一柄拂尘，仙风道骨。
+武器基础伤害：20
+基础攻击速度：1.1
+武器长度：1.5
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.FabaoSuffix>柔,拂</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WeaponDaoSword" sParam="Item">
+      <ThingName>道剑</ThingName>
+      <Desc>一柄专门用来作法的剑，对法力有良好的相性。单论法宝威力的话，道剑是威力最大的炼宝材料。
+武器基础伤害：12
+基础攻击速度：1.5
+武器长度：1.5
+炼宝物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]×2（法宝威力倍数+1.2）</Desc>
+      <Item.FabaoSuffix>剑</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XuanTianShangDiPai" sParam="Item">
+      <ThingName>玄天上帝圣牌</ThingName>
+      <Desc>铭刻有玄天上帝圣号的挂牌，佩戴可以获得玄天上帝的庇佑，提高半成机缘，心境的基础值+6。
+炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Item.FabaoSuffix>牌</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Dan_WuQiNoHunger2" sParam="Item">
+      <ThingName>五气辟谷丹</ThingName>
+      <Desc>武当山秘传的辟谷丹药。相比普通的辟谷丹，药效更长，足有三十日之多（食物消耗倍数-1，饮水消耗倍数-1）。
+炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]坚硬1[/color]、[color=#000077]轻盈1[/color]</Desc>
+    </Text>
+    <Text Name="Item_Dan_SanHuaHuangJing" sParam="Item">
+      <ThingName>三花黄精丸</ThingName>
+      <Desc>武当山秘传的丹药。服用可固定提高灵气上限（灵气最大值+600）。此药虽然对修为高深的修士而言比较鸡肋，但十分适合为刚入门的弟子打基础。多次服用，药效会大大降低（耐药性10%）。
+炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]坚硬1[/color]、[color=#000077]轻盈1[/color]</Desc>
+    </Text>
+    <Text Name="Item_MiBao_ZhenWuDangMoShenJian" sParam="Item">
+      <ThingName>真武荡魔神剑</ThingName>
+      <Desc>真武大帝又称荡魔天尊，此剑正是其持以扫除群魔的至宝。剑长二尺七寸，剑身为玉石淬炼而成，又在其中炼入荡魔真法，因此剑身散发浩然之光。一旦御出便会化为丈长的雷霆霹雳，无物不催。攻击异族（非人族）可以造成3倍伤害。
+物理标签：[color=#007700]锐器[/color]、[color=#000077]坚硬2[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+      <Item.Fabao.ActiveCondition.0.des>携带胚胎并击杀元神妖蛇1只</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.ActiveCondition.1.des>携带胚胎并击杀元神妖狼1只</Item.Fabao.ActiveCondition.1.des>
+      <Item.Fabao.ActiveCondition.2.des>携带胚胎并击杀元神妖熊1只</Item.Fabao.ActiveCondition.2.des>
+      <Item.Fabao.ActiveCondition.3.des>携带胚胎并击杀元神妖龟1只</Item.Fabao.ActiveCondition.3.des>
+      <Item.Fabao.ActiveCondition.4.des>携带胚胎并击杀元神妖猪1只</Item.Fabao.ActiveCondition.4.des>
+      <Item.Fabao.SpecialAbility.0.Desc>攻击异族（非人族）可以造成3倍伤害。</Item.Fabao.SpecialAbility.0.Desc>
+      <Item.Fabao.SpecialAbility.1.Desc>人族装备可以造成3倍伤害。</Item.Fabao.SpecialAbility.1.Desc>
+    </Text>
+    <Text Name="Item_MiBao_ZiXiaoChi" sParam="Item">
+      <ThingName>紫霄尺</ThingName>
+      <Desc>武当派所传秘宝，以完整的天柱石雕刻尺身，又将7枚天劫之息以北斗之势炼为尺上云纹刻度，再经7次天劫磨炼而成。一旦练成便可借天道之力丈量众生功业。每次攻击基于双方道行的差造成伤害。每1点道行差提高1%的伤害。 
+物理标签：[color=#000077]坚硬2[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.Fabao.ActiveCondition.0.des>携带胚胎度过7次飞升天劫</Item.Fabao.ActiveCondition.0.des>
+      <Item.Fabao.SpecialAbility.0.Desc>每次攻击基于双方道行的差造成伤害。每1点道行差提高1%的伤害。 </Item.Fabao.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="Fish_SkySnake" sParam="Item">
+      <ThingName>云鳝</ThingName>
+      <Desc>在云海中特有的鳝鱼。肉质轻盈，好似空气一般，其实是因为其体内充满灵气。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]、[color=#000077]钝器[/color]</Desc>
+      <Item.FabaoSuffix>糜,鱼,刺</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Fish_SkyFish" sParam="Item">
+      <ThingName>夜鲤</ThingName>
+      <Desc>在云里生活的鲤鱼，只有晚上才会出没。
+炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]、[color=#000077]钝器[/color]</Desc>
+    </Text>
+    <Text Name="Fish_SkyCrab" sParam="Item">
+      <ThingName>金螯</ThingName>
+      <Desc>在云海生活的螃蟹，其身体坚硬无比，据说它们以云中的闪电为食。食用可在三百秒内提升灵气护盾和秘体坚韧（护盾强度加成+10，秘体坚韧全局加成+2）。
+炼宝物理标签：[color=#000077]坚硬2[/color]、[color=#000077]松散1[/color]、[color=#000077]钝器[/color]</Desc>
+    </Text>
+    <Text Name="Item_XuanWuEgg" sParam="Item">
+      <ThingName>玄武灵玉</ThingName>
+      <StoryBnts.0.Name>查看</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查看玄武灵玉。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Wonder_ZhenWuShenNian" sParam="Item">
+      <ThingName>真武灵引</ThingName>
+      <Desc>真武大帝一丝灵引，可以据此建造真武大帝雕像。
+炼宝物理标签：</Desc>
+    </Text>
+  </List>
+</Texts>

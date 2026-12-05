@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="ZhenMainNode_Lv4_2_1">
+      <DisplayName>鸿蒙</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv4_5_1">
+      <DisplayName>天地开辟</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv4_5_2">
+      <DisplayName>时空衍生</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv4_5_3">
+      <DisplayName>万灵生发</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv4_5_4">
+      <DisplayName>天地归寂</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv4_5_5">
+      <DisplayName>时空尽衰</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv4_5_6">
+      <DisplayName>万物陨灭</DisplayName>
+    </Text>
+  </List>
+</Texts>

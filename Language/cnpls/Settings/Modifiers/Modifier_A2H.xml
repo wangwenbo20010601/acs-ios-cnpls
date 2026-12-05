@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Animal2HumanThinkFull">
+      <DisplayName>满思绪</DisplayName>
+      <Desc>思绪已满</Desc>
+    </Text>
+    <Text Name="Animal2HumanFeelLing">
+      <DisplayName>懵懂的灵智</DisplayName>
+      <Desc>对灵智有种懵懂的感觉。</Desc>
+    </Text>
+    <Text Name="AnimalToHuman">
+      <DisplayName>半化形</DisplayName>
+      <Desc>正在半化形。</Desc>
+    </Text>
+    <Text Name="LingShou_fanshi">
+      <DisplayName>灵宠反噬</DisplayName>
+      <Desc>一段时间之后将反噬其法宝，法宝灵气削减一半，火属性的法宝效果翻倍，土属性法宝效果减半。</Desc>
+    </Text>
+    <Text Name="ToHumanThunderComing">
+      <DisplayName>化形天劫</DisplayName>
+      <Desc>化形天劫正在酝酿</Desc>
+    </Text>
+    <Text Name="Modifier_LingChong_Heal">
+      <DisplayName>陪伴</DisplayName>
+      <Desc>在灵宠的陪伴下，伤势恢复地更快了（自然恢复力倍数+3，内门伤自然恢复力倍数+3）。</Desc>
+    </Text>
+    <Text Name="Modifier_LingChong_Stay">
+      <DisplayName>陪伴</DisplayName>
+      <Desc>修炼时有了灵宠的陪伴，心境更加平稳（心境的基础值+15，心情波动程度倍数-0.5）。</Desc>
+    </Text>
+    <Text Name="Modifier_GlitterEyes">
+      <DisplayName>火眼金睛</DisplayName>
+      <Desc>拥有玄凤的火眼金睛之力，可在拍卖中看破一些物品的真面目。</Desc>
+    </Text>
+    <Text Name="Modifier_Shelter">
+      <DisplayName>庇体</DisplayName>
+      <Desc>短时间内大幅提高灵气护盾和秘体坚韧（护盾强度加成+50，秘体坚韧全局加成+10）。</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealPower">
+      <DisplayName>原身真力（力）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高御器威力，秘体威力（寿元流逝速度+1000，法宝威力根本倍数+0.5，秘体威力全局加成+0.5）。</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealRecover">
+      <DisplayName>原身真力（蕴）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高身体恢复力，法宝灵气回复速度，秘体真炁恢复速度（寿元流逝速度+1000，自然恢复力倍数+4，内门伤自然恢复力+1，秘体真炁恢复速度加成+0.5，法宝灵气恢复速度根本倍数+0.5）。</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealWisdom">
+      <DisplayName>原身真力（智）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高法术威力，秘体攻击命中率，防御成功率，灵气护盾穿透率，法宝镇压概率（寿元流逝速度+1000，秘体攻击命中率全局加成+0.2，秘体防御成功率全局加成+0.2，秘体灵气护盾穿透全局加成+0.2，秘体法宝镇压概率全局加成+0.2，术法威力根本倍数+0.5）。</Desc>
+    </Text>
+    <Text Name="Modifier_YG_RealShield">
+      <DisplayName>原身真力（护）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高御器威力，秘体威力，灵气护盾和秘体坚韧（寿元流逝速度+1000，护盾强度加值根本倍数+0.5，秘体坚韧全局加成+0.5）。</Desc>
+    </Text>
+    <Text Name="Modifier_YG_NormalPower">
+      <DisplayName>妖身</DisplayName>
+      <Desc>处在妖身状态之下，战斗能力得到增强，淬体也会更快。但在野性本能的驱使下，修行者的悟性，学习速度，心境均大受影响（战斗技能及其最高等级+5，护体技能及其最高等级+5，秘体威力全局加成+0.1，秘体坚韧全局加成+0.1，秘体攻击命中率全局加值+0.05，秘体防御成功率全局加值+0.05，秘体灵气护盾穿透全局加值+0.05，秘体法宝镇压概率全局加值+0.05，淬体速度+0.5，学习速度根本倍数-0.55，心境的基础值-40）。</Desc>
+    </Text>
+  </List>
+</Texts>

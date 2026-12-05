@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Trade_NoItem">
+      <DisplayName>物品已售空</DisplayName>
+      <Desc>我已经没有东西没有卖给你了。</Desc>
+      <Selections.0.Display>我想知道一些消息</Selections.0.Display>
+      <Selections.1.Display>那算了</Selections.1.Display>
+    </Text>
+    <Text Name="Trade_WalkTrader">
+      <DisplayName>行商的消息</DisplayName>
+      <Desc>下次拍卖大会的内容，你想知道吗？</Desc>
+      <Selections.0.Display>都有那些人参加啊？</Selections.0.Display>
+    </Text>
+    <Text Name="Trade_WalkTrader_2">
+      <DisplayName>行商的消息</DisplayName>
+      <Desc>这世上有个拍卖行，你恐怕还没有进入的资格吧。</Desc>
+    </Text>
+  </List>
+</Texts>

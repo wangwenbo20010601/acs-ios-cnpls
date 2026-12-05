@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="SYS_LOASBUILDING" sParam="Building">
+      <ThingName>失落的建筑</ThingName>
+      <Desc>失落之物，没有人认识这个。\n（模组丢失）</Desc>
+    </Text>
+    <Text Name="FillSoil" sParam="Building">
+      <ThingName>土地改造</ThingName>
+      <Desc>将一块区域改造成土地，本工作需要消耗大量时间。</Desc>
+    </Text>
+    <Text Name="FillFertileSoil" sParam="Building">
+      <ThingName>沃土改造</ThingName>
+      <Desc>将一块陆地区域改造成沃土，本工作需要消耗大量时间。</Desc>
+    </Text>
+    <Text Name="FillShallowWater" sParam="Building">
+      <ThingName>浅水改造</ThingName>
+      <Desc>将一块陆地区域改造成浅水，本工作需要消耗大量时间。</Desc>
+    </Text>
+    <Text Name="NPCBornPoint_SchoolCore" sParam="Building">
+      <ThingName>门派核心角色生成点</ThingName>
+    </Text>
+    <Text Name="NPCBornPoint_Ordinary" sParam="Building">
+      <ThingName>凡人生成点</ThingName>
+    </Text>
+    <Text Name="NPCBornPoint_Random" sParam="Building">
+      <ThingName>标准修行者</ThingName>
+    </Text>
+    <Text Name="NPCBornPoint_Fill" sParam="Building">
+      <ThingName>填充修行者</ThingName>
+    </Text>
+    <Text Name="NPCBornPoint_JYMonster" sParam="Building">
+      <ThingName>妖兽生成点</ThingName>
+    </Text>
+    <Text Name="NPCBornPoint_Animal" sParam="Building">
+      <ThingName>动物生成点</ThingName>
+    </Text>
+    <Text Name="BDSetPoint_Gong" sParam="Building">
+      <ThingName>功法生成点</ThingName>
+    </Text>
+    <Text Name="NPCBornPoint_RPG" sParam="Building">
+      <ThingName>角色出生点</ThingName>
+    </Text>
+    <Text Name="NormalPoint_RPG" sParam="Building">
+      <ThingName>逻辑点</ThingName>
+    </Text>
+    <Text Name="BDSetPoint_Outs" sParam="Building">
+      <ThingName>扩张建筑基点</ThingName>
+      <StoryBnts.0.Name>输出建筑内容</StoryBnts.0.Name>
+    </Text>
+    <Text Name="FillBuild_Hide" sParam="Building">
+      <Desc>隐藏建筑，用来刷地表</Desc>
+    </Text>
+    <Text Name="FillBuild_Empty" sParam="Building">
+      <Desc>隐藏建筑，用来定位用</Desc>
+    </Text>
+    <Text Name="HideBuild_Empty" sParam="Building">
+      <Desc>隐藏建筑，用来定位用，本身无意义</Desc>
+    </Text>
+    <Text Name="Building_SwordTower" sParam="Building">
+      <ThingName>镇剑塔</ThingName>
+      <Desc>地下的巨塔，似乎用来镇压什么</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_HenZhiBei" sParam="Building">
+      <ThingName>恨之碑</ThingName>
+      <Desc>一个碑，上面写着恨之碑，恨是谁呢？</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_LongZhiBei" sParam="Building">
+      <ThingName>龙之碑</ThingName>
+      <Desc>上面写着龙之碑，而且发出恶心的味道。龙也需要埋葬吗？</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ShouZhiBei" sParam="Building">
+      <ThingName>兽之碑</ThingName>
+      <Desc>写着兽之碑。</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_JiZhiBei" sParam="Building">
+      <ThingName>极之碑</ThingName>
+      <Desc>写着极之碑。</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_HuanZhiBei" sParam="Building">
+      <ThingName>幻之碑</ThingName>
+      <Desc>写着幻之碑。</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ZhongBei" sParam="Building">
+      <ThingName>终碑</ThingName>
+      <Desc>写着终碑。</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_LingBei" sParam="Building">
+      <ThingName>灵碑</ThingName>
+      <Desc>写着灵碑。</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_XingBei" sParam="Building">
+      <ThingName>星碑</ThingName>
+      <Desc>写着星碑。</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_MuBei" sParam="Building">
+      <ThingName>木碑</ThingName>
+      <Desc>写着木碑。</Desc>
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识与之接触。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_TaiYiMen" sParam="Building">
+      <ThingName>太一山门</ThingName>
+      <Desc>太一门的山门。</Desc>
+      <StoryBnts.0.Name>拜门</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>拜太一门</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="StreetNoLight" sParam="Building">
+      <ThingName>灯柱</ThingName>
+      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。</Desc>
+      <StoryBnts.0.Name>查看</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查看</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="FireLantern" sParam="Building">
+      <ThingName>灯笼</ThingName>
+      <StoryBnts.0.Name>查看</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查看</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="GolemLantern" sParam="Building">
+      <ThingName>灯柱</ThingName>
+      <StoryBnts.0.Name>查看</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查看</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="OddLantern" sParam="Building">
+      <ThingName>灯笼</ThingName>
+      <StoryBnts.0.Name>查看</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查看</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_TaiYiTower" sParam="Building">
+      <ThingName>镇塔</ThingName>
+      <Desc>太一门的宝塔。在灭门惨案中幸存了下来。</Desc>
+      </Text>
+  </List>
+</Texts>

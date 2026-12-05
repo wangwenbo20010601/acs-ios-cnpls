@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LostPart">
+      <DisplayName>失落之物</DisplayName>
+    </Text>
+    <Text Name="SYS_ATK">
+      <DisplayName>进攻姿态</DisplayName>
+      <Desc>炼体者全力突击敌人本体，但会因此削弱秘体的防御能力（秘体威力全局加成+0.25，秘体坚韧全局加成-0.5，秘体攻击命中率全局加成+0.25，秘体防御成功率全局加成-0.5）。</Desc>
+    </Text>
+    <Text Name="SYS_NORMAL">
+      <DisplayName>普通姿态</DisplayName>
+      <Desc>炼体者正常的战斗方案，会优先解决敌人的飞剑，再进攻敌人本体，此状态下攻守兼备，各方面能力也比较平均。</Desc>
+    </Text>
+    <Text Name="BPAttitudes_ManJi">
+      <DisplayName>蛮极战意</DisplayName>
+      <Desc>以强烈的战斗意识支配全身行动，直接突击敌人本体，大幅提高进攻力，并保持本能的防御能力（秘体威力全局加成+0.30，秘体坚韧全局加成-0.25，秘体攻击命中率全局加成+0.30，秘体防御成功率全局加成-0.25）。</Desc>
+    </Text>
+    <Text Name="BPAttitudes_WangZhe">
+      <DisplayName>王者战意</DisplayName>
+      <Desc>以王道之心面对战斗，从容不迫，降低秘体消耗（秘体威力全局加成+0.15，秘体坚韧全局加成+0.15，秘体攻击命中率全局加成+0.15，秘体防御成功率全局加成+0.15，秘体真炁消耗速度加成-0.2）。</Desc>
+    </Text>
+  </List>
+</Texts>

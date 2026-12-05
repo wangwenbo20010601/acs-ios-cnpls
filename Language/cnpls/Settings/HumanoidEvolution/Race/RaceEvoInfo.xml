@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="All">
+      <PeferEnvironment.Desc>喜欢</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Snake">
+      <NaiveTalk>嘶嘶，嘶嘶嘶嘶！</NaiveTalk>
+      <PeferEnvironment.LightDesc>喜欢室内。</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>只喜欢小型动物。</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>只喜欢小型动物。\n喜欢室内。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Bear">
+      <NaiveTalk>嚎嚎，嚎嚎嚎！</NaiveTalk>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>喜欢有食草动物在附近</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢有食草动物在附近。\n喜欢室外。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Rabbit">
+      <NaiveTalk>咕咕，咕咕呜呜！</NaiveTalk>
+      <PeferEnvironment.PlantDesc>喜欢有野草在附近</PeferEnvironment.PlantDesc>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>只喜欢同类</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢有野草在附近。\n喜欢室外。只喜欢同类。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Chicken">
+      <NaiveTalk>咯咯，咯咯哒！</NaiveTalk>
+      <PeferEnvironment.PlantDesc>喜欢有小麦在附近</PeferEnvironment.PlantDesc>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>讨厌食肉动物</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢有小麦在附近。\n喜欢室外。讨厌食肉动物。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Wolf">
+      <NaiveTalk>嗷呜，嗷呜！</NaiveTalk>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>只喜欢同类</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢同类。喜欢室外。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Boar">
+      <NaiveTalk>哼哼，哼哼！</NaiveTalk>
+      <PeferEnvironment.PlantDesc>喜欢有蘑菇在附近</PeferEnvironment.PlantDesc>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.Desc>喜欢有蘑菇在附近。喜欢室外。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Frog">
+      <NaiveTalk>呱呱，呱呱！</NaiveTalk>
+      <PeferEnvironment.PlantDesc>喜欢有莲花在附近</PeferEnvironment.PlantDesc>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>讨厌食肉动物</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢有莲花在附近。喜欢室外。\n不喜欢食肉动物。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Turtle">
+      <NaiveTalk>卡拉，卡拉！</NaiveTalk>
+      <PeferEnvironment.PlantDesc>喜欢有芦苇在附近</PeferEnvironment.PlantDesc>
+      <PeferEnvironment.LightDesc>喜欢室内</PeferEnvironment.LightDesc>
+      <PeferEnvironment.Desc>喜欢有芦苇在附近。喜欢室内。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Cat">
+      <NaiveTalk>喵，喵呜！</NaiveTalk>
+      <PeferEnvironment.LightDesc>喜欢室内</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>讨厌任何其他动物</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢室内。讨厌任何其他动物。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Tiger">
+      <NaiveTalk>吼吼，吼吼！</NaiveTalk>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>讨厌任何其他动物</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢室外。讨厌任何其他动物。\n</PeferEnvironment.Desc>
+    </Text>
+    <Text Name="Cattle">
+      <NaiveTalk>哞哞哞，哞哞！</NaiveTalk>
+      <PeferEnvironment.PlantDesc>喜欢有长草在附近</PeferEnvironment.PlantDesc>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>讨厌任何食肉动物</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢有长草在附近。喜欢室外。\n讨厌任何食肉动物。\n</PeferEnvironment.Desc>
+    </Text>
+  </List>
+</Texts>

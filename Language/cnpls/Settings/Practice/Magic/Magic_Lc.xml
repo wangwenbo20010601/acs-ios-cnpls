@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="MakeLingSoil">
+      <DisplayName>造化灵土</DisplayName>
+      <Desc>以自身的成长和营养作为代价，将一片区域化为灵土。</Desc>
+      <TargetDesc>请选择一块空地</TargetDesc>
+    </Text>
+    <Text Name="MakeFatSoil">
+      <DisplayName>造化沃土</DisplayName>
+      <Desc>以自身的成长和营养作为代价，将一片区域化为沃土。</Desc>
+      <TargetDesc>请选择一块空地</TargetDesc>
+    </Text>
+    <Text Name="LcBrokeHeartLock">
+      <DisplayName>撒娇</DisplayName>
+      <Desc>消耗灵智感知一名访客或外人的内心，向其撒娇，打动对方，突破其心防。</Desc>
+      <TargetDesc>请选择一个目标</TargetDesc>
+    </Text>
+    <Text Name="LcClearHanyu">
+      <DisplayName>寒狱吸除</DisplayName>
+      <Desc>作为蛟龙的同类，吸收蛟龙留下的寒狱，可从中获取大量营养。</Desc>
+      <TargetDesc>请选择一个目标</TargetDesc>
+    </Text>
+    <Text Name="LcStopColdWave">
+      <DisplayName>灼热气息</DisplayName>
+      <Desc>使用体内的凤凰之力，释放出灼热的气息，从而清除凛冬。</Desc>
+      <TargetDesc>请选择一个目标</TargetDesc>
+    </Text>
+    <Text Name="LcStopHeatWave">
+      <DisplayName>冷冽气息</DisplayName>
+      <Desc>使用体内的蛟龙之力，释放出冷冽的气息，从而清除酷暑。</Desc>
+      <TargetDesc>请选择一个目标</TargetDesc>
+    </Text>
+    <Text Name="LcBaipiao">
+      <DisplayName>撒娇</DisplayName>
+      <Desc>消耗部分灵智，揣摩行商的内心，向其撒娇，以博得对方的好感。也许商人并不像想象中那般冷血呢？</Desc>
+      <TargetDesc>请选择一个行商</TargetDesc>
+    </Text>
+    <Text Name="LcSeeUnknown">
+      <DisplayName>火眼金睛</DisplayName>
+      <Desc>赐予一名内门弟子火眼金睛的能力，令其在拍卖中看破一些物品的真面目。</Desc>
+      <TargetDesc>请选择一个目标</TargetDesc>
+    </Text>
+    <Text Name="LcOutspreadAttractive">
+      <DisplayName>祥云瑞兽</DisplayName>
+      <Desc>派其前往一个代理点，以自身的成长和属性为代价向百姓展示祥瑞，从而增加我方的吸引力。</Desc>
+      <sParam2>祥瑞</sParam2>
+    </Text>
+    <Text Name="LcOutspreadStability">
+      <DisplayName>威震四方</DisplayName>
+      <Desc>派其前往一个代理点，以自身的成长和属性为代价向百姓展示神威，从而增加该地的稳定度。</Desc>
+      <sParam2>神威</sParam2>
+    </Text>
+    <Text Name="Magic_YG_RealPower">
+      <DisplayName>原身真力（力）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高御器威力，秘体威力（寿元流逝速度+1000，法宝威力根本倍数+0.5，秘体威力全局加成+0.5）。再次释放技能会停止此效果。</Desc>
+    </Text>
+    <Text Name="Magic_YG_RealRecover">
+      <DisplayName>原身真力（蕴）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高身体恢复力，法宝灵气回复速度，秘体真炁恢复速度（寿元流逝速度+1000，自然恢复力倍数+4，内门伤自然恢复力+1，秘体真炁恢复速度加成+0.5，法宝灵气恢复速度根本倍数+0.5）。再次释放技能会停止此效果。</Desc>
+    </Text>
+    <Text Name="Magic_YG_RealWisdom">
+      <DisplayName>原身真力（智）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高法术威力，秘体攻击命中率，防御成功率，灵气护盾穿透率，法宝镇压概率（寿元流逝速度+1000，秘体攻击命中率全局加成+0.2，秘体防御成功率全局加成+0.2，秘体灵气护盾穿透全局加成+0.2，秘体法宝镇压概率全局加成+0.2，术法威力根本倍数+0.5）。再次释放技能会停止此效果。</Desc>
+    </Text>
+    <Text Name="Magic_YG_RealShield">
+      <DisplayName>原身真力（护）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高灵气护盾和秘体坚韧（寿元流逝速度+1000，护盾强度加值根本倍数+0.5，秘体坚韧全局加成+0.5）。再次释放技能会停止此效果。</Desc>
+    </Text>
+  </List>
+</Texts>

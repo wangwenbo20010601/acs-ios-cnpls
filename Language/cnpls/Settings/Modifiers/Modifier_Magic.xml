@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_SnatchBody">
+      <DisplayName>阴神夺舍</DisplayName>
+    </Text>
+    <Text Name="Gong_LifeBurning">
+      <DisplayName>燃烧生命</DisplayName>
+      <Desc>短时间提高能力（五维各提高3成，法宝威力根本倍数+0.3，术法威力根本倍数+0.3），结束时会对身体产生伤害。</Desc>
+    </Text>
+    <Text Name="Gong_DevilBlood">
+      <DisplayName>魔化</DisplayName>
+      <Desc>沟通天魔，将身体完全魔化，身体素质大幅度上升（根骨提高4成，神识提高4成），修炼速度大幅度上升（修炼速度倍数+4），但从此天人共弃(魅力降低4成，机缘降低4成)。</Desc>
+    </Text>
+    <Text Name="Gong_DevilBlood_LianHun">
+      <DisplayName>炼魂</DisplayName>
+      <Desc>被折磨，灵魂忍受巨大的痛苦，并且更难昏迷（疼痛极限倍数+0.2）。</Desc>
+    </Text>
+    <Text Name="Gong_HunTin_Self">
+      <DisplayName>分魂</DisplayName>
+      <Desc>因分出一部分元神施展魂体寄生，角色的神智受损。悟性，修炼速度，参悟获取速度略微降低（悟性降低半成，修炼速度加成-0.2，
+学习速度-0.2）。</Desc>
+    </Text>
+    <Text Name="Gong_TaHua_Self">
+      <DisplayName>他化共情</DisplayName>
+      <Desc>施展他化大法，从众生心念中获取参悟和修为。但受此影响，会降低心情与心境的基础值（心情的基础值-5，心境的基础值-5）。</Desc>
+    </Text>
+    <Text Name="Gong_TaHua_Self1">
+      <DisplayName>他化共情</DisplayName>
+      <Desc>施展他化大法，从众生心念中获取参悟和修为。但受此影响，会降低心情与心境的基础值（心情的基础值-5，心境的基础值-1）。</Desc>
+    </Text>
+    <Text Name="Gong_TianMoWu">
+      <DisplayName>天魔迷神</DisplayName>
+	  </Text>
+    <Text Name="Gong_SoulKeYin">
+      <DisplayName>神魂刻印</DisplayName>
+	  </Text>
+    <Text Name="Modifier_GongXinYin_Damage">
+      <DisplayName>心印诀反噬</DisplayName>
+    </Text>
+    <Text Name="WuYinKeShenRestore">
+      <DisplayName>五印刻神恢复</DisplayName>
+    </Text>
+    <Text Name="TianMoWuRestore">
+      <DisplayName>天魔舞恢复</DisplayName>
+    </Text>
+  </List>
+</Texts>

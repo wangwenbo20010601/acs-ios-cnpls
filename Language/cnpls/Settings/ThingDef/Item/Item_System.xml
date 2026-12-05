@@ -1,0 +1,435 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="SYS_LOASITEM" sParam="Item">
+      <ThingName>失落之物</ThingName>
+      <Desc>失落之物，没有人认识这个。\n（模组丢失）</Desc>
+    </Text>
+    <Text Name="Item_HorribleMeal" sParam="Item">
+      <ThingName>搞砸的饭菜</ThingName>
+      <Desc>一道烹饪失败的料理，味道十分勉强，仅仅可以填肚子。
+炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+    </Text>
+    <Text Name="Item_HomeFood" sParam="Item">
+      <ThingName>家常菜</ThingName>
+      <Desc>一道简单的家常菜，味道朴素但是很实在。
+炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+    </Text>
+    <Text Name="Item_DeliciousFood" sParam="Item">
+      <ThingName>佳肴</ThingName>
+      <Desc>一道佳肴，无论用料与手法都很考究。味道相当不错。
+炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+    </Text>
+    <Text Name="Item_DelicacyFood" sParam="Item">
+      <ThingName>珍馐美食</ThingName>
+      <Desc>一道珍馐，必须要高超的厨艺和精致的食材才能完成，美味绝伦。
+炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+	</Text>
+	<Text Name="Item_WuHuangDan" sParam="Item">
+      <ThingName>无黄蛋</ThingName>
+      <Desc>来历成迷的美食，非常美味，据说在某些地方是送亲友的好礼。服用可以直接筑基（筑基值+25000），且永久提高二成根骨，该效果只有第一次服用有效。
+炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]坚硬1[/color]、[color=#000077]轻盈1[/color]</Desc>
+    </Text>
+    <Text Name="Item_GuanyinMud" sParam="Item">
+      <ThingName>观音土</ThingName>
+      <Desc>实在没有东西吃了，只好吃土。
+炼宝物理标签：[color=#000077]砂砾[/color]</Desc>
+    </Text>
+    <Text Name="Item_Water" sParam="Item">
+      <ThingName>水</ThingName>
+      <Desc>一份净水。
+炼宝物理标签：[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>水</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_DirtyWater" sParam="Item">
+      <ThingName>野外的水</ThingName>
+      <Desc>不干净的水，里面有什么东西在游动。
+炼宝物理标签：[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>水</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Garbage" sParam="Item">
+      <ThingName>垃圾</ThingName>
+      <Desc>毫无用处的垃圾，但某些人可能会喜欢。物品腐败后会产生，并且很快就会降解。
+炼宝物理标签：[color=#770000]粗糙2[/color]、[color=#000077]松散2[/color]</Desc>
+      <Item.FabaoSuffix>散,毒,渣</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Shit" sParam="Item">
+      <ThingName>粪便</ThingName>
+      <Desc>生物的粪便，可以用于改造沃土。
+炼宝物理标签：[color=#770000]粗糙2[/color]、[color=#000077]松散2[/color]、[color=#AA00AA]恶臭[/color]</Desc>
+      <Item.FabaoSuffix>遗,砂,肥</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_DragonShit" sParam="Item">
+      <ThingName>天龙砂</ThingName>
+      <Desc>龙的粪便，有很强的聚灵效果。
+炼宝物理标签：[color=#770000]粗糙2[/color]、[color=#000077]松散2[/color]、[color=#D06508]圣物-灵[/color]、[color=#AA00AA]恶臭[/color]</Desc>
+      <Item.FabaoSuffix>遗,砂,坷</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunPainting" sParam="Item">
+      <ThingName>画</ThingName>
+      <Desc>一张画。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+      <Item.FabaoSuffix>卷,图</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunPoem" sParam="Item">
+      <ThingName>书</ThingName>
+      <Desc>一本文字著作。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+      <Item.FabaoSuffix>册,书,简,卷</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunMusic" sParam="Item">
+      <ThingName>琴谱</ThingName>
+      <Desc>一首琴曲的谱子。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-灵敏[/color]</Desc>
+      <Item.FabaoSuffix>谱,卷</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_FunChess" sParam="Item">
+      <ThingName>棋局</ThingName>
+      <Desc>一张围棋棋谱，记录了一场对决。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.FabaoSuffix>谱,卷,局</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysAxe" sParam="Item">
+      <ThingName>伐木斧</ThingName>
+      <Desc>一柄斧头，能极大的增加砍伐效率（割除速度倍数+2）。当然也能当作武器使用。
+武器基础伤害：20
+基础攻击速度：0.8
+基础长度：2
+炼宝物理标签：[color=#007700]锐器[/color]</Desc>
+      <Item.FabaoSuffix>斧</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysPickaxe" sParam="Item">
+      <ThingName>矿镐</ThingName>
+      <Desc>一把镐，能极大的增加采掘速度（采掘速度倍数+2）。当然也能当作武器使用。
+武器基础伤害：20
+基础攻击速度：0.8
+基础长度：2
+炼宝物理标签：[color=#000077]钝器[/color]</Desc>
+      <Item.FabaoSuffix>镐</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysSickle" sParam="Item">
+      <ThingName>农具</ThingName>
+      <Desc>一套农具，能极大的增加种植速度和收获速度（种植速度倍数+2，收获速度倍数+1）。
+炼宝物理标签：[color=#000077]钝器[/color]</Desc>
+      <Item.FabaoSuffix>锄</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SysAcupuncture" sParam="Item">
+      <ThingName>针灸</ThingName>
+      <Desc>一套针灸，能提高医疗的质量和成功率（治疗成功率倍数+1，治疗预期效果倍数+1，治疗效果质量下限倍数+1，治疗效果质量上限倍数+1）。
+炼宝物理标签：[color=#007700]锐器[/color]、[color=#000077]轻盈2[/color]、[color=#007700]光滑2[/color]、[color=#000077]极小[/color]</Desc>
+      <Item.FabaoSuffix>针,刺</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Umbrella" sParam="Item">
+      <ThingName>伞</ThingName>
+      <Desc>一把雨伞，能够防止身上被淋湿。
+炼宝物理标签：[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>伞</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Esoterica" sParam="Item">
+      <ThingName>秘籍</ThingName>
+      <Desc>一本秘籍。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+      <Item.FabaoSuffix>书,册,卷</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_StoneBox" sParam="Item">
+      <ThingName>石匣</ThingName>
+      <Desc>神秘石匣，大约一尺见方。其外壳浑然一体，不似凡物。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>试着打开这个匣子</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_StoneBox1" sParam="Item">
+      <ThingName>石匣</ThingName>
+      <Desc>南屏村猎户张二娃从某具尸体上获得的石匣，水火不侵，十分灵异。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>试着打开这个匣子</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_FaBaoBox" sParam="Item">
+      <ThingName>太一宝匣</ThingName>
+      <Desc>在灭门之夜，你发现器庐禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几件珍贵的法宝装入匣中带走。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开太一宝匣。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_DanBox" sParam="Item">
+      <ThingName>太一宝匣</ThingName>
+      <Desc>在灭门之夜，你发现药庐禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几瓶珍贵的丹药装入匣中带走。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开太一宝匣。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_MiJiBox" sParam="Item">
+      <ThingName>太一宝匣</ThingName>
+      <Desc>在灭门之夜，你发现藏经楼禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几册珍贵的秘籍装入匣中带走。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开太一宝匣。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_E_FuBox" sParam="Item">
+      <ThingName>太一宝匣</ThingName>
+      <Desc>在灭门之夜，你发现云箓房禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几张珍贵的符箓装入匣中带走。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开太一宝匣。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_StoneBox2" sParam="Item">
+      <ThingName>古旧石匣</ThingName>
+      <Desc>深埋在山岩中的一方石匣，看上去有些年代了，不知道里面有什么东西。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>试着打开这个匣子</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BuildingBox" sParam="Item">
+      <ThingName>建筑打包</ThingName>
+      <Desc>一个建筑的打包，可以重新放置在某个地方。</Desc>
+    </Text>
+    <Text Name="Item_Baobeier" sParam="Item">
+      <ThingName>阳根</ThingName>
+      <Desc>修习太阴锻体留下的阳根，值得纪念。</Desc>
+      <Item.FabaoSuffix>根</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LunHui_Box1" sParam="Item">
+      <ThingName>神奇符咒匣</ThingName>
+      <Desc>陆夫人随身携带的神奇符咒匣，其中装有三张神奇的符咒。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开太一宝匣。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_LunHui_Box2" sParam="Item">
+      <ThingName>神符匣</ThingName>
+      <Desc>杨树随身携带的神符匣，其中装有一张绝品符咒。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开太一宝匣。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_ZuShiZhiCi" sParam="Item">
+      <ThingName>祖师之赐</ThingName>
+      <Desc>祖师之赐，其中藏有珍惜之宝物。</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开祖师之赐。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_SuoYingZhiJuan" sParam="Item">
+      <ThingName>万象缩影图</ThingName>
+      <Desc>记录有天地诞生至今所有的生灵历世之缩影。如能知晓对应生灵之真名，可以将其自图卷中召唤具现而出。乃是开天辟地时诞生的十二件混沌灵宝之一。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>打开缩影之卷。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_XiangHuo1" sParam="Item">
+      <ThingName>三才祭</ThingName>
+      <Desc>基础的祭祀，流程比较简洁。产生1点香火。如用高级食物祭祀，会产生额外香火。</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo2" sParam="Item">
+      <ThingName>五行祭</ThingName>
+      <Desc>中等级别的祭祀，需要一些器具来协助。产生4点香火。如用高级食物祭祀，会产生额外香火。</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo3" sParam="Item">
+      <ThingName>七星祭</ThingName>
+      <Desc>最高等的祭祀，需要复杂的器具与长时间的祷告。产生9点香火。如用高级食物祭祀，会产生额外香火。</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo4" sParam="Item">
+      <ThingName>灵神祭</ThingName>
+      <Desc>基础的神灵祭祀，流程比较简洁。产生1点香火。如用高级食物祭祀，会产生额外香火。</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo5" sParam="Item">
+      <ThingName>天神祭</ThingName>
+      <Desc>中等级别的神灵祭祀，需要一些器具来协助。产生4点香火。如用高级食物祭祀，会产生额外香火。</Desc>
+    </Text>
+    <Text Name="Item_XiangHuo6" sParam="Item">
+      <ThingName>尊神祭</ThingName>
+      <Desc>最高等的神灵祭祀，需要复杂的器具与长时间的祷告。产生9点香火。如用高级食物祭祀，会产生额外香火。</Desc>
+    </Text>
+    <Text Name="Item_OldSchool_Letter" sParam="Item">
+      <ThingName>神秘来信</ThingName>
+      <Desc>在灭门逃亡途中，将你们救出险境的神秘修士留下的书信。</Desc>
+      <Item.FabaoSuffix>笺</Item.FabaoSuffix>
+      <StoryBnts.0.Name>阅读</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>阅读信件。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_StrangeMush" sParam="Item">
+      <ThingName>奇怪的蘑菇</ThingName>
+      <Desc>奇怪的蘑菇，吃了可能出现幻觉。但据说服下后，进入野外的五行灵根所生之地，接触灵根植株，然后触碰木白雨林的石碑，可以得到一本阵图。</Desc>
+      <Item.FabaoSuffix>篮,菇</Item.FabaoSuffix>
+      <StoryBnts.0.Name>尝试食用</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试食用此物。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_AuctionPaper" sParam="Item">
+      <ThingName>拍卖会邀请函</ThingName>
+      <Desc>叶玄在黑沙滩举办的拍卖会的邀请函，需要查看才能触发。每次拍卖会结束后的第十天将举行下次拍卖会。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-灵敏[/color]</Desc>
+      <StoryBnts.0.Name>查看</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查看此物。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan" sParam="Item">
+      <ThingName>古代密卷</ThingName>
+      <Desc>在上古时期流传的密卷的其中一本，或许记载着与神道修行有关的文字。只有神道修行者可以领悟。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅密卷</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_1" sParam="Item">
+      <ThingName>神迹：御天殿</ThingName>
+      <Desc>记载有如何凝聚神迹：御天殿的纸张，只有神道修行者可以领悟。</Desc>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅密卷</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_2" sParam="Item">
+      <ThingName>神迹秘卷</ThingName>
+      <Desc>记载有如何凝聚神迹：封神台的纸张，只有神道修行者可以领悟。</Desc>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅密卷</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_3" sParam="Item">
+      <ThingName>神迹秘卷</ThingName>
+      <Desc>记载有如何凝聚神迹：红尘苦海的纸张，只有神道修行者可以领悟。</Desc>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅密卷</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_4" sParam="Item">
+      <ThingName>神迹秘卷</ThingName>
+      <Desc>记载有如何凝聚神迹：普化居；神迹：通化居的纸张，只有神道修行者可以领悟。</Desc>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅密卷</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_6" sParam="Item">
+      <ThingName>神迹残卷：圣宝阁</ThingName>
+      <Desc>记载圣宝阁的某种特殊建造方法的残卷，只有神道修行者可以领悟。</Desc>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅密卷</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_GodPractice_MiJuan_5" sParam="Item">
+      <ThingName>太一遗物</ThingName>
+      <Desc>一枚奇特的圆球，竟是以天劫之力封印而成。内有一本太一秘典和一颗乾坤灵晶，均为世上独一无二之物，丢失则无法再寻得。满足金丹期可以解开封印。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>解开封印</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试解开封印</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Gong12" sParam="Item">
+      <ThingName>太元五符云箓</ThingName>
+      <Desc>传闻乃是金仙云中子道统，在传统金丹修行的体系中另辟蹊径，借助破关之机，可凝结五道本命真符，别有玄妙。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅功法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Body_Gong_2" sParam="Item">
+      <ThingName>蛮极金身</ThingName>
+      <Desc>人类炼体者参照太古时代大妖的天生妖躯所创的炼体术。此法以狂猛爆裂著称，极其擅长淬炼骨骼，最终可铸就蛮极之身，肉身成圣，破碎虚空。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅功法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Body_Gong_5" sParam="Item">
+      <ThingName>败灭邪体</ThingName>
+      <Desc>古代有一部分炼体者认为此世为牢笼，而永夜这种天气正是牢笼之外投射进来的光。他们自永夜之中汲取出一种奇特的精华，并以此淬炼身体，认为最终会将肉体修成打破牢笼度过苦海的宝筏。这种炼体流派热衷于对永夜的崇拜，一度为世人所不容，被成为败灭邪教。而其根本大法也被称为《败灭邪体》。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅功法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_God_GongAll" sParam="Item">
+      <ThingName>神道宝录</ThingName>
+      <Desc>此书记载上古神道修行的几种妙法，乃是魔帝一统天下的过程中收录编纂而成。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅功法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_God_Guard1" sParam="Item">
+      <ThingName>七杀星髓</ThingName>
+      <Desc>蕴含七杀星星力的星髓，若以神道秘法感应，或可引七杀星之力为护法。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>查阅</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>查阅功法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_God_Guard2" sParam="Item">
+      <ThingName>破军星髓</ThingName>
+      <Desc>蕴含破军星星力的星髓，若以神道秘法感应，或可引破军星之力为护法。</Desc>
+    </Text>
+    <Text Name="Item_God_Guard3" sParam="Item">
+      <ThingName>贪狼星髓</ThingName>
+      <Desc>蕴含贪狼星星力的星髓，若以神道秘法感应，或可引贪狼星之力为护法。</Desc>
+    </Text>
+    <Text Name="Item_Sys_Gong" sParam="Item">
+      <ThingName>功法</ThingName>
+      <Desc>一套功法。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+      <Item.FabaoSuffix>书,册,卷</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Firecracker" sParam="Item">
+      <ThingName>炮仗</ThingName>
+      <Desc>来自异界的奇特玩具，选择一个地点燃放，很容易就引周围的人围观。此物对一些胆小的家伙来说十分有威力，比方说带着礼盒的春节小妖。</Desc>
+      <Item.FabaoSuffix>炮</Item.FabaoSuffix>
+      <StoryBnts.0.Name>点燃</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>点燃此物</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_FirecrackerShit" sParam="Item">
+      <ThingName>加工后的炮仗</ThingName>
+      <Desc>经过特殊加工的炮仗，非常可怕。</Desc>
+      <Item.FabaoSuffix>炮</Item.FabaoSuffix>
+      <StoryBnts.0.Name>点燃</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>点燃此物</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Jiaozi" sParam="Item">
+      <ThingName>饺子</ThingName>
+      <Desc>来自异界的食物，洋溢着美好的心愿和喜庆的气息。吃它偶尔有惊喜！
+炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>饺</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Yingbi1" sParam="Item">
+      <ThingName>祈福硬币：财</ThingName>
+      <Desc>从饺子中吃到的坚硬的金属圆片，凝聚有许多异界生灵对富贵有余的期望。本方世界阴阳之道的化身烛龙近日受异界气息影响变得有些奇怪。它似乎对此物十分感兴趣。</Desc>
+      <Item.FabaoSuffix>币</Item.FabaoSuffix>
+      <StoryBnts.0.Name>摩擦</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>摩擦试试？</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Yingbi2" sParam="Item">
+      <ThingName>祈福硬币：寿</ThingName>
+      <Desc>从饺子中吃到的坚硬的金属圆片，凝聚有许多异界生灵对健康长寿的期望。本方世界阴阳之道的化身烛龙近日受异界气息影响变得有些奇怪。它似乎对此物十分感兴趣。</Desc>
+      <Item.FabaoSuffix>币</Item.FabaoSuffix>
+      <StoryBnts.0.Name>摩擦</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>摩擦试试？</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_Yingbi3" sParam="Item">
+      <ThingName>祈福硬币：荣</ThingName>
+      <Desc>从饺子中吃到的坚硬的金属圆片，凝聚有许多异界生灵对鲜衣新服的期望。本方世界阴阳之道的化身烛龙近日受异界气息影响变得有些奇怪。它似乎对此物十分感兴趣。</Desc>
+      <Item.FabaoSuffix>币</Item.FabaoSuffix>
+      <StoryBnts.0.Name>摩擦</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>摩擦试试？</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_SpringBox" sParam="Item">
+      <ThingName>年货</ThingName>
+      <Desc>来自异界的神秘礼物，被异界之人称之为年货！</Desc>
+      <Item.FabaoSuffix>匣</Item.FabaoSuffix>
+      <StoryBnts.0.Name>打开</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>试着打开这个匣子</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_SuperPartItem" sParam="Item">
+      <ThingName>锻体奥义</ThingName>
+      <Desc>体修可以对其进行感悟学习，以获得新的秘体知识。</Desc>
+      <Item.FabaoSuffix>卷</Item.FabaoSuffix>
+      <StoryBnts.0.Name>参悟</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>参悟奥义</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_AnimalBox" sParam="Item">
+      <ThingName>精美的笼子</ThingName>
+      <Desc>一个笼子，里面装了一只精心培养的开智期的动物。</Desc>
+      <Item.FabaoSuffix>笼</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_NormalAnimalBox" sParam="Item">
+      <ThingName>简陋的笼子</ThingName>
+      <Desc>一个简陋的笼子，里面装了一只没有完全培养过的开智期的动物。</Desc>
+      <Item.FabaoSuffix>笼</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BodyAnimalBox" sParam="Item">
+      <ThingName>笼子</ThingName>
+      <Desc>一个笼子，里面装了一只开智期的动物。</Desc>
+      <Item.FabaoSuffix>笼</Item.FabaoSuffix>
+    </Text>
+	<Text Name="Item_ChunYangWuJiGong" sParam="Item">
+      <ThingName>纯阳无极功</ThingName>
+      <Desc>武当派不传之秘，乃是其最高内功心法，此秘籍有两种炼法：正练可从根本上提升灵气上限，使灵气最大值根本值+64；逆练可降低道行，使道行加值-15，但会对丹田造成内息紊乱的伤势。修行者可择一而习。
+不能直接录入藏经阁，需要让不同角色通过此书参悟两种秘籍后，通过藏经阁录入自身所学。</Desc>
+      <Item.FabaoSuffix>册</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="BaiManA">
+      <IVNUMBER.0.Animal.DisplayName>兔笼</IVNUMBER.0.Animal.DisplayName>
+      <IVNUMBER.0.Animal.Tip>里面装了一只开智期的兔子，门派的定向培养使其拥有学习速度的记忆。</IVNUMBER.0.Animal.Tip>
+    </Text>
+    <Text Name="BaiManAL">
+      <IVNUMBER.0.Animal.DisplayName>简陋的兔笼</IVNUMBER.0.Animal.DisplayName>
+      <IVNUMBER.0.Animal.Tip>里面装了一只开智期的兔子，拥有关于恐惧的灵智。</IVNUMBER.0.Animal.Tip>
+      <IVNUMBER.1.Animal.DisplayName>简陋的兔笼</IVNUMBER.1.Animal.DisplayName>
+      <IVNUMBER.1.Animal.Tip>里面装了一只开智期的兔子，拥有关于思念的灵智。</IVNUMBER.1.Animal.Tip>
+      <IVNUMBER.2.Animal.DisplayName>简陋的兔笼</IVNUMBER.2.Animal.DisplayName>
+      <IVNUMBER.2.Animal.Tip>里面装了一只开智期的兔子，拥有关于高兴的灵智。</IVNUMBER.2.Animal.Tip>
+      <IVNUMBER.3.Animal.DisplayName>简陋的兔笼</IVNUMBER.3.Animal.DisplayName>
+      <IVNUMBER.3.Animal.Tip>里面装了一只开智期的兔子，拥有关于愤怒的灵智。</IVNUMBER.3.Animal.Tip>
+      <IVNUMBER.4.Animal.DisplayName>简陋的兔笼</IVNUMBER.4.Animal.DisplayName>
+      <IVNUMBER.4.Animal.Tip>里面装了一只开智期的兔子，拥有关于担忧的灵智。</IVNUMBER.4.Animal.Tip>
+    </Text>
+  </List>
+</Texts>

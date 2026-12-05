@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Boar_1">
+      <Prefix>血神</Prefix>
+      <Suffix>鬃</Suffix>
+      <Desc>猪妖天赋所传之秘体，以秘法淬炼脖颈处的刚鬃，一旦练成，便可以附着到自己的任何攻击上，提高所有秘体灵气护盾穿透率</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>所有秘体灵气护盾穿透全局加值+0.1</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Boar_2">
+      <Prefix>洞灭之</Prefix>
+      <Suffix>牙</Suffix>
+      <Desc>猪妖天赋所传之秘体，将破灭之力附着到锐牙之上，一击之下有洞穿一切的威能。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体灵气护盾穿透率+0.75</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

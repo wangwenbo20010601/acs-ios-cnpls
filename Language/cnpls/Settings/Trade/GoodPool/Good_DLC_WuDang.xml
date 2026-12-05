@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="WuDangMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>夺天尺</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>每20次攻击修行者本体，会穿透护盾造成额外伤害。</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+  </List>
+</Texts>

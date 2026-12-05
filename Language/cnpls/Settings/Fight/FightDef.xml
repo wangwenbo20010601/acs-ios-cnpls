@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="FaBao">
+      <Packs.0.DescTags>法宝重击</Packs.0.DescTags>
+      <Packs.1.DescTags>法宝重击</Packs.1.DescTags>
+      <Packs.2.DescTags>法宝重击</Packs.2.DescTags>
+      <Packs.3.DescTags>法宝重击</Packs.3.DescTags>
+    </Text>
+    <Text Name="GongBroken">
+      <Packs.0.DescTags>法宝重击</Packs.0.DescTags>
+      <Packs.1.DescTags>法宝重击</Packs.1.DescTags>
+      <Packs.2.DescTags>法宝重击</Packs.2.DescTags>
+      <Packs.3.DescTags>法宝重击</Packs.3.DescTags>
+    </Text>
+    <Text Name="Skill">
+      <Packs.0.DescTags>法术轰击</Packs.0.DescTags>
+      <Packs.1.DescTags>法术轰击</Packs.1.DescTags>
+      <Packs.2.DescTags>法术轰击</Packs.2.DescTags>
+      <Packs.3.DescTags>法术轰击</Packs.3.DescTags>
+    </Text>
+    <Text Name="Jin">
+      <Packs.1.DescTags>金属性伤害</Packs.1.DescTags>
+      <Packs.2.DescTags>金属性伤害</Packs.2.DescTags>
+      <Packs.3.DescTags>金属性伤害</Packs.3.DescTags>
+      <Packs.4.DescTags>金属性伤害</Packs.4.DescTags>
+      <Packs.5.DescTags>金属性伤害</Packs.5.DescTags>
+    </Text>
+    <Text Name="Mu">
+      <Packs.1.DescTags>木属性伤害</Packs.1.DescTags>
+      <Packs.2.DescTags>木属性伤害</Packs.2.DescTags>
+      <Packs.3.DescTags>木属性伤害</Packs.3.DescTags>
+      <Packs.4.DescTags>木属性伤害</Packs.4.DescTags>
+      <Packs.5.DescTags>木属性伤害</Packs.5.DescTags>
+      <Packs.6.DescTags>木属性伤害</Packs.6.DescTags>
+    </Text>
+    <Text Name="Shui">
+      <Packs.1.DescTags>水属性伤害</Packs.1.DescTags>
+      <Packs.2.DescTags>水属性伤害</Packs.2.DescTags>
+      <Packs.3.DescTags>水属性伤害</Packs.3.DescTags>
+      <Packs.4.DescTags>水属性伤害</Packs.4.DescTags>
+      <Packs.5.DescTags>水属性伤害</Packs.5.DescTags>
+    </Text>
+    <Text Name="Huo">
+      <Packs.1.DescTags>火属性伤害</Packs.1.DescTags>
+      <Packs.2.DescTags>火属性伤害</Packs.2.DescTags>
+      <Packs.3.DescTags>火属性伤害</Packs.3.DescTags>
+      <Packs.4.DescTags>火属性伤害</Packs.4.DescTags>
+      <Packs.5.DescTags>火属性伤害</Packs.5.DescTags>
+    </Text>
+    <Text Name="Tu">
+      <Packs.1.DescTags>土属性伤害</Packs.1.DescTags>
+      <Packs.2.DescTags>土属性伤害</Packs.2.DescTags>
+      <Packs.3.DescTags>土属性伤害</Packs.3.DescTags>
+      <Packs.4.DescTags>土属性伤害</Packs.4.DescTags>
+      <Packs.5.DescTags>土属性伤害</Packs.5.DescTags>
+      <Packs.6.DescTags>土属性伤害</Packs.6.DescTags>
+    </Text>
+    <Text Name="BodyAttackNormal">
+      <Packs.0.DescTags>重击</Packs.0.DescTags>
+      <Packs.1.DescTags>重击</Packs.1.DescTags>
+      <Packs.2.DescTags>重击</Packs.2.DescTags>
+      <Packs.3.DescTags>重击</Packs.3.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Normal">
+      <Packs.0.DescTags>刮蹭</Packs.0.DescTags>
+      <Packs.1.DescTags>刮蹭</Packs.1.DescTags>
+      <Packs.2.DescTags>刮蹭</Packs.2.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Skill">
+      <Packs.0.DescTags>法术重击</Packs.0.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Fabao">
+      <Packs.0.DescTags>法宝重击</Packs.0.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Jin">
+      <Packs.0.DescTags>金属性伤害</Packs.0.DescTags>
+      <Packs.1.DescTags>金属性伤害</Packs.1.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Mu">
+      <Packs.0.DescTags>木属性伤害</Packs.0.DescTags>
+      <Packs.1.DescTags>木属性伤害</Packs.1.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Shui">
+      <Packs.0.DescTags>水属性伤害</Packs.0.DescTags>
+      <Packs.1.DescTags>水属性伤害</Packs.1.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Huo">
+      <Packs.0.DescTags>火属性伤害</Packs.0.DescTags>
+      <Packs.1.DescTags>火属性伤害</Packs.1.DescTags>
+    </Text>
+    <Text Name="BodyDefense_Tu">
+      <Packs.0.DescTags>土属性伤害</Packs.0.DescTags>
+      <Packs.1.DescTags>土属性伤害</Packs.1.DescTags>
+    </Text>
+  </List>
+</Texts>

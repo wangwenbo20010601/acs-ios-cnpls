@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Sys_Lost">
+      <DisplayName>模组丢失</DisplayName>
+    </Text>
+    <Text Name="zhuxianzhen">
+      <DisplayName>诛仙剑阵</DisplayName>
+      <Description>宇宙开辟以来第一杀阵，阵图铺开便化作四幢旗门，旗门之上各悬一剑，将中央团团围住。元灵催动之下，四剑齐齐一震，阵中便剑气纵横，便是万劫真仙也难存。</Description>
+      <NodeName.0>诛仙阵图</NodeName.0>
+      <NodeName.1>诛仙剑</NodeName.1>
+      <NodeName.2>戮仙剑</NodeName.2>
+      <NodeName.3>陷仙剑</NodeName.3>
+      <NodeName.4>绝仙剑</NodeName.4>
+      <SuitEffect.0.Description>御器能力额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>稳定度</SuitEffect.1.Description>
+      <SuitEffect.2.Description>御器能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>新增技能：诛仙</SuitEffect.3.Description>
+    </Text>
+    <Text Name="qixingzhen">
+      <DisplayName>北斗真武戮魔大阵</DisplayName>
+      <Description>传闻乃九重天仙境真武荡魔大帝所传仙阵，此阵可引七星星宿之力凝聚北斗破妄神光，戮魔屠妖，万邪辟易。</Description>
+      <NodeName.0>天权剑</NodeName.0>
+      <NodeName.1>天枢剑</NodeName.1>
+      <NodeName.2>天璇剑</NodeName.2>
+      <NodeName.3>天玑剑</NodeName.3>
+      <NodeName.4>玉衡剑</NodeName.4>
+      <NodeName.5>开阳剑</NodeName.5>
+      <NodeName.6>摇光剑</NodeName.6>
+      <SuitEffect.0.Description>术法能力额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>稳定度额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>运转能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>术法能力额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>新增技能：北斗破妄</SuitEffect.4.Description>
+    </Text>
+    <Text Name="wufangbumiezhen">
+      <DisplayName>天地五方不灭阵</DisplayName>
+      <Description>以开天辟地诞生的五方旗为根脚所布置的大阵，其北曰真武皂雕，其南曰离地焰光，其中曰戊己杏黄，其西曰素色云界，其东曰青莲宝色。五行汇聚可布天地五方不灭界，万法辟易，无物可侵。</Description>
+      <NodeName.0>天地五方不灭阵图</NodeName.0>
+      <NodeName.1>素色云界旗</NodeName.1>
+      <NodeName.2>青莲宝色旗</NodeName.2>
+      <NodeName.3>真武皂雕旗</NodeName.3>
+      <NodeName.4>离地焰光旗</NodeName.4>
+      <NodeName.5>戊己杏黄旗</NodeName.5>
+      <SuitEffect.0.Description>护御能力额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>稳定度额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>新增技能：天地五方不灭界</SuitEffect.3.Description>
+    </Text>
+    <Text Name="liuyuzhen">
+      <DisplayName>诸天六御行法仪轨</DisplayName>
+      <Description>天庭六御行法之仪轨，布下此阵可展开诸天六御清灵胜境，化凡间为仙境，使人神思清明无忧。</Description>
+      <NodeName.0>玄穹昊天玉皇仪轨</NodeName.0>
+      <NodeName.1>勾陈上宫天皇仪轨</NodeName.1>
+      <NodeName.2>北极紫薇太皇仪轨</NodeName.2>
+      <NodeName.3>东极太乙救苦仪轨</NodeName.3>
+      <NodeName.4>神宵玉清长生仪轨</NodeName.4>
+      <NodeName.5>承天效法后土仪轨</NodeName.5>
+      <SuitEffect.0.Description>稳定度额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>新增技能：诸天六御清灵胜境</SuitEffect.1.Description>
+    </Text>
+    <Text Name="longxingzhen">
+      <DisplayName>九御赋龙形阵</DisplayName>
+      <Description>以蛟龙之躯为根脚布置而出的奇阵，传闻此阵乃御龙之阵，布下可借助龙魂施展一些威力强大的阵法神通。</Description>
+      <NodeName.0>龙之逆鳞</NodeName.0>
+      <NodeName.1>龙之角</NodeName.1>
+      <NodeName.2>龙之角</NodeName.2>
+      <NodeName.3>龙之爪</NodeName.3>
+      <NodeName.4>龙之爪</NodeName.4>
+      <NodeName.5>龙之鳞</NodeName.5>
+      <NodeName.6>龙之爪</NodeName.6>
+      <NodeName.7>龙之爪</NodeName.7>
+      <NodeName.8>龙之韧尾</NodeName.8>
+      <SuitEffect.0.Description>新增技能：龙吟神咒</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>新增技能：龙魂神裂法</SuitEffect.2.Description>
+    </Text>
+    <Text Name="fengjianzhen">
+      <DisplayName>真凰羽剑阵</DisplayName>
+      <Description>以凶凤之躯为根脚布置而出的奇阵，传闻此阵乃御凤之阵，布下可借助凤魂施展一些威力强大的阵法神通。</Description>
+      <NodeName.0>真焱之玉</NodeName.0>
+      <NodeName.1>烬灭之羽</NodeName.1>
+      <NodeName.2>蔽天之羽</NodeName.2>
+      <NodeName.3>玄空之骨</NodeName.3>
+      <NodeName.4>炽烈之羽</NodeName.4>
+      <NodeName.5>炽烈之羽</NodeName.5>
+      <NodeName.6>玄空之骨</NodeName.6>
+      <NodeName.7>炽烈之羽</NodeName.7>
+      <NodeName.8>炽烈之羽</NodeName.8>
+      <SuitEffect.0.Description>新增技能：凤御神剑</SuitEffect.0.Description>
+      <SuitEffect.1.Description>御器能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>新增技能：涅槃</SuitEffect.2.Description>
+    </Text>
+    <Text Name="yinyangzhen">
+      <DisplayName>阴阳二行神阵</DisplayName>
+      <Description>自天地阴阳流转中总结而出的阵法，传闻此阵驾驭阴阳之道而布置，阴阳相化，极其灵活。</Description>
+      <NodeName.0>阴阳混沌天道</NodeName.0>
+      <NodeName.1>天道之阴律</NodeName.1>
+      <NodeName.2>天道之阳律</NodeName.2>
+      <SuitEffect.0.Description>御器能力额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>运转能力额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+    </Text>
+    <Text Name="sanyinzhen">
+      <DisplayName>三阴三绝阵</DisplayName>
+      <Description>借助天地人三才纯阴之意布置的阵法，传闻此阵可聚天下纯阴之力，以此御法，威力大增。</Description>
+      <NodeName.0>天阴绝道</NodeName.0>
+      <NodeName.1>地阴绝命</NodeName.1>
+      <NodeName.2>人阴绝运</NodeName.2>
+      <SuitEffect.0.Description>阵法效率额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+    </Text>
+    <Text Name="bamen_ji">
+      <DisplayName>八门玄金天劫剑阵·吉兆</DisplayName>
+      <Description>传闻此阵以八门之理成阵，生门相应，可提高阵法护御之力。</Description>
+      <NodeName.0>开</NodeName.0>
+      <NodeName.1>休</NodeName.1>
+      <NodeName.2>生</NodeName.2>
+      <SuitEffect.0.Description>阵法效率额外提高</SuitEffect.0.Description>
+    </Text>
+    <Text Name="bamen_xiong">
+      <DisplayName>八门玄金天劫剑阵·凶劫</DisplayName>
+      <Description>传闻此阵以八门之理成阵，死门相应，可提高护御器之力。</Description>
+      <NodeName.0>死</NodeName.0>
+      <NodeName.1>惊</NodeName.1>
+      <NodeName.2>伤</NodeName.2>
+      <SuitEffect.0.Description>御器能力额外提高</SuitEffect.0.Description>
+    </Text>
+    <Text Name="bamen_zhong">
+      <DisplayName>八门玄金天劫剑阵·中平</DisplayName>
+      <Description>传闻此阵以八门之理成阵，中门相应，可使阵法凝练。</Description>
+      <NodeName.0>杜</NodeName.0>
+      <NodeName.1>景</NodeName.1>
+      <SuitEffect.0.Description>稳定度额外提高</SuitEffect.0.Description>
+    </Text>
+    <Text Name="jiayimushenzhen">
+      <DisplayName>先天甲乙木神阵</DisplayName>
+      <Description>聚集先天甲乙木之元精成阵，传闻此阵以可唤醒天地间生发之气，复苏万物。</Description>
+      <NodeName.0>玄木之冠</NodeName.0>
+      <NodeName.1>玄木之枝</NodeName.1>
+      <NodeName.2>玄木之叶</NodeName.2>
+      <NodeName.3>玄木之干</NodeName.3>
+      <NodeName.4>玄木之根</NodeName.4>
+      <SuitEffect.0.Description>阵法效率额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>运转能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>新增技能：先天木灵界</SuitEffect.2.Description>
+    </Text>
+    <Text Name="wuyuezhen">
+      <DisplayName>五峰镇归墟</DisplayName>
+      <Description>以归墟五神峰之神髓成阵，传闻此阵布下可以五峰之形镇护一方，牢不可摧。</Description>
+      <NodeName.0>岱舆之形</NodeName.0>
+      <NodeName.1>员峤之形</NodeName.1>
+      <NodeName.2>方壶之形</NodeName.2>
+      <NodeName.3>瀛洲之形</NodeName.3>
+      <NodeName.4>蓬莱之形</NodeName.4>
+      <SuitEffect.0.Description>护御能力额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法效率额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>新增技能：五峰御界</SuitEffect.2.Description>
+    </Text>
+  </List>
+</Texts>

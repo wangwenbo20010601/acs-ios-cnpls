@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_DanXia">
+      <Hate.1>这里不欢迎你。</Hate.1>
+      <Hate.2>有话快说。</Hate.2>
+      <Hate.3>放肆！我允许你看我了吗？</Hate.3>
+      <Normal.0>你好，有事吗？</Normal.0>
+      <Normal.1>要干啥啊？</Normal.1>
+      <Like.0>最近别来无恙啊？我想我们可以谈谈。</Like.0>
+      <Submiss.0>我们的宝物你看中了哪个？随便挑。</Submiss.0>
+      <ValueableTrade.0>你们的物资价值过高，不过我并不会因此改变看法。</ValueableTrade.0>
+      <ValueableTrade.1>其实你们亏了一些，不过既然已经达成交易，那就如此吧。</ValueableTrade.1>
+      <TryOkTrade.0>嗯，这项交易可以进行。</TryOkTrade.0>
+      <TryOkTrade.1>甚好，我接受这个提议。</TryOkTrade.1>
+      <NoTrade.0>不行。</NoTrade.0>
+      <NoTrade.1>不可能。</NoTrade.1>
+      <NoTrade.2>失礼了，但是不行。</NoTrade.2>
+      <OkTrade.0>期望我们再次合作。</OkTrade.0>
+      <OkTrade.1>这是一次不错的交易。</OkTrade.1>
+      <OkTrade.2>成交。</OkTrade.2>
+      <GiftLike.0>这东西真的是送给我的？解开了我多年的心结啊。</GiftLike.0>
+      <Task.0>感谢感谢，这可真是雪中送碳啊。</Task.0>
+      <Task.1>得救了得救了，先谢了啊。</Task.1>
+      <TaskNeed.0>有劳您了，可惜本派此物甚缺。</TaskNeed.0>
+      <TaskNeed.1>此物正解燃眉之急。可惜还需更多。</TaskNeed.1>
+      <Task.2>真是雪中送碳啊，此物正是我们所需。</Task.2>
+      <LowValueGift.0>此物毫无用处，送给我们毫无意义。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+      <LowValueGift.1>你不觉得送此物是一种冒犯吗？你只有把我的心仪之物送给我才能让我动容。</LowValueGift.1>
+      <MidValueGift.0>此物修行初期略有用处。送给我，几乎无用。你只有把我的心仪之物送给我才能让我动容。</MidValueGift.0>
+      <MidValueGift.1>让你费心了，不过本派并不缺此物。你只有把我的心仪之物送给我才能让我动容。</MidValueGift.1>
+      <HighValueGift.0>如此珍贵的宝物，我无法拒绝。但无事献殷勤，我是不会在乎的。你只有把我的心仪之物送给我才能让我动容。</HighValueGift.0>
+      <NoEnoughFriendPoint.0>我不欠你人情，这个不能给你。</NoEnoughFriendPoint.0>
+      <NoEnoughFriendPoint.1>本门派宝物可不能只用灵石买。</NoEnoughFriendPoint.1>
+      <NoEnoughFriendPoint.2>这种宝物可不能轻易就卖给你了。</NoEnoughFriendPoint.2>
+      <Invalid.0>我们的关系还没好到这种地步。</Invalid.0>
+      <Invalid.1>不行不行，这个不能卖给你。</Invalid.1>
+    </Text>
+  </List>
+</Texts>

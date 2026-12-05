@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="FishTimes">
+      <DisplayName>垂钓数量</DisplayName>
+      <DisplayValue>{0}条</DisplayValue>
+      <Desc>修行者钓上鱼的数量。</Desc>
+    </Text>
+    <Text Name="HeaviestFish">
+      <DisplayName>最重鱼重量</DisplayName>
+      <DisplayValue>{0:f1}斤</DisplayValue>
+      <Desc>修行者所钓鱼最重的重量。</Desc>
+    </Text>
+  </List>
+</Texts>

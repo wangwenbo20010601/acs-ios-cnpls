@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Story_QuestStory_Item_ShangGuYiWenLu">
+      <DisplayName>查阅密卷</DisplayName>
+      <Desc>[NAME]仔细研读密卷。</Desc>
+      <Selections.0.Display>阅读</Selections.0.Display>
+      <Selections.1.Display>以古代秘印解密</Selections.1.Display>
+    </Text>
+    <Text Name="Story_QuestStory_Item_TaiYiMiDian">
+      <DisplayName>查阅书册</DisplayName>
+      <Desc>[NAME]仔细研读书册。</Desc>
+      <Selections.0.Display>阅读</Selections.0.Display>
+      <Selections.1.Display>以乾坤印解密</Selections.1.Display>
+    </Text>
+    <Text Name="Story_QuestStory_Item_JinChuanCanJuan">
+      <DisplayName>查阅残卷</DisplayName>
+      <Desc>[NAME]尝试阅读金匣残卷。</Desc>
+      <Selections.0.Display>查阅</Selections.0.Display>
+      <Selections.1.Display>以古朴法印解密</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

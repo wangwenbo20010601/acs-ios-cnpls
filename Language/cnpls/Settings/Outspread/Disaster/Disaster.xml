@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Drought">
+      <DisplayName>旱灾</DisplayName>
+    </Text>
+    <Text Name="Flood">
+      <DisplayName>洪水</DisplayName>
+    </Text>
+    <Text Name="Siberia">
+      <DisplayName>寒潮</DisplayName>
+    </Text>
+    <Text Name="EarthQuake">
+      <DisplayName>地震</DisplayName>
+    </Text>
+  </List>
+</Texts>

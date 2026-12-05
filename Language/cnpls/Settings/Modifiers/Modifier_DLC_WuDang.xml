@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_Magic_XuanWuHeart">
+      <DisplayName>静心纳气</DisplayName>
+      <Desc>三日内无需进食饮水，也不会疲劳，但移动变缓慢（食物消耗倍数-1，饮水消耗倍数-1，精力消耗倍数-1，移动速度倍数-0.5）。</Desc>
+    </Text>
+    <Text Name="Modifier_XuanWuShield">
+      <DisplayName>玄甲庇体</DisplayName>
+      <Desc>短时间内大幅提高灵气护盾和秘体坚韧（护盾强度加成+50，秘体坚韧全局加成+10）。</Desc>
+    </Text>
+    <Text Name="Modifier_XuanWuBreak">
+      <DisplayName>真武破体</DisplayName>
+      <Desc>短时间内大幅降低灵气护盾和秘体坚韧（护盾强度加成-50，秘体坚韧全局加成-10）。</Desc>
+    </Text>
+    <Text Name="Modifier_JinFish">
+      <DisplayName>金螯精华</DisplayName>
+      <Desc>短时间内提升灵气护盾和秘体坚韧。（护盾强度加成+10，秘体坚韧全局加成+2）</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou1">
+      <DisplayName>心境澄澈</DisplayName>
+      <Desc>在一年一度的龙头香祭拜上虔诚地祈福，心境略微提高（心境的基础值+10）。</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou2">
+      <DisplayName>更上一层</DisplayName>
+      <Desc>在一年一度的龙头香祭拜上虔诚地祈福，突破瓶颈的概率提高了不少（瓶颈突破概率加成系数倍数+0.15）。</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou3">
+      <DisplayName>逢凶化吉</DisplayName>
+      <Desc>在一年一度的龙头香祭拜上虔诚地祈福，防御得到了略微提升（护盾强度加成+5，秘体坚韧全局加成+1）。</Desc>
+    </Text>
+    <Text Name="Modifier_LongTou5">
+      <DisplayName>贪婪折磨</DisplayName>
+      <Desc>在一年一度的龙头香祭拜上贪婪地祈福，虽然得到很多祝福但身体也遭受某种冥冥之中的神罚，五维降低了很多（五维各降低8成，心境的基础值+10，瓶颈突破概率加成系数倍数+0.15，护盾强度加成+5，秘体坚韧全局加成+1）。</Desc>
+    </Text>
+  </List>
+</Texts>

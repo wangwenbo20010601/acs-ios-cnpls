@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LsCalmHeart">
+      <DisplayName>静心纳气</DisplayName>
+      <Desc>对一个友方角色释放，使其三日内无需进食饮水，也不会疲劳，但移动变缓慢（食物消耗倍数-1，饮水消耗倍数-1，精力消耗倍数-1，移动速度倍数-0.5）。</Desc>
+    </Text>
+    <Text Name="LsShapeshift">
+      <DisplayName>遮天道意</DisplayName>
+      <Desc>延缓一个友方角色的化形天劫，但需消耗其寿元。</Desc>
+    </Text>
+    <Text Name="LsLingWater">
+      <DisplayName>先天灵土</DisplayName>
+      <Desc>以自身的成长和营养作为代价，周围的将一片区域化为灵土，但会使周围都化为普通水域。</Desc>
+      <TargetDesc>请选择一块空地</TargetDesc>
+    </Text>
+  </List>
+</Texts>

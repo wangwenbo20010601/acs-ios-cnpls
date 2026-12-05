@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="RPGSelectNpc">
+      <DisplayName>普通训练特效</DisplayName>
+      <Desc>普通训练特效</Desc>
+    </Text>
+  </List>
+</Texts>

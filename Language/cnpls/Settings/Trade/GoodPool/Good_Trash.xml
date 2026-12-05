@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Trash">
+      <IVNUMBER.0.ItemExtraInfo.Desc>此猪肉幽萃过十次，飞一般的猪肉。</IVNUMBER.0.ItemExtraInfo.Desc>
+      <IVNUMBER.1.ItemExtraInfo.Desc>此蘑菇幽萃过十次，吃了不仅感觉像升天，而且真的会升天。</IVNUMBER.1.ItemExtraInfo.Desc>
+      <IVNUMBER.2.ItemExtraInfo.Desc>此手帕为妖兽皮所制，绝对看不见里面藏了什么。</IVNUMBER.2.ItemExtraInfo.Desc>
+      <IVNUMBER.3.ItemExtraInfo.Desc>此手镯为天柱石所制，非常坚固耐用。</IVNUMBER.3.ItemExtraInfo.Desc>
+      <IVNUMBER.4.ItemExtraInfo.Desc>此刀为寒精所制，寒光料峭，冰霜秒全场。</IVNUMBER.4.ItemExtraInfo.Desc>
+      <IVNUMBER.5.ItemExtraInfo.Desc>此斧子为火精所制，刀刀烈火，十倍烈火刀刀爆。</IVNUMBER.5.ItemExtraInfo.Desc>
+      <IVNUMBER.6.ItemExtraInfo.Desc>此镐为星髓所制，宇宙之浓缩，散发星辰之力，全区横着走。</IVNUMBER.6.ItemExtraInfo.Desc>
+      <IVNUMBER.7.ItemExtraInfo.Desc>此农具为玄铁所制，它好，贵，贵，贵！</IVNUMBER.7.ItemExtraInfo.Desc>
+    </Text>
+  </List>
+</Texts>

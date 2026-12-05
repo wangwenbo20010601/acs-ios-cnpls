@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="BPQuenchingMethods_test1">
+      <DisplayName>测试绿</DisplayName>
+      <Desc>炼体者最基础的淬体之法。每次运转此法会对目标部位进行1次标准的淬炼。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_test2">
+      <DisplayName>测试紫</DisplayName>
+      <Desc>炼体者最基础的淬体之法。每次运转此法会对目标部位进行1次标准的淬炼。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_test3">
+      <DisplayName>测试橙</DisplayName>
+      <Desc>炼体者最基础的淬体之法。每次运转此法会对目标部位进行1次标准的淬炼。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_1">
+      <DisplayName>无极炼体</DisplayName>
+      <Desc>炼体者最基础的淬体之法。每次运转此法会对目标部位进行1次标准的淬炼。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_1_1">
+      <DisplayName>八极炼体</DisplayName>
+      <Desc>炼体者最基础的淬体之法，相当于连续使用无极炼体淬炼8次。每次运转此法会对目标部位进行8次标准的淬炼，且最后一次淬炼必定会出现稀有的进化方向。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_2">
+      <DisplayName>蛮极淬身法</DisplayName>
+      <Desc>蛮荒妖族淬炼身体的方法，消耗更多的精华刺激肉身，以促使肉体产生更多的进化方向。每次运转此法会对目标部位进行1次产生更多进化方向的淬炼。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_3">
+      <DisplayName>六合炼体术</DisplayName>
+      <Desc>以六合之势运转精华，虽然弱化了精华的特性，但胜在效率较高。每次运转此法会对目标部位进行6次基础性的淬炼。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_4">
+      <DisplayName>五帝玄淬法</DisplayName>
+      <Desc>上古五帝共创的炼体之术，消耗大量精华充分发挥精华之效，以刺激肉体向更稀有的方向进化。每次运转此法会对目标部位进行1次更容易产生高级进化的淬炼。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_5">
+      <DisplayName>九阴炼体术</DisplayName>
+      <Desc>以大衍之术对身躯进行淬炼，每次运转此法会对目标部位进行9次标准的淬炼，且最后一次淬炼必定会出现罕见的进化方向。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_6">
+      <DisplayName>紫微淬体术</DisplayName>
+      <Desc>效法紫微斗数之玄妙对身躯进行淬炼，每次运转此法会对目标部位进行14次标准的淬炼，且最后一次淬炼必定会出现超凡的进化方向。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_Sp1">
+      <DisplayName>九烈淬体法</DisplayName>
+      <Desc>以九烈神血催动精华淬体，虽然每次淬炼发生进化的可能性数量会很少，但是有更高的几率淬炼出更高级的进化结果。若是以此淬炼脊柱，有较低概率使脊柱发生异变，进一步开发出全身骨骼的进化潜力。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_Sp2">
+      <DisplayName>太虚妖识</DisplayName>
+      <Desc>以太虚妖识催动精华淬体，虽然每次淬炼发生进化的可能性数量会很少，但是有更高的几率淬炼出更高级的进化结果。若是以此淬炼大脑，有较低概率使大脑发生异变，进一步开发出全身器官的进化潜力。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_Sp3">
+      <DisplayName>斥异淬体法</DisplayName>
+      <Desc>以超越之心催动斥异之力催动精华淬体，虽然每次淬炼发生进化的可能性数量会很少，但是有更高的几率淬炼出更高级的进化结果。若是以此淬炼心脏，有较低概率使心脏发生异变，进一步开发出全身血肉的进化潜力。</Desc>
+    </Text>
+    <Text Name="BPQuenchingMethods_ReQuenching">
+      <DisplayName>毁炼之法</DisplayName>
+      <Desc>借助灵气产物与炼体者之躯相斥的特性，以仙道精华将某个部位炼体之功化散，使之回归到凡胎之体的状态。</Desc>
+    </Text>
+  </List>
+</Texts>

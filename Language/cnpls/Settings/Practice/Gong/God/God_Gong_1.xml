@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="God_Gong_1">
+      <DisplayName>九天应元雷声普化玉书</DisplayName>
+      <Desc>上古时期便已断绝的神道修行之术，乃是聚集众生信仰成就神性的法门。神修之法皆大同小异，不同传承只在神性灵引不同，以引动不同的天道之灵护佑。《九天应元普化玉枢宝经》乃雷祖传承，修习此法可借雷祖灵引，召九天雷部众灵护佑，侧重于御器攻伐。
+飞升成神后，可以通过祭祀，请修习此功法的祖师赐予神修弟子一名护法。</Desc>
+      <SelectDesc>信仰修行之道不同于传统的金丹法修行，此法修行完全依赖于众生的信仰而修行。信仰修行虽然对天资没有要求，但若要登峰造极，需要极高悟性才可，是否要选择修习此功法？</SelectDesc>
+      <Stages.0.DisplayName>苦行</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>虔心</Stages.0.Necks.0.DisplayName>
+      <Stages.1.DisplayName>传道</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>开辟</Stages.1.Necks.0.DisplayName>
+      <Stages.2.DisplayName>五御</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>敕令：五御</Stages.2.Necks.0.DisplayName>
+      <Stages.3.DisplayName>雷霆</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>敕令：雷霆</Stages.3.Necks.0.DisplayName>
+      <Stages.4.DisplayName>阴阳</Stages.4.DisplayName>
+      <Stages.4.Necks.0.DisplayName>敕令：阴阳</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.1.DisplayName>蜕凡</Stages.4.Necks.1.DisplayName>
+      <Stages.5.DisplayName>圆满</Stages.5.DisplayName>
+      <Stages.5.Necks.0.DisplayName>无上</Stages.5.Necks.0.DisplayName>
+    </Text>
+  </List>
+</Texts>

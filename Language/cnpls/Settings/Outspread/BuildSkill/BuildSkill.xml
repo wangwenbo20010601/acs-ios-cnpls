@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="zhaolan">
+      <DisplayName>招揽</DisplayName>
+      <Desc>在此地，将信奉我们教的人招揽成为我们的弟子。中午招揽来人最多，午夜招揽来人最少，且与信众数量有关。\n一次消耗100影响值。</Desc>
+    </Text>
+  </List>
+</Texts>

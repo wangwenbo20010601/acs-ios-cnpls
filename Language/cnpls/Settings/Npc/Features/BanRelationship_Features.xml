@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="BanSpouse">
+      <DisplayName>无配偶</DisplayName>
+    </Text>
+    <Text Name="BanParents">
+      <DisplayName>无父母</DisplayName>
+    </Text>
+    <Text Name="BanChild">
+      <DisplayName>无子女</DisplayName>
+    </Text>
+    <Text Name="BanLove">
+      <DisplayName>专情</DisplayName>
+    </Text>
+  </List>
+</Texts>

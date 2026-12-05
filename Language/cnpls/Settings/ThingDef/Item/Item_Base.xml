@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="ItemBase" sParam="Item">
+      <Item.FabaoSuffix>灵宝</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Story_LingZhi_YunYangBegin">
+      <DisplayName>开始蕴养</DisplayName>
+      <Desc>因[NAME]受到[HENAME]蕴养之故，有什么特别的事情发生了。
+[size=12][color=#007700]在灵植附近修炼的角色可能得到参悟值或精元，或者短期内提高心境[/color][/size]</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_LingZhi_YunYangEnd">
+      <DisplayName>完成蕴养</DisplayName>
+      <Desc>因[NAME]完成对[HENAME]的蕴养之故，有什么特别的事情发生了。
+[size=12][color=#007700]尸体蕴养灵性灵植产生灵珀、宁珀，蕴养煞性灵植产生幽珀、宁珀
+灵初露蕴养灵性灵植产生地母灵液，蕴养煞性灵植产生邪脉血泉
+地母灵液蕴养灵性灵植产生灵髓脂；邪脉血泉蕴养煞性灵植产生血髓脂
+玄牝珠蕴养灵性灵植产生元魂露，蕴养煞性灵植产生邪魂露
+天劫之息蕴养灵性灵植产生演道果，蕴养煞性灵植产生窃道果
+仙人遗骨蕴养灵性灵植产生仙识神念，蕴养煞性灵植产生仙识邪念
+造化玉籽蕴养灵植产生四个造化玉砂
+与灵植属性相同的五行灵根蕴养灵植产生该属性天道本源；与灵植属性相生的五行灵根蕴养灵植产生两个与灵植属性相同的天道本源；与灵植属性相克的五行灵根蕴养灵植产生无属性天道本源
+其他品阶不低于6的物品蕴养灵植产生灵木血竭，品阶低于6的物品蕴养灵植产生垃圾[/color][/size]</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_LingZhi_Chance">
+      <DisplayName>灵性偶发</DisplayName>
+      <Desc>[NAME]生长过程中灵性突然略有触动。</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_LingZhi_Grow">
+      <DisplayName>灵植长成</DisplayName>
+      <Desc>[NAME]乃天地灵根，在其成株之时，天地气息忽动，有什么特别的事情发生了。
+[size=12][color=#007700]灵性灵植会产生对应的“灵之气”天气，煞性灵植会产生对应的雷暴（金）、毒瘴（木）、暴雨（水）、焚风（火）、尘暴（土）天气
+在灵植附近修炼的角色得到参悟值，如果是煞性灵植，附近修炼的角色会同时受伤[/color][/size]</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_LingZhi_Ripe">
+      <DisplayName>灵植成熟</DisplayName>
+      <Desc>[NAME]乃天地灵根，在其成熟之刻，天地顿生感应，有什么特别的事情发生了。
+[size=12][color=#007700]在灵性灵植附近修炼的角色灵气最大值根本值+25，不能重复获得
+在煞性灵植附近修炼的角色灵气最大值根本值-100，得到修为[/color][/size]</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_LingZhi_LingSha">
+      <DisplayName>灵煞之极</DisplayName>
+      <Desc>[NAME]中灵煞之性酝酿到极致，有什么事情发生了。
+[size=12][color=#007700]在灵植附近修炼的角色可能领悟到本源真法（灵性）或逆源真法（煞性），机缘和悟性越高越容易领悟
+在灵植附近修炼的角色得到修为和参悟值[/color][/size]</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_LingZhi_Attack">
+      <DisplayName>敌人入侵</DisplayName>
+      <Desc>天地灵根成熟，气息难掩，必有灾劫，请做好准备。</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+    </Text>
+  </List>
+</Texts>

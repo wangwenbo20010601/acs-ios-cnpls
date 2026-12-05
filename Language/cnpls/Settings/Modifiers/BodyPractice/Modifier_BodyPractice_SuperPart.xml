@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_SuperPart_BaseOn_1_LV1">
+      <DisplayName>赤玉瞳1</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_1_LV2">
+      <DisplayName>赤玉瞳2</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_1_LV3">
+      <DisplayName>赤玉瞳3</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_2_LV1">
+      <DisplayName>真阳玲珑心1</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_2_LV2">
+      <DisplayName>真阳玲珑心2</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_2_1_LV1">
+      <DisplayName>玄阴琉璃心1</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_2_1_LV2">
+      <DisplayName>玄阴琉璃心2</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_3_LV1">
+      <DisplayName>天龙脊</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_4_LV1">
+      <DisplayName>天地烘炉1</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_4_LV2">
+      <DisplayName>天地烘炉2</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_4_LV3">
+      <DisplayName>天地烘炉3</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_BaseOn_4_LV4">
+      <DisplayName>天地烘炉4</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Gong_2_10">
+      <DisplayName>八极之眼</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Gong_3_16">
+      <DisplayName>定星尾</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Gong_5_5">
+      <DisplayName>逐日腿</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Gong_5_6">
+      <DisplayName>虚化之体</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Gong_5_7">
+      <DisplayName>千触邪臂</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Gong_5_8_LV1">
+      <DisplayName>洞真之体</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Gong_5_8_LV2">
+      <DisplayName>洞真之体</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Boar_1">
+      <DisplayName>血神鬃</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Cat_1">
+      <DisplayName>九生玄命</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Cat_2">
+      <DisplayName>九夜玄晶</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Cattle_1">
+      <DisplayName>四象玄化腹</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Chicken_2">
+      <DisplayName>天阳真行冠</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Rabbit_2">
+      <DisplayName>虚化之体</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Tiger_2">
+      <DisplayName>御风之体</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Wolf_1">
+      <DisplayName>汲灵之吻</DisplayName>
+    </Text>
+    <Text Name="Modifier_SuperPart_Wolf_2">
+      <DisplayName>荒魂之体</DisplayName>
+    </Text>
+  </List>
+</Texts>

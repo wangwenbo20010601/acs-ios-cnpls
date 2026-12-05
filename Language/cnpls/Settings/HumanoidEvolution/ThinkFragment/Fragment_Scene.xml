@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SeeTheSky">
+      <DisplayName>看天空</DisplayName>
+      <SingleFormat.0>在{0}的时候，幻想自己也能飞上去</SingleFormat.0>
+      <SingleFormat.1>在{0}的时候，想到了朦胧的往事</SingleFormat.1>
+    </Text>
+    <Text Name="HearEarthQuake">
+      <DisplayName>感到了地震</DisplayName>
+      <SingleFormat.0>突然{0}，但随后什么也没发生</SingleFormat.0>
+      <SingleFormat.1>听见奇怪的声音，同时也{0}</SingleFormat.1>
+    </Text>
+    <Text Name="HearFarThunder">
+      <DisplayName>听见了远雷</DisplayName>
+      <SingleFormat.0>看见远处好像在下雨，并{0}</SingleFormat.0>
+      <SingleFormat.1>天空并无异样，但还是{0}</SingleFormat.1>
+    </Text>
+    <Text Name="SmellRain">
+      <DisplayName>闻到了潮气</DisplayName>
+      <SingleFormat.0>看见远处好像在下雨，并{0}</SingleFormat.0>
+      <SingleFormat.1>{0}，好像快下雨了</SingleFormat.1>
+    </Text>
+    <Text Name="SmellDecay">
+      <DisplayName>闻到了腐臭</DisplayName>
+      <SingleFormat.0>远处飘来一股怪味，在其中{0}</SingleFormat.0>
+      <SingleFormat.1>{0},可能泥土里有尸体</SingleFormat.1>
+    </Text>
+    <Text Name="HearLoud">
+      <DisplayName>听见巨响</DisplayName>
+      <SingleFormat.0>{0}，不由自主地吓了一跳</SingleFormat.0>
+    </Text>
+    <Text Name="ClimbHigh">
+      <DisplayName>登高</DisplayName>
+      <SingleFormat.0>回忆自己{0}的时候，感觉吃力而又踏实。</SingleFormat.0>
+    </Text>
+    <Text Name="SeeStone">
+      <DisplayName>看巨石</DisplayName>
+      <SingleFormat.0>想起自己{0}的时候，觉得非常坚固。</SingleFormat.0>
+    </Text>
+    <Text Name="Memory">
+      <DisplayName>回忆</DisplayName>
+      <SingleFormat.0>在记忆中摸索，{0}起了小时候</SingleFormat.0>
+      <SingleFormat.1>脑中突然混沌，{0}起了往事</SingleFormat.1>
+    </Text>
+    <Text Name="SeeDisciples">
+      <DisplayName>看弟子化妆</DisplayName>
+    </Text>
+    <Text Name="SeeSwords">
+      <DisplayName>看弟子飞行</DisplayName>
+    </Text>
+    <Text Name="SeeTrain">
+      <DisplayName>看弟子打坐</DisplayName>
+    </Text>
+    <Text Name="SeePlay">
+      <DisplayName>看弟子下棋</DisplayName>
+    </Text>
+    <Text Name="SeeAround">
+      <DisplayName>看灯光</DisplayName>
+    </Text>
+    <Text Name="SeeScene">
+      <DisplayName>看风景</DisplayName>
+    </Text>
+    <Text Name="HearAround">
+      <DisplayName>聆听琴声</DisplayName>
+    </Text>
+    <Text Name="HearWind">
+      <DisplayName>听风声</DisplayName>
+    </Text>
+    <Text Name="HearChat">
+      <DisplayName>听弟子吃饭</DisplayName>
+    </Text>
+    <Text Name="HearHeartBeat">
+      <DisplayName>闻药味</DisplayName>
+    </Text>
+    <Text Name="HearTrain">
+      <DisplayName>听弟子工作</DisplayName>
+    </Text>
+    <Text Name="HearStep">
+      <DisplayName>听弟子练功</DisplayName>
+    </Text>
+    <Text Name="HearWormBeep">
+      <DisplayName>听虫子叫</DisplayName>
+    </Text>
+    <Text Name="SmellAround">
+      <DisplayName>闻烧香</DisplayName>
+    </Text>
+    <Text Name="SmellDirt">
+      <DisplayName>闻泥土的味道</DisplayName>
+    </Text>
+    <Text Name="SmellSelf">
+      <DisplayName>闻毛皮的味道</DisplayName>
+    </Text>
+    <Text Name="SmellMeal">
+      <DisplayName>闻到食物</DisplayName>
+      <SingleFormat.0>偶然{0}，留下了口水</SingleFormat.0>
+    </Text>
+    <Text Name="SmellFire">
+      <DisplayName>闻烧火气味</DisplayName>
+    </Text>
+    <Text Name="LickSelf">
+      <DisplayName>听铃声</DisplayName>
+    </Text>
+    <Text Name="Sneeze">
+      <DisplayName>打喷嚏</DisplayName>
+    </Text>
+    <Text Name="Dream">
+      <DisplayName>做梦</DisplayName>
+    </Text>
+    <Text Name="PlaySelf">
+      <DisplayName>自娱自乐</DisplayName>
+    </Text>
+    <Text Name="DayDream">
+      <DisplayName>发呆</DisplayName>
+    </Text>
+    <Text Name="Sweat">
+      <DisplayName>出汗</DisplayName>
+    </Text>
+    <Text Name="Poo">
+      <DisplayName>排泄</DisplayName>
+    </Text>
+    <Text Name="Wander">
+      <DisplayName>闻香味</DisplayName>
+    </Text>
+    <Text Name="Betouch">
+      <DisplayName>被捕猎</DisplayName>
+      <SingleFormat.0>想起自己在{0}的时候，跑得飞快</SingleFormat.0>
+    </Text>
+    <Text Name="Sleep">
+      <DisplayName>睡觉</DisplayName>
+    </Text>
+    <Text Name="SeeEast">
+      <DisplayName>面朝东方</DisplayName>
+      <SingleFormat.0>在{0}的时候，感到了一丝玄妙的气息</SingleFormat.0>
+    </Text>
+    <Text Name="SeeSouth">
+      <DisplayName>面朝南方</DisplayName>
+      <SingleFormat.0>在{0}的时候，感到了一丝玄妙的气息</SingleFormat.0>
+    </Text>
+    <Text Name="SeeWest">
+      <DisplayName>面朝西方</DisplayName>
+      <SingleFormat.0>在{0}的时候，感到了一丝玄妙的气息</SingleFormat.0>
+    </Text>
+    <Text Name="SeeNorth">
+      <DisplayName>面朝北方</DisplayName>
+      <SingleFormat.0>在{0}的时候，感到了一丝玄妙的气息</SingleFormat.0>
+    </Text>
+    <Text Name="SeeDirt">
+      <DisplayName>看地面</DisplayName>
+      <SingleFormat.0>在{0}的时候，感受到了一丝玄妙</SingleFormat.0>
+    </Text>
+  </List>
+</Texts>

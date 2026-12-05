@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Ls_XuanWuShield">
+      <DisplayName>玄甲庇体</DisplayName>
+      <Desc>大幅提高一名友方的灵气护盾和秘体坚韧强度。</Desc>
+    </Text>
+    <Text Name="Ls_XuanWuBreak">
+      <DisplayName>真武破体</DisplayName>
+      <Desc>大幅降低一名敌人的灵气护盾和秘体坚韧强度。</Desc>
+    </Text>
+    <Text Name="Ls_XuanWuWater">
+      <DisplayName>波涌术</DisplayName>
+    </Text>
+    <Text Name="LsXuanWuFire">
+      <DisplayName>天焚</DisplayName>
+    </Text>
+    <Text Name="Ls_XuanWuForm">
+      <DisplayName>龟甲之形</DisplayName>
+      <Desc>使友方阵法稳定度提高，并获得一个阵法灵机。必须对战斗中的阵法使用。</Desc>
+    </Text>
+    <Text Name="Ls_XuanWuDefac">
+      <DisplayName>游离之形</DisplayName>
+      <Desc>使敌方阵法暴露阵眼。</Desc>
+    </Text>
+  </List>
+</Texts>

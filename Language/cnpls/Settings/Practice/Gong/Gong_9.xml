@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_9_Mu">
+      <DisplayName>长生六道轮回经</DisplayName>
+      <Desc>太一门镇派五行真诀之一，此法修行每个境界开始即为巅峰，随修为加深修行者却步步退转，最后如同凡人。直到突破轮回，再次新生，才能脱胎换骨更进一步。因此特质，此功法虽然广为流行，但却少有人大成。金丹之中需要历练，将入元神需要化凡。
+独门秘籍主要有施术之法、战斗之法、调心之法、养生之法、容纳灵气之法，也有御器之法、护御之法、自愈之法。有独门神通万木回春（催熟植物）、元央归息法（邪法修炼）。有独门秘术轮回逆转·秘（巨量回灵）。有独门丹方六道轮回丹。
+五维匹配度参数：神识4，根骨6，魅力-1，悟性6，机缘3
+飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，下凡一天为门派除魔御敌，或者清除所有天气并庇护门派九天以增益结丹之天气加成。
+适合担任战斗堂堂主。</Desc>
+      <SelectDesc>此功法战斗力很强，不擅长炼丹炼器。只是修炼过程中要经历轮回，实力会逐渐下降，直到进入下一个新生期巅峰。是否要选择修习此功法？</SelectDesc>
+      <Stages.0.DisplayName>人道</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>新生</Stages.0.Necks.0.DisplayName>
+      <Stages.0.Necks.0.Desc>[color=#D06508]\n此瓶颈悟性越低，越难突破。[/color]</Stages.0.Necks.0.Desc>
+      <Stages.0.Necks.1.DisplayName>沉沦</Stages.0.Necks.1.DisplayName>
+      <Stages.0.Necks.2.DisplayName>轮回</Stages.0.Necks.2.DisplayName>
+      <Stages.0.Necks.2.Desc>[color=#D06508]\n此瓶颈悟性越低，越难突破。[/color]</Stages.0.Necks.2.Desc>
+      <Stages.1.DisplayName>傍生道</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>新生</Stages.1.Necks.0.DisplayName>
+      <Stages.1.Necks.0.Desc>[color=#D06508]\n此瓶颈悟性越低，越难突破。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.1.Necks.1.DisplayName>沉沦</Stages.1.Necks.1.DisplayName>
+      <Stages.1.Necks.2.DisplayName>轮回</Stages.1.Necks.2.DisplayName>
+      <Stages.2.DisplayName>恶鬼道</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>新生</Stages.2.Necks.0.DisplayName>
+      <Stages.2.Necks.0.Desc>[color=#D06508]\n此瓶颈悟性越低，越难突破。[/color]</Stages.2.Necks.0.Desc>
+      <Stages.2.Necks.1.DisplayName>沉沦</Stages.2.Necks.1.DisplayName>
+      <Stages.2.Necks.2.DisplayName>轮回</Stages.2.Necks.2.DisplayName>
+      <Stages.2.Necks.2.Desc>[color=#D06508]\n此瓶颈悟性越低，越难突破。[/color]</Stages.2.Necks.2.Desc>
+      <Stages.3.DisplayName>地狱道</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>新生</Stages.3.Necks.0.DisplayName>
+      <Stages.3.Necks.0.Desc>[color=#D06508]\n此瓶颈悟性越低，越难突破。[/color]</Stages.3.Necks.0.Desc>
+      <Stages.3.Necks.1.DisplayName>沉沦</Stages.3.Necks.1.DisplayName>
+      <Stages.3.Necks.2.DisplayName>轮回</Stages.3.Necks.2.DisplayName>
+      <Stages.4.DisplayName>修罗道</Stages.4.DisplayName>
+      <Stages.4.Necks.0.DisplayName>新生</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈悟性越低，越难突破。[/color]</Stages.4.Necks.0.Desc>
+      <Stages.4.Necks.1.DisplayName>沉沦</Stages.4.Necks.1.DisplayName>
+      <Stages.4.Necks.2.DisplayName>轮回</Stages.4.Necks.2.DisplayName>
+      <Stages.5.DisplayName>天道</Stages.5.DisplayName>
+      <Stages.5.Necks.0.DisplayName>新生</Stages.5.Necks.0.DisplayName>
+      <Stages.5.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈悟性越低，越难突破。[/color]</Stages.5.Necks.0.Desc>
+      <Stages.5.Necks.1.DisplayName>沉沦</Stages.5.Necks.1.DisplayName>
+      <Stages.5.Necks.2.DisplayName>轮回</Stages.5.Necks.2.DisplayName>
+      <Stages.5.Necks.2.Desc>此去轮回即脱离六道之外，长生久视。</Stages.5.Necks.2.Desc>
+    </Text>
+  </List>
+</Texts>

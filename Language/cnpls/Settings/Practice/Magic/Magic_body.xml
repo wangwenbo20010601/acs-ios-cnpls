@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Body_ModifierTest">
+      <Desc>演示加Modifier的神通，再次释放会移除</Desc>
+    </Text>
+    <Text Name="Magic_Body_JingXi">
+      <DisplayName>鲸息吐纳法</DisplayName>
+      <Desc>在目标地点发动剧烈的吐纳，效率是平常的百倍（吐纳18秒，效果等同于正常吐纳1800秒）。施展此法后胸肺负荷过大，十天内吐纳效率大幅下降（额外吐纳效果加成-100）。</Desc>
+      <TargetDesc>选择一个进行吐纳的地点</TargetDesc>
+    </Text>
+    <Text Name="Magic_Body_TuJin">
+      <DisplayName>吞尽之口</DisplayName>
+      <Desc>开启吞尽之口，开启此秘体会加速身体机能运转，并强行吞吸天地间的养分补益自身（寿元流逝速度+500，饮气效率+2）。再次释放技能会停止此效果。</Desc>
+    </Text>
+    <Text Name="Magic_Body_ChiYi1">
+      <DisplayName>此生倏忽</DisplayName>
+      <Desc>以斥异之体所产生的真炁运转周身，大幅提高生命消耗速度，大幅提高淬体速度（寿元流逝速度+500，淬体速度+5）。再次释放技能会停止此效果。</Desc>
+    </Text>
+    <Text Name="Magic_Body_ChiYi2">
+      <DisplayName>此生虚妄</DisplayName>
+      <Desc>以斥异之体所产生的真炁运转周身，大幅提高生命消耗速度，大幅提高淬体效率（寿元流逝速度+500，淬炼稀有进化方向出现概率加成+0.5，淬炼罕见进化方向出现概率加成+2，淬炼超凡进化方向出现概率加成+3，淬炼史诗进化方向出现概率加成+5）。再次释放技能会停止此效果。</Desc>
+    </Text>
+    <Text Name="Magic_Body_Banyunqixue">
+      <DisplayName>搬运气血</DisplayName>
+      <Desc>消耗50个生机精华，搬运周身气血，恢复自身伤势（炼体者肉体自愈率+0.01），持续100秒。</Desc>
+    </Text>
+  </List>
+</Texts>

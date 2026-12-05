@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Farm">
+      <DisplayName>农田</DisplayName>
+      <Desc>凡间的农田，产出小麦。</Desc>
+    </Text>
+    <Text Name="Mine">
+      <DisplayName>矿场</DisplayName>
+      <Desc>凡间的矿场，产出棕石。</Desc>
+    </Text>
+    <Text Name="Lumber">
+      <DisplayName>伐木场</DisplayName>
+      <Desc>凡间的伐木场，产出原木。</Desc>
+    </Text>
+    <Text Name="LingMine">
+      <DisplayName>灵石矿场</DisplayName>
+      <Desc>凡间开采灵石的矿场，产出灵石。</Desc>
+    </Text>
+    <Text Name="Statue">
+      <DisplayName>雕像</DisplayName>
+      <Desc>某位神明的雕像，建设之后，如果神修弟子在神国中修建了演妙堂，则可以指定该弟子在此附身。</Desc>
+    </Text>
+    <Text Name="Arena">
+      <DisplayName>演武场</DisplayName>
+      <Desc>演武场，建设之后，可以让驻扎在此地的弟子们进入其中，相互切磋，不会伤亡。</Desc>
+    </Text>
+  </List>
+</Texts>

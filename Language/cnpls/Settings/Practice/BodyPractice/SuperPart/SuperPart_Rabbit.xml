@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Rabbit_1">
+      <Prefix>赤玉</Prefix>
+      <Suffix>瞳</Suffix>
+      <Desc>兔妖之天赋秘体，以真火淬炼双目，再以木生火，藉肝之木气催发，使之有通妙精玄之功。修至精深甚至可查天地元气细微之变。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体攻击命中率全局加值+0.02
+秘体防御成功率全局加值+0.02</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体灵气护盾穿透全局加值+0.02
+秘体法宝镇压概率全局加值+0.02</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>额外吐纳效果加成+0.5</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Rabbit_2">
+      <Prefix>登云</Prefix>
+      <Suffix>腿</Suffix>
+      <Desc>兔妖的天赋秘体，以秘法淬炼耳朵与双腿，使之产生冥冥之中的联系。一旦察觉危机，便能迅捷逃脱。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>战斗闪避+0.1</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

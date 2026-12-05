@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_Tower_Enemy_achai">
+      <DisplayName>阿柴变身</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Cat">
+      <DisplayName>猫咪定位</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Enemy_Xian">
+      <DisplayName>沉淀之力</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Enemy_Ti">
+      <DisplayName>沉淀之力</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Enemy_Yao">
+      <DisplayName>沉淀之力</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Enemy_Boss_Root">
+      <DisplayName>沉淀之力</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Enemy_Boss_Part">
+      <DisplayName>沉淀之力</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_ChaoXiQi">
+      <DisplayName>起潮汐</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_ChaoXi0">
+      <DisplayName>平潮汐</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_ChaoXiLuo">
+      <DisplayName>落潮汐</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_KuRongOur">
+      <DisplayName>枯</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_KuRongEnm">
+      <DisplayName>荣</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_WuZhi">
+      <DisplayName>真理之困</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_XinNian0">
+      <DisplayName>信念压制</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_XinNian1">
+      <DisplayName>信徒增强</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Powerdown1">
+      <DisplayName>道境威压</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Powerdown2">
+      <DisplayName>凶念威压</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Powerdown3">
+      <DisplayName>温柔乡</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Powerdown4">
+      <DisplayName>尊王禁令</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Powerdown5">
+      <DisplayName>精神威慑</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Powerdown6">
+      <DisplayName>贪婪之息</DisplayName>
+    </Text>
+    <Text Name="Modifier_Tower_Powerdown7">
+      <DisplayName>瓶之禁</DisplayName>
+    </Text>
+  </List>
+</Texts>

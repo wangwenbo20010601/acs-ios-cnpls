@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_13_None">
+      <DisplayName>玄天真武两仪妙道</DisplayName>
+      <Desc>玄天真武大帝所传登仙妙法。修习此法可于内景之中开辟阴阳，结阴阳金丹，成就阴阳元神，在修炼元神分神时更有事半功倍的效果，战斗时可以凝练分身，乃是武当山玄天真武一脉的镇山法诀，玄妙非常。初进金丹需要历练，将入元神需要渡劫。
+独门秘籍主要有施术之法、御器之法、护御之法，也有灵气容纳之法、速修之法、潜行之法、神行之法、历练之法。阴阳秘籍之效常常相反。有独门秘宝真武荡魔神剑、紫霄尺。有独门丹方五气辟谷丹、三花黄精丸。
+五维匹配度参数：神识6，根骨-1，魅力6，悟性-1，机缘6
+飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，或者清除所有天气并庇护门派九天以增益结丹之天气加成。</Desc>
+      <SelectDesc>修习此法后，参悟玄妙所得道行亦各自归属于阴阳之下，虽然可以极大的提高了修行者的实力上限，但阴阳元神之间的道行比例也会从根本上影响修行者的修为。此法偷天地阴阳之玄妙，大遭天妒，因此天劫威力极其强大。</SelectDesc>
+      <Stages.0.DisplayName>太易</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>虚垠</Stages.0.Necks.0.DisplayName>
+      <Stages.1.DisplayName>太初</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>先天</Stages.1.Necks.0.DisplayName>
+      <Stages.1.Necks.0.Desc>[color=#D06508]\n此瓶颈根骨越低，越难突破。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.1.Necks.1.DisplayName>元炁</Stages.1.Necks.1.DisplayName>
+      <Stages.2.DisplayName>太始</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>初形</Stages.2.Necks.0.DisplayName>
+      <Stages.2.Necks.1.DisplayName>混一</Stages.2.Necks.1.DisplayName>
+      <Stages.3.DisplayName>太素</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>化生</Stages.3.Necks.0.DisplayName>
+      <Stages.3.Necks.1.DisplayName>凝质</Stages.3.Necks.1.DisplayName>
+      <Stages.4.DisplayName>太极</Stages.4.DisplayName>
+      <Stages.4.Necks.0.DisplayName>阴阳</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.1.DisplayName>开辟</Stages.4.Necks.1.DisplayName>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,185 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_13_Yang_a0">
+      <DisplayName>清心术</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_a3">
+      <DisplayName>升清观</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_a6">
+      <DisplayName>穹天吐纳</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_a8">
+      <DisplayName>玄极经</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_b0">
+      <DisplayName>开湖术</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_b3">
+      <DisplayName>阳火诀</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_b4">
+      <DisplayName>内景开辟</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_b8">
+      <DisplayName>纯阳真罡</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_b8_1">
+      <DisplayName>周流御气</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_c0">
+      <DisplayName>入定之术</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_c1">
+      <DisplayName>周天神算</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_c3">
+      <DisplayName>六阳真形</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_c4">
+      <DisplayName>无极妙录</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_c8">
+      <DisplayName>万妙一谛</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_c10">
+      <DisplayName>登霄六步</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_c10_1">
+      <DisplayName>阴阳化御神遁</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d0">
+      <DisplayName>道淬之法</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d1">
+      <DisplayName>玄天阴阳元神</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d4">
+      <DisplayName>六九两仪仙体</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d4_1">
+      <DisplayName>紫霄万道书</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d7">
+      <DisplayName>虚极剑</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d7_1">
+      <DisplayName>归道剑</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d7_2">
+      <DisplayName>真武剑册</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d8">
+      <DisplayName>为剑</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d8_1">
+      <DisplayName>为道</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d9">
+      <DisplayName>观复诀</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d9_1">
+      <DisplayName>无离真法</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_d9_2">
+      <DisplayName>北斗真丹</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_a0">
+      <DisplayName>化伤术</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_a5">
+      <DisplayName>凝浊法</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_a8">
+      <DisplayName>玄极经</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_a10">
+      <DisplayName>元胎呼吸</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_b0">
+      <DisplayName>造陆术</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_b4">
+      <DisplayName>内景开辟</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_b5">
+      <DisplayName>阴符书</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_b8">
+      <DisplayName>太阴心流</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_b8_1">
+      <DisplayName>周流御气</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_c0">
+      <DisplayName>入定之术</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_c1">
+      <DisplayName>大衍神算</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_c4">
+      <DisplayName>无极妙录</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_c5">
+      <DisplayName>九阴玄脉</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_c8">
+      <DisplayName>万妙一谛</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_c10">
+      <DisplayName>潜云无形</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_c10_1">
+      <DisplayName>阴阳化御神遁</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d0">
+      <DisplayName>道淬之法</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d1">
+      <DisplayName>玄天阴阳元神</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d4">
+      <DisplayName>六九两仪仙体</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d4_1">
+      <DisplayName>紫霄万道书</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d7">
+      <DisplayName>帝象剑</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d7_1">
+      <DisplayName>归道剑</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d7_2">
+      <DisplayName>真武剑册</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d8">
+      <DisplayName>为法</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d8_1">
+      <DisplayName>为道</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d9">
+      <DisplayName>抱一法</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d9_1">
+      <DisplayName>无离真法</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_d9_2">
+      <DisplayName>北斗真丹</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_e4">
+      <DisplayName>天道神丹</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yang_e8">
+      <DisplayName>天道神器</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_e4">
+      <DisplayName>天道神丹</DisplayName>
+    </Text>
+    <Text Name="Gong_13_Yin_e8">
+      <DisplayName>天道神器</DisplayName>
+    </Text>
+  </List>
+</Texts>

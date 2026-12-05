@@ -1,0 +1,519 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Building_ZhengFaPlantBase" sParam="Building">
+      <ThingName>征伐植物基础模板</ThingName>
+      <StoryBnts.0.Name>采样</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试采集该景物的样本</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ZhengFaBuildBase" sParam="Building">
+      <ThingName>征伐建筑基础模板</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="MiracleBase" sParam="Building">
+      <Desc>门派奇观</Desc>
+      <StoryBnts.0.Name>夺取</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>夺取这个奇观</StoryBnts.0.Desc>
+      <StoryBnts.1.Name>参悟</StoryBnts.1.Name>
+      <StoryBnts.1.Desc>参悟其中蕴含的天道法则</StoryBnts.1.Desc>
+    </Text>
+    <Text Name="Building_BaBaoGongDe" sParam="Building">
+      <ThingName>八宝功德池</ThingName>
+      <Desc>丹霞洞天镇派奇观，传说其中蕴含有宇宙之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_BaBaoGongDe_Our" sParam="Building">
+      <ThingName>八宝功德池</ThingName>
+      <Desc>丹霞洞天镇派奇观，传说其中蕴含有宇宙之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_WanDaoZunFaZuo" sParam="Building">
+      <ThingName>万道尊法座</ThingName>
+      <Desc>昆仑宫镇派奇观，传说其中蕴含有天地开辟之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_WanDaoZunFaZuo_Our" sParam="Building">
+      <ThingName>万道尊法座</ThingName>
+      <Desc>昆仑宫镇派奇观，传说其中蕴含有天地开辟之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_QiQingQingTongShu" sParam="Building">
+      <ThingName>七情青铜建木</ThingName>
+      <Desc>极天宫镇派奇观，传说其中蕴含有阴阳之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_QiQingQingTongShu_Our" sParam="Building">
+      <ThingName>七情青铜建木</ThingName>
+      <Desc>极天宫镇派奇观，传说其中蕴含有阴阳之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_ZhouTianXingDouPan" sParam="Building">
+      <ThingName>周天星斗盘</ThingName>
+      <Desc>紫霄宗镇派奇观，传说其中蕴含有时空衍生之道与日月之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_ZhouTianXingDouPan_Our" sParam="Building">
+      <ThingName>周天星斗盘</ThingName>
+      <Desc>紫霄宗镇派奇观，传说其中蕴含有时空衍生之道与日月之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_WuLongXuanJinTa" sParam="Building">
+      <ThingName>五龙玄阳塔</ThingName>
+      <Desc>玄一道镇派奇观，传说其中蕴含有始终之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_WuLongXuanJinTa_Our" sParam="Building">
+      <ThingName>五龙玄阳塔</ThingName>
+      <Desc>玄一道镇派奇观，传说其中蕴含有始终之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_ShuShanJianChi" sParam="Building">
+      <ThingName>剑池</ThingName>
+      <Desc>青莲剑宗镇派奇观，传说其中蕴含有生灭之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_ShuShanJianChi_Our" sParam="Building">
+      <ThingName>剑池</ThingName>
+      <Desc>青莲剑宗镇派奇观，传说其中蕴含有生灭之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_LingYuFeng" sParam="Building">
+      <ThingName>灵玉峰</ThingName>
+      <Desc>栖霞洞天镇派奇观，传说其中蕴含有万灵生发之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_LingYuFeng_Our" sParam="Building">
+      <ThingName>灵玉峰</ThingName>
+      <Desc>栖霞洞天镇派奇观，传说其中蕴含有万灵生发之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_WanGuXieFaTan" sParam="Building">
+      <ThingName>万骨邪法坛</ThingName>
+      <Desc>百蛮山镇派奇观，传说其中蕴含有时空尽衰之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_WanGuXieFaTan_Our" sParam="Building">
+      <ThingName>万骨邪法坛</ThingName>
+      <Desc>百蛮山镇派奇观，传说其中蕴含有时空尽衰之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_XuanCiTianKeng" sParam="Building">
+      <ThingName>玄磁天坑</ThingName>
+      <Desc>七仟坞镇派奇观，传说其中蕴含有天地归寂之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_XuanCiTianKeng_Our" sParam="Building">
+      <ThingName>玄磁天坑</ThingName>
+      <Desc>七仟坞镇派奇观，传说其中蕴含有天地归寂之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_QiShaShenBei" sParam="Building">
+      <ThingName>七杀神碑</ThingName>
+      <Desc>七杀魔宫镇派奇观，传说其中蕴含有万物陨灭之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_QiShaShenBei_Our" sParam="Building">
+      <ThingName>七杀神碑</ThingName>
+      <Desc>七杀魔宫镇派奇观，传说其中蕴含有万物陨灭之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_XuanYinShengQuan" sParam="Building">
+      <ThingName>玄阴圣泉</ThingName>
+      <Desc>合欢派镇派奇观，传说其中蕴含有造化之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_XuanYinShengQuan_Our" sParam="Building">
+      <ThingName>玄阴圣泉</ThingName>
+      <Desc>合欢派镇派奇观，传说其中蕴含有造化之道的奥秘。</Desc>
+    </Text>
+    <Text Name="Building_YaoZuYiHai" sParam="Building">
+      <ThingName>妖祖遗骸</ThingName>
+      <Desc>万妖殿镇派奇观，传说其中蕴含有妖祖的记忆。</Desc>
+    </Text>
+    <Text Name="Building_YaoZuYiHai_Our" sParam="Building">
+      <ThingName>妖祖遗骸</ThingName>
+      <Desc>万妖殿镇派奇观，传说其中蕴含有妖祖的记忆。</Desc>
+    </Text>
+    <Text Name="Building_QiShi1" sParam="Building">
+      <ThingName>奇石</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi1" sParam="Building">
+      <ThingName>水中奇石</ThingName>
+    </Text>
+    <Text Name="Building_QiShi2" sParam="Building">
+      <ThingName>奇石</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi2" sParam="Building">
+      <ThingName>水中奇石</ThingName>
+    </Text>
+    <Text Name="Building_QiShi3" sParam="Building">
+      <ThingName>奇石</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi3" sParam="Building">
+      <ThingName>水中奇石</ThingName>
+    </Text>
+    <Text Name="Building_QiShi4" sParam="Building">
+      <ThingName>奇石</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi4" sParam="Building">
+      <ThingName>水中奇石</ThingName>
+    </Text>
+    <Text Name="Building_QiShi5" sParam="Building">
+      <ThingName>奇石</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi5" sParam="Building">
+      <ThingName>水中奇石</ThingName>
+    </Text>
+    <Text Name="Building_QiShi6" sParam="Building">
+      <ThingName>奇石</ThingName>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi6" sParam="Building">
+      <ThingName>水中奇石</ThingName>
+    </Text>
+    <Text Name="Building_LingShu1" sParam="Building">
+      <ThingName>灵树</ThingName>
+    </Text>
+    <Text Name="Building_LingShu2" sParam="Building">
+      <ThingName>灵树</ThingName>
+    </Text>
+    <Text Name="Building_LingShu3" sParam="Building">
+      <ThingName>灵树</ThingName>
+    </Text>
+    <Text Name="Building_LingShu4" sParam="Building">
+      <ThingName>水生灵树</ThingName>
+    </Text>
+    <Text Name="Building_LingShu5" sParam="Building">
+      <ThingName>水生灵树</ThingName>
+    </Text>
+    <Text Name="Building_LingShu6" sParam="Building">
+      <ThingName>水生灵树</ThingName>
+    </Text>
+    <Text Name="Building_ZiXiaoJuShu" sParam="Building">
+      <ThingName>紫霄巨木</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu1" sParam="Building">
+      <ThingName>煞神木</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu2" sParam="Building">
+      <ThingName>煞神木</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu3" sParam="Building">
+      <ThingName>煞神木</ThingName>
+    </Text>
+    <Text Name="Building_ShaShenMu4" sParam="Building">
+      <ThingName>煞神木</ThingName>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu1" sParam="Building">
+      <ThingName>水中花树</ThingName>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu2" sParam="Building">
+      <ThingName>水中花树</ThingName>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu3" sParam="Building">
+      <ThingName>水中花树</ThingName>
+    </Text>
+    <Text Name="Building_TaoShu1" sParam="Building">
+      <ThingName>桃树</ThingName>
+    </Text>
+    <Text Name="Building_TaoShu2" sParam="Building">
+      <ThingName>桃树</ThingName>
+    </Text>
+    <Text Name="Building_TaoShu3" sParam="Building">
+      <ThingName>桃树</ThingName>
+    </Text>
+    <Text Name="Building_YuShu1" sParam="Building">
+      <ThingName>玉树</ThingName>
+    </Text>
+    <Text Name="Building_YuShu2" sParam="Building">
+      <ThingName>玉树</ThingName>
+    </Text>
+    <Text Name="Building_YuShu3" sParam="Building">
+      <ThingName>玉树</ThingName>
+    </Text>
+    <Text Name="Building_YuShu4" sParam="Building">
+      <ThingName>玉树</ThingName>
+    </Text>
+    <Text Name="Building_YuShu5" sParam="Building">
+      <ThingName>玉树</ThingName>
+    </Text>
+    <Text Name="Building_YuShu6" sParam="Building">
+      <ThingName>玉树</ThingName>
+    </Text>
+    <Text Name="Building_CongRong1" sParam="Building">
+      <ThingName>苁蓉</ThingName>
+    </Text>
+    <Text Name="Building_CongRong2" sParam="Building">
+      <ThingName>苁蓉</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai1" sParam="Building">
+      <ThingName>上古残骸</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai2" sParam="Building">
+      <ThingName>上古残骸</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai3" sParam="Building">
+      <ThingName>上古残骸</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuShouHai4" sParam="Building">
+      <ThingName>上古残骸</ThingName>
+    </Text>
+    <Text Name="Building_LuoTuoCao" sParam="Building">
+      <ThingName>骆驼刺</ThingName>
+    </Text>
+    <Text Name="Building_ShiCheJu1" sParam="Building">
+      <ThingName>矢车菊</ThingName>
+    </Text>
+    <Text Name="Building_ShiCheJu2" sParam="Building">
+      <ThingName>矢车菊</ThingName>
+    </Text>
+    <Text Name="Building_ShiCheJu3" sParam="Building">
+      <ThingName>矢车菊</ThingName>
+    </Text>
+    <Text Name="Building_GuMu1" sParam="Building">
+      <ThingName>上古残木</ThingName>
+    </Text>
+    <Text Name="Building_GuMu2" sParam="Building">
+      <ThingName>上古残木</ThingName>
+    </Text>
+    <Text Name="Building_GuMu3" sParam="Building">
+      <ThingName>上古残木</ThingName>
+    </Text>
+    <Text Name="Building_GuMu4" sParam="Building">
+      <ThingName>上古残木</ThingName>
+    </Text>
+    <Text Name="Building_GuMu5" sParam="Building">
+      <ThingName>上古残木</ThingName>
+    </Text>
+    <Text Name="Building_GuMu6" sParam="Building">
+      <ThingName>上古残木</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi1" sParam="Building">
+      <ThingName>上古残迹</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi2" sParam="Building">
+      <ThingName>上古残迹</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi3" sParam="Building">
+      <ThingName>上古残迹</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi4" sParam="Building">
+      <ThingName>上古残迹</ThingName>
+    </Text>
+    <Text Name="Building_ShangGuCanJi5" sParam="Building">
+      <ThingName>上古残迹</ThingName>
+    </Text>
+    <Text Name="Building_LingDiShuiChi" sParam="Building">
+      <ThingName>灵地水池</ThingName>
+    </Text>
+    <Text Name="Building_LianFaTan" sParam="Building">
+      <ThingName>炼法坛</ThingName>
+    </Text>
+    <Text Name="Building_TaiXuanBingZhu" sParam="Building">
+      <ThingName>太玄冰柱</ThingName>
+    </Text>
+    <Text Name="Build_KunLunFang" sParam="Building">
+      <ThingName>昆仑坊</ThingName>
+      <Desc>门派的标志大门，气派而庄严。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_QingTongLong" sParam="Building">
+      <ThingName>青铜龙像</ThingName>
+    </Text>
+    <Text Name="Building_QingTongShouXiangLu" sParam="Building">
+      <ThingName>青铜蛮兽香炉</ThingName>
+    </Text>
+    <Text Name="Building_QingTongFanQi" sParam="Building">
+      <ThingName>青铜祭旗</ThingName>
+    </Text>
+    <Text Name="Building_YanDiTai" sParam="Building">
+      <ThingName>衍地台</ThingName>
+    </Text>
+    <Text Name="Building_JuXingXiangLu" sParam="Building">
+      <ThingName>巨型香炉</ThingName>
+    </Text>
+    <Text Name="Building_TengLongZhu" sParam="Building">
+      <ThingName>腾龙柱</ThingName>
+    </Text>
+    <Text Name="Building_HuangLongDengTai" sParam="Building">
+      <ThingName>黄龙灯台</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_LianHuaDengTai" sParam="Building">
+      <ThingName>莲心灯</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_YuHeQingLian1" sParam="Building">
+      <ThingName>剑心玉莲</ThingName>
+    </Text>
+    <Text Name="Building_YuHeQingLian2" sParam="Building">
+      <ThingName>剑心玉莲</ThingName>
+    </Text>
+    <Text Name="Building_YuHeQingLian3" sParam="Building">
+      <ThingName>剑心玉莲</ThingName>
+    </Text>
+    <Text Name="Building_JianYiFuDiao" sParam="Building">
+      <ThingName>剑意浮雕</ThingName>
+    </Text>
+    <Text Name="Building_XiaoDanLu1" sParam="Building">
+      <ThingName>小丹炉</ThingName>
+    </Text>
+    <Text Name="Building_XiaoDanLu2" sParam="Building">
+      <ThingName>小丹炉</ThingName>
+    </Text>
+    <Text Name="Building_HuoDing" sParam="Building">
+      <ThingName>火鼎</ThingName>
+	  </Text>
+    <Text Name="Building_ShuiLianTai" sParam="Building">
+      <ThingName>天水莲台</ThingName>
+    </Text>
+    <Text Name="Building_XieXiDeng" sParam="Building">
+      <ThingName>邪骨幽光</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_KuLouDeng" sParam="Building">
+      <ThingName>幽冥灯</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Build_BaiManFang" sParam="Building">
+      <ThingName>百蛮坊</ThingName>
+      <Desc>门派的标志大门，气派而庄严。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_DiMuJiDeng" sParam="Building">
+      <ThingName>地母祭灯</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_DiMuJiQi" sParam="Building">
+      <ThingName>地母祭旗</ThingName>
+    </Text>
+    <Text Name="Building_DiMuMiXue" sParam="Building">
+      <ThingName>地母秘穴</ThingName>
+    </Text>
+    <Text Name="Building_QiShaJianZhu" sParam="Building">
+      <ThingName>七杀剑柱</ThingName>
+    </Text>
+    <Text Name="Building_XieLongDiaoXiang" sParam="Building">
+      <ThingName>邪龙雕像</ThingName>
+    </Text>
+    <Text Name="Building_XiongKuiDeng" sParam="Building">
+      <ThingName>凶傀灯</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ShaZhang1" sParam="Building">
+      <ThingName>纱帐</ThingName>
+    </Text>
+    <Text Name="Building_ShaZhang2" sParam="Building">
+      <ThingName>纱帐</ThingName>
+    </Text>
+    <Text Name="Building_QingShaDeng" sParam="Building">
+      <ThingName>轻纱灯</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_BingFengDiaoSu" sParam="Building">
+      <ThingName>冰凤雕塑</ThingName>
+    </Text>
+    <Text Name="Building_DiMuKuiShou" sParam="Building">
+      <ThingName>地母魁首</ThingName>
+    </Text>
+    <Text Name="Building_MoMenJiQi" sParam="Building">
+      <ThingName>魔门祭旗</ThingName>
+    </Text>
+    <Text Name="Building_MoMenJiQi1" sParam="Building">
+      <ThingName>魔门祭旗</ThingName>
+    </Text>
+    <Text Name="Building_MoZhuaDiaoSu" sParam="Building">
+      <ThingName>魔爪雕塑</ThingName>
+    </Text>
+    <Text Name="Building_MoWenHuaPing" sParam="Building">
+      <ThingName>魔首瓶</ThingName>
+    </Text>
+    <Text Name="Building_KuLouHuaPing" sParam="Building">
+      <ThingName>邪灵枝</ThingName>
+    </Text>
+    <Text Name="Building_XiePingFeng" sParam="Building">
+      <ThingName>邪影屏风</ThingName>
+    </Text>
+    <Text Name="Building_YaoHuoPen" sParam="Building">
+      <ThingName>异首兽型炉</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：110。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ChangMingDeng" sParam="Building">
+      <ThingName>长明兽神灯</ThingName>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：130。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_JuXingShouGu" sParam="Building">
+      <ThingName>巨兽骨雕</ThingName>
+    </Text>
+    <Text Name="Building_LongXingYuanPan" sParam="Building">
+      <ThingName>盘龙座</ThingName>
+    </Text>
+    <Text Name="Building_YaoZuDiaoXiang" sParam="Building">
+      <ThingName>凶蛮雕像</ThingName>
+    </Text>
+    <Text Name="Building_YaoShouDing" sParam="Building">
+      <ThingName>妖王鼎</ThingName>
+    </Text>
+    <Text Name="Build_WanYaoMen" sParam="Building">
+      <ThingName>万妖坊</ThingName>
+      <Desc>门派的标志大门，气派而庄严。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_TianSheQi" sParam="Building">
+      <ThingName>天蛇旗</ThingName>
+    </Text>
+    <Text Name="Building_YaoZuXingJia" sParam="Building">
+      <ThingName>妖刑架</ThingName>
+    </Text>
+    <Text Name="Building_RPG_YingTianTai" sParam="Building">
+      <ThingName>应天台</ThingName>
+      <Desc>自异界裂缝神秘来客口中探听到的奇特建筑，可以在心相之中沟通其他世界，十分玄妙。</Desc>
+      <StoryBnts.0.Name>进入</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>进入应天台所引导的空间。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_RPG_YingTianTai_Rpg" sParam="Building">
+      <ThingName>应天台</ThingName>
+      <Desc>自异界裂缝神秘来客口中探听到的奇特建筑，可以在心相之中沟通其他世界，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_1" sParam="Building">
+      <ThingName>灯楼坊</ThingName>
+      <Desc>挂满灯笼的门坊，会在夜晚点亮，十分漂亮。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_2" sParam="Building">
+      <ThingName>花灯：庆余</ThingName>
+      <Desc>充满春意的照明建筑，寄寓着年年有余的祝福。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_3" sParam="Building">
+      <ThingName>花灯：祝荷</ThingName>
+      <Desc>充满春意的照明建筑，寄寓着团圆和美的祝福。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_4" sParam="Building">
+      <ThingName>花灯：宝莲</ThingName>
+      <Desc>充满春意的照明建筑，寄寓着同心同愿的祝福。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_5" sParam="Building">
+      <ThingName>花灯：报暖</ThingName>
+      <Desc>充满春意的照明建筑，寄寓着万物苏生的祝福。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_6" sParam="Building">
+      <ThingName>花灯：狮舞</ThingName>
+      <Desc>充满春意的照明建筑，寄寓着诸邪辟易的祝福。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_7" sParam="Building">
+      <ThingName>灯笼-含苞</ThingName>
+      <Desc>充满春意的照明建筑。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_8" sParam="Building">
+      <ThingName>灯笼-傲雪</ThingName>
+      <Desc>充满春意的照明建筑。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_9" sParam="Building">
+      <ThingName>花灯：上重霄</ThingName>
+      <Desc>充满春意的照明建筑，寄寓着新年步步高升的祝福。中心点光强：110。</Desc>
+    </Text>
+    <Text Name="Building_Spring2021_10" sParam="Building">
+      <ThingName>花灯：跃龙门</ThingName>
+      <Desc>充满春意的照明建筑，寄寓着新年脱胎换骨的祝福。中心点光强：110。</Desc>
+    </Text>
+  </List>
+</Texts>

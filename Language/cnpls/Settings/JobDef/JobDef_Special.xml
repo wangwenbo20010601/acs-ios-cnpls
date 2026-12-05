@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="JobFreePatrol">
+      <DisplayName>巡逻</DisplayName>
+    </Text>
+    <Text Name="JobFreeFollow">
+      <DisplayName>跟随</DisplayName>
+    </Text>
+    <Text Name="JobFollow">
+      <DisplayName>跟随</DisplayName>
+    </Text>
+    <Text Name="JobGoOutspread">
+      <DisplayName>上任主持</DisplayName>
+    </Text>
+    <Text Name="JobLeaveOutspread">
+      <DisplayName>卸任回归</DisplayName>
+    </Text>
+    <Text Name="JobGoOutsMember">
+      <DisplayName>成为代理点弟子</DisplayName>
+    </Text>
+    <Text Name="JobSpringXiaoYao">
+      <DisplayName>小妖巡游</DisplayName>
+    </Text>
+    <Text Name="JobSpringXiaoYaoEscape">
+      <DisplayName>受惊逃跑</DisplayName>
+    </Text>
+    <Text Name="JobDiMuWish">
+      <DisplayName>前往许愿</DisplayName>
+    </Text>
+  </List>
+</Texts>

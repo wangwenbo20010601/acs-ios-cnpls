@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_12_None">
+      <DisplayName>太元五符云箓</DisplayName>
+      <Desc>传闻乃是金仙云中子道统，在传统金丹修行的体系中另辟蹊径，借助破关之机，可凝结五道本命真符，别有玄妙，善加利用可谓全能。结丹之中需要画符三张，初进金丹需要历练，将入元神需要画符一张，元神之中需要画符一张。
+独门秘籍主要有符咒之法、分神之法。
+五维匹配度参数：神识8，根骨-1，魅力4，悟性8，机缘-1
+飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，或者清除所有天气并庇护门派九天以增益结丹之天气加成。</Desc>
+      <SelectDesc>此功法随着修为加深，可凝结五道本命真符获得符咒之力的永久加持。</SelectDesc>
+      <Stages.0.DisplayName>化气之境</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>汇流</Stages.0.Necks.0.DisplayName>
+      <Stages.0.Necks.0.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.0.Necks.0.Desc>
+      <Stages.0.Necks.1.DisplayName>观海</Stages.0.Necks.1.DisplayName>
+      <Stages.1.DisplayName>初动之境</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>厚积</Stages.1.Necks.0.DisplayName>
+      <Stages.1.Necks.0.Desc>[color=#D06508]\n此瓶颈根骨越低，越难突破。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.1.Necks.1.DisplayName>初符</Stages.1.Necks.1.DisplayName>
+      <Stages.2.DisplayName>水火之境</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>火符</Stages.2.Necks.0.DisplayName>
+      <Stages.2.Necks.1.DisplayName>水符</Stages.2.Necks.1.DisplayName>
+      <Stages.2.Necks.2.DisplayName>成丹</Stages.2.Necks.2.DisplayName>
+      <Stages.3.DisplayName>元丹之境</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>混成</Stages.3.Necks.0.DisplayName>
+      <Stages.3.Necks.1.DisplayName>元符</Stages.3.Necks.1.DisplayName>
+      <Stages.4.DisplayName>纯阳之境</Stages.4.DisplayName>
+      <Stages.4.Necks.0.DisplayName>化形</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.1.DisplayName>神符</Stages.4.Necks.1.DisplayName>
+      <Stages.4.Necks.2.DisplayName>云升</Stages.4.Necks.2.DisplayName>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="HeYin">
+      <DisplayName>河阴城</DisplayName>
+      <Desc>此地为城市，可建设各类政策型建筑，并可招揽弟子。</Desc>
+    </Text>
+    <Text Name="GuanHai">
+      <DisplayName>观海城</DisplayName>
+    </Text>
+    <Text Name="PanShe">
+      <DisplayName>盘蛇寨</DisplayName>
+    </Text>
+    <Text Name="Feng">
+      <DisplayName>丰城</DisplayName>
+    </Text>
+    <Text Name="DaLiang">
+      <DisplayName>大凉城</DisplayName>
+    </Text>
+  </List>
+</Texts>

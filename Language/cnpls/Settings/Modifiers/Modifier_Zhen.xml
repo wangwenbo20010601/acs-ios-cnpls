@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Zhen_XianTianMuLing">
+      <DisplayName>先天木灵界</DisplayName>
+      <Desc>激活身体之潜力，提高自身对肉体伤势的恢复力（自然恢复力+5，内门伤自然恢复力+1）。</Desc>
+    </Text>
+    <Text Name="Zhen_ZTLYQLSJ">
+      <DisplayName>诸天六御清灵胜境</DisplayName>
+      <Desc>提高心情、心境、修炼速度（灵气最大值+999，心情的基础值+50，心境的基础值+20，修炼速度倍数+1）。</Desc>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower1">
+      <DisplayName>少量阵法负荷能力</DisplayName>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower2">
+      <DisplayName>中量阵法负荷能力</DisplayName>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower3">
+      <DisplayName>大量阵法负荷能力</DisplayName>
+    </Text>
+    <Text Name="Zhen_ZhenEnginePower4">
+      <DisplayName>高级阵法</DisplayName>
+    </Text>
+    <Text Name="Zhen_FashuhejiEffect">
+      <DisplayName>法术合击</DisplayName>
+      <Desc>以阵法中所有人之力释放下一个法术</Desc>
+    </Text>
+    <Text Name="Zhen_LinkEffect">
+      <DisplayName>结阵</DisplayName>
+    </Text>
+    <Text Name="Zhen_LinkEffectCore">
+      <DisplayName>阵枢</DisplayName>
+    </Text>
+    <Text Name="Zhen_RevealEffect">
+      <DisplayName>暴露阵眼</DisplayName>
+      <Desc>这个阵眼已暴露，攻击他可以造成更多伤害，也可以通过变阵来掩盖。</Desc>
+    </Text>
+    <Text Name="Zhen_CancelZhenRecover">
+      <DisplayName>恢复阵法</DisplayName>
+      <Desc>处于阵法的恢复状态</Desc>
+    </Text>
+    <Text Name="Zhen_ChangeEffect">
+      <DisplayName>变阵</DisplayName>
+      <Desc>临时改变了阵枢，持续时间结束将会还原。</Desc>
+    </Text>
+    <Text Name="BDPW_Lock">
+      <DisplayName>标记</DisplayName>
+      <Desc>被北斗破妄标记</Desc>
+    </Text>
+  </List>
+</Texts>

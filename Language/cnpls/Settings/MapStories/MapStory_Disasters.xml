@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Disaster_Drought">
+      <DisplayName>旱灾</DisplayName>
+      <Desc>此地正在发生旱灾。
+[size=12][color=#007700]帮助赈灾 或 安抚民心：
+增加我方贡献的赈灾进度值
+加剧灾难：
+提高该地的赈灾需求值，金丹期400，元神期600[/color][/size]</Desc>
+      <Selections.0.Display>帮助赈灾</Selections.0.Display>
+      <Selections.1.Display>加剧灾难</Selections.1.Display>
+      <Selections.2.Display>安抚民心</Selections.2.Display>
+    </Text>
+    <Text Name="Disaster_Flood">
+      <DisplayName>洪灾</DisplayName>
+      <Desc>此地正在发生洪灾。
+[size=12][color=#007700]帮助赈灾 或 安抚民心：
+增加我方贡献的赈灾进度值，金丹期400，元神期600
+加剧灾难：
+提高该地的赈灾需求值[/color][/size]</Desc>
+      <Selections.0.Display>帮助赈灾</Selections.0.Display>
+      <Selections.1.Display>加剧灾难</Selections.1.Display>
+      <Selections.2.Display>安抚民心</Selections.2.Display>
+    </Text>
+    <Text Name="Disaster_Siberia">
+      <DisplayName>寒潮</DisplayName>
+      <Desc>此地正在发生寒潮。
+[size=12][color=#007700]帮助赈灾 或 安抚民心：
+增加我方贡献的赈灾进度值，金丹期400，元神期600
+加剧灾难：
+提高该地的赈灾需求值[/color][/size]</Desc>
+      <Selections.0.Display>帮助赈灾</Selections.0.Display>
+      <Selections.1.Display>加剧灾难</Selections.1.Display>
+      <Selections.2.Display>安抚民心</Selections.2.Display>
+    </Text>
+    <Text Name="Disaster_EarthQuake">
+      <DisplayName>地震</DisplayName>
+      <Desc>此地正在发生地震。
+[size=12][color=#007700]帮助赈灾 或 安抚民心：
+增加我方贡献的赈灾进度值，金丹期400，元神期600
+加剧灾难：
+提高该地的赈灾需求值[/color][/size]</Desc>
+      <Selections.0.Display>帮助赈灾</Selections.0.Display>
+      <Selections.1.Display>加剧灾难</Selections.1.Display>
+      <Selections.2.Display>安抚民心</Selections.2.Display>
+    </Text>
+    <Text Name="Place_Drought">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>代理人[NAME]决定处理一下旱灾。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="Place_Flood">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>代理人[NAME]决定处理一下洪灾。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="Place_Siberia">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>代理人[NAME]决定处理一下寒潮。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="Place_EarthQuake">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>代理人[NAME]决定处理一下地震。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="MapStory_DroughtFinish">
+      <DisplayName>灾难结束</DisplayName>
+      <Desc>灾难持续了许多日，民不聊生，收成锐减，多人丧生，更多人逃离了这里。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="MapStory_DroughtSolve">
+      <DisplayName>灾难结束</DisplayName>
+      <Desc>在各方的努力下，灾情得到了有效的控制。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_5_Tu">
+      <DisplayName>偷天诀</DisplayName>
+      <Desc>千年前绝地天通，人界灵气几近枯竭，成仙无望。绝境之中，一名天资绝艳的修行者另辟蹊径，创出此法。此法不依赖环境，以生命潜力为代价突破境界，因此必须天生体格强健之人才能修行，而且需要种种天材地宝延寿才有一线成仙之希望。此法修行迅速，成仙前没有历练、化凡或渡劫瓶颈，但突破需要消耗寿元。
+独门秘籍主要有五维自淬之法、潜力之法，也有灵气容纳之法、饮气鲸吞之法、养生之法、护御之法。有独门秘术凝血神盾（护盾强化）。有独门秘宝偷天七绝针。
+五维匹配度参数：神识-1，根骨9，魅力-1，悟性-1，机缘3
+飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，清除所有天气并庇护门派九天以增益结丹之天气加成，或者为弟子灌顶赐予其参悟值。</Desc>
+      <SelectDesc>此功法擅长护御之术，在金丹品级满足条件的情况下，突破必然成功，只是修炼过程中需要消耗大量寿命。是否要选择修习此功法？</SelectDesc>
+      <Stages.0.DisplayName>化血期</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>化血</Stages.0.Necks.0.DisplayName>
+      <Stages.0.Necks.1.DisplayName>凝气</Stages.0.Necks.1.DisplayName>
+      <Stages.1.DisplayName>舍身期</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>舍身</Stages.1.Necks.0.DisplayName>
+      <Stages.1.Necks.1.DisplayName>百炼</Stages.1.Necks.1.DisplayName>
+      <Stages.1.Necks.2.DisplayName>凝丹</Stages.1.Necks.2.DisplayName>
+      <Stages.2.DisplayName>换骨期</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>换骨</Stages.2.Necks.0.DisplayName>
+      <Stages.2.Necks.1.DisplayName>不堕</Stages.2.Necks.1.DisplayName>
+      <Stages.2.Necks.2.DisplayName>婴儿</Stages.2.Necks.2.DisplayName>
+      <Stages.3.DisplayName>燃魂期</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>燃魂</Stages.3.Necks.0.DisplayName>
+      <Stages.3.Necks.1.DisplayName>焚念</Stages.3.Necks.1.DisplayName>
+      <Stages.4.DisplayName>破釜期</Stages.4.DisplayName>
+      <Stages.4.Necks.0.DisplayName>破釜</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.1.DisplayName>飞升</Stages.4.Necks.1.DisplayName>
+    </Text>
+  </List>
+</Texts>

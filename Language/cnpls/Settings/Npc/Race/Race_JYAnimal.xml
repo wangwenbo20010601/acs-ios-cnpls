@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="JYRabbit">
+      <DisplayName>妖兔</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖兔</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYChicken">
+      <DisplayName>妖鸡</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖鸡</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYWolf">
+      <DisplayName>妖狼</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖狼</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYSnake">
+      <DisplayName>妖蛇</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖蛇</Desc>
+      <MaleName>雄</MaleName>
+      <FemaleName>雌</FemaleName>
+    </Text>
+    <Text Name="JYBoar">
+      <DisplayName>妖猪</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖猪</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYBear">
+      <DisplayName>妖熊</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖熊</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYFrog">
+      <DisplayName>妖蛙</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖蛙</Desc>
+      <MaleName>雄</MaleName>
+      <FemaleName>雌</FemaleName>
+    </Text>
+    <Text Name="JYTurtle">
+      <DisplayName>妖龟</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖龟</Desc>
+      <MaleName>雄</MaleName>
+      <FemaleName>雌</FemaleName>
+    </Text>
+    <Text Name="JYCat">
+      <DisplayName>妖猫</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖猫</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYCattle">
+      <DisplayName>妖牛</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖牛</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYTiger">
+      <DisplayName>妖虎</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖虎</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYLongpuNight">
+      <DisplayName>龙之仆役(夜)</DisplayName>
+      <Desc>阴阳之力衍化出的仆役</Desc>
+    </Text>
+    <Text Name="JYLongpuDay">
+      <DisplayName>龙之仆役(昼)</DisplayName>
+      <Desc>阴阳之力衍化出的仆役</Desc>
+    </Text>
+    <Text Name="JYZhuLongENian">
+      <DisplayName>恶念龙形</DisplayName>
+      <Desc>心中恶念的具象衍化</Desc>
+    </Text>
+    <Text Name="JYZhuLongShanNian">
+      <DisplayName>善念龙形</DisplayName>
+      <Desc>心中善念的具象衍化</Desc>
+    </Text>
+  </List>
+</Texts>

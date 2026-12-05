@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Build_Discipline">
+      <DisplayName>戒律院</DisplayName>
+      <Desc>戒律院是弟子受戒的地方，普通百姓也可观摩受戒仪式。解锁受戒政策，以威严整治社会动乱。</Desc>
+    </Text>
+    <Text Name="Build_Secret">
+      <DisplayName>密阁</DisplayName>
+      <Desc>密阁藏在某一个墙角之上，通常不对百姓开放。解锁密谋政策，以阴谋动摇社会安定或其他代理势力。</Desc>
+    </Text>
+    <Text Name="Build_Sermon">
+      <DisplayName>神殿</DisplayName>
+      <Desc>神殿建有神像，百姓可以在神像前参拜，可以传播道法。解锁传道倾向，以我门派的魅力感染众生。</Desc>
+    </Text>
+    <Text Name="Build_Recuit">
+      <DisplayName>灵官殿</DisplayName>
+      <Desc>灵官殿用于举行入教仪式，有缘人可在此加入我们门派。解锁招揽技能，可广收人才。中午招揽来人最多，午夜招揽来人最少，且与信众数量有关。</Desc>
+    </Text>
+  </List>
+</Texts>

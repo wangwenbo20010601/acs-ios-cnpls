@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="LsXuanWu_Carve" sParam="Building">
+      <ThingName>玄武雕像</ThingName>
+      <Desc>玄武的雕像。可用来复活或召唤玄武。</Desc>
+    </Text>
+    <Text Name="ZhenWuCarve" sParam="Building">
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+      <ThingName>真武大帝雕像</ThingName>
+      <Desc>祭拜真武大帝神像，其上神威如狱，神恩如海，不可侵犯。</Desc>
+    </Text>
+    <Text Name="TurTleMonu" sParam="Building">
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+      <ThingName>赑屃托碑</ThingName>
+      <Desc>相传在远古时代，大禹收服了赑屃，将其用于疏通河道，引流湖泊，平定水患，其贡献都在此碑上记载</Desc>
+    </Text>
+    <Text Name="IncenseTripod" sParam="Building">
+      <ThingName>焚香鼎</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+      <Desc>道门用来燃香宁神的炉鼎。</Desc>
+    </Text>
+    <Text Name="DragonIncense" sParam="Building">
+      <ThingName>龙头香</ThingName>
+      <StoryBnts.0.Name>祭拜</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试祭拜龙头香</StoryBnts.0.Desc>
+      <Desc>立于武当山南岩宫之奇迹，位于悬崖之侧，若是想上香，需手足并用，稍有不慎便会失足落入深渊。</Desc>
+    </Text>
+    <Text Name="RedWallDownLeft" sParam="Building">
+      <ThingName>红墙转角（大）</ThingName>
+      <Desc>武当派特有的墙壁，虽然很有气势，但不能围成房间。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="RedWallDownLeft2" sParam="Building">
+      <ThingName>红墙转角（大）</ThingName>
+    </Text>
+    <Text Name="RedWallUpLeft" sParam="Building">
+      <ThingName>红墙转角（大）</ThingName>
+    </Text>
+    <Text Name="RedWallUpLeft2" sParam="Building">
+      <ThingName>红墙转角（大）</ThingName>
+    </Text>
+    <Text Name="RedWallMidUp" sParam="Building">
+      <ThingName>弯曲红墙（大）</ThingName>
+    </Text>
+    <Text Name="RedWallMidUp2" sParam="Building">
+      <ThingName>弯曲红墙（大）</ThingName>
+    </Text>
+    <Text Name="RedWallMidRight" sParam="Building">
+      <ThingName>弯曲红墙（大）</ThingName>
+    </Text>
+    <Text Name="RedWallMidRight2" sParam="Building">
+      <ThingName>弯曲红墙（大）</ThingName>
+    </Text>
+    <Text Name="RedWallVertical" sParam="Building">
+      <ThingName>红墙中段（大）</ThingName>
+    </Text>
+    <Text Name="RedWallVerticalHalf" sParam="Building">
+      <ThingName>红墙末端（大）</ThingName>
+    </Text>
+    <Text Name="RedWallHorizontalHalf" sParam="Building">
+      <ThingName>红墙末端（大）</ThingName>
+    </Text>
+    <Text Name="RedWallHorizontal" sParam="Building">
+      <ThingName>红墙（大）</ThingName>
+    </Text>
+    <Text Name="RedWallDownLeftTiny" sParam="Building">
+      <ThingName>红墙小转角（大）</ThingName>
+    </Text>
+    <Text Name="RedWallUpLeftTiny" sParam="Building">
+      <ThingName>红墙小转角（大）</ThingName>
+    </Text>
+    <Text Name="RedWallGate" sParam="Building">
+      <ThingName>道门楼坊</ThingName>
+      <Desc>道门风格的气派的楼坊。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="RedWallDrum" sParam="Building">
+      <ThingName>太极道鼓</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+      <Desc>装饰用的建筑，根据制作材料可以影响周围地块的五行属性。</Desc>
+    </Text>
+    <Text Name="WuDangBigGate" sParam="Building">
+      <ThingName>武当山门</ThingName>
+      <Desc>武当派的标志大门，气派而庄严。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangScreen" sParam="Building">
+      <ThingName>玄鸾屏风</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangFlag" sParam="Building">
+      <ThingName>武当旗帜</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangXiangLu" sParam="Building">
+      <ThingName>龙雕香炉</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangPuTuan" sParam="Building">
+      <ThingName>八卦蒲团</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangXianHeDeng" sParam="Building">
+      <ThingName>灵鹤仙灯</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangDivine" sParam="Building">
+      <ThingName>玄天上帝圣牌</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+      <Desc>武当山特有的建筑，其上铭刻有玄天上帝圣号。</Desc>
+    </Text>
+    <Text Name="WuDangJinDian" sParam="Building">
+      <ThingName>金殿</ThingName>
+      <Desc>立于武当派金顶之上的奇观，得玄天上帝神威护佑，其中更蕴含有武当至高之传承功法《玄天真武两仪妙道》，机缘与悟性之和高于16，且满足元神期者皆可领悟修行。</Desc>
+      <StoryBnts.0.Name>参悟</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>参悟其中蕴含的天道法则</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="WuDangXuanWuDeng" sParam="Building">
+      <ThingName>玄武灵灯</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ChaShu1" sParam="Building">
+      <ThingName>云顶茶树</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ChaShu2" sParam="Building">
+      <ThingName>云顶茶树</ThingName>
+    </Text>
+    <Text Name="Building_WuDangSong1" sParam="Building">
+      <ThingName>武当仙松</ThingName>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_WuDangSong2" sParam="Building">
+      <ThingName>武当仙松</ThingName>
+    </Text>
+    <Text Name="Building_WuDangSong3" sParam="Building">
+      <ThingName>武当仙松</ThingName>
+    </Text>
+    <Text Name="Building_WuDangSong4" sParam="Building">
+      <ThingName>武当仙松</ThingName>
+    </Text>
+    <Text Name="Table_TaiZi" sParam="Building">
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识接触此物</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_BigSwordPillar_ZiXiao" sParam="Building">
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识接触此物</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_XiaoDanLu1_ZiXiao" sParam="Building">
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识接触此物</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Building_ShiBei_ZiXiao" sParam="Building">
+      <StoryBnts.0.Name>接触</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识接触此物</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

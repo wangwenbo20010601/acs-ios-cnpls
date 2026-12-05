@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="HotStory_SocialContactLv">
+      <DisplayName>处世技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_MedicineLv">
+      <DisplayName>岐黄技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_CookingLv">
+      <DisplayName>烹饪技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_BuildingLv">
+      <DisplayName>建筑技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_FarmingLv">
+      <DisplayName>耕作技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_ManualLv">
+      <DisplayName>制作技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_MiningLv">
+      <DisplayName>采掘技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_ArtLv">
+      <DisplayName>雅艺技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_QiLv">
+      <DisplayName>气感技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_FabaoLv">
+      <DisplayName>御器技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_FightSkillLv">
+      <DisplayName>术法技能领悟增加</DisplayName>
+    </Text>
+    <Text Name="HotStory_MakeBigSuccess">
+      <DisplayName>制作大成功</DisplayName>
+    </Text>
+    <Text Name="HotStory_BrokeningChance">
+      <DisplayName>突破概率提升</DisplayName>
+    </Text>
+    <Text Name="HotStory_Ling">
+      <DisplayName>灵气上限提升</DisplayName>
+    </Text>
+    <Text Name="HotStory_DanNum">
+      <DisplayName>丹药产量提升</DisplayName>
+    </Text>
+    <Text Name="HotStory_FabaoQ">
+      <DisplayName>法宝品质提升</DisplayName>
+    </Text>
+    <Text Name="HotStory_FabaoR">
+      <DisplayName>法宝品质提升</DisplayName>
+    </Text>
+  </List>
+</Texts>

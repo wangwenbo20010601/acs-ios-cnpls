@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_ZhengYi">
+      <Normal.0>这里有各类物资可供挑选。</Normal.0>
+      <Like.0>你来了！想要来点什么？</Like.0>
+      <Submiss.0>稀客来了！有失远迎，还望海涵。</Submiss.0>
+      <GiftLike.0>居然送我此物？好一个有情有义的人！</GiftLike.0>
+      <LowValueGift.0>无用之物！你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+    </Text>
+  </List>
+</Texts>

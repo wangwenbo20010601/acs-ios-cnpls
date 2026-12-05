@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="God_Xiuwei">
+      <DisplayName>天心观</DisplayName>
+      <Desc>静坐并将自身积累的信仰转化为修为。比例：100%，速度上限：500修为/秒。</Desc>
+    </Text>
+    <Text Name="God_Xiuwei1">
+      <DisplayName>神心观</DisplayName>
+      <Desc>静坐并极快速将自身积累的信仰转化为修为，但转化比率较低。比例：80%，速度上限：100000修为/秒。</Desc>
+    </Text>
+    <Text Name="God_Xiuwei2">
+      <DisplayName>归一观</DisplayName>
+      <Desc>静坐并快速将自身积累的信仰转化为修为，但转化比率略低。比例：90%，速度上限：20000修为/秒。</Desc>
+    </Text>
+    <Text Name="God_XinZhai">
+      <DisplayName>心斋</DisplayName>
+      <Desc>进入心斋之中，逐渐降低心情对自身情绪的影响，并在完成后持续一段时间。花费多长时间心斋，心斋成功后就会持续多久。</Desc>
+    </Text>
+    <Text Name="God_ResurrectionA">
+      <DisplayName>还魂术</DisplayName>
+      <Desc>将一名弥留或死亡角色复活。自身获得10点神性。</Desc>
+      <TargetDesc>请选择已死亡或弥留的角色</TargetDesc>
+    </Text>
+    <Text Name="God_ResurrectionB">
+      <DisplayName>阴阳逆转</DisplayName>
+      <Desc>将场景中所有我方的弥留、死亡角色全部复活。自身获得100点神性，立即飞升成神，离开人间。</Desc>
+    </Text>
+    <Text Name="God_DefuseZhinian">
+      <DisplayName>涤心</DisplayName>
+      <Desc>为角色化解一个执念。并获得一个执念结晶。</Desc>
+      <TargetDesc>请选择已经显现执念的角色</TargetDesc>
+    </Text>
+    <Text Name="God_GodLike">
+      <DisplayName>神化</DisplayName>
+      <Desc>施法使自身神性临时提高到极致。但每次使用会永久提高1点神性。</Desc>
+    </Text>
+    <Text Name="God_BeliveMe">
+      <DisplayName>劝化</DisplayName>
+      <Desc>劝化友方或者中立内门角色，尝试将其转化为核心信徒。</Desc>
+      <TargetDesc>请选择需要劝化的角色</TargetDesc>
+    </Text>
+    <Text Name="God_Jingxin">
+      <DisplayName>静心</DisplayName>
+      <Desc>对一个非神修角色释放，使其情绪放大系数降低25%，持续7天。</Desc>
+      <TargetDesc>请选择一个非神修角色释放</TargetDesc>
+    </Text>
+    <Text Name="God_ProductUp1">
+      <DisplayName>感召术</DisplayName>
+      <Desc>在10天内提高自己神灵附身雕像所在代理点的基础物资产出100%。</Desc>
+    </Text>
+    <Text Name="God_ProductUp2">
+      <DisplayName>应愿术</DisplayName>
+      <Desc>在4天内提高自己神灵附身雕像所在代理点的基础物资产出200%。</Desc>
+    </Text>
+    <Text Name="God_ProductUp3">
+      <DisplayName>唯尊法</DisplayName>
+      <Desc>在1天内提高自己神灵附身雕像所在代理点的基础物资产出500%。</Desc>
+    </Text>
+    <Text Name="God_TongLing_Plant">
+      <DisplayName>神恩赐命</DisplayName>
+      <Desc>花树有命，草木无情。欲使植物通灵，需要以神道修行者以自身1点人性为引，消耗9枚执念结晶与1枚元灵之珀尝试唤醒其灵，通灵结果需要一段时间才能出现。植物在通灵中时不可被再次通灵。施术者神性越高，植物被通灵次数越多，越容易通灵成功。</Desc>
+      <TargetDesc>请选择一个植物</TargetDesc>
+    </Text>
+  </List>
+</Texts>

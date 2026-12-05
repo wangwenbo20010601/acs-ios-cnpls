@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Story_BoxFind1">
+      <DisplayName>搜索箱子</DisplayName>
+      <Desc>[NAME]发现了一个陈旧的货箱，他仔细搜索了箱子，发现不少有用的东西。
+[size=12][color=#007700]可能得到低级石材、低级木材、铁矿石、动物皮革或布[/color][/size]</Desc>
+    </Text>
+    <Text Name="Story_BoxFind2">
+      <DisplayName>搜索尸体</DisplayName>
+      <Desc>[NAME]仔细搜索了尸体，发现大部分物件都已腐朽，只有随身的兵器还能使用。</Desc>
+    </Text>
+    <Text Name="Story_BoxFind3">
+      <DisplayName>搜索尸体</DisplayName>
+      <Desc>    [NAME]仔细搜索了尸体，尸体上竟然射出一道光华钻入[NAME]脑海之中。[NAME]惊讶的发现，自己记忆中多了许多修行之法。\n\n   [color=#000000]“这里到底发生了什么事？这些功法从何而来？尸体生前有怎样的经历？”[/color]\n    [NAME]惊喜之余不由得疑问丛生。\n\n    可惜的是，这些前尘往事，无人可以应答了……</Desc>
+    </Text>
+    <Text Name="Story_BoxFind4">
+      <DisplayName>搜索尸体</DisplayName>
+      <Desc>[NAME]仔细搜索了尸体，发现大部分物件都已腐朽，只有随身的兵器还能使用。</Desc>
+    </Text>
+    <Text Name="Story_Item_StoneBox">
+      <DisplayName>石匣</DisplayName>
+      <Desc>神秘道士赐予你们的石匣，大约一尺见方，水火不侵，十分灵异。其外壳上时不时闪烁光彩，不似凡物。
+[size=12][color=#007700]得到《北斗洞心劫法》《长生六道轮回经》《太和十六洞天》《三阳三昧丙丁炼火诀》《葵花炼神大法》其中一本和筑基丹×1[/color][/size]</Desc>
+      <Selections.0.Display>徒手打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_StoneBox1">
+      <DisplayName>石匣</DisplayName>
+      <Desc>南屏村猎户张二娃从月轮山麓一具尸体上取得的匣子，正是太一门制式的宝匣。其外壳上印有一柄长剑与酒葫芦交叉的标记，竟然是二师兄的独门印记。[NAME]脑海中想起二师兄音容笑貌，心下恻然。</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_StoneBox2">
+      <DisplayName>古旧石匣</DisplayName>
+      <Desc>从山岩之中挖掘出来的石匣，看上去有些年代了，不知道里面有什么东西。
+[size=12][color=#007700]可能得到丹药、镇物、游记、神通、秘籍、珍贵材料、功法《偷天诀》或神修功法《幽冥十方太乙救苦经》[/color][/size]</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_E_FaBaoBox">
+      <DisplayName>太一宝匣</DisplayName>
+      <Desc>在灭门之夜，你发现器庐禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几件珍贵的法宝装入匣中带走。
+[size=12][color=#007700]得到随机法宝×3[/color][/size]</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_E_DanBox">
+      <DisplayName>太一宝匣</DisplayName>
+      <Desc>在灭门之夜，你发现药庐禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几瓶珍贵的丹药装入匣中带走。
+[size=12][color=#007700]得到随机丹药×3、造化神丹×1[/color][/size]</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_E_MiJiBox">
+      <DisplayName>太一宝匣</DisplayName>
+      <Desc>在灭门之夜，你发现藏经楼禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几册珍贵的秘籍装入匣中带走。
+[size=12][color=#007700]得到随机秘籍×2、邪法《搜魂大法》[/color][/size]</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_E_FuBox">
+      <DisplayName>太一宝匣</DisplayName>
+      <Desc>在灭门之夜，你发现云箓房禁法被破，你不忍派中至宝尽数被洗劫，于是拼死闯入其中，将几张珍贵的符箓装入匣中带走。
+[size=12][color=#007700]得到药师祛病符×1、神勤符×1、千里神视符×1、神行符×1[/color][/size]</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_LunHui_Box1">
+      <DisplayName>神奇符咒匣</DisplayName>
+      <Desc>陆夫人随身携带的神奇符咒匣，其中装有三张神奇的符咒。</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_LunHui_Box2">
+      <DisplayName>神符匣</DisplayName>
+      <Desc>杨树随身携带的神符匣，其中藏有一张绝品符咒。</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_ZuShiZhiCi">
+      <DisplayName>祖师之赐</DisplayName>
+      <Desc>祖师之赐，其中藏有珍惜之宝物。</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_BenYuan">
+      <DisplayName>炼化天道本源</DisplayName>
+      <Desc>炼化天道本源必须修习同系功法到最高境界才有可能成功，否则会立即殒命。道行越高，炼化成功的可能性越高。然而此举有干天和，一旦失败将身受重创，增加天谴。是否要炼化天道本源？
+[size=12][color=#007700]如果角色不足在世真仙或者功法属性与天道本源不同，死亡
+如果角色满足在世真仙且功法属性与天道本源相同，才有可能成功；道行低于150必定失败，道行高于150但低于300有可能成功，道行高于300必定成功，失败则重伤
+只有前3次有全效，第8次炼化增加一条元神分神，第9次开始毫无效果[/color][/size]</Desc>
+      <Selections.0.Display>炼化</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Item_SuoYingZhiJuan">
+      <DisplayName>缩影之卷</DisplayName>
+      <Desc>记录有天地诞生至今所有的生灵历世之缩影。如能知晓对应生灵之真名，可以将其自图卷中召唤具现而出。乃是开天辟地时诞生的十二件混沌灵宝之一。</Desc>
+      <Selections.0.Display>放弃</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_BossSoulItem">
+      <DisplayName>参悟</DisplayName>
+      <Desc>[NAME]试图从中获取一些有用的信息。
+[size=12][color=#007700]如果角色不足元神期，则无法读取
+如果角色满足元神期，则有可能读取成功，习得凶兽秘法
+如果参悟次数超过3次，则此物可能会损毁[/color][/size]</Desc>
+      <Selections.0.Display>运转元神</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_OldSchool_Letter">
+      <DisplayName>神秘信笺</DisplayName>
+      <Desc>在灭门逃亡途中，将你们救出险境的神秘修士留下的书信。</Desc>
+      <Selections.0.Display>阅读</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_Boss_FengYin">
+      <DisplayName>查看</DisplayName>
+      <Desc>此物看上去没有什么奇异之处，不知道有什么玄机在其中。
+[size=12][color=#007700]破坏将召唤凶兽[/color][/size]</Desc>
+      <Selections.0.Display>查看</Selections.0.Display>
+      <Selections.1.Display>破坏</Selections.1.Display>
+      <Selections.2.Display>放弃</Selections.2.Display>
+    </Text>
+    <Text Name="Story_Item_Boss_FengYin1">
+      <DisplayName>破坏</DisplayName>
+      <Desc>[NAME]虽然无法察觉此物有什么凶险之处，但当试图破坏此物时，却本能的察觉的难以言明的大恐怖…似乎将会带来什么可怕的后果。真的要破坏它么？（破坏此物会召唤出上古之兽，如果没有做好准备，将有可能导致灭门，请务必三思。）</Desc>
+      <Selections.0.Display>破坏</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Item_Boss_FengYin2">
+      <DisplayName>破坏</DisplayName>
+      <Desc>[NAME]破坏了此物，什么都没有发生。</Desc>
+      <Selections.0.Display>知道了</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_Eat_StrangeMush">
+      <DisplayName>尝一尝</DisplayName>
+      <Desc>[NAME]充满好奇地尝了尝这奇怪的蘑菇。
+[size=12][color=#007700]冒险食用：
+外门弟子食用可能产生三种不同的幻觉，并且会消除其它种类的幻觉。三种幻觉分别为工作幻觉（娱乐消耗加成-10，精力消耗加成-10，疼痛极限+999，全局工作速度倍数-5）、狂奔幻觉（精力消耗加成-10，疼痛极限+999，全局工作速度倍数-5，移动速度倍数+4）、睡梦幻觉（娱乐消耗加成+20，精力消耗加成+20，美梦发生几率+1，噩梦发生几率+1，疼痛极限+999，全局工作速度倍数-5，移动速度倍数-0.5）
+内门弟子食用后产生另一种幻觉，并消除其它三种幻觉。在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的石碑，可以得到阵图《法天效地归元阵法秘录》[/color][/size]</Desc>
+      <Selections.0.Display>冒险食用</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Item_ZhenTu">
+      <DisplayName>参悟</DisplayName>
+      <Desc>[NAME]试图参悟这张玄奥的阵图。
+[size=12][color=#007700]阵法技能等级不低于20才能参悟，习得阵法秘籍[/color][/size]</Desc>
+      <Selections.0.Display>参悟阵图</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_Portia_YijieZhiWu">
+      <DisplayName>查看此物</DisplayName>
+      <Desc>[NAME]尝试查看此物。</Desc>
+      <Selections.0.Display>查看此物</Selections.0.Display>
+      <Selections.1.Display>解开封印</Selections.1.Display>
+      <Selections.2.Display>放弃</Selections.2.Display>
+    </Text>
+    <Text Name="Story_Item_Portia_YijieZhiWu1">
+      <DisplayName>查看此物</DisplayName>
+      <Desc>[NAME]感受到此物的封印似乎十分熟悉，自己之前似乎接触过这种手法。</Desc>
+      <Selections.0.Display>仔细查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_Portia_YijieZhiWu2">
+      <DisplayName>消散殆尽</DisplayName>
+      <Desc>在神念信息播放完毕后，其中来自异界的物件开始受此界天道排斥而逐渐化为飞灰消散。</Desc>
+      <Selections.0.Display>仔细查看</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_GodPractice_MiJuan">
+      <DisplayName>古代密卷</DisplayName>
+      <Desc>这是一本流传自上古的密卷，不知其中记载着什么内容。
+[size=12][color=#007700]可能解锁神国建筑、得到神修功法《诸天八部成就法》或者得到圣宝阁残卷[/color][/size]</Desc>
+      <Selections.0.Display>阅读</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_GodPractice_MiJuan_1">
+      <DisplayName>学习</DisplayName>
+      <Desc>记载有古代神修凝练某种特殊神迹的书页。</Desc>
+      <Selections.0.Display>阅读</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_God_Guard">
+      <DisplayName>炼化</DisplayName>
+      <Desc>[NAME]尝试炼化此物。
+[size=12][color=#007700]达到神国境的神道修行者才能阅读，将此物转化为护法[/color][/size]</Desc>
+      <Selections.0.Display>阅读</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_GodPractice_MiJuan_2">
+      <DisplayName>解开封印</DisplayName>
+      <Desc>[NAME]尝试解开此物的封印。
+[size=12][color=#007700]达到金丹期的角色才能解开封印[/color][/size]</Desc>
+      <Selections.0.Display>解开封印</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_Gong12">
+      <DisplayName>查阅密卷</DisplayName>
+      <Desc>[NAME]仔细研读密卷。</Desc>
+      <Selections.0.Display>获得功法</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_Body_Gong_2">
+      <DisplayName>查阅密卷</DisplayName>
+      <Desc>[NAME]仔细研读密卷。</Desc>
+      <Selections.0.Display>获得功法</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_Body_Gong_5">
+      <DisplayName>查阅密卷</DisplayName>
+      <Desc>[NAME]仔细研读密卷。</Desc>
+      <Selections.0.Display>获得功法</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_God_GongAll">
+      <DisplayName>查阅宝录</DisplayName>
+      <Desc>[NAME]查阅宝录。</Desc>
+      <Selections.0.Display>获得功法</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Item_SpringBox">
+      <DisplayName>年货</DisplayName>
+      <Desc>尝试打开此物。
+[size=12][color=#007700]得到饺子、炮仗、宝物，极小概率得到披风-诸象生迹[/color][/size]</Desc>
+      <Selections.0.Display>打开</Selections.0.Display>
+    </Text>
+    <Text Name="Story_ZhuLongXuYuan_1">
+      <DisplayName>许愿一场富贵</DisplayName>
+      <Desc>受异界天道的影响，本方世界天道也发生了一些临时性的改变。甚至阴阳之道的化身烛龙都变得不再狂躁，且对来自异界的一种叫硬币的金属圆片十分感兴趣。这枚硬币凝聚了许多对富贵的渴望，烛龙可借此物上的心愿之力为你具现出一场富贵。
+[size=12][color=#007700]大量的灵石：灵石×8888
+大量的食材：小麦×888
+大量的木材：原木×888
+大量的石矿：大理石×888
+大量的铁矿：铁矿石×888
+不要了：真的什么都没有[/color][/size]</Desc>
+      <Selections.0.Display>大量的灵石</Selections.0.Display>
+      <Selections.1.Display>大量的食材</Selections.1.Display>
+      <Selections.2.Display>大量的木材</Selections.2.Display>
+      <Selections.3.Display>大量的石矿</Selections.3.Display>
+      <Selections.4.Display>大量的铁矿</Selections.4.Display>
+      <Selections.5.Display>不要了，我孝敬天道不求回报！</Selections.5.Display>
+    </Text>
+    <Text Name="Story_ZhuLongXuYuan_2">
+      <DisplayName>许愿灵丹妙药</DisplayName>
+      <Desc>受异界天道的影响，本方世界天道也发生了一些临时性的改变。甚至阴阳之道的化身烛龙都变得不再狂躁，且对来自异界的一种叫硬币的金属圆片十分感兴趣。这枚硬币凝聚了许多对健康的渴望，烛龙可借此物上的心愿之力为你具现一些灵丹妙药。
+[size=12][color=#007700]金灵神药一枚：琅琊果
+木灵神药一枚：木枯藤
+水灵神药一枚：五色金莲
+火灵神药一枚：朱果
+土灵神药一枚：赭黄精
+延寿神丹一套：五极灵丹、长生丹、玄牝续命散、再造金丹、未来星宿化劫丹
+不要了：真的什么都没有[/color][/size]</Desc>
+      <Selections.0.Display>金灵神药一枚</Selections.0.Display>
+      <Selections.1.Display>木灵神药一枚</Selections.1.Display>
+      <Selections.2.Display>水灵神药一枚</Selections.2.Display>
+      <Selections.3.Display>火灵神药一枚</Selections.3.Display>
+      <Selections.4.Display>土灵神药一枚</Selections.4.Display>
+      <Selections.5.Display>灵木血竭十五份</Selections.5.Display>
+      <Selections.6.Display>地母灵液三份</Selections.6.Display>
+      <Selections.7.Display>造化神丹一枚</Selections.7.Display>
+      <Selections.8.Display>五极灵丹等延寿神丹一套</Selections.8.Display>
+      <Selections.9.Display>天道神丹一枚</Selections.9.Display>
+      <Selections.10.Display>不要了，我孝敬天道不求回报！</Selections.10.Display>
+    </Text>
+    <Text Name="Story_ZhuLongXuYuan_3">
+      <DisplayName>许愿仙甲灵裳</DisplayName>
+      <Desc>受异界天道的影响，本方世界天道也发生了一些临时性的改变。甚至阴阳之道的化身烛龙都变得不再狂躁，且对来自异界的一种叫硬币的金属圆片十分感兴趣。这枚硬币凝聚了许多对鲜衣新服的渴望，烛龙可借此物上的心愿之力为你具现一套仙甲灵裳。
+[size=12][color=#007700]护御周身：可使护体等级及其上限+1
+凝法施术：可使术法等级及其上限+1
+御物合器：可使御器等级及其上限+1
+遮掩天道：可使道行加值-8
+除魔清心：可使心境的基础值+15
+不要了：真的什么都没有[/color][/size]</Desc>
+      <Selections.0.Display>可助护御周身之男式衣甲</Selections.0.Display>
+      <Selections.1.Display>可助凝法施术之男式衣甲</Selections.1.Display>
+      <Selections.2.Display>可助御物合器之男式衣甲</Selections.2.Display>
+      <Selections.3.Display>可助遮掩天道之男式衣甲</Selections.3.Display>
+      <Selections.4.Display>可助除魔清心之男式衣甲</Selections.4.Display>
+      <Selections.5.Display>可助护御周身之女式裙裳</Selections.5.Display>
+      <Selections.6.Display>可助凝法施术之女式裙裳</Selections.6.Display>
+      <Selections.7.Display>可助御物合器之女式裙裳</Selections.7.Display>
+      <Selections.8.Display>可助遮掩天道之女式裙裳</Selections.8.Display>
+      <Selections.9.Display>可助除魔清心之女式裙裳</Selections.9.Display>
+      <Selections.10.Display>不要了，我孝敬天道不求回报！</Selections.10.Display>
+    </Text>
+  </List>
+</Texts>

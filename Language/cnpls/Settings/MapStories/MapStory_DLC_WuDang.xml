@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="System_FightMap_RedWall">
+      <DisplayName>观摩</DisplayName>
+      <Desc>[NAME]尝试了解该建筑的建造方法。</Desc>
+      <Selections.0.Display>观摩</Selections.0.Display>
+    </Text>
+    <Text Name="System_FightMap_DragonIncense">
+      <DisplayName>观摩</DisplayName>
+      <Desc>[NAME]尝试了解该建筑的建造方法。</Desc>
+      <Selections.0.Display>观摩</Selections.0.Display>
+    </Text>
+    <Text Name="System_FightMap_DragonIncense">
+      <DisplayName>许愿</DisplayName>
+      <Desc>[NAME]尝试向龙头香许愿。只有每年春天第一天才能许愿。
+[size=12][color=#007700]许愿心境澄澈：
+心境的基础值+10，持续一年
+许愿更上一层：
+瓶颈突破概率加成系数倍数+0.15，持续一年
+许愿逢凶化吉：
+护盾强度加成，秘体坚韧全局加成+1，持续一年
+许愿参透大道：
+参悟值+100000
+我全都要：
+五维各降低8成，心境的基础值+10，瓶颈突破概率加成系数倍数+0.15，护盾强度加成+5，秘体坚韧全局加成+1，持续一年；参悟值+100000[/color][/size]</Desc>
+      <Selections.0.Display>许愿心境澄澈</Selections.0.Display>
+      <Selections.1.Display>许愿更上一层</Selections.1.Display>
+      <Selections.2.Display>许愿逢凶化吉</Selections.2.Display>
+      <Selections.3.Display>许愿参透大道</Selections.3.Display>
+      <Selections.4.Display>我全都要</Selections.4.Display>
+      <Selections.5.Display>放弃</Selections.5.Display>
+    </Text>
+    <Text Name="Story_Building_TaiZiDian">
+      <DisplayName>接触</DisplayName>
+      <Desc>[NAME]在桌子旁坐下，尝试使用神识与之交流。
+[size=12][color=#007700]接触：
+首次接触可搜出洞玄符，务必要从地上捡拾[/color][/size]</Desc>
+      <Selections.0.Display>接触</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_ZiXiaoJianZhen">
+      <DisplayName>接触</DisplayName>
+      <Desc>[NAME]在剑阵旁坐下，尝试使用神识与之交流。
+[size=12][color=#007700]接触：
+首次接触可掉落法宝-玄天，务必要从地上捡拾[/color][/size]</Desc>
+      <Selections.0.Display>接触</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Building_ZiXiaoDanLu">
+      <DisplayName>接触</DisplayName>
+      <Desc>[NAME]在丹炉旁坐下，尝试使用神识与之交流。
+[size=12][color=#007700]接触：
+首次接触可掉落造化神丹×1，务必要从地上捡拾[/color][/size]</Desc>
+      <Selections.0.Display>接触</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="Ls_CallXuanWu">
+      <DisplayName>抚摸</DisplayName>
+      <Desc>这灵玉中闪烁着两种光泽，颇有玄武的气息。能够召唤灵宠玄武。</Desc>
+      <Selections.0.Display>抚摸</Selections.0.Display>
+    </Text>
+    <Text Name="Story_Building_ZiXiaoShiBei">
+      <DisplayName>触碰</DisplayName>
+      <Desc>[NAME]用手触碰碑上的文字。
+[size=11][color=#007700]依次接触写有以下文字的灵石碑，每种排列都可接触一次：
+以 静 制 動：
+掉落天道神丹，务必要从地上捡拾
+静 待 有 缘 人：
+掉落仙人遗骨，务必要从地上捡拾
+以 待 佳 期：
+李氏龙涎果脯×100
+“以”：地图最靠正上方，四个灵晶衍地台的上方，一个灵石观星台的右下方，位于墙角，右侧和下侧靠墙，“制”的右下方，“人”的左下方，“佳”的正右方，“動”的正上方
+“制”：地图最靠正上方，上次提到的四个灵晶衍地台的上方，上个提到的灵石观星台的正上方，两个天柱石巨灵雕像和五个灵石法座的右方，上侧靠墙，“以”的左上方，“人”的正左方，“静”的正右方
+“人”：地图最靠正上方，墙壁之外的树林之中，一颗银杏树的紧右上方（字迹略被此树遮掩），左侧临近墙角，“以”的右上方，“制”的正右方
+“静”：地图最上方，另一个灵石观星台（与前者对称）的正上方，两座天柱石巨灵雕像和五个灵石法座的左方，上侧靠墙。“佳”的右上方，“制”的正左方
+“佳”：地图最上方，上个提到的灵石观星台的左下方，位于墙角，左侧和下侧靠墙，“静”的左下方，“以”的正右方
+“有”“缘”：地图正左方，一座灵石玄天上帝圣碑、两座灵石炼法坛和一个小丹炉的左下方，一座灵石巨灵雕像的上方，一堆玉树的正右方，“有”左侧靠墙，“缘”右侧靠墙，相距极近
+“待”：地图中央偏左下方，一个灵晶盘龙座的正下方，一根灵石太玄冰柱的左下方，五个寒晶炉灶的正右方，五面玄铁鼓的正上方，上侧靠墙，“期”的正左方
+“期”：地图中央略偏下方，另一个灵晶盘龙座（与前者对称）的正下方，另一根灵石太玄冰柱（与前者对称）的右下方，另五面玄铁鼓（与前者对称）的正上方，上侧靠墙，“待”的正右方
+“動”：地图中央略偏上方，上次提到的四个灵晶衍地台的正下方，一座灵石镇塔的左下方，一座灵石真武大帝雕像的正上方，一个灵晶龙雕香炉的右下方，上侧靠墙，“制”的正下方[/color][/size]</Desc>
+      <Selections.0.Display>触碰</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

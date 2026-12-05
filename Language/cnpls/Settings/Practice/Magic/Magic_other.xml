@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Other_BuryObject">
+      <TargetDesc>请选择一块空地</TargetDesc>
+    </Text>
+    <Text Name="Other_CreateLingPlant">
+      <TargetDesc>请选择一块空地</TargetDesc>
+    </Text>
+    <Text Name="Other_BuildMine">
+      <DisplayName>系统造山术</DisplayName>
+      <TargetDesc>请选择一块空地</TargetDesc>
+    </Text>
+    <Text Name="Item_TrackNpc">
+      <DisplayName>追踪</DisplayName>
+      <TargetDesc>请选择需要追踪的角色</TargetDesc>
+    </Text>
+    <Text Name="Other_Item_Firecracker">
+      <DisplayName>炮仗</DisplayName>
+      <TargetDesc>请选择需要释放的地点</TargetDesc>
+    </Text>
+    <Text Name="Other_Item_FirecrackerShit">
+      <DisplayName>炮仗屎</DisplayName>
+      <TargetDesc>请选择需要释放的地点</TargetDesc>
+    </Text>
+  </List>
+</Texts>

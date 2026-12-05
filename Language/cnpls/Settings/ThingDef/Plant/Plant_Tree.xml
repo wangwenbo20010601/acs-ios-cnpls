@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="TreePoplar" sParam="Plant">
+      <ThingName>杨树</ThingName>
+      <Desc>生长迅速的树木，其木质细腻稳定，是优质的木材来源。产出4原木。温度：0℃~50℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="TreePine" sParam="Plant">
+      <ThingName>松树</ThingName>
+      <Desc>生长缓慢的树木，其外形挺拔，木质坚硬，不会凋谢。产出6原木。温度：0℃~50℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="TreePine_Big" sParam="Plant">
+      <ThingName>巨松树</ThingName>
+      <Desc>年份极高的松树。温度：0℃~50℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="TreePear" sParam="Plant">
+      <ThingName>梨树</ThingName>
+      <Desc>常见的果树，其木质细腻但不耐腐蚀，且木材产量很小。产出1原木。温度：0℃~50℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="TreeGinkgo" sParam="Plant">
+      <ThingName>银杏树</ThingName>
+      <Desc>一种生长缓慢的乔木，具有灵性，其果实可充饥，且具有不菲的药用价值。产出4原木。温度：0℃~50℃，肥沃：0.6+，灵气：3+。</Desc>
+    </Text>
+    <Text Name="TreeGinkgo_Big" sParam="Plant">
+      <ThingName>巨银杏</ThingName>
+      <Desc>上了年份的老银杏，巨大而充满灵气。温度：0℃~50℃，肥沃：0.6+，灵气：3+。</Desc>
+    </Text>
+    <Text Name="TreeGinkgo_Dead" sParam="Plant">
+      <ThingName>枯梧桐</ThingName>
+      <Desc>已经枯死的梧桐树，依然异常高大。</Desc>
+    </Text>
+    <Text Name="PintuBase" sParam="Plant">
+      <ThingName>拼图专用</ThingName>
+    </Text>
+    <Text Name="TreePeach" sParam="Plant">
+      <ThingName>桃树</ThingName>
+      <Desc>桃花树。</Desc>
+      <StoryBnts.0.Name>采样</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试采集该景物的样本</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="TreeJade" sParam="Plant">
+      <ThingName>玉树</ThingName>
+      <Desc>玉树。</Desc>
+      <StoryBnts.0.Name>采样</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试采集该景物的样本</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="TreeBone" sParam="Plant">
+      <ThingName>煞神木</ThingName>
+      <Desc>煞神木。</Desc>
+      <StoryBnts.0.Name>采样</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试采集该景物的样本</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

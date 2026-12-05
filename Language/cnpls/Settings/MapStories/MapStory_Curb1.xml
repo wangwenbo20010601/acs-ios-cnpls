@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="BuildCurb1">
+      <DisplayName>阻碍</DisplayName>
+      <Desc>建设奇观的过程中，突然有几个人出来闹事，他们说什么这里风水不对。</Desc>
+      <Selections.0.Display>拿棍子假装要打死他们</Selections.0.Display>
+      <Selections.1.Display>搁置建设，花费时间与他们争论风水</Selections.1.Display>
+    </Text>
+    <Text Name="BuildCurb2">
+      <DisplayName>阻碍</DisplayName>
+      <Desc>建设奇观的过程中，突然有些人过来询问在干什么。</Desc>
+      <Selections.0.Display>不予理会</Selections.0.Display>
+      <Selections.1.Display>搁置建设，花费时间跟他们讲解</Selections.1.Display>
+    </Text>
+    <Text Name="BuildCurb3">
+      <DisplayName>阻碍</DisplayName>
+      <Desc>建设奇观的过程中，有一群人想要给我们发奖励。</Desc>
+      <Selections.0.Display>让他们明天再来</Selections.0.Display>
+      <Selections.1.Display>搁置建设，花费时间与他们交谈，领取小红花</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

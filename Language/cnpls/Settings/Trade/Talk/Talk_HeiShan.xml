@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_HeiShan">
+      <Hate.0>你怎么又来了？</Hate.0>
+      <Hate.1>别凑太近，小心我一不小心打死你。</Hate.1>
+      <Hate.2>你是一个人吗？</Hate.2>
+      <Normal.0>哦，你好。有话快说。</Normal.0>
+      <Normal.1>快快，别打扰我们练剑。</Normal.1>
+      <Like.0>（放下剑）你来了啊，请随便。</Like.0>
+      <Like.1>哦？是你啊。最近有没有什么突破啊？</Like.1>
+      <Submiss.0>哦？您来了啊，要不要给你当陪练啊？下手轻一点啊。</Submiss.0>
+      <Submiss.1>你好啊，我看你近日又有精进，恭喜恭喜啊。</Submiss.1>
+      <GiftLike.0>此物我等了几百年，终于有人相送了啊。</GiftLike.0>
+      <GiftLike.1>看来，我们有缘千里来相会。</GiftLike.1>
+      <GiftLike.2>我曾梦见有人送我此物，此梦成真了啊。</GiftLike.2>
+      <LowValueGift.0>嗯，此物可以拿来试试剑锋不锋利。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+      <LowValueGift.1>（出剑）你看它碎成了两半。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.1>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="GodStory_1">
+      <DisplayName>传道</DisplayName>
+      <Desc>[NAME]在游历之时沿途传道，并对遭遇困苦的凡人施以援手。</Desc>
+      <Selections.0.Display>知道了</Selections.0.Display>
+    </Text>
+    <Text Name="GodStory_2">
+      <DisplayName>传道</DisplayName>
+      <Desc>[NAME]在[PLACE]游历之时遇到一些凡人遭遇困境，便对其施以援手。</Desc>
+      <Selections.0.Display>知道了</Selections.0.Display>
+    </Text>
+    <Text Name="Secrets_GodStory_1">
+      <DisplayName>凡人战争</DisplayName>
+      <Desc>[NAME]赶到[PLACE]，发现战火正燃，此地百姓饱受战争之苦。
+[size=12][color=#007700]劝停战争：
+得到功德
+雷霆镇压：
+如果角色满足金丹期或神国境，则得到信徒和信仰；如果角色不足金丹期或神国境，则减少信徒，门派声望-30[/color][/size]</Desc>
+      <Selections.0.Display>劝停战争</Selections.0.Display>
+      <Selections.1.Display>雷霆镇压</Selections.1.Display>
+      <Selections.1.Tip>金丹期或神国境</Selections.1.Tip>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_GodStory_2">
+      <DisplayName>瘟疫肆虐</DisplayName>
+      <Desc>[NAME]赶到[PLACE]，发现此地的瘟疫已经越演越烈，已有数个村落鸡犬不留。
+[size=12][color=#007700]耐心治愈：
+如果角色满足金丹期或神国境，减少天谴，得到信徒和信仰，得到功德，门派善名+30，门派声望下限+30；如果角色不足金丹期或神国境，减少信徒，门派声望-30
+隔离灭杀：
+得到信徒和信仰，门派声望+30[/color][/size]</Desc>
+      <Selections.0.Display>耐心治愈</Selections.0.Display>
+      <Selections.0.Tip>金丹期或神国境</Selections.0.Tip>
+      <Selections.1.Display>隔离灭杀</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_GodStory_3">
+      <DisplayName>妖邪乱世</DisplayName>
+      <Desc>[NAME]赶到[PLACE]，正发现此地妖气弥漫，附近百姓人心惶惶，充斥着不安。
+[size=12][color=#007700]设计除妖：
+得到功德
+雷霆斩杀：
+如果角色满足金丹期或神国境，得到信徒和信仰，门派声望+30；如果角色不足金丹期或神国境，减少信徒，门派声望-30，受伤
+[/color][/size]</Desc>
+      <Selections.0.Display>设计除妖</Selections.0.Display>
+      <Selections.1.Display>雷霆斩杀</Selections.1.Display>
+      <Selections.1.Tip>金丹期或神国境</Selections.1.Tip>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_GodStory_4">
+      <DisplayName>天灾突发</DisplayName>
+      <Desc>[NAME]赶到[PLACE]时，发现此地民众死伤惨重，正慌乱的躲避灾祸。
+[size=12][color=#007700]救济灾民：
+得到信徒和信仰，得到功德，门派善名+30，门派声望下限+30[/color][/size]</Desc>
+      <Selections.0.Display>救灾济民</Selections.0.Display>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+    <Text Name="Secrets_GodStory_Gong_God_1">
+      <DisplayName>失传之法</DisplayName>
+      <Desc>[NAME]来到代理人所说的那座山涧，只见此处雷光隐隐，却又不同于当世所传之雷法，似乎有一些非同寻常之物。</Desc>
+      <Selections.0.Display>入涧查看</Selections.0.Display>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

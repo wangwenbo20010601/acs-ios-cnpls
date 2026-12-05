@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="YGAnimal_SnakeBody">
+      <Part.Parts.0.DisplayName>头部</Part.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.0.DisplayName>头骨</Part.Parts.0.Parts.0.DisplayName>
+      <Part.Parts.0.Parts.1.DisplayName>脑</Part.Parts.0.Parts.1.DisplayName>
+      <Part.Parts.0.Parts.2.DisplayName>左眼</Part.Parts.0.Parts.2.DisplayName>
+      <Part.Parts.0.Parts.3.DisplayName>右眼</Part.Parts.0.Parts.3.DisplayName>
+      <Part.Parts.0.Parts.4.DisplayName>鼻</Part.Parts.0.Parts.4.DisplayName>
+      <Part.Parts.0.Parts.5.DisplayName>口</Part.Parts.0.Parts.5.DisplayName>
+      <Part.Parts.0.Parts.6.DisplayName>喉</Part.Parts.0.Parts.6.DisplayName>
+      <Part.Parts.0.Parts.7.DisplayName>上尖牙</Part.Parts.0.Parts.7.DisplayName>
+      <Part.Parts.0.Parts.8.DisplayName>下尖牙</Part.Parts.0.Parts.8.DisplayName>
+      <Part.Parts.0.Parts.9.DisplayName>长舌</Part.Parts.0.Parts.9.DisplayName>
+      <Part.Parts.0.Parts.10.DisplayName>头</Part.Parts.0.Parts.10.DisplayName>
+      <Part.Parts.1.DisplayName>身躯</Part.Parts.1.DisplayName>
+      <Part.Parts.1.Parts.0.DisplayName>密集肋骨</Part.Parts.1.Parts.0.DisplayName>
+      <Part.Parts.1.Parts.1.DisplayName>脊柱</Part.Parts.1.Parts.1.DisplayName>
+      <Part.Parts.1.Parts.2.DisplayName>心</Part.Parts.1.Parts.2.DisplayName>
+      <Part.Parts.1.Parts.3.DisplayName>肝</Part.Parts.1.Parts.3.DisplayName>
+      <Part.Parts.1.Parts.4.DisplayName>脾</Part.Parts.1.Parts.4.DisplayName>
+      <Part.Parts.1.Parts.5.DisplayName>肺</Part.Parts.1.Parts.5.DisplayName>
+      <Part.Parts.1.Parts.6.DisplayName>肾</Part.Parts.1.Parts.6.DisplayName>
+      <Part.Parts.1.Parts.7.DisplayName>胃</Part.Parts.1.Parts.7.DisplayName>
+      <Part.Parts.1.Parts.8.DisplayName>肠</Part.Parts.1.Parts.8.DisplayName>
+      <Part.Parts.1.Parts.9.DisplayName>鞭</Part.Parts.1.Parts.9.DisplayName>
+      <Part.Parts.1.Parts.10.DisplayName>身躯肌肉</Part.Parts.1.Parts.10.DisplayName>
+      <Part.Parts.1.Parts.11.DisplayName>鳞片</Part.Parts.1.Parts.11.DisplayName>
+      <Part.Parts.1.Parts.12.DisplayName>躯干</Part.Parts.1.Parts.12.DisplayName>
+      <Part.Parts.1.Parts.13.DisplayName>长尾</Part.Parts.1.Parts.13.DisplayName>
+      <Part.Parts.2.DisplayName>全身</Part.Parts.2.DisplayName>
+      <Part.Parts.3.DisplayName>经脉</Part.Parts.3.DisplayName>
+      <Part.Parts.3.Parts.0.DisplayName>紫府</Part.Parts.3.Parts.0.DisplayName>
+      <Part.Parts.3.Parts.1.DisplayName>绛宫</Part.Parts.3.Parts.1.DisplayName>
+      <Part.Parts.3.Parts.2.DisplayName>丹田</Part.Parts.3.Parts.2.DisplayName>
+      <Part.Parts.3.Parts.3.DisplayName>任脉</Part.Parts.3.Parts.3.DisplayName>
+      <Part.Parts.3.Parts.4.DisplayName>督脉</Part.Parts.3.Parts.4.DisplayName>
+      <Part.Parts.3.Parts.5.DisplayName>冲脉</Part.Parts.3.Parts.5.DisplayName>
+      <Part.Parts.3.Parts.6.DisplayName>带脉</Part.Parts.3.Parts.6.DisplayName>
+      <Part.Parts.3.Parts.7.DisplayName>阴维脉</Part.Parts.3.Parts.7.DisplayName>
+      <Part.Parts.3.Parts.8.DisplayName>阴跷脉</Part.Parts.3.Parts.8.DisplayName>
+      <Part.Parts.3.Parts.9.DisplayName>阳维脉</Part.Parts.3.Parts.9.DisplayName>
+      <Part.Parts.3.Parts.10.DisplayName>阳跷脉</Part.Parts.3.Parts.10.DisplayName>
+    </Text>
+  </List>
+</Texts>

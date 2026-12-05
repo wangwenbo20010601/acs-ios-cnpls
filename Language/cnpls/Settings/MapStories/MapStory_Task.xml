@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Sup">
+      <DisplayName>收编</DisplayName>
+      <Desc>收编</Desc>
+      <Selections.0.Display>无事发生</Selections.0.Display>
+    </Text>
+  </List>
+</Texts>

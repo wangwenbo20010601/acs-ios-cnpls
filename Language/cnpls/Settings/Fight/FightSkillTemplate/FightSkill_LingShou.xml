@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Ls_SheildSkill">
+      <DisplayName>厚土之盾</DisplayName>
+    </Text>
+    <Text Name="Ls_TransferQi">
+      <DisplayName>舍身诀</DisplayName>
+    </Text>
+    <Text Name="Ls_FabaoSkill">
+      <DisplayName>神剑</DisplayName>
+    </Text>
+    <Text Name="Ls_FoxSkillAmp">
+      <DisplayName>焚日</DisplayName>
+    </Text>
+    <Text Name="Ls_SkillWater">
+      <DisplayName>水雷术</DisplayName>
+    </Text>
+    <Text Name="Ls_SkillWater5">
+      <DisplayName>水雷大法</DisplayName>
+    </Text>
+    <Text Name="Ls_Fanshi">
+      <DisplayName>反噬</DisplayName>
+      <Desc>使一名敌方受到与其法宝最大灵气有关的伤害，并且一段时间内无法使用法宝。</Desc>
+    </Text>
+    <Text Name="Ls_Penhuo">
+      <DisplayName>喷火</DisplayName>
+    </Text>
+    <Text Name="Ls_Ci">
+      <DisplayName>元磁神光</DisplayName>
+    </Text>
+    <Text Name="Ls_JinThunder">
+      <DisplayName>庚金雷</DisplayName>
+    </Text>
+    <Text Name="Ls_AddModifier">
+      <DisplayName>庇体</DisplayName>
+      <Desc>大幅提高一名友方的灵气护盾和秘体坚韧强度。</Desc>
+    </Text>
+    <Text Name="Ls_Confuse">
+      <DisplayName>迷惑</DisplayName>
+      <Desc>迷惑一名敌人使其不会攻击或移动，但是被攻击就会苏醒。</Desc>
+    </Text>
+    <Text Name="Ls_Rongduan">
+      <DisplayName>熔断</DisplayName>
+      <Desc>使用真炎之力对一名敌人造成可分摊的伤害，并使其一段时间内无法使用术法。</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Place_BigBamboo">
+      <DisplayName>大竹林-竹竿竹笋</DisplayName>
+      <Desc>这里气候宜人，有山有水，适合竹子生长，很多貊栖息于此。
+[color=#D06508]场景中可以拾取竹竿、竹笋，有结丹期貊妖2只。[/color]
+[color=#007700]秘闻“天貊玉佩”：第65天出现秘闻后，历练大竹林，得到天貊玉佩，可用于召唤天貊灵宠[/color]</Desc>
+    </Text>
+  </List>
+</Texts>

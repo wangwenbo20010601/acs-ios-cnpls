@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="DLC_Plant_HuangJing" sParam="Plant">
+      <ThingName>黄精</ThingName>
+      <Desc>生长在武当山的一种灵药。性喜荫蔽，种植对土壤肥力要求较高。温度：10℃~40℃，肥沃：1+。</Desc>
+    </Text>
+  </List>
+</Texts>

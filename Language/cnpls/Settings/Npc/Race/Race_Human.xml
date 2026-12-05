@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Human">
+      <DisplayName>人族</DisplayName>
+      <Desc>普通的动物：人类</Desc>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="Human_JGZT">
+      <DisplayName>精怪</DisplayName>
+      <Desc>天地间的物品/建筑/植物等偶然通灵化形后的总称。</Desc>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+  </List>
+</Texts>

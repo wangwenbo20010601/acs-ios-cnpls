@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="JobLsDecide">
+      <DisplayName>犹豫中</DisplayName>
+    </Text>
+    <Text Name="JobEatItem2">
+      <DisplayName>吃东西</DisplayName>
+    </Text>
+    <Text Name="JobAtk4Fun">
+      <DisplayName>攻击</DisplayName>
+    </Text>
+    <Text Name="JobGoShit">
+      <DisplayName>前往排泄</DisplayName>
+    </Text>
+    <Text Name="JobLsCarry">
+      <DisplayName>施法搬运中</DisplayName>
+    </Text>
+    <Text Name="JobLsCutoff">
+      <DisplayName>施法砍伐中</DisplayName>
+    </Text>
+    <Text Name="JobLsMine">
+      <DisplayName>施法采矿中</DisplayName>
+    </Text>
+    <Text Name="JobLsCarryToBed">
+      <DisplayName>施法搬运中</DisplayName>
+    </Text>
+    <Text Name="JobLsCarryToDest">
+      <DisplayName>施法搬运中</DisplayName>
+    </Text>
+    <Text Name="JobPlayWithSelf">
+      <DisplayName>自娱自乐中</DisplayName>
+    </Text>
+    <Text Name="JobPlayWithSth">
+      <DisplayName>玩耍中</DisplayName>
+    </Text>
+    <Text Name="JobLsFun">
+      <DisplayName>玩耍中</DisplayName>
+    </Text>
+    <Text Name="JobLsHelpPlay">
+      <DisplayName>玩耍中</DisplayName>
+    </Text>
+    <Text Name="JobLsTrain">
+      <DisplayName>锻炼中</DisplayName>
+    </Text>
+    <Text Name="JobLsPee">
+      <DisplayName>浇灌中</DisplayName>
+    </Text>
+    <Text Name="JobLsCure">
+      <DisplayName>治疗中</DisplayName>
+    </Text>
+    <Text Name="JobLsFollow">
+      <DisplayName>跟随中</DisplayName>
+    </Text>
+    <Text Name="JobLsFeedHim">
+      <DisplayName>喂食中</DisplayName>
+    </Text>
+    <Text Name="JobLsSleep">
+      <DisplayName>睡觉</DisplayName>
+    </Text>
+    <Text Name="JobLsSleepWithNpc">
+      <DisplayName>睡觉</DisplayName>
+    </Text>
+    <Text Name="JobLsGotoThing">
+      <DisplayName>前往</DisplayName>
+    </Text>
+    <Text Name="JobConfuse">
+      <DisplayName>迷惑</DisplayName>
+    </Text>
+  </List>
+</Texts>

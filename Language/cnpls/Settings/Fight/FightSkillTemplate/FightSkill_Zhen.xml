@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="ChangeZhen">
+      <DisplayName>变阵</DisplayName>
+      <Tip>变动阵法，掩盖被暴露的阵眼</Tip>
+    </Text>
+    <Text Name="CancelZhen">
+      <DisplayName>取消阵法</DisplayName>
+      <Tip>取消阵法，取消阵法以后一段时间内不能结阵</Tip>
+    </Text>
+    <Text Name="JointJian">
+      <DisplayName>法宝合击</DisplayName>
+      <Tip>众人消耗灵气合力操纵主阵人的法宝，为其重新灌注灵气，大幅提高法宝威力，提升幅度与阵法的御剑威力加成有关。注入灵气时由阵法所有人均摊。</Tip>
+    </Text>
+    <Text Name="JointSkill">
+      <DisplayName>法术合击</DisplayName>
+      <Tip>众人消耗灵气，合力帮助主阵人释放下一个法术，增强其威力。提升幅度与阵法的法术威力加成有关。消耗灵气时由阵法所有人均摊。</Tip>
+    </Text>
+    <Text Name="ZhenTempAura">
+      <DisplayName>加热</DisplayName>
+    </Text>
+    <Text Name="ZhenModifyArea">
+      <DisplayName>变大</DisplayName>
+    </Text>
+    <Text Name="ZhenShield">
+      <DisplayName>开盾</DisplayName>
+    </Text>
+    <Text Name="TransLing">
+      <DisplayName>灵气转移</DisplayName>
+    </Text>
+    <Text Name="Reducetability">
+      <DisplayName>降低稳定度</DisplayName>
+    </Text>
+    <Text Name="RevealZhen">
+      <DisplayName>暴露阵眼</DisplayName>
+    </Text>
+    <Text Name="FightSkill_Zhen_RevealZhen1">
+      <DisplayName>衍化先天</DisplayName>
+      <HeadMsg>请选择一个敌方阵眼</HeadMsg>
+      <Tip>利用八门变化的规律攻击目标阵法弱点，使其稳定度下降，并根据其阵法稳定度有几率暴露其阵眼</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_RevealZhen2">
+      <DisplayName>北斗破妄</DisplayName>
+      <Tip>对目标敌人造成巨量灵气伤害</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_ZhenShield1">
+      <DisplayName>五峰御界</DisplayName>
+      <Tip>在目标点展开一个半径5米的结界，以阵法灵气防御攻击</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_ZhenShield2">
+      <DisplayName>天地五方不灭界</DisplayName>
+      <Tip>在目标点展开一个半径12米的结界，以阵法灵气防御攻击</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_ZhenArea1">
+      <DisplayName>先天木灵界</DisplayName>
+      <Tip>在目标点展开一个半径8米的结界，增加结界内的土壤肥力，并提高友方角色的自然恢复力</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_ZhenArea2">
+      <DisplayName>诸天六御清灵胜境</DisplayName>
+      <Tip>在目标点展开一个半径8米的结界，提高结界内友方角色的心境、心情、修炼速度</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_JointJian1">
+      <DisplayName>凤御神剑</DisplayName>
+      <Tip>众人消耗灵气合力操纵主阵人的法宝，为其重新灌注灵气，大幅提高法宝威力，提升幅度与阵法的御剑威力加成有关。注入灵气时由阵法所有人均摊。</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_JointSkill1">
+      <DisplayName>龙吟神咒</DisplayName>
+      <Tip>众人消耗灵气，合力帮助主阵人释放下一个法术，增强其威力。提升幅度与阵法的法术威力加成有关。消耗灵气时由阵法所有人均摊。</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_Stability1">
+      <DisplayName>龙魂神裂法</DisplayName>
+      <HeadMsg>请选择一个敌方阵眼</HeadMsg>
+      <Tip>对敌方阵法造成大量稳定度伤害</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_Stability2">
+      <DisplayName>涅槃</DisplayName>
+      <Tip>恢复阵法的稳定度</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_ZhuXian">
+      <DisplayName>诛仙</DisplayName>
+      <Tip>在短暂延迟以后，对目标点半径12米以内敌人造成巨量灵气伤害</Tip>
+    </Text>
+    <Text Name="FightSkill_Zhen_BDPW_MissileBase">
+      <DisplayName>北斗破妄子弹</DisplayName>
+    </Text>
+    <Text Name="FightSkill_Zhen_ZhuXian_MissileBase">
+      <DisplayName>诛仙子技能</DisplayName>
+    </Text>
+  </List>
+</Texts>

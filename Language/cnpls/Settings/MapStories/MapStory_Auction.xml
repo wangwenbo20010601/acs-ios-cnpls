@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="TradeAuction">
+      <DisplayName>拍卖会</DisplayName>
+      <Desc>[NAME]来到了[PLACE]，发现此地有个拍卖行。你可以在这里参与物品拍卖，与其他买主竞价，出价最高者得宝物。\n据小道消息，有些无聊之人喜欢顶着不中听的姓名来拍卖会捣乱，手上没什么钱，只是一味抬价，应当小心这些人。</Desc>
+      <Selections.0.Display>参与拍卖</Selections.0.Display>
+      <Selections.1.Display>离去</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

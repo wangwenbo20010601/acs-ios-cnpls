@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Ginseng" sParam="Plant">
+      <ThingName>人参</ThingName>
+      <Desc>珍惜的药材，极有药用价值，能大补元气，可以在[temperature]-30[/temperature]到[temperature]40[/temperature]的范围内生长。需要生长在有一定的灵气地方。肥沃：1+，灵气：25+。</Desc>
+    </Text>
+    <Text Name="GanodermaLucidum" sParam="Plant">
+      <ThingName>芝草</ThingName>
+      <Desc>珍惜的药材，极有药用价值，能大补元气，可以在[temperature]10[/temperature]到[temperature]40[/temperature]的范围内生长。需要生长在有一定的灵气地方。肥沃：1+，灵气：25+。</Desc>
+    </Text>
+    <Text Name="Mint" sParam="Plant">
+      <ThingName>清心草</ThingName>
+      <Desc>常见的药材，药性清凉，可以让人安神宁气，可以在[temperature]-30[/temperature]到[temperature]40[/temperature]的范围内生长。需要生长在有一定的灵气地方。肥沃：1+，灵气：25+。</Desc>
+    </Text>
+    <Text Name="MagicHerb" sParam="Plant">
+      <ThingName>灵仙草</ThingName>
+      <Desc>富含灵力的药草，本来十分罕见，可以在[temperature]-30[/temperature]到[temperature]40[/temperature]的范围内生长。需要生长在有一定的灵气地方。中原炼丹峰医仙洞府外，有漫山遍野的灵仙草生长。肥沃：1+，灵气：50+。</Desc>
+    </Text>
+    <Text Name="WarmHerb" sParam="Plant">
+      <ThingName>冬虫夏草</ThingName>
+      <Desc>形态多变的草，只在冬夏能成熟，也被世人称为百变草。服用后能暂时提高极端环境适应能力。</Desc>
+      <StoryBnts.0.Name>采摘</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用法力采摘。</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

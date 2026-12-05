@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Level1">
+      <DisplayName>一劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level2">
+      <DisplayName>二劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level3">
+      <DisplayName>三劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level4">
+      <DisplayName>四劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level5">
+      <DisplayName>五劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level6">
+      <DisplayName>六劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level7">
+      <DisplayName>七劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level8">
+      <DisplayName>八劫真仙</DisplayName>
+    </Text>
+    <Text Name="Level9">
+      <DisplayName>九劫真仙</DisplayName>
+    </Text>
+  </List>
+</Texts>

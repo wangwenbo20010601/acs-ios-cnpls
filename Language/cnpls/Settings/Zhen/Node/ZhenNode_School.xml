@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="ZhenMainNode_School_1">
+      <DisplayName>丹霞阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_2">
+      <DisplayName>昆仑阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_3">
+      <DisplayName>极天阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_4">
+      <DisplayName>紫霄阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_5">
+      <DisplayName>正一阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_6">
+      <DisplayName>青莲阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_7">
+      <DisplayName>栖霞阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_8">
+      <DisplayName>百蛮阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_9">
+      <DisplayName>七千阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_10">
+      <DisplayName>七杀阵枢</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_School_11">
+      <DisplayName>合欢阵枢</DisplayName>
+    </Text>
+  </List>
+</Texts>

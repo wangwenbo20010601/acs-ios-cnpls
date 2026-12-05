@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="GongDengXian">
+      <Title>登仙之法</Title>
+      <Desc>此类功法可以直通仙道，飞升成仙。</Desc>
+    </Text>
+    <Text Name="GongYuanShen">
+      <Title>元神之法</Title>
+      <Desc>此类功法最高可以修成元神境界。</Desc>
+    </Text>
+    <Text Name="GongJinDan">
+      <Title>金丹之法</Title>
+      <Desc>此类功法最高可以结成金丹。</Desc>
+    </Text>
+    <Text Name="GongFanSu">
+      <Title>凡俗之法</Title>
+      <Desc>此类功法十分普通，连结丹都不能够。</Desc>
+    </Text>
+  </List>
+</Texts>

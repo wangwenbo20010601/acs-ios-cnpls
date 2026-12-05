@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Point_FarmBase">
+      <DisplayName>农田</DisplayName>
+    </Text>
+    <Text Name="Point_MineBase">
+      <DisplayName>矿场</DisplayName>
+    </Text>
+    <Text Name="Point_LumberBase">
+      <DisplayName>伐木场</DisplayName>
+    </Text>
+    <Text Name="Point_LingBase">
+      <DisplayName>灵石矿场</DisplayName>
+    </Text>
+    <Text Name="Point_CentralPlains4">
+      <DisplayName>五华村</DisplayName>
+    </Text>
+    <Text Name="Point_CentralPlains2">
+      <DisplayName>炼丹峰</DisplayName>
+    </Text>
+    <Text Name="Point_CentralPlains5">
+      <DisplayName>芦墟村</DisplayName>
+    </Text>
+    <Text Name="Point_CentralPlains1">
+      <DisplayName>云台山</DisplayName>
+    </Text>
+    <Text Name="Point_CentralPlains3">
+      <DisplayName>平顶山</DisplayName>
+    </Text>
+    <Text Name="Point_BirthPlace12">
+      <DisplayName>月轮山</DisplayName>
+    </Text>
+    <Text Name="Point_BirthPlace14">
+      <DisplayName>铜陵山</DisplayName>
+    </Text>
+    <Text Name="Point_BirthPlace15">
+      <DisplayName>太一遗迹</DisplayName>
+      </Text>
+    <Text Name="Point_BirthPlace13">
+      <DisplayName>小凉山</DisplayName>
+    </Text>
+    <Text Name="Point_BirthPlace11">
+      <DisplayName>南屏村</DisplayName>
+    </Text>
+    <Text Name="Point_FertileField3">
+      <DisplayName>稻香村</DisplayName>
+    </Text>
+    <Text Name="Point_FertileField4">
+      <DisplayName>桂山</DisplayName>
+    </Text>
+    <Text Name="Point_FertileField5">
+      <DisplayName>卢山</DisplayName>
+    </Text>
+    <Text Name="Point_FertileField1">
+      <DisplayName>寒山镇</DisplayName>
+    </Text>
+    <Text Name="Point_FertileField2">
+      <DisplayName>落霞镇</DisplayName>
+    </Text>
+    <Text Name="Point_Desert2">
+      <DisplayName>幻沙原</DisplayName>
+    </Text>
+    <Text Name="Point_Desert4">
+      <DisplayName>鸣沙村</DisplayName>
+    </Text>
+    <Text Name="Point_Desert3">
+      <DisplayName>火穴</DisplayName>
+    </Text>
+    <Text Name="Point_Snowfield1">
+      <DisplayName>天螺峪</DisplayName>
+    </Text>
+    <Text Name="Point_Snowfield3">
+      <DisplayName>雪峰原</DisplayName>
+    </Text>
+    <Text Name="Point_Snowfield2">
+      <DisplayName>玉晶潭</DisplayName>
+    </Text>
+    <Text Name="Point_SouthForest1">
+      <DisplayName>万古桃花瘴</DisplayName>
+    </Text>
+    <Text Name="Point_SouthForest3">
+      <DisplayName>虫谷</DisplayName>
+    </Text>
+  </List>
+</Texts>

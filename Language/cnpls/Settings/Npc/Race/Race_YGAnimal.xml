@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="YGRabbit">
+      <DisplayName>兔妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：兔妖</Desc>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGChicken">
+      <DisplayName>鸡妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：鸡妖</Desc>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+      <TalkBefore>叽，</TalkBefore>
+      <TalkAfter>叽!</TalkAfter>
+    </Text>
+    <Text Name="YGWolf">
+      <DisplayName>狼妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：狼妖</Desc>
+      <TalkBefore>嗷，</TalkBefore>
+      <TalkAfter>呜!</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGSnake">
+      <DisplayName>蛇妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：蛇妖</Desc>
+      <TalkBefore>嘶，</TalkBefore>
+      <TalkAfter>嘶</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGBoar">
+      <DisplayName>猪妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：猪妖</Desc>
+      <TalkBefore>哼，</TalkBefore>
+      <TalkAfter>哼</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGBear">
+      <DisplayName>熊妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：熊妖</Desc>
+      <TalkBefore>嗷，</TalkBefore>
+      <TalkAfter>嗷</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGTurtle">
+      <DisplayName>龟妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：龟妖</Desc>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGFrog">
+      <DisplayName>蛙妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：蛙妖</Desc>
+      <TalkBefore>呱，</TalkBefore>
+      <TalkAfter>呱</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGCat">
+      <DisplayName>猫妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：猫妖</Desc>
+      <TalkBefore>喵，</TalkBefore>
+      <TalkAfter>喵</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGCattle">
+      <DisplayName>牛妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：牛妖</Desc>
+      <TalkBefore>哞，</TalkBefore>
+      <TalkAfter>哞!</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="YGTiger">
+      <DisplayName>虎妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：虎妖</Desc>
+      <TalkBefore>嗷~</TalkBefore>
+      <TalkAfter>嗷!</TalkAfter>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+  </List>
+</Texts>

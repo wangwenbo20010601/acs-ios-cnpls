@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Boss_Long">
+      <DisplayName>蛟龙</DisplayName>
+      <Desc>上古之兽：蛟龙。
+蛟龙属性为水，免疫金属性伤害，且能从金属性伤害中恢复灵气，对水属性伤害有较高抗性，对火属性伤害有很高抗性，对土属性伤害有较低抗性。</Desc>
+      <FightParts.0.DisplayName>身体</FightParts.0.DisplayName>
+      <FightParts.1.DisplayName>龙尾</FightParts.1.DisplayName>
+      <FightParts.2.DisplayName>龙角</FightParts.2.DisplayName>
+      <FightParts.3.DisplayName>龙左前爪</FightParts.3.DisplayName>
+      <FightParts.4.DisplayName>龙右前爪</FightParts.4.DisplayName>
+      <FightParts.5.DisplayName>龙左后爪</FightParts.5.DisplayName>
+      <FightParts.6.DisplayName>龙右后爪</FightParts.6.DisplayName>
+      <FightParts.7.DisplayName>逆鳞</FightParts.7.DisplayName>
+    </Text>
+    <Text Name="Boss_Feng">
+      <DisplayName>凶凤</DisplayName>
+      <Desc>上古之兽：凶凤。
+凶凤属性为火，免疫木属性伤害，且能从木属性伤害中恢复灵气，对火属性伤害有较高抗性。对金属性伤害有很高抗性，对水属性伤害有较低抗性。</Desc>
+      <FightParts.0.DisplayName>身体</FightParts.0.DisplayName>
+      <FightParts.1.DisplayName>头羽</FightParts.1.DisplayName>
+      <FightParts.2.DisplayName>左翅</FightParts.2.DisplayName>
+      <FightParts.3.DisplayName>右翅</FightParts.3.DisplayName>
+      <FightParts.4.DisplayName>尾羽</FightParts.4.DisplayName>
+      <FightParts.5.DisplayName>太阳之眼</FightParts.5.DisplayName>
+    </Text>
+    <Text Name="Boss_Zhulong">
+      <DisplayName>烛龙</DisplayName>
+      <Desc>上古之兽：蛟龙。
+烛龙在白昼形态下免疫火、木属性伤害，且能从火、木属性伤害中恢复灵气，对土属性伤害有较高抗性。
+烛龙在暗夜形态下免疫金、水属性伤害，且能从金、水属性伤害中恢复灵气，对土属性伤害有较高抗性。</Desc>
+      <FightParts.0.DisplayName>身体</FightParts.0.DisplayName>
+      <FightParts.1.DisplayName>天鳞</FightParts.1.DisplayName>
+      <FightParts.2.DisplayName>龙玉</FightParts.2.DisplayName>
+      <FightParts.3.DisplayName>左眼</FightParts.3.DisplayName>
+      <FightParts.4.DisplayName>右眼</FightParts.4.DisplayName>
+    </Text>
+  </List>
+</Texts>

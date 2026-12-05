@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Star">
+      <DisplayName>星星</DisplayName>
+      <SingleFormat.0>回想起了漆黑的夜晚，{0}格外明亮</SingleFormat.0>
+      <SingleFormat.1>回想起在深邃的峡谷中，随时能看见{0}</SingleFormat.1>
+    </Text>
+    <Text Name="Cloud">
+      <DisplayName>珍宝</DisplayName>
+      <SingleFormat.0>想起有些{0}非常易碎</SingleFormat.0>
+      <SingleFormat.1>想起有些{0}会发光</SingleFormat.1>
+    </Text>
+    <Text Name="Sun">
+      <DisplayName>太阳</DisplayName>
+      <SingleFormat.0>回想起了被{0}暴晒的日子</SingleFormat.0>
+      <SingleFormat.1>曾经想直视{0}，但非常刺眼</SingleFormat.1>
+    </Text>
+    <Text Name="Moon">
+      <DisplayName>月亮</DisplayName>
+      <SingleFormat.0>回想起了{0}特别明亮的夜晚</SingleFormat.0>
+      <SingleFormat.1>想起那个独自看{0}的夜晚</SingleFormat.1>
+    </Text>
+    <Text Name="Meteriod">
+      <DisplayName>流星</DisplayName>
+      <SingleFormat.0>想起自己没见过几次{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Jade">
+      <DisplayName>宝石</DisplayName>
+      <SingleFormat.0>想起自己没见过几次{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Sculpture">
+      <DisplayName>雕塑</DisplayName>
+      <SingleFormat.0>想起有的{0}很像自己</SingleFormat.0>
+    </Text>
+    <Text Name="Spring">
+      <DisplayName>春季</DisplayName>
+      <SingleFormat.0>回想起{0}的花香</SingleFormat.0>
+      <SingleFormat.1>回想起{0}的梅雨</SingleFormat.1>
+    </Text>
+    <Text Name="Summer">
+      <DisplayName>夏季</DisplayName>
+      <SingleFormat.0>回想起{0}的炎热</SingleFormat.0>
+      <SingleFormat.1>回想起{0}的虫鸣</SingleFormat.1>
+    </Text>
+    <Text Name="Autumn">
+      <DisplayName>秋季</DisplayName>
+      <SingleFormat.0>回想起{0}的落叶</SingleFormat.0>
+      <SingleFormat.1>回想起{0}的枫叶</SingleFormat.1>
+    </Text>
+    <Text Name="Winter">
+      <DisplayName>冬季</DisplayName>
+      <SingleFormat.0>回想起{0}的寒冷</SingleFormat.0>
+      <SingleFormat.1>回想起{0}的冰面</SingleFormat.1>
+    </Text>
+    <Text Name="Earth">
+      <DisplayName>大地</DisplayName>
+      <SingleFormat.0>回想起{0}上的花花草草</SingleFormat.0>
+      <SingleFormat.1>回想起{0}有时候会开裂</SingleFormat.1>
+    </Text>
+    <Text Name="Rain">
+      <DisplayName>雨</DisplayName>
+      <SingleFormat.0>回想起有次下{0}之后去山洞躲避</SingleFormat.0>
+      <SingleFormat.1>想起下{0}时树叶绿得更深</SingleFormat.1>
+    </Text>
+    <Text Name="Snow">
+      <DisplayName>雪</DisplayName>
+      <SingleFormat.0>想起下{0}的时候很安静</SingleFormat.0>
+      <SingleFormat.1>想起下有松树的地方会下{0}</SingleFormat.1>
+    </Text>
+    <Text Name="Lake">
+      <DisplayName>湖</DisplayName>
+      <SingleFormat.0>想起去大{0}边喝水的日子</SingleFormat.0>
+      <SingleFormat.1>想起大{0}里的鱼</SingleFormat.1>
+    </Text>
+    <Text Name="Wind">
+      <DisplayName>风</DisplayName>
+      <SingleFormat.0>想起{0}吹在身上很舒服</SingleFormat.0>
+      <SingleFormat.1>回想起{0}大起来可以把自己吹跑</SingleFormat.1>
+    </Text>
+    <Text Name="Thunder">
+      <DisplayName>雷</DisplayName>
+      <SingleFormat.0>想起打{0}的时候总时乌云密布</SingleFormat.0>
+      <SingleFormat.1>想起有时候{0}下面居然有人</SingleFormat.1>
+    </Text>
+    <Text Name="Tree">
+      <DisplayName>树</DisplayName>
+      <SingleFormat.0>想起{0}上总有些鸟</SingleFormat.0>
+      <SingleFormat.1>想起{0}上可能有果子吃</SingleFormat.1>
+    </Text>
+    <Text Name="Flower">
+      <DisplayName>花</DisplayName>
+      <SingleFormat.0>想起各种各样颜色的{0}</SingleFormat.0>
+      <SingleFormat.1>想起有的{0}有独特的香味</SingleFormat.1>
+    </Text>
+    <Text Name="Human">
+      <DisplayName>人</DisplayName>
+      <SingleFormat.0>想起{0}会做各种事情</SingleFormat.0>
+      <SingleFormat.1>回想起有的{0}会来喂自己</SingleFormat.1>
+    </Text>
+    <Text Name="Self">
+      <DisplayName>自己</DisplayName>
+      <SingleFormat.0>想起在水中能看见{0}的倒影</SingleFormat.0>
+    </Text>
+    <Text Name="Food">
+      <DisplayName>食物</DisplayName>
+      <SingleFormat.0>想起自己最爱吃的{0}</SingleFormat.0>
+      <SingleFormat.1>想起人类可能把自己当{0}</SingleFormat.1>
+    </Text>
+    <Text Name="Barrier">
+      <DisplayName>围栏</DisplayName>
+      <SingleFormat.0>想起{0}会把自己拦住</SingleFormat.0>
+    </Text>
+    <Text Name="Weed">
+      <DisplayName>杂草</DisplayName>
+      <SingleFormat.0>回忆起自己曾吃过各种{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Wall">
+      <DisplayName>墙</DisplayName>
+      <SingleFormat.0>想起{0}非常坚硬</SingleFormat.0>
+    </Text>
+    <Text Name="Coat">
+      <DisplayName>衣服</DisplayName>
+      <SingleFormat.0>想起有些{0}是用动物的皮制作的</SingleFormat.0>
+      <SingleFormat.1>想起有些{0}很难看</SingleFormat.1>
+    </Text>
+    <Text Name="Pants">
+      <DisplayName>裤子</DisplayName>
+      <SingleFormat.0>想起有些{0}是用动物的皮制作的</SingleFormat.0>
+      <SingleFormat.1>想起有些{0}很难看</SingleFormat.1>
+    </Text>
+    <Text Name="Fellows">
+      <DisplayName>同伴</DisplayName>
+      <SingleFormat.0>回忆起自己的{0}，他们大部分都死了</SingleFormat.0>
+      <SingleFormat.1>想起与{0}一起游玩的时光</SingleFormat.1>
+    </Text>
+    <Text Name="Mines">
+      <DisplayName>矿石</DisplayName>
+      <SingleFormat.0>回忆起一些{0}会发光</SingleFormat.0>
+      <SingleFormat.1>想起有的{0}味道很古怪</SingleFormat.1>
+    </Text>
+    <Text Name="Weapon">
+      <DisplayName>武器</DisplayName>
+      <SingleFormat.0>回忆杀死同伴的{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Nature">
+      <DisplayName>造化气息</DisplayName>
+      <SingleFormat.0>想起冥冥中万物之间的{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Fog">
+      <DisplayName>雾</DisplayName>
+      <SingleFormat.0>想起{0}中什么都看不清</SingleFormat.0>
+    </Text>
+    <Text Name="House">
+      <DisplayName>门</DisplayName>
+      <SingleFormat.0>回忆起{0}里基本都有人</SingleFormat.0>
+      <SingleFormat.1>想起{0}里没有风</SingleFormat.1>
+    </Text>
+    <Text Name="Farm">
+      <DisplayName>农田</DisplayName>
+      <SingleFormat.0>想起{0}里的东西不好吃</SingleFormat.0>
+      <SingleFormat.1>想在{0}里拉屎</SingleFormat.1>
+    </Text>
+    <Text Name="Sharp">
+      <DisplayName>针</DisplayName>
+      <SingleFormat.0>想起{0}很尖锐</SingleFormat.0>
+      <SingleFormat.1>想起被{0}戳到很疼</SingleFormat.1>
+    </Text>
+    <Text Name="Ring">
+      <DisplayName>环</DisplayName>
+      <SingleFormat.0>想起自己会被{0}套住</SingleFormat.0>
+      <SingleFormat.1>想起{0}会被戴在脖子上</SingleFormat.1>
+    </Text>
+  </List>
+</Texts>

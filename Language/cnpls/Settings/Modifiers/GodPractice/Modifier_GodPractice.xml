@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="GodPractice_GodPowerEffect">
+      <DisplayName>神性</DisplayName>
+      <Desc>随着神性提高，角色对神力的掌控就越高，战斗能力也越强，同时心情的缩放系数也会提高。每一层使得情绪放大系数根本倍数-0.005。最高100层。</Desc>
+    </Text>
+    <Text Name="GodPractice_GodPowerEffect_A">
+      <DisplayName>神性</DisplayName>
+      <Desc>0-30点神性的实际效果</Desc>
+    </Text>
+    <Text Name="GodPractice_GodPowerEffect_B">
+      <DisplayName>神性</DisplayName>
+      <Desc>30-100点神性的实际效果</Desc>
+    </Text>
+    <Text Name="GodPractice_Xinzhai">
+      <DisplayName>心斋</DisplayName>
+      <Desc>通过心斋，暂时降低心情的影响，心斋所花的时间越长，心斋成功后效果持续时间越长。在心斋过程中，心境不会改变。每一层使得情绪放大系数根本倍数-0.009。最高100层。</Desc>
+    </Text>
+    <Text Name="GodPractice_GodLike">
+      <DisplayName>神化</DisplayName>
+      <Desc>暂时将神性调整到99.99%，持续300秒，在结束后永久获得1%神性。</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_XinYang_KeJi">
+      <DisplayName>克己</DisplayName>
+      <Desc>信仰修行-克己</Desc>
+    </Text>
+    <Text Name="Modifier_Sys_XinYang_ZongYu">
+      <DisplayName>纵欲</DisplayName>
+      <Desc>信仰修行-纵欲</Desc>
+    </Text>
+  </List>
+</Texts>

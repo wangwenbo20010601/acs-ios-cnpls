@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Building_Geothermy" sParam="Building">
+      <ThingName>地肺之口</ThingName>
+      <Desc>一道直通地肺的裂隙，有炽热的气息散发出来。\n中心热量350，范围5，房间热量1000。</Desc>
+    </Text>
+    <Text Name="Building_ColdHole" sParam="Building">
+      <ThingName>玄冰丹炉</ThingName>
+      <Desc>上古大能炼制逆天丹药，遭遇天劫而毁丹。丹火之力逆转化为寒冰，千万年不朽。\n中心热量-200，范围5，房间热量-800。</Desc>
+    </Text>
+    <Text Name="Building_OuterWorld" sParam="Building">
+      <ThingName>异界裂缝</ThingName>
+      <Desc>因大能斗法而破碎的空间，渐渐化为一道稳定的异界裂缝，不定期会有物品或修行者穿越而来。</Desc>
+    </Text>
+    <Text Name="Building_YinYang" sParam="Building">
+      <ThingName>阴阳奇石</ThingName>
+      <Desc>天地间阴阳流转而诞生的奇石，其中蕴含阴阳玄妙，弟子境界越高领悟越深。但每次参悟石碑，都会引起天象异常。</Desc>
+    </Text>
+    <Text Name="Building_DiMu" sParam="Building">
+      <ThingName>地母石碑</ThingName>
+      <Desc>上古地母神教所残留的祭祀碑，向其献祭灵石，则可沟通地母残灵许愿，只是会带来一些额外的灾害。</Desc>
+    </Text>
+    <Text Name="LingShu" sParam="Building">
+      <ThingName>蕴灵树</ThingName>
+      <Desc>奇特的植物，可将周围的土地都化为灵土。但飘散的花粉有可能让人经脉滞塞，灵气运转不畅。</Desc>
+      <StoryBnts.0.Name>感受</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>感受蕴灵树中的灵气</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

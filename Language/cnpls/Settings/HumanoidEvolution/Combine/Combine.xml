@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="ATarget">
+      <DisplayName>认知</DisplayName>
+    </Text>
+    <Text Name="AScene">
+      <DisplayName>理智</DisplayName>
+    </Text>
+    <Text Name="AEmotion">
+      <DisplayName>感知</DisplayName>
+    </Text>
+    <Text Name="FNode">
+      <DisplayName>灵智碎片</DisplayName>
+    </Text>
+  </List>
+</Texts>

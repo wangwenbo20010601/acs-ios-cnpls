@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="MapSize">
+      <DisplayName>地图尺寸</DisplayName>
+      <Values.0.Name>小</Values.0.Name>
+      <Values.0.Desc>96x96的地图尺寸</Values.0.Desc>
+      <Values.1.Name>中</Values.1.Name>
+      <Values.1.Desc>128x128的地图尺寸</Values.1.Desc>
+      <Values.2.Name>大</Values.2.Name>
+      <Values.2.Desc>196x196的地图尺寸</Values.2.Desc>
+    </Text>
+    <Text Name="ThunderAddion">
+      <DisplayName>天劫难度</DisplayName>
+      <Desc>渡劫时候的天劫的强度</Desc>
+      <Values.0.Name>极弱</Values.0.Name>
+      <Values.0.Desc>0.25倍的天劫难度</Values.0.Desc>
+      <Values.1.Name>弱</Values.1.Name>
+      <Values.1.Desc>0.7倍的天劫难度</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的天劫难度</Values.2.Desc>
+      <Values.3.Name>强</Values.3.Name>
+      <Values.3.Desc>1.2倍的天劫难度</Values.3.Desc>
+      <Values.4.Name>极强</Values.4.Name>
+      <Values.4.Desc>1.4倍的天劫难度</Values.4.Desc>
+    </Text>
+    <Text Name="FightDifficultCoefficient">
+      <DisplayName>战斗难度</DisplayName>
+      <Desc>修行者，妖兽，上古之兽，上古修行者，门派实力等敌对单位的强度。</Desc>
+      <Values.0.Name>极弱</Values.0.Name>
+      <Values.0.Desc>0.33倍的战斗难度</Values.0.Desc>
+      <Values.1.Name>弱</Values.1.Name>
+      <Values.1.Desc>0.67倍的战斗难度</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的战斗难度</Values.2.Desc>
+      <Values.3.Name>强</Values.3.Name>
+      <Values.3.Desc>1.33倍的战斗难度</Values.3.Desc>
+      <Values.4.Name>极强</Values.4.Name>
+      <Values.4.Desc>1.67倍的战斗难度</Values.4.Desc>
+    </Text>
+    <Text Name="LiveDifficulty">
+      <DisplayName>生存难度</DisplayName>
+      <Desc>植物的生长速度及作物的产量倍率</Desc>
+      <Values.0.Name>极低</Values.0.Name>
+      <Values.0.Desc>2倍的生长速度，2倍的收获产量</Values.0.Desc>
+      <Values.1.Name>低</Values.1.Name>
+      <Values.1.Desc>1.5倍的生长速度，1.5倍的收获产量</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的生长速度，正常的收获产量</Values.2.Desc>
+    </Text>
+    <Text Name="BaseMood">
+      <DisplayName>基础心情</DisplayName>
+      <Desc>角色在默认状态的下的基础心情值</Desc>
+      <Values.0.Name>极高</Values.0.Name>
+      <Values.0.Desc>2倍的基础心情</Values.0.Desc>
+      <Values.1.Name>高</Values.1.Name>
+      <Values.1.Desc>1.5倍的基础心情</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的基础心情</Values.2.Desc>
+    </Text>
+    <Text Name="WorkAddp">
+      <DisplayName>基础工作效率</DisplayName>
+      <Desc>角色执行大多数工作时的速度</Desc>
+      <Values.0.Name>极快</Values.0.Name>
+      <Values.0.Desc>2倍的工作效率</Values.0.Desc>
+      <Values.1.Name>快</Values.1.Name>
+      <Values.1.Desc>1.5倍的工作效率</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的工作效率</Values.2.Desc>
+    </Text>
+    <Text Name="PracticeAddp">
+      <DisplayName>基础修炼速度</DisplayName>
+      <Desc>角色修炼时修炼值的增加速度</Desc>
+      <Values.0.Name>极快</Values.0.Name>
+      <Values.0.Desc>2倍的修炼速度</Values.0.Desc>
+      <Values.1.Name>快</Values.1.Name>
+      <Values.1.Desc>1.5倍的修炼速度</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的修炼速度</Values.2.Desc>
+    </Text>
+    <Text Name="MapExploringAddp">
+      <DisplayName>基础历练速度</DisplayName>
+      <Desc>角色在世界中历练时的速度</Desc>
+      <Values.0.Name>极快</Values.0.Name>
+      <Values.0.Desc>2倍的历练速度</Values.0.Desc>
+      <Values.1.Name>快</Values.1.Name>
+      <Values.1.Desc>1.5倍的历练速度</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的历练速度</Values.2.Desc>
+    </Text>
+    <Text Name="TreeExpAddtion">
+      <DisplayName>参悟消耗</DisplayName>
+      <Desc>角色学习秘籍时参悟值的消耗量</Desc>
+      <Values.0.Name>极少</Values.0.Name>
+      <Values.0.Desc>0.5倍的参悟消耗</Values.0.Desc>
+      <Values.1.Name>少</Values.1.Name>
+      <Values.1.Desc>0.75倍的参悟消耗</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>正常的参悟消耗</Values.2.Desc>
+    </Text>
+    <Text Name="AverageTimePerEvent">
+      <DisplayName>事件发生间隔</DisplayName>
+      <Desc>各类事件发生的间隔时间</Desc>
+      <Values.0.Name>极长</Values.0.Name>
+      <Values.0.Desc>平均每3天发生一次事件</Values.0.Desc>
+      <Values.1.Name>长</Values.1.Name>
+      <Values.1.Desc>平均每2.5天发生一次事件</Values.1.Desc>
+      <Values.2.Name>正常</Values.2.Name>
+      <Values.2.Desc>平均每2天发生一次事件</Values.2.Desc>
+      <Values.3.Name>短</Values.3.Name>
+      <Values.3.Desc>平均每1.5天发生一次事件</Values.3.Desc>
+      <Values.4.Name>极短</Values.4.Name>
+      <Values.4.Desc>平均每1天发生一次事件</Values.4.Desc>
+    </Text>
+    <Text Name="DoubleRate">
+      <DisplayName>双倍事件发生几率</DisplayName>
+      <Desc>发生一次事件时，触发2个事件的几率</Desc>
+      <Values.0.Name>无</Values.0.Name>
+      <Values.0.Desc>不会发生双倍事件</Values.0.Desc>
+      <Values.1.Name>低</Values.1.Name>
+      <Values.1.Desc>10%的概率发生双倍事件</Values.1.Desc>
+      <Values.2.Name>中</Values.2.Name>
+      <Values.2.Desc>20%的概率发生双倍事件</Values.2.Desc>
+      <Values.3.Name>高</Values.3.Name>
+      <Values.3.Desc>30%的概率发生双倍事件</Values.3.Desc>
+      <Values.4.Name>极高</Values.4.Name>
+      <Values.4.Desc>40%的概率发生双倍事件</Values.4.Desc>
+    </Text>
+    <Text Name="TripleRate">
+      <DisplayName>三倍事件发生几率</DisplayName>
+      <Desc>发生一次事件时，触发3个事件的几率</Desc>
+      <Values.0.Name>无</Values.0.Name>
+      <Values.0.Desc>不会发生三倍事件</Values.0.Desc>
+      <Values.1.Name>低</Values.1.Name>
+      <Values.1.Desc>5%的概率发生三倍事件</Values.1.Desc>
+      <Values.2.Name>中</Values.2.Name>
+      <Values.2.Desc>10%的概率发生三倍事件</Values.2.Desc>
+      <Values.3.Name>高</Values.3.Name>
+      <Values.3.Desc>15%的概率发生三倍事件</Values.3.Desc>
+      <Values.4.Name>极高</Values.4.Name>
+      <Values.4.Desc>20%的概率发生三倍事件</Values.4.Desc>
+    </Text>
+    <Text Name="BlankWeight">
+      <DisplayName>轮空事件几率</DisplayName>
+      <Desc>发生一次事件时，触发轮空事件的几率</Desc>
+      <Values.0.Name>极高</Values.0.Name>
+      <Values.0.Desc>60%的几率触发轮空事件</Values.0.Desc>
+      <Values.1.Name>高</Values.1.Name>
+      <Values.1.Desc>45%的几率触发轮空事件</Values.1.Desc>
+      <Values.2.Name>中</Values.2.Name>
+      <Values.2.Desc>30%的几率触发轮空事件</Values.2.Desc>
+      <Values.3.Name>低</Values.3.Name>
+      <Values.3.Desc>15%的几率触发轮空事件</Values.3.Desc>
+      <Values.4.Name>无</Values.4.Name>
+      <Values.4.Desc>不会触发轮空事件</Values.4.Desc>
+    </Text>
+  </List>
+</Texts>

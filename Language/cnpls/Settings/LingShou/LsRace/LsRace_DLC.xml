@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LsPandaXian">
+      <PossibleMagic.0.DisplayName>万物亲和</PossibleMagic.0.DisplayName>
+      <PossibleMagic.0.Desc>以自身的成长和灵智为代价，使一个动物加入我方阵营。\n[color=#FF0000]需要灵智达到50。[/color]</PossibleMagic.0.Desc>
+      <PossibleMagic.1.DisplayName>仙界大使</PossibleMagic.1.DisplayName>
+      <PossibleMagic.1.Desc>以自身的成长和营养作为代价，前往一个门派，大幅提高其与我派的关系。\n[color=#FF0000]需要成长度达到成年期。[/color]</PossibleMagic.1.Desc>
+      <PossibleSkill.0.Desc>[color=#FF0000]需要术法达到50。[/color]</PossibleSkill.0.Desc>
+      <PossibleSkill.1.Desc>[color=#FF0000]需要术法达到100。[/color]</PossibleSkill.1.Desc>
+    </Text>
+    <Text Name="LsPandaXiu">
+      <PossibleSkill.0.Desc>[color=#FF0000]需要术法达到50。[/color]</PossibleSkill.0.Desc>
+    </Text>
+  </List>
+</Texts>

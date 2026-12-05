@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LsXuanWu">
+      <DisplayName>玄武苗苗</DisplayName>
+      <Desc>玄武苗苗乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
+      <TalkBefore>咔啦，</TalkBefore>
+      <TalkAfter>，咔啦!</TalkAfter>
+    </Text>
+    <Text Name="WuDang_WuDiYa">
+      <DisplayName>武当鸭</DisplayName>
+      <Desc>来自武当山的神奇的鸭子，金刚不坏！据说它的身上带着一本纯阳无极功和一颗无黄蛋。</Desc>
+    </Text>
+  </List>
+</Texts>

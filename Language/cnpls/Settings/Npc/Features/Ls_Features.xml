@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Bear_Fat">
+      <DisplayName>厚脂肪</DisplayName>
+      <Desc>天生脂肪很多，比较耐寒，同时对五行的抗性也较强。最低极限温度-25，水属性伤害减免系数+0.1，金属性伤害减免系数+0.1，火属性伤害减免系数+0.1，土属性伤害减免系数+0.1。</Desc>
+    </Text>
+    <Text Name="Rabbit_Fast">
+      <DisplayName>迅捷</DisplayName>
+      <Desc>跑步速度很快，学习速度也很快，但心态急躁。移动速度倍数+0.5，历练飞行速度倍数+1，情绪放大系数倍数+0.1，学习速度根本倍数+0.1。</Desc>
+    </Text>
+    <Text Name="Rabbit_Hear">
+      <DisplayName>警觉</DisplayName>
+      <Desc>听觉非常灵敏，感知很高。同时，反应力很强，提高根骨1成。</Desc>
+    </Text>
+    <Text Name="Chicken_Sleep">
+      <DisplayName>日思夜想</DisplayName>
+      <Desc>天生睡眠很小，十分勤奋。精力补充倍数-0.4，修炼速度根本倍数+0.1。</Desc>
+    </Text>
+    <Text Name="Wolf_Calm">
+      <DisplayName>残忍冷静</DisplayName>
+      <Desc>是天生的战士，这种天赋其战斗能力突破人之极限。疼痛极限倍数+1，战斗命中+0.15，战斗闪避+0.15，筑基速度根本倍数+0.1，战斗等级及其上限+5。</Desc>
+    </Text>
+    <Text Name="Snake_Progenitor">
+      <DisplayName>断代之族</DisplayName>
+      <Desc>远古时期，蛇妖炼体者欲淬炼身体化形为龙，遭到龙族打压，因此几乎灭绝，并没有流传下什么炼体奥义。但这也让他们先天拥有超越常人的对灵气的感知与天赋。情绪放大系数倍数+0.3，灵气最大值根本值+100，气感等级及其上限+5。</Desc>
+    </Text>
+    <Text Name="Frog">
+      <DisplayName>恢复力</DisplayName>
+      <Desc>身体天生拥有较强的恢复力。自然恢复力倍数+1，内门伤自然恢复力+0.3。</Desc>
+    </Text>
+    <Text Name="Frog_Vision">
+      <DisplayName>微观</DisplayName>
+      <Desc>自身的小尺寸使青蛙对万物的细节更有了解，制作更在意细节。丹器等级及其上限+3。</Desc>
+    </Text>
+    <Text Name="Boar">
+      <DisplayName>杂食</DisplayName>
+      <Desc>什么都吃，消化很好，更容易将食物转化为精元。精元获得率倍数+0.1。</Desc>
+    </Text>	
+    <Text Name="Snake">
+      <DisplayName>灵性</DisplayName>
+      <Desc>天生具有很强的灵性。提高悟性1成。</Desc>
+    </Text>
+    <Text Name="Wolf">
+      <DisplayName>群居</DisplayName>
+      <Desc>群居和协作使得其很擅长与他人默契合作。处世等级及其上限+5。</Desc>
+    </Text>
+    <Text Name="Cat_Elegant">
+      <DisplayName>优雅</DisplayName>
+      <Desc>很难抵挡此物天生的魅力。提高魅力2成。</Desc>
+    </Text>
+    <Text Name="Cat_Elegant">
+      <DisplayName>轻巧</DisplayName>
+      <Desc>走路几乎不会发出任何声音，擅长隐蔽。潜行值+5。</Desc>
+    </Text>
+    <Text Name="Tor_Longevity">
+      <DisplayName>长寿</DisplayName>
+      <Desc>长寿，寿元很长。寿元+200。</Desc>
+    </Text>
+    <Text Name="Tor_Slow">
+      <DisplayName>龟速</DisplayName>
+      <Desc>乌龟速度很慢，但心态很好，食物与饮水消耗也较慢。移动速度倍数-0.1，历练飞行速度倍数-0.3，心境波动程度倍数-0.4，心境的基础值+30，食物消耗倍数-0.95，饮水消耗倍数-0.95。</Desc>
+    </Text>
+    <Text Name="Tor_Def">
+      <DisplayName>龟壳</DisplayName>
+      <Desc>乌龟天生防御力极强。护体等级及其上限+4。</Desc>
+    </Text>
+    <Text Name="Tiger_Pier">
+      <DisplayName>凶猛</DisplayName>
+      <Desc>非常凶猛，擅长搏斗。其进攻性对御剑也大有帮助。战斗命中+0.15，战斗闪避+0.15，战斗等级及其上限+4，御器等级及其上限+4。</Desc>
+    </Text>
+    <Text Name="Cow_Farmer">
+      <DisplayName>温顺和善</DisplayName>
+      <Desc>天生擅长农作，吃苦耐劳。情绪放大系数倍数-0.2。</Desc>
+    </Text>
+    <Text Name="Cow_Big">
+      <DisplayName>药性精通</DisplayName>
+      <Desc>拥有独特的消化系统，使其对草药之性认知远超他人。岐黄等级及其上限+5。</Desc>
+    </Text>
+    <Text Name="Cat_Pot">
+      <DisplayName>好奇</DisplayName>
+      <Desc>猫天生对未知充满好奇，这在修行中是相当重要的素质。潜力加值倍数+1。</Desc>
+    </Text>
+  </List>
+</Texts>

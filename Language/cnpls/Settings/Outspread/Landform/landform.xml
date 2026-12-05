@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Forest">
+      <DisplayName>丛林</DisplayName>
+    </Text>
+    <Text Name="Plain">
+      <DisplayName>平原</DisplayName>
+    </Text>
+    <Text Name="Mountain">
+      <DisplayName>山脉</DisplayName>
+    </Text>
+    <Text Name="Aqua">
+      <DisplayName>水系</DisplayName>
+    </Text>
+  </List>
+</Texts>

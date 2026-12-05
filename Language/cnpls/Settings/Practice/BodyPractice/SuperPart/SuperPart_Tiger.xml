@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Tiger_1">
+      <Prefix>王者战</Prefix>
+      <Suffix>意</Suffix>
+      <Desc>虎妖之天赋秘体，练成此术，可以王道之心面对战斗，从容不迫。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>解锁战斗姿态：王者战意</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Tiger_2">
+      <Prefix>御风之</Prefix>
+      <Suffix>体</Suffix>
+      <Desc>虎妖之天赋秘体，练成此术，行走之间有狂风相随，是谓风从猛虎，可全局提高秘体威力。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力全局加成+0.1</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

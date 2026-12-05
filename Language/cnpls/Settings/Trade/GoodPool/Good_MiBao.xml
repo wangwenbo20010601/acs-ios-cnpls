@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="BaiManMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>元阳蒲</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>每10次攻击会对目标敌人发动一次法术</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="TianJiMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>神木骰</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>护体技能提高8</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="HeiShanMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>吸星枪</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>造成伤害的8%会补充为法宝自身的灵气。</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="ZhengYiMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>五符临门</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>每5次攻击会减少1秒技能CD。</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="JiuHuaMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>黑金幡</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>对木属性目标伤害加深80%</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="WuLianMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>黄木幡</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>对土属性目标伤害加深80%</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="ShuShanMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>紫水幡</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>对火属性目标伤害加深80%</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="KunLunMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>红土幡</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>对水属性目标伤害加深80%</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="XianKongMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>绿火幡</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>对金属性目标伤害加深80%</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="DanXiaMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>伴神剑</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>与法宝拼斗时，造成1.25倍伤害。</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+    <Text Name="HeHuanMibao">
+      <IVNUMBER.0.FabaoData.DisplayName>聚念环</IVNUMBER.0.FabaoData.DisplayName>
+      <IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>环绕周身不会主动进攻，专注防御。</IVNUMBER.0.FabaoData.SpecialAbility.0.Desc>
+    </Text>
+  </List>
+</Texts>

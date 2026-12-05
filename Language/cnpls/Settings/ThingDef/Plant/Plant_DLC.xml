@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Plant_Bamboo" sParam="Plant">
+      <ThingName>竹子</ThingName>
+      <Desc>一种常见植物，生长较快，可用来制作特别的建筑和物品，成熟后根部会长出可食用的竹笋。温度：0℃~40℃，肥沃：0.6+。</Desc>
+    </Text>
+  </List>
+</Texts>

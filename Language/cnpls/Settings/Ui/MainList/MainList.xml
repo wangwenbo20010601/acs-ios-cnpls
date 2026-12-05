@@ -1,0 +1,1108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Wall">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="Barrier">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="Barrier2">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="Door">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="WoodRoof">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="StoneRoof">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="Door_WanYao">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="YaoRoof">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="WoodRoof_SpringFestival">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="StoneRoof_SpringFestival">
+      <Type>结构</Type>
+    </Text>
+    <Text Name="Bed">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="Table">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="SmallTable">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="DoubleBed">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="WaterTank">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="Building_Tomb">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="Building_BigTomb">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="Building_ItemShelf">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="Building_ShuZhuangTai">
+      <Type>生活</Type>
+    </Text>
+    <Text Name="MaterialWorkPlace">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="WorkPlace">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="PuppetPlace">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="Bonfire">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="Well">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="Kitchen">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="HandWorkTable">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="WoodShed">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="StoneMaker">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="MedicineTable">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="WeaponMaker">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="Furnace">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="MillStone">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="TailorTable">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="TextileTable">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="CalligraphyTable">
+      <Type>工作</Type>
+    </Text>
+    <Text Name="BasePracticePlace">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="ExploreBackPlace">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="TrainingDummy">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_BookShelf_CangJing">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="FengShui">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="RefiningCushion">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="DanStove">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_XiaoDanLu1">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_XiaoDanLu2">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Cushion">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_MagicCushion">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="TheGate">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_SacrificialTable">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_Zhong">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Build_TheBigGate">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Build_KunLunFang">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Build_BaiManFang">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Build_WanYaoMen">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_Spring2021_1">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Building_BigSwordPillar">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="SmallPool">
+      <Type>门派</Type>
+    </Text>
+    <Text Name="Candlestick">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Lantern1">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Lantern">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Lantern3">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Lantern4">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Lantern5">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Lantern6">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="StreetLight">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="StreetLight1">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="StreetLight2">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Lantern_S1">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_DiMuJiDeng">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_QingShaDeng">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_HuangLongDengTai">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_LianHuaDengTai">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_XieXiDeng">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_KuLouDeng">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_XiongKuiDeng">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_YaoHuoPen">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_ChangMingDeng">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_2">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_3">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_4">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_5">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_6">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_7">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_8">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_9">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_Spring2021_10">
+      <Type>装饰</Type>
+      <Label>灯饰</Label>
+    </Text>
+    <Text Name="Building_BigTripod">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_SmallTripod">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_BigCenser">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_SmallCenser">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_BigVase">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_SmallVase">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_MoWenHuaPing">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_Screen1">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_XiePingFeng">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_BookShelf">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_ShaZhang1">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_ShaZhang2">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_JuXingXiangLu">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_HuoDing">
+      <Type>装饰</Type>
+      <Label>家具</Label>
+    </Text>
+    <Text Name="Building_JiaShan1">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_JiaShan2">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_PenZai1">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_PenZai2">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_KuLouHuaPing">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_QiShi1">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_QiShi2">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_QiShi3">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_QiShi4">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_QiShi5">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_QiShi6">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi1">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi2">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi3">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi4">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi5">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShuiZhongQiShi6">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai1">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai2">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai3">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuShouHai4">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi1">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi2">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi3">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi4">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_ShangGuCanJi5">
+      <Type>装饰</Type>
+      <Label>景观</Label>
+    </Text>
+    <Text Name="Building_LingShu1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_LingShu2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_LingShu3">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_LingShu4">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_LingShu5">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_LingShu6">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ZiXiaoJuShu">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu3">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShaShenMu4">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShuiShenHuaShu3">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_TaoShu1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_TaoShu2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_TaoShu3">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_YuShu1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_YuShu2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_YuShu3">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_YuShu4">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_YuShu5">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_YuShu6">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_GuMu1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_GuMu2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_GuMu3">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_GuMu4">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_GuMu5">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_GuMu6">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShiCheJu1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShiCheJu2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_ShiCheJu3">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_LuoTuoCao">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_CongRong1">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_CongRong2">
+      <Type>装饰</Type>
+      <Label>奇木</Label>
+    </Text>
+    <Text Name="Building_Flag1">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_Flag2">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_Flag3">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_Gu">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_ShiBei">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_Tower2">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_Tower">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_LingDiShuiChi">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_LianFaTan">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_TaiXuanBingZhu">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_YanDiTai">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_TengLongZhu">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_JianYiFuDiao">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_ShuiLianTai">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_DiMuMiXue">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_QiShaJianZhu">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_QingTongFanQi">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_DiMuJiQi">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_MoMenJiQi">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_MoMenJiQi1">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_YuHeQingLian1">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_YuHeQingLian2">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_YuHeQingLian3">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_TianSheQi">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_JuXingShouGu">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_LongXingYuanPan">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_YaoShouDing">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_YaoZuXingJia">
+      <Type>装饰</Type>
+      <Label>风物</Label>
+    </Text>
+    <Text Name="Building_StoneMan">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_StoneLion">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_StoneLion2">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_StoneLion3">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_Statue1">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_Statue2">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_Statue3">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_BingFengDiaoSu">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_QingTongLong">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_QingTongShouXiangLu">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_XieLongDiaoXiang">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_MoZhuaDiaoSu">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_DiMuKuiShou">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_YaoZuDiaoXiang">
+      <Type>装饰</Type>
+      <Label>雕像</Label>
+    </Text>
+    <Text Name="Building_SleeveSpace">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_SleeveSpace1">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_BaBaoGongDe_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_WanDaoZunFaZuo_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_QiQingQingTongShu_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_ZhouTianXingDouPan_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_WuLongXuanJinTa_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_ShuShanJianChi_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_LingYuFeng_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_WanGuXieFaTan_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_XuanCiTianKeng_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_QiShaShenBei_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_XuanYinShengQuan_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="Building_YaoZuYiHai_Our">
+      <Type>奇观</Type>
+    </Text>
+    <Text Name="TicTacToe">
+      <Type>娱乐</Type>
+    </Text>
+    <Text Name="CageShelf">
+      <Type>娱乐</Type>
+    </Text>
+    <Text Name="GoTable">
+      <Type>娱乐</Type>
+    </Text>
+    <Text Name="GuzhengTable">
+      <Type>娱乐</Type>
+    </Text>
+    <Text Name="Firecracker">
+      <Type>娱乐</Type>
+    </Text>
+    <Text Name="RemoveFloor">
+      <Type>地板</Type>
+      <Display>拆除地板</Display>
+      <Desc>[color=#0000FF]拆除地板[/color]([keycode]RemoveFloor[/keycode])\n拆除人造地板。\n工作类型:筑工</Desc>
+    </Text>
+    <Text Name="Carpet1">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor30">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor31">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor32">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor33">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor1">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor2">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor3">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor4">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor5">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor6">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor7">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor8">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor9">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor10">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor11">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor12">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor13">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor14">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor15">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor16">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor17">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor18">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor19">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor20">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor21">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor22">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor23">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor24">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor25">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor26">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor27">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor28">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="Floor29">
+      <Type>地板</Type>
+    </Text>
+    <Text Name="LsDogHouse">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LsDog_Carve">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LsFox_Carve">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LsDragon_Carve">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LsPhoenix_Carve">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LingShouShitPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSEnemyCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSVistorCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSEnemyBodyCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSWaiBodyCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSVistorBodyCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSNeiBodyCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSMortalBodyCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="LSMortalCarryPlace">
+      <Type>灵宠</Type>
+    </Text>
+    <Text Name="AreaStorage">
+      <Type>区域</Type>
+      <Display>仓库</Display>
+      <Desc>拖拽以划分一个仓库，角色会将物品搬运到区域中存放。选中仓库区后可以通过“仓库筛选”按钮设置其功用。\n工作类型:苦工</Desc>
+    </Text>
+    <Text Name="AreaPlant">
+      <Type>区域</Type>
+      <Display>农田</Display>
+      <Desc>拖拽以划分一个农田，角色会在此种植对应的作物。\n工作类型:农人</Desc>
+    </Text>
+    <Text Name="DiscipleAreaPlant">
+      <Type>区域</Type>
+      <Display>药田</Display>
+      <Desc>拖拽以划分一个药田，角色会在此种植对应的仙草灵药，很多药物都需要在肥沃甚至灵气充足之地生长。\n工作类型:农人</Desc>
+    </Text>
+    <Text Name="AreaBreeding">
+      <Type>区域</Type>
+      <Display>养殖区</Display>
+      <Desc>拖拽以划分一个养殖区，已驯养的动物的活动范围可以安排至此。</Desc>
+    </Text>
+    <Text Name="AreaTrade">
+      <Type>区域</Type>
+      <Display>交易区</Display>
+      <Desc>拖拽以划分一个交易区，落入其中的物品会自动禁用。</Desc>
+    </Text>
+    <Text Name="RemoveStorageArea">
+      <Type>区域</Type>
+      <Display>移除仓库</Display>
+      <Desc>移除仓库。</Desc>
+    </Text>
+    <Text Name="RemovePlantArea">
+      <Type>区域</Type>
+      <Display>移除农田</Display>
+      <Desc>移除农田。</Desc>
+    </Text>
+    <Text Name="RemoveDiscipleAreaPlant">
+      <Type>区域</Type>
+      <Display>移除药田</Display>
+      <Desc>拆除药田。</Desc>
+    </Text>
+    <Text Name="RemoveAreaBreeding">
+      <Type>区域</Type>
+      <Display>移除养殖区</Display>
+      <Desc>拆除养殖区。</Desc>
+    </Text>
+    <Text Name="RemoveAreaTrade">
+      <Type>区域</Type>
+      <Display>移除交易区</Display>
+      <Desc>拆除交易区。</Desc>
+    </Text>
+    <Text Name="AreaTang">
+      <Type>区域</Type>
+      <Display>分堂</Display>
+      <Desc>拖拽以划分一个分堂区域，角色所属的分堂区域将有额外加成效果。</Desc>
+    </Text>
+    <Text Name="RemoveTangArea">
+      <Type>区域</Type>
+      <Display>移除分堂</Display>
+      <Desc>移除分堂区域</Desc>
+    </Text>
+    <Text Name="FillSoil">
+      <Type>区域</Type>
+    </Text>
+    <Text Name="FillShallowWater">
+      <Type>区域</Type>
+    </Text>
+    <Text Name="FillFertileSoil">
+      <Type>区域</Type>
+    </Text>
+    <Text Name="BlueprintCreat">
+      <Type>蓝图</Type>
+      <Label>全部</Label>
+      <Display>导出蓝图</Display>
+      <Desc>导出建筑蓝图</Desc>
+    </Text>
+    <Text Name="MyBlueprintCreat">
+      <Type>蓝图</Type>
+      <Label>我的蓝图</Label>
+      <Display>导出蓝图</Display>
+      <Desc>导出建筑蓝图</Desc>
+    </Text>
+    <Text Name="Harvest">
+      <Display>收获</Display>
+      <Desc>[color=#0000FF]收获植物[/color]([keycode]Harvest[/keycode])\n收获植物，以获得其果实产物，不会破坏植物本身。\n工作类型:农人</Desc>
+    </Text>
+    <Text Name="Log">
+      <Display>砍伐</Display>
+      <Desc>[color=#0000FF]砍伐树木[/color]([keycode]Log[/keycode])\n砍伐树木，以获得原木。\n工作类型:木客</Desc>
+    </Text>
+    <Text Name="Mine">
+      <Display>开采</Display>
+      <Desc>[color=#0000FF]开采矿藏[/color]([keycode]Mine[/keycode])\n开采山体矿脉，以获得石头或金属。\n工作类型:石工</Desc>
+    </Text>
+    <Text Name="Cutoff">
+      <Display>清除</Display>
+      <Desc>[color=#0000FF]清除区域[/color]([keycode]Cutoff[/keycode])\n清除区域内的所有植被、石块等物。\n工作类型:木客</Desc>
+    </Text>
+    <Text Name="Dismantle">
+      <Display>拆除</Display>
+      <Desc>[color=#0000FF]拆除建筑[/color]([keycode]Dismantle[/keycode])\n拆除区域内的所有建筑。\n工作类型:筑工</Desc>
+    </Text>
+    <Text Name="Explore">
+      <Display>探索</Display>
+      <Desc>[color=#0000FF]探索区域[/color]([keycode]Explore[/keycode])\n探索一个被迷雾覆盖的区域。角色在探索过程中会消耗更多精力。\n工作类型:猎户</Desc>
+    </Text>
+    <Text Name="Hunting">
+      <Display>狩猎</Display>
+      <Desc>[color=#0000FF]狩猎动物[/color]([keycode]Hunting[/keycode])\n击杀并屠宰野生动物。\n工作类型:猎户</Desc>
+    </Text>
+    <Text Name="Melting">
+      <Display>熔炼</Display>
+      <Desc>[color=#0000FF]熔炼物品[/color]([keycode]Melting[/keycode])\n内门弟子将会尝试将物品熔毁，炼为灵石。\n每5000灵气可以熔炼为一个灵石。 如果是法宝，则法宝的品阶越高，熔炼出的灵石越多。</Desc>
+    </Text>
+    <Text Name="CancelCMD">
+      <Display>取消</Display>
+      <Desc>[color=#0000FF]取消命令[/color]([keycode]CancelCMD[/keycode])\n取消掉范围内的已经发布的命令。</Desc>
+    </Text>
+    <Text Name="ClearPlant">
+      <Display>植物</Display>
+      <Desc>[color=#0000FF]清除植物[/color]\n清除区域内的所有植物。</Desc>
+    </Text>
+    <Text Name="ClearMine ">
+      <Display>矿石</Display>
+      <Desc>[color=#0000FF]清除矿石[/color]\n清除区域内的所有矿石。</Desc>
+    </Text>
+    <Text Name="ClearBuilding">
+      <Display>建筑</Display>
+      <Desc>[color=#0000FF]清除建筑[/color]\n清除区域内的所有建筑。</Desc>
+    </Text>
+    <Text Name="ClearFloor">
+      <Display>地板</Display>
+      <Desc>[color=#0000FF]清除地板[/color]\n清除区域内的人造地板。</Desc>
+    </Text>
+    <Text Name="ClearItem">
+      <Display>物品</Display>
+      <Desc>[color=#0000FF]清除物品[/color]\n清除区域内的所有物品。</Desc>
+    </Text>
+    <Text Name="Dismantle2">
+      <Display>重建</Display>
+      <Desc>[color=#0000FF]重建建筑[/color]([keycode]Dismantle[/keycode])\n重建区域内的所有废墟。\n工作类型:筑工</Desc>
+    </Text>
+    <Text Name="CancelCMD2">
+      <Display>禁用</Display>
+      <Desc>[color=#0000FF]物品禁用[/color]([keycode]CancelCMD[/keycode])\n取消/激活物品的禁用状态，以框选的起点物品状态为准。</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_2_Mu">
+      <DisplayName>己寅九冲多宝真解</DisplayName>
+      <Desc>上清灵宝天尊嫡传，丹霞山的镇派秘法，道门的无上炼宝真诀。此法非天资聪颖之人不能修行，通晓此法可炼万物为法宝。其修行共分五重天，十五宫。修行完满便可飞升成仙，超脱凡尘。金丹之中需要历练，将入元婴需要化凡。
+独门秘籍主要有炼器之法、容纳灵气之法、五维自淬之法，也有施术之法。有独门神通元灵补天诀（激活秘宝）。
+五维匹配度参数：神识8，根骨-1，魅力-1，悟性5，机缘3
+飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，清除所有天气并庇护门派九天以增益结丹之天气加成，或者为物品开光提高其品阶。
+适合担任炼器堂堂主。</Desc>
+      <SelectDesc>此功法擅长炼器术，然而于战斗一道并不在行。是否要选择修习此功法？</SelectDesc>
+      <Stages.0.DisplayName>无想天</Stages.0.DisplayName>
+      <Stages.0.Desc>第一重天，于无想之境中寻得先天灵光，开启修仙大道，故称无想天。</Stages.0.Desc>
+      <Stages.0.Necks.0.DisplayName>五心宫</Stages.0.Necks.0.DisplayName>
+      <Stages.0.Necks.0.Desc>以五心朝天之姿静坐，分一心为五心，搏动气血运转。[color=#D06508]\n此瓶颈悟性越高，越难突破。[/color]</Stages.0.Necks.0.Desc>
+      <Stages.0.Necks.1.DisplayName>五气宫</Stages.0.Necks.1.DisplayName>
+      <Stages.0.Necks.1.Desc>静中生动，气血奔腾之下，感受五气自然生发于血脉，随气血游走壮大。[color=#D06508]\n此瓶颈根骨越低，越难突破。\n突破失败可能会受伤。[/color]</Stages.0.Necks.1.Desc>
+      <Stages.0.Necks.2.DisplayName>朝元宫</Stages.0.Necks.2.DisplayName>
+      <Stages.0.Necks.2.Desc>以神念将五气归于气海之中，重复此过程，修为逐渐精深。[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。[/color]</Stages.0.Necks.2.Desc>
+      <Stages.1.DisplayName>长生天</Stages.1.DisplayName>
+      <Stages.1.Desc>第二重天，修成此境则成就金丹，神通寿元大增，故称长生天。</Stages.1.Desc>
+      <Stages.1.Necks.0.DisplayName>洞玄宫</Stages.1.Necks.0.DisplayName>
+      <Stages.1.Necks.0.Desc>以灵气轰开紫府玄关，沟通天地。仙凡自此两别。[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.1.Necks.1.DisplayName>阳和宫</Stages.1.Necks.1.DisplayName>
+      <Stages.1.Necks.1.Desc>以自身之元气，引天地之灵气，法力日渐深厚。[color=#D06508]\n此瓶颈根骨越低，越难突破。\n突破失败可能会受伤。[/color]</Stages.1.Necks.1.Desc>
+      <Stages.1.Necks.2.DisplayName>金灵宫</Stages.1.Necks.2.DisplayName>
+      <Stages.1.Necks.2.Desc>精气神合一，结成金丹，奠定道基。</Stages.1.Necks.2.Desc>
+      <Stages.2.DisplayName>造化天</Stages.2.DisplayName>
+      <Stages.2.Desc>第三重天，于此境界参悟天地万物之性，借他山之石，攻己之玉。为元婴诞生打下根基。</Stages.2.Desc>
+      <Stages.2.Necks.0.DisplayName>火真宫</Stages.2.Necks.0.DisplayName>
+      <Stages.2.Necks.0.Desc>以金丹之境催发真火三味，熔炼万物。[color=#D06508]\n此瓶颈根骨越低，越难突破。\n突破失败可能会受伤。[/color]</Stages.2.Necks.0.Desc>
+      <Stages.2.Necks.1.DisplayName>万象宫</Stages.2.Necks.1.DisplayName>
+      <Stages.2.Necks.1.Desc>入红尘之中，以真火三味披览万物之妙，成竹在胸。</Stages.2.Necks.1.Desc>
+      <Stages.2.Necks.2.DisplayName>妙成宫</Stages.2.Necks.2.DisplayName>
+      <Stages.2.Necks.2.Desc>静坐闭关十二个时辰，于定境之中将所见所学熔于一炉，修行至此，炼器之术已有小成，元婴之妙亦有所得。</Stages.2.Necks.2.Desc>
+      <Stages.3.DisplayName>纯阳天</Stages.3.DisplayName>
+      <Stages.3.Desc>第四重天，以真火锻炼金丹，明心见性，成就上清纯阳元婴，故称纯阳天。</Stages.3.Desc>
+      <Stages.3.Necks.0.DisplayName>摄悟宫</Stages.3.Necks.0.DisplayName>
+      <Stages.3.Necks.0.Desc>感悟真我，金丹一点灵光现。[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。[/color]</Stages.3.Necks.0.Desc>
+      <Stages.3.Necks.1.DisplayName>真胎宫</Stages.3.Necks.1.DisplayName>
+      <Stages.3.Necks.1.Desc>温养金丹，壮大真我。[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。[/color]</Stages.3.Necks.1.Desc>
+      <Stages.3.Necks.2.DisplayName>神婴宫</Stages.3.Necks.2.DisplayName>
+      <Stages.3.Necks.2.Desc>金丹破碎，元婴出现。</Stages.3.Necks.2.Desc>
+      <Stages.4.DisplayName>禹余天</Stages.4.DisplayName>
+      <Stages.4.Desc>第五重天，度过最终雷劫，成就纯阳上清元神，飞升禹余天。</Stages.4.Desc>
+      <Stages.4.Necks.0.DisplayName>逍遥宫</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.0.Desc>以元气凝练元神，使之出窍无碍，得以逍遥。[color=#D06508]\n突破此瓶颈会大损寿元，需要注意。[/color]</Stages.4.Necks.0.Desc>
+      <Stages.4.Necks.1.DisplayName>定劫宫</Stages.4.Necks.1.DisplayName>
+      <Stages.4.Necks.1.Desc>以元神得天道之妙，一旦过此关，将直面天劫。[color=#D06508]\n此瓶颈很难突破，且无经验加成。[/color]</Stages.4.Necks.1.Desc>
+      <Stages.4.Necks.2.DisplayName>紫薇宫</Stages.4.Necks.2.DisplayName>
+      <Stages.4.Necks.2.Desc>褪去凡胎，飞升成仙。</Stages.4.Necks.2.Desc>
+    </Text>
+  </List>
+</Texts>

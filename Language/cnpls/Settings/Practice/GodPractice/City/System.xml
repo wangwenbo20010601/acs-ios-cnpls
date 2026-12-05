@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="GodCityBuilding_SYSLOST">
+      <DisplayName>模组丢失</DisplayName>
+      <Desc>失落之物，没有人认识这个。\n（模组丢失）。</Desc>
+    </Text>
+  </List>
+</Texts>

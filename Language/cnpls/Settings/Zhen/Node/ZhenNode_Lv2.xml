@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="ZhenMainNode_Lv2_4_1">
+      <DisplayName>天地和合</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv2_4_2">
+      <DisplayName>风雷应中</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv2_4_3">
+      <DisplayName>阴极生阳</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv2_4_4">
+      <DisplayName>阳极化阴</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv2_4_5">
+      <DisplayName>玄阴之道</DisplayName>
+    </Text>
+    <Text Name="ZhenMainNode_Lv2_4_6">
+      <DisplayName>至阳之道</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_1">
+      <DisplayName>天</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_2">
+      <DisplayName>地</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_3">
+      <DisplayName>水</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_4">
+      <DisplayName>火</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_5">
+      <DisplayName>雷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_6">
+      <DisplayName>风</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_7">
+      <DisplayName>山</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_1_8">
+      <DisplayName>泽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_9">
+      <DisplayName>乾</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_10">
+      <DisplayName>坤</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_11">
+      <DisplayName>坎</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_12">
+      <DisplayName>离</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_13">
+      <DisplayName>震</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_14">
+      <DisplayName>巽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_15">
+      <DisplayName>艮</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_16">
+      <DisplayName>兑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_17">
+      <DisplayName>泰</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_18">
+      <DisplayName>大壮</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_19">
+      <DisplayName>大畜</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_20">
+      <DisplayName>大有</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_21">
+      <DisplayName>需</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_22">
+      <DisplayName>夬</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_23">
+      <DisplayName>小畜</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_24">
+      <DisplayName>否</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_25">
+      <DisplayName>豫</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_26">
+      <DisplayName>剥</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_27">
+      <DisplayName>晋</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_28">
+      <DisplayName>比</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_29">
+      <DisplayName>萃</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_30">
+      <DisplayName>观</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_31">
+      <DisplayName>无妄</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_32">
+      <DisplayName>复</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_33">
+      <DisplayName>颐</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_34">
+      <DisplayName>噬嗑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_35">
+      <DisplayName>屯</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_36">
+      <DisplayName>随</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_37">
+      <DisplayName>益</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_38">
+      <DisplayName>遁</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_39">
+      <DisplayName>谦</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_40">
+      <DisplayName>小过</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_41">
+      <DisplayName>旅</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_42">
+      <DisplayName>蹇</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_43">
+      <DisplayName>咸</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_44">
+      <DisplayName>渐</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_45">
+      <DisplayName>同人</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_46">
+      <DisplayName>明夷</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_47">
+      <DisplayName>丰</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_48">
+      <DisplayName>贲</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_49">
+      <DisplayName>既济</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_50">
+      <DisplayName>革</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_51">
+      <DisplayName>家人</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_52">
+      <DisplayName>讼</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_53">
+      <DisplayName>师</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_54">
+      <DisplayName>解</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_55">
+      <DisplayName>蒙</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_56">
+      <DisplayName>未济</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_57">
+      <DisplayName>困</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_58">
+      <DisplayName>涣</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_59">
+      <DisplayName>履</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_60">
+      <DisplayName>临</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_61">
+      <DisplayName>归妹</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_62">
+      <DisplayName>损</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_63">
+      <DisplayName>睽</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_64">
+      <DisplayName>节</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_65">
+      <DisplayName>中孚</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_66">
+      <DisplayName>姤</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_67">
+      <DisplayName>升</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_68">
+      <DisplayName>恒</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_69">
+      <DisplayName>蛊</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_70">
+      <DisplayName>鼎</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_71">
+      <DisplayName>井</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_2_72">
+      <DisplayName>大过</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_1">
+      <DisplayName>乾御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_2">
+      <DisplayName>乾衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_3">
+      <DisplayName>乾凝罡</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_4">
+      <DisplayName>坤御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_5">
+      <DisplayName>坤衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_6">
+      <DisplayName>坤凝罡</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_7">
+      <DisplayName>震御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_8">
+      <DisplayName>震衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_9">
+      <DisplayName>震凝罡</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_10">
+      <DisplayName>巽御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_11">
+      <DisplayName>巽衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_12">
+      <DisplayName>巽凝罡</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_13">
+      <DisplayName>坎御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_14">
+      <DisplayName>坎衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_15">
+      <DisplayName>坎凝罡</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_16">
+      <DisplayName>离御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_17">
+      <DisplayName>离衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_18">
+      <DisplayName>离凝罡</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_19">
+      <DisplayName>艮御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_20">
+      <DisplayName>艮衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_21">
+      <DisplayName>艮凝罡</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_22">
+      <DisplayName>兑御剑</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_23">
+      <DisplayName>兑衍法</DisplayName>
+    </Text>
+    <Text Name="ZhenNode_Lv2_3_24">
+      <DisplayName>兑凝罡</DisplayName>
+    </Text>
+  </List>
+</Texts>

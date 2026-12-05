@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="LingZhi_Huo" sParam="Plant">
+      <ThingName>火灵根-朱果树</ThingName>
+      <Desc>五行神药朱果的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。因其性特异，必须在[temperature]200[/temperature]以上的环境中才能生长。\n中心热量200，范围5，房间热量600。\n灵性或煞性首次达到100%时，如果在附近修炼的角色功法属性为火，可能领悟到本源真法或者逆源真法，机缘与悟性越高越容易领悟。\n灵根成熟时会召来袭击。\n灵植成熟后不采摘，则每年春天都有机会在附近没有地板的合适位置产生分根。</Desc>
+    </Text>
+    <Text Name="LingZhi_Jin" sParam="Plant">
+      <ThingName>金灵根-琅琊神木</ThingName>
+      <Desc>五行神药琅琊果的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。其对高温十分敏感，但相对耐寒，必须在小于[temperature]20[/temperature]的环境中才能生长。\n灵性或煞性首次达到100%时，如果在附近修炼的角色功法属性为金，可能领悟到本源真法或者逆源真法，机缘与悟性越高越容易领悟。\n灵根成熟时会召来袭击。\n灵植成熟后不采摘，则每年春天都有机会在附近没有地板的合适位置产生分根。</Desc>
+    </Text>
+    <Text Name="LingZhi_Mu" sParam="Plant">
+      <ThingName>木灵根-木枯藤</ThingName>
+      <Desc>五行神药木枯藤的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。其对生长对温度要求十分严苛，必须在[temperature]15[/temperature]-[temperature]35[/temperature]的范围内才能生长。\n灵性或煞性首次达到100%时，如果在附近修炼的角色功法属性为木，可能领悟到本源真法或者逆源真法，机缘与悟性越高越容易领悟。\n灵根成熟时会召来袭击。\n灵植成熟后不采摘，则每年春天都有机会在附近没有地板的合适位置产生分根。</Desc>
+    </Text>
+    <Text Name="LingZhi_Shui" sParam="Plant">
+      <ThingName>水灵根-五色金莲</ThingName>
+      <Desc>五行神药五色金莲的植株，需要生长在灵气浓烈，五行相应，土壤丰饶的水中。其性喜低温，必须在[temperature]-120[/temperature]以下的环境中才能生长。\n灵性或煞性首次达到100%时，如果在附近修炼的角色功法属性为水，可能领悟到本源真法或者逆源真法，机缘与悟性越高越容易领悟。\n灵根成熟时会召来袭击。\n灵植成熟后不采摘，则每年春天都有机会在附近没有地板的合适位置产生分根。</Desc>
+    </Text>
+    <Text Name="LingZhi_Tu" sParam="Plant">
+      <ThingName>土灵根-赭黄精</ThingName>
+      <Desc>五行神药赭黄精的植株，需要生长在灵气浓烈，五行相应，土壤丰饶之地。其生长十分忌讳低温，必须在[temperature]30[/temperature]以上的环境中才能生长。\n灵性或煞性首次达到100%时，如果在附近修炼的角色功法属性为土，可能领悟到本源真法或者逆源真法，机缘与悟性越高越容易领悟。\n灵根成熟时会召来袭击。\n灵植成熟后不采摘，则每年春天都有机会在附近没有地板的合适位置产生分根。</Desc>
+    </Text>
+    <Text Name="LingZhi_Huo_ZF" sParam="Plant">
+      <ThingName>火灵根-朱果树</ThingName>
+      <Desc>五行神药朱果的植株，传言只能生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+      <StoryBnts.0.Name>细察</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识仔细观察。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Jin_ZF" sParam="Plant">
+      <ThingName>金灵根-琅琊神木</ThingName>
+      <Desc>五行神药琅琊果的植株，传言只能生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+      <StoryBnts.0.Name>细察</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识仔细观察。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Mu_ZF" sParam="Plant">
+      <ThingName>木灵根-木枯藤</ThingName>
+      <Desc>五行神药木枯藤的植株，传言只能生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+      <StoryBnts.0.Name>细察</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识仔细观察。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Shui_ZF" sParam="Plant">
+      <ThingName>水灵根-五色金莲</ThingName>
+      <Desc>五行神药五色金莲的植株，传言只能生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+      <StoryBnts.0.Name>细察</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识仔细观察。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="LingZhi_Tu_ZF" sParam="Plant">
+      <ThingName>土灵根-赭黄精</ThingName>
+      <Desc>五行神药赭黄精的植株，传言只能生长在灵气浓烈，五行相应，土壤丰饶之地。</Desc>
+      <StoryBnts.0.Name>细察</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试用神识仔细观察。</StoryBnts.0.Desc>
+    </Text>
+  </List>
+</Texts>

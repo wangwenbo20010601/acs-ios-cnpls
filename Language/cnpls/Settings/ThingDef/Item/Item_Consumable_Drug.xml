@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_Fruit" sParam="Item">
+      <ThingName>龙涎果</ThingName>
+      <Desc>一把龙涎果，服用后可以半天之内不会饥饿，不感到疲劳（食物消耗倍数-1，精力消耗倍数-1）。但是一旦摘下，除非随身携带，否则会很快腐烂。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+      <Item.FabaoSuffix>果,珠,丸,球</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LingWater" sParam="Item">
+      <ThingName>灵初露</ThingName>
+      <Desc>灵草之上的一滴富含生气的露水。除非随身携带，否则一旦离开灵草会很快散化。服用后可以补充大量精元，并短时间内大幅提高身体恢复速度（自然恢复力倍数+3）。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_ZaoHuaYuLu" sParam="Item">
+      <ThingName>造化玉露</ThingName>
+      <Desc>天地灵根上凝结的蕴含造化之力的露水。一旦离开灵根，会很快消散。服用后会元神寂灭，进入假死状态九九八十一天，恢复所有伤势。而后脱胎换骨，五维提升2成，道行大幅度下降（道行加值-81）。此物一人只能服用一次，若再次服用，元神则会永久寂灭，彻底消散。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SilverGrit" sParam="Item">
+      <ThingName>寒晶砂</ThingName>
+      <Desc>寒晶矿石磨成的矿砂，可以入药。
+中心热量-25，范围3，房间热量-40。
+炼宝物理标签：[color=#000077]砂砾[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_CopperGrit" sParam="Item">
+      <ThingName>火铜砂</ThingName>
+      <Desc>火铜矿石磨成的矿砂，可以入药。
+中心热量25，范围3，房间热量40。
+炼宝物理标签：[color=#000077]砂砾[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Cinnabar" sParam="Item">
+      <ThingName>朱砂</ThingName>
+      <Desc>特殊的矿物，是炼丹画符常用的媒介材料。
+炼宝物理标签：[color=#000077]砂砾[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_JinEssence" sParam="Item">
+      <ThingName>琅琊果</ThingName>
+      <Desc>珍贵的天地神药，一般很久才能成熟一次，五行属金，蕴含磅礴的灵气，不可直接服用。可以用于种植灵植。传说天极峰飞云涧、江岸沃野卢山有出产。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+      <Item.FabaoSuffix>珠,丸,球</Item.FabaoSuffix>
+      <StoryBnts.0.Name>种植</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>种植以生成灵植。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_MuEssence" sParam="Item">
+      <ThingName>木枯藤</ThingName>
+      <Desc>珍贵的天地神药，一般很久才能成熟一次，五行属木，蕴含磅礴的灵气，不可直接服用。可以用于种植灵植。传说龙虎山神木林、南荒虫谷有木枯藤的踪迹。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]柔软2[/color]</Desc>
+      <Item.FabaoSuffix>藤,锁,链,绳,索</Item.FabaoSuffix>
+      <StoryBnts.0.Name>种植</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>种植以生成灵植。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_ShuiEssence" sParam="Item">
+      <ThingName>五色金莲</ThingName>
+      <Desc>珍贵的天地神药，一般很久才能成熟一次，五行属水，蕴含磅礴的灵气，不可直接服用。可以用于种植灵植。传说丹霞山五龙池、大雪原玉晶潭各有一株五色金莲。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.FabaoSuffix>莲,台,印,罩,界</Item.FabaoSuffix>
+      <StoryBnts.0.Name>种植</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>种植以生成灵植。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_HuoEssence" sParam="Item">
+      <ThingName>朱果</ThingName>
+      <Desc>珍贵的天地神药，一般很久才能成熟一次，五行属火，蕴含磅礴的灵气，不可直接服用。可以用于种植灵植。传说蜀山凝碧崖、大漠火穴之中有朱果生长。
+中心热量300，范围5，房间热量900。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]</Desc>
+      <Item.FabaoSuffix>珠,丸,球</Item.FabaoSuffix>
+      <StoryBnts.0.Name>种植</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>种植以生成灵植。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_TuEssence" sParam="Item">
+      <ThingName>赭黄精</ThingName>
+      <Desc>珍贵的天地神药，一般很久才能成熟一次，五行属土，蕴含磅礴的灵气，不可直接服用。可以用于种植灵植。传说昆仑山龙脉洞窟、中原炼丹峰之中有赭黄精生长。
+炼宝物理标签：[color=#D06508]圣物-冲击[/color]</Desc>
+      <Item.FabaoSuffix>偶,傀,根,印</Item.FabaoSuffix>
+      <StoryBnts.0.Name>种植</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>种植以生成灵植。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_LingMuXueJie" sParam="Item">
+      <ThingName>灵木血竭</ThingName>
+      <Desc>天地灵根蕴养后析出的胶状物，蕴含有大量可被人体直接吸收的精元。
+炼宝物理标签：[color=#000077]砂砾[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence" sParam="Item">
+      <ThingName>地母灵液</ThingName>
+      <Desc>地壳深处的精华，呈乳白色液体，是炼制多种神丹的材料。直接服用可以大补精元，并扩充气海，从根本上大幅提高灵气最大值（灵气最大值根本倍数+0.5）。多次服用，扩充气海的效果会大大降低（耐药性90%）。传说合欢岛和蜀山玉泉洞有地母灵液的泉眼。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence1" sParam="Item">
+      <ThingName>邪脉血泉</ThingName>
+      <Desc>地壳深处的精华，色泽鲜红。直接服用可以大补精元，并扩充气海，提高灵气最大值（灵气最大值倍数+0.3）。此物耐药性很弱，可多次服用（耐药性10%），只是煞气内敛，会永久影响心性，若服用过多将严重影响修行（心境的基础值-10）。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence_1" sParam="Item">
+      <ThingName>灵髓脂</ThingName>
+      <Desc>地母灵液凝结而成的膏状物，可以将灵气散化为本命元气，从根本上降低灵气最大值（灵气最大值根本值-50），可治疗所有伤势，并提升神识，根骨，悟性各1成。只有第一次服用有效。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_EarthEssence1_1" sParam="Item">
+      <ThingName>血髓脂</ThingName>
+      <Desc>邪脉血泉凝结而成的膏状物，可以将本命元气化为灵气，从根本上提高灵气最大值（灵气最大值根本值+50），但是服用后元气大伤，降低神识，根骨，悟性各1成。可多次服用（耐药性10%）。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_LifeStream" sParam="Item">
+      <ThingName>长生泉</ThingName>
+      <Desc>传说喝了可以长生的神泉，是炼制多种神丹的材料。直接饮用可延寿九十九年，多次服用效果会大大降低（耐药性80%）。传说五莲山天池中有长生泉的泉眼。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Ginseng" sParam="Item">
+      <ThingName>人参</ThingName>
+      <Desc>昂贵的药材，直接服用可以在一个时辰内提高人的自然恢复力（自然恢复力倍数+1）。外门弟子服用可促进筑基（筑基值+1000），内门弟子服用可补充少量精元，常用来炼药。但是多次服用效果就会大大降低（耐药性50%）。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+      <Item.FabaoSuffix>偶,傀,儡</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_GanodermaLucidum" sParam="Item">
+      <ThingName>芝草</ThingName>
+      <Desc>昂贵的药材，直接服用能续命三年。外门弟子服用可促进筑基（筑基值+1000），内门弟子服用可补充少量精元，常用来炼药。但是多次服用效果就会大大降低（耐药性50%）。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+      <Item.FabaoSuffix>如意,芝,散,伞</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_RedGinseng" sParam="Item">
+      <ThingName>赤参</ThingName>
+      <Desc>人参中的极品，颜色赤红，外门弟子服用可大幅促进筑基（筑基值+8000），内门弟子服用可补充少量精元，常常用来炼制一些丹药。直接服用可以在一个时辰内大幅提高人的自然恢复力（自然恢复力倍数+4），并提高些许灵气最大值（灵气最大值+100），但是多次服用效果就会降低（耐药性35%）。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+      <Item.FabaoSuffix>偶,傀,儡</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_PurpleGanodermaLucidum" sParam="Item">
+      <ThingName>紫芝</ThingName>
+      <Desc>灵芝中的极品，通体紫红色，外门弟子服用可大幅促进筑基（筑基值+8000），内门弟子服用可补充少量精元，可以用来炼制一些珍稀丹药。直接服用可以续命十年，且略微提高灵气最大值（灵气最大值+100），但是多次服用效果就会大大降低（耐药性35%）。
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+      <Item.FabaoSuffix>如意,芝,散,伞</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SoulPearl" sParam="Item">
+      <ThingName>玄牝珠</ThingName>
+      <Desc>妖兽的内丹，内含庞大的阴性灵气，冰冷无比。将其直接服下可以补充巨量灵气，但灵气容量过低之人服用可能会被溢出的灵气撕碎。百蛮山千尸洞中有玄牝珠的踪迹。
+中心热量-150，范围5，房间热量-600。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#007700]光滑2[/color]、[color=#000077]坚硬1[/color]</Desc>
+      <Item.FabaoSuffix>珠,丸,球</Item.FabaoSuffix>
+      <Item.BeMaterial.NamePrefix>妖胎</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_MonsterBlood" sParam="Item">
+      <ThingName>妖灵血</ThingName>
+      <Desc>妖兽的血液，含有奔腾的灵气，就算装在瓶子里还是觉得滚烫。在百蛮山万蛇坑与大漠鸣沙村可以获得妖灵血。
+中心热量75，范围2，房间热量120。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Mint" sParam="Item">
+      <ThingName>清心草</ThingName>
+      <Desc>常见的药材，药性清凉，直接服用可以让人安神宁气，如果是内门弟子还可以少量提升心境（心境的基础值+4，情绪放大系数倍数-0.25）。
+炼宝物理标签：[color=#000077]柔软1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>花,蕊</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_MagicHerb" sParam="Item">
+      <ThingName>灵仙草</ThingName>
+      <Desc>富含灵力的药草，药性温和，十分泛用，可以配合各种材料练成丹药。
+炼宝物理标签：[color=#000077]柔软1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>花,蕊</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Ginkgo" sParam="Item">
+      <ThingName>银杏果</ThingName>
+      <Desc>银杏树的果实，可直接食用以补充精元，也可以炼制一些补气安神的药物。
+炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>果,珠,丸,球,罩</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SnakeGallbladder" sParam="Item">
+      <ThingName>蛇胆</ThingName>
+      <Desc>蛇的胆囊，可以补充少量精元，也可入药。凡人生吞可以补益身体，促进筑基（筑基值+1500）。多次服用效果会渐渐降低（耐药性10%）。
+炼宝物理标签：[color=#000077]柔软1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>丸,胆</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BearGallbladder" sParam="Item">
+      <ThingName>熊胆</ThingName>
+      <Desc>熊的胆囊，可以补充精元，也可入药。凡人生吞可以补益身体，促进筑基（筑基值+4000）。多次服用效果会渐渐降低（耐药性10%）。
+炼宝物理标签：[color=#000077]柔软1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>丸,胆</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Healroot" sParam="Item">
+      <ThingName>药草</ThingName>
+      <Desc>常见的药材，可以用来治疗各种伤病，但是效果有限。
+炼宝物理标签：[color=#000077]柔软1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>叶</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Hemostatics" sParam="Item">
+      <ThingName>金疮药</ThingName>
+      <Desc>常见的药物，可用于治疗皮肉创伤，有明显疗效。
+炼宝物理标签：[color=#000077]松散1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SmallCycle" sParam="Item">
+      <ThingName>小还丹</ThingName>
+      <Desc>常见的药物，可用于治疗内脏伤，有明显疗效。
+炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>珠,丸,球</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Plaster" sParam="Item">
+      <ThingName>接骨膏</ThingName>
+      <Desc>常见的药物，可用于治疗骨骼损伤，有明显疗效。
+炼宝物理标签：[color=#000077]松散1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_StoneEssenceDrug" sParam="Item">
+      <ThingName>石髓散</ThingName>
+      <Desc>将石髓磨成粉，配合药草而制成的药物。对于治疗外门伤病有奇效。
+炼宝物理标签：[color=#000077]砂砾[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Anodyne" sParam="Item">
+      <ThingName>止痛散</ThingName>
+      <Desc>常见的药物，能有效的缓解疼痛（疼痛极限+2）。
+炼宝物理标签：[color=#000077]松散1[/color]、[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Laxative" sParam="Item">
+      <ThingName>通泻散</ThingName>
+      <Desc>常见的药物，能通泻浊污，治疗腹胀，吃土等症状。生效时会导致服用者行动缓慢（移动速度倍数-0.5）。药效结束后会倍感虚弱（全局工作速度倍数-0.5，移动速度倍数-0.5）。
+炼宝物理标签：[color=#000077]松散1[/color]、[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+      <Item.FabaoSuffix>沙,砂,尘,粉,瘴</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_ThunderAir" sParam="Item">
+      <ThingName>天劫之息</ThingName>
+      <Desc>以偷天之法盗出的一丝天劫气息，有骇人的威能在其中流转，炼成法宝一定能大放神威，也可以用于炼丹。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]、[color=#007700]锐器[/color]</Desc>
+      <Item.FabaoSuffix>息,劫</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianBone" sParam="Item">
+      <ThingName>仙人遗骨</ThingName>
+      <Desc>毁掉仙人遗蜕后留下的蕴含神力的骸骨。如果能承受住其神力，炼入身体，可以融合天道气息，大幅度降低道行（道行加值-25）。多次炼化效果会逐渐降低（耐药性20%）。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]、[color=#007700]锐器[/color]</Desc>
+      <Item.FabaoSuffix>骨,骸</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianBoneBall" sParam="Item">
+      <ThingName>神舍利</ThingName>
+      <Desc>毁掉神灵遗蜕后留下的蕴含信仰之力的舍利。如果能承受住其神力，炼入身体，可以大幅提高神性，并永久提高心境，提高神民上限（神性+25，神民上限+50000，心境的基础值+25）。多次服用效果会大大降低（耐药性50%）。佩戴在身上也有少量效果（神性+5，神民上限+10000，心境的基础值+5）。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]、[color=#007700]锐器[/color]</Desc>
+    </Text>
+    <Text Name="Item_ZaoHuaYuZi" sParam="Item">
+      <ThingName>造化玉籽</ThingName>
+      <Desc>昆仑山龙脉洞窟深处凝结的精华。十分凝练，妙用繁多。可以被塑体之法利用，塑体精怪，可以被造化之法利用，造化灵土灵水，或者用于建造造化玉池，也可以与五行灵药合炼化为灵源种，或者炼化为造化玉砂。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.FabaoSuffix>玉,印</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_BenYuan_None" sParam="Item">
+      <ThingName>天道本源-无</ThingName>
+      <Desc>蕴含纯粹天道本源的结晶。只有修习无属性功法，才有可能将其炼化，修习其他属性功法之人强行炼化会陨灭。如果成功炼化，则会降低道行，如果失败，则会受伤且增加天谴。道行越高，炼化成功率越高。随着炼化次数，效果会逐渐降低。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.FabaoSuffix>晶</Item.FabaoSuffix>
+      <StoryBnts.0.Name>炼化</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试炼化天道本源。</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Jin" sParam="Item">
+      <ThingName>天道本源-金</ThingName>
+      <Desc>蕴含金系天道本源的结晶。只有修习金属功法，才有可能将其炼化，修习其他属性功法之人强行炼化会导致陨灭。如果成功炼化，则会降低道行，如果失败，则会受伤且增加天谴。道行越高，炼化成功率越高。随着炼化次数，效果会逐渐降低。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Mu" sParam="Item">
+      <ThingName>天道本源-木</ThingName>
+      <Desc>蕴含木系天道本源的结晶。只有修习木属功法，才有可能将其炼化，修习其他属性功法之人强行炼化会导致陨灭。如果成功炼化，则会降低道行，如果失败，则会受伤且增加天谴。道行越高，炼化成功率越高。随着炼化次数，效果会逐渐降低。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Shui" sParam="Item">
+      <ThingName>天道本源-水</ThingName>
+      <Desc>蕴含水系天道本源的结晶。只有修习水属功法，才有可能将其炼化，修习其他属性功法之人强行炼化会导致陨灭。如果成功炼化，则会降低道行，如果失败，则会受伤且增加天谴。道行越高，炼化成功率越高。随着炼化次数，效果会逐渐降低。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Huo" sParam="Item">
+      <ThingName>天道本源-火</ThingName>
+      <Desc>蕴含火系天道本源的结晶。只有修习火属功法，才有可能将其炼化，修习其他属性功法之人强行炼化会导致陨灭。如果成功炼化，则会降低道行，如果失败，则会受伤且增加天谴。道行越高，炼化成功率越高。随着炼化次数，效果会逐渐降低。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+    </Text>
+    <Text Name="Item_BenYuan_Tu" sParam="Item">
+      <ThingName>天道本源-土</ThingName>
+      <Desc>蕴含土系天道本源的结晶。只有修习土属功法，才有可能将其炼化，修习其他属性功法之人强行炼化会导致陨灭。如果成功炼化，则会降低道行，如果失败，则会受伤且增加天谴。道行越高，炼化成功率越高。
+炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+    </Text>
+    <Text Name="Item_YuanHunLu" sParam="Item">
+      <ThingName>元魂露</ThingName>
+      <Desc>蕴含妖兽灵魂精华的露水。服用可以使人思虑放缓，恢复元神损伤。只是思虑放缓的代价多少会影响思考能力，悟性会降低1成。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XieHunLu" sParam="Item">
+      <ThingName>邪魂露</ThingName>
+      <Desc>蕴含妖兽灵魂精华的露水。服用可以使人一季度内思虑敏捷，悟性提高1成，学习能力提高（学习速度倍数+0.5）。但此举透支神魂，有损元神。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]液状[/color]</Desc>
+      <Item.FabaoSuffix>液,水,雾,烟,霭</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_YanDaoGuo" sParam="Item">
+      <ThingName>演道果</ThingName>
+      <Desc>蕴含天劫之息的奇特果实。服用可以观天道演变之妙，大幅度提高道行，并以身合道，大幅度降低天谴（道行加值+64，天谴加值-64）。只有第一次服用有效。</Desc>
+      <Item.FabaoSuffix>珠,丸,球</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_QieDaoGuo" sParam="Item">
+      <ThingName>窃道果</ThingName>
+      <Desc>蕴含天劫之息的奇特果实。服用可窃天之道，大幅度降低道行，同时遭天道所忌，大幅度提高天谴（道行加值-64，天谴加值+64）。只有第一次服用有效。</Desc>
+      <Item.FabaoSuffix>珠,丸,球</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianDaoShenNian" sParam="Item">
+      <ThingName>仙识神念</ThingName>
+      <Desc>仙人遗骨中析出的一缕神念，修行者可借助此物重塑身心。重生时得仙人遗识护佑，可保留一小部分参悟不散。第一次借助此物重生，在神念滋润下，还可提高一些潜力（潜力加值+1.5）。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]轻盈2[/color]、[color=#D06508]圣物-小攻[/color]</Desc>
+      <Item.FabaoSuffix>魄,魂</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_XianDaoXieNian" sParam="Item">
+      <ThingName>仙识邪念</ThingName>
+      <Desc>飞升仙人的遗骨通过天地灵根而析出的一缕邪念，修行者可借助此物重塑身心。重生时得仙人遗识护佑，可保留大部分参悟，但此物煞性很重，第一次借助此物重生，会透支一些潜力（潜力加值-1.5）。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]轻盈2[/color]、[color=#D06508]圣物-小攻[/color]</Desc>
+      <Item.FabaoSuffix>魄,魂</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_WinterWarm" sParam="Item">
+      <ThingName>冬虫</ThingName>
+      <Desc>冬虫夏草冬天成熟的形态，服用后可在两天半内少量提高耐寒能力（最低极限温度-20）。只有第一次服用有效，对于御寒可谓食之无味，弃之可惜。但据说与夏草同嚼，可在药效消失前从天池的石碑处得到一本阵图。</Desc>
+      <Item.FabaoSuffix>虫</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SummerHerb" sParam="Item">
+      <ThingName>夏草</ThingName>
+      <Desc>冬虫夏草夏天成熟的形态，服用后可在两天半内少量提高耐热能力（最高极限温度+20）。只有第一次服用有效，对于耐暑可谓食之无味，弃之可惜。但据说与夏草同嚼，可在药效消失前从天池的石碑处得到一本阵图。</Desc>
+      <Item.FabaoSuffix>草</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_God_ZhiNianJieJing" sParam="Item">
+      <ThingName>执念结晶</ThingName>
+      <Desc>自人心执念中析出的结晶，其中含有强烈的七情六欲与杂念浊息，可以被神道法门利用，甚至可以使死人还魂复生。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.FabaoSuffix>晶</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_God_JieHui" sParam="Item">
+      <ThingName>劫灰</ThingName>
+      <Desc>身负天谴之人陨落后会析出的奇特粉末，传闻乃是其身所附孽业凝聚而成。每100天谴可凝聚1劫灰。可以被淬炼之法利用，以提升其他物品的品阶。
+炼宝物理标签：[color=#D06508]圣物-灵[/color]</Desc>
+      <Item.FabaoSuffix>粉</Item.FabaoSuffix>
+    </Text>
+  </List>
+</Texts>

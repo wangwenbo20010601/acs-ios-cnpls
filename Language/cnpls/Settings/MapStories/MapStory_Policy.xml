@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="OutSpread_Give1">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>这天天气不错，代理人[NAME]带领众弟子走上街头，将食物分给路人。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give2">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>这天天气不错，代理人[NAME]带领众弟子走上街头，开始布施。见路边有很多乞丐在乞讨。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give3">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>这天天气不错，代理人[NAME]带领众弟子走上街头，开始布施。看见一座石桥已经倒塌，人们不再路过这里。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give4">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>这天天气不错，代理人[NAME]带领众弟子走上街头，开始布施。看见两个村民正在为一条狗而争执不休。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give5">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见两位公子哥居然为了争夺一个女人而争执不休。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give6">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见两名大汉正在大打出手，问旁人说是一方种树，果子掉落到另一人家里，另一方不愿还回。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give7">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]正准备去布施，突然有一名身着华丽的女子哭着走到了[NAME]的住处，说她孩子丢了。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give8">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]正准备去布施，突然有一名男子冲到了殿内，求[NAME]救救她快要病死的妻子。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give9">
+      <DisplayName>特殊事件</DisplayName>
+      <Desc>代理人[NAME]走到了稍微偏僻的地方。此时有一群匪徒路过。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give10">
+      <DisplayName>特殊事件</DisplayName>
+      <Desc>代理人[NAME]路过[SCHOOL0]的势力，发现他们在进行布施。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give11">
+      <DisplayName>特殊事件</DisplayName>
+      <Desc>代理人[NAME]路过[SCHOOL0]的势力，发现他们在进行传道。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give12">
+      <DisplayName>特殊事件</DisplayName>
+      <Desc>代理人[NAME]路过[SCHOOL0]的势力，发现他们在进行食戒。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give13">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。路过一座破损的木房子，其主人身有残疾，无法修补。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give14">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见一名身着异族服饰的人在装神弄鬼。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give15">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。路过了两家对门的酒馆，两家伙计正在因为生意而争执。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give16">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。遇到了一群逃难前来的难民。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give17">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。在路边看见了一位身患重病的将死之人，他渴求[NAME]让他解脱。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Give18">
+      <DisplayName>布施事件</DisplayName>
+      <Desc>代理人[NAME]带领众弟子走上街头，开始布施。人群中不小心碰到了一位老大爷，他居然当场就瘫倒在地上，大喊：“哎哟！我的腿断了！就是这个人！”。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Sermon1">
+      <DisplayName>传道事件</DisplayName>
+      <Desc>今天天气晴朗，代理人[NAME]站在门口的大街上，准备进行一次传道。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Sermon2">
+      <DisplayName>传道事件</DisplayName>
+      <Desc>今天天气晴朗，代理人[NAME]正在讲经传道。突然有个大汉走上前来，大声说：“一派胡言！”</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Sermon3">
+      <DisplayName>传道事件</DisplayName>
+      <Desc>今天天气晴朗，代理人[NAME]正在讲经传道。突然有个人书生走上前来，说[NAME]讲的不对，总之就是有问题。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Sermon4">
+      <DisplayName>传道事件</DisplayName>
+      <Desc>今天天气晴朗，代理人[NAME]正在讲经传道。人群中有个大妈一直在拍手叫好，令人厌烦，但是她并不是信徒。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Secret1">
+      <DisplayName>密谋事件</DisplayName>
+      <Desc>今天天气晴朗，代理人[NAME]走上密阁，准备进行一次密谋。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Secret2">
+      <DisplayName>密谋事件</DisplayName>
+      <Desc>代理人[NAME]发现[SCHOOL0]在进行布施，决定进行干扰。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Secret3">
+      <DisplayName>密谋事件</DisplayName>
+      <Desc>代理人[NAME]发现[SCHOOL0]在进行传道，眉头一皱，计上心来。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Secret4">
+      <DisplayName>密谋事件</DisplayName>
+      <Desc>代理人[NAME]发现[SCHOOL0]在进行食戒，决定去干扰他们。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Disp1">
+      <DisplayName>受戒事件</DisplayName>
+      <Desc>今天天气晴朗，代理人[NAME]在戒律院，准备进行一次受戒仪式。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Disp2">
+      <DisplayName>受戒事件</DisplayName>
+      <Desc>代理人[NAME]见世人夜夜笙歌，乐此不疲，决定举行受戒仪式。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Disp3">
+      <DisplayName>受戒事件</DisplayName>
+      <Desc>代理人[NAME]见世间朱门酒肉臭，路有冻死骨，决定举行受戒仪式。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Disp4">
+      <DisplayName>受戒事件</DisplayName>
+      <Desc>代理人[NAME]见世间绿林横行，满城戾气，决定举行受戒仪式。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Disp5">
+      <DisplayName>受戒事件</DisplayName>
+      <Desc>代理人[NAME]见世间奸盗横行，暗生乱象，决定举行受戒仪式。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_God1">
+      <DisplayName>神迹事件</DisplayName>
+      <Desc>今天代理人[NAME]认为时机成熟，让神修弟子在此展现神迹。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+  </List>
+</Texts>

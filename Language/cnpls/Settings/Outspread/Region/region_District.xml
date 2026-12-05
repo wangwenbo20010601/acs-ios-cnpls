@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Region_Base">
+      <Desc>此地为地区，可建设各类生产型建筑。</Desc>
+    </Text>
+    <Text Name="zhongyuan">
+      <DisplayName>中原</DisplayName>
+      <Desc>此地为地区，可建设各类生产型建筑。可产出大量棕石，少量原木和小麦。</Desc>
+    </Text>
+    <Text Name="JiangAnWoYe">
+      <DisplayName>江岸沃野</DisplayName>
+      <Desc>此地为地区，可建设各类生产型建筑。可产出大量小麦，少量棕石。</Desc>
+    </Text>
+    <Text Name="DaXueYuan">
+      <DisplayName>大雪原</DisplayName>
+      <Desc>此地为地区，可建设各类生产型建筑。可产出大量灵石，少量原木。</Desc>
+    </Text>
+    <Text Name="DaMo">
+      <DisplayName>大漠</DisplayName>
+      <Desc>此地为地区，可建设各类生产型建筑。可产出大量灵石，少量石料。</Desc>
+    </Text>
+    <Text Name="NanHuang">
+      <DisplayName>南荒</DisplayName>
+      <Desc>此地为地区，可建设各类生产型建筑。可产出大量原木。</Desc>
+    </Text>
+    <Text Name="OurPlace">
+      <DisplayName>岭南</DisplayName>
+      <Desc>此地为地区，可建设各类生产型建筑。可产出原木，石料，小麦。</Desc>
+    </Text>
+  </List>
+</Texts>

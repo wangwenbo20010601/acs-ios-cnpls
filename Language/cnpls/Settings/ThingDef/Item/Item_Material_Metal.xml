@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="MetalBase" sParam="Item">
+      <Item.FabaoSuffix>金,印,碑,珏,圭,阙,镇</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_IronRock" sParam="Item">
+      <ThingName>铁矿石</ThingName>
+      <Desc>最常见的金属矿石。拥有较高的硬度，且易于加工。
+易燃性：0%
+工具的工作速度系数：1.2
+武器的攻击速度系数：+0.2
+利器伤害比例：3
+钝器伤害比例：3
+灵气伤害比例：0.6
+材料五行属性系数：2
+炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、粗糙2（飞行速度倍数-0.4，转向速度倍数-0.4，击退抗性-0.2</Desc>
+      <Item.BeMaterial.NamePrefix>铁</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_CopperRock" sParam="Item">
+      <ThingName>火铜矿石</ThingName>
+      <Desc>富含火气的金属矿，靠近会有灼热的感觉。
+中心热量15，范围3，房间热量30。
+易燃性：0%
+工具的工作速度系数：1.4
+武器的攻击速度系数：+0.7
+利器伤害比例：1
+钝器伤害比例：1
+灵气伤害比例：1.5
+材料五行属性系数：5
+炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、粗糙2（飞行速度倍数-0.4，转向速度倍数-0.4，击退抗性-0.2</Desc>
+      <Item.BeMaterial.NamePrefix>火铜</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_SilverRock" sParam="Item">
+      <ThingName>寒晶矿石</ThingName>
+      <Desc>蕴含有寒气的金属矿，其质地类似银矿，靠近会觉得寒气逼人，十分漂亮。
+中心热量-15，范围3，房间热量-30。
+易燃性：0%
+工具的工作速度系数：1.6
+武器的攻击速度系数：+0.9
+利器伤害比例：2.2
+钝器伤害比例：0.5
+灵气伤害比例：4
+材料五行属性系数：5
+炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、粗糙2（飞行速度倍数-0.4，转向速度倍数-0.4，击退抗性-0.2</Desc>
+      <Item.BeMaterial.NamePrefix>寒晶</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_DarksteelRock" sParam="Item">
+      <ThingName>玄铁矿石</ThingName>
+      <Desc>罕见的金属，其色泽黝黑，极其沉重且坚硬，是难得的神兵材料。
+易燃性：0%
+工具的工作速度系数：2
+武器的攻击速度系数：+0.2
+利器伤害比例：10
+钝器伤害比例：10
+灵气伤害比例：10
+材料消耗量倍数：2
+材料五行属性系数：8
+炼宝物理标签：[color=#000077]沉重2[/color]、[color=#000077]坚硬2[/color]、[color=#770000]粗糙2[/color]</Desc>
+      <Item.BeMaterial.NamePrefix>玄铁</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_StarEssence" sParam="Item">
+      <ThingName>星髓</ThingName>
+      <Desc>陨星的精华，拥有特殊的物性，是修行界难得的珍宝。
+易燃性：0%
+工具的工作速度系数：3
+武器的攻击速度系数：+0.2
+利器伤害比例：10
+钝器伤害比例：10
+灵气伤害比例：10
+材料消耗量倍数：2
+材料五行属性系数：12
+炼宝物理标签：[color=#000077]沉重2[/color]、[color=#000077]坚硬2[/color]、[color=#000077]紧密2[/color]</Desc>
+      <Item.BeMaterial.NamePrefix>星髓</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

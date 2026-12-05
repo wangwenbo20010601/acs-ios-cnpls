@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="GodCity_Housing">
+      <DisplayName>神民居所</DisplayName>
+      <Desc>为神国的神民提供居所，可以提高神民上限。</Desc>
+    </Text>
+    <Text Name="GodCity_Guard">
+      <DisplayName>护法殿</DisplayName>
+      <Desc>供奉护法的设施，可以借此获得护法的庇佑提高神道修行者自身的能力。</Desc>
+    </Text>
+    <Text Name="GodCity_FaithWay">
+      <DisplayName>演妙堂</DisplayName>
+      <Desc>每一座演妙堂都可以沟通一个凡间城市代理点的供奉雕像，这样一来，神道修行者就可以随时随地获取雕像上积累的凡人信仰，并借此发挥一些神异。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoRateUp">
+      <DisplayName>圣宝阁</DisplayName>
+      <Desc>以信仰之力构筑的殿堂，自身的信仰神器在神国之中的映射。提高圣宝阁的等级就可以增强自身的信仰神器。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd1">
+      <DisplayName>圣宝阁-风云殿</DisplayName>
+      <Desc>可以让圣物附加风云之气，更加灵动飘逸。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd2">
+      <DisplayName>圣宝阁-钧天殿</DisplayName>
+      <Desc>可以让圣物附加千钧之力，更具威力。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd3">
+      <DisplayName>圣宝阁-真刚殿</DisplayName>
+      <Desc>可以让圣物附加真刚之力，更加坚硬。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd4">
+      <DisplayName>圣宝阁-千柔殿</DisplayName>
+      <Desc>可以让圣物附加千柔之力，更具柔韧。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd5">
+      <DisplayName>圣宝阁-玄刃殿</DisplayName>
+      <Desc>可以让圣物附加玄刃之力，锋锐无匹。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd6">
+      <DisplayName>圣宝阁-浑沉殿</DisplayName>
+      <Desc>可以让圣物附加浑沉之力，无物不摧。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd7">
+      <DisplayName>圣宝阁-芥子殿</DisplayName>
+      <Desc>可以让圣物附加芥子之力，缩小形体，令人难察。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd8">
+      <DisplayName>圣宝阁-天雷殿</DisplayName>
+      <Desc>可以让圣物附加天雷之力，威能无方。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd9">
+      <DisplayName>圣宝阁-万灵殿</DisplayName>
+      <Desc>可以让圣物附加万灵之力，底蕴浑厚。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd10">
+      <DisplayName>圣宝阁-啸风殿</DisplayName>
+      <Desc>可以让圣物附加啸风之力，瞬息千里。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoLabelAdd11">
+      <DisplayName>圣宝阁-玄冲殿</DisplayName>
+      <Desc>可以让圣物附加玄冲之力，无人可挡。</Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd1">
+      <DisplayName>圣宝阁-五毒殿</DisplayName>
+      <Desc>可以让圣物拥有五毒之力。每36次攻击修行者本体，会穿透护盾造成额外伤害。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>每36次攻击修行者本体，会穿透护盾造成额外伤害。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd2">
+      <DisplayName>圣宝阁-灵冲殿</DisplayName>
+      <Desc>可以让圣物拥有灵冲之力。每18次攻击会对目标敌人发动一次法术。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>每18次攻击会对目标敌人发动一次法术。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd3">
+      <DisplayName>圣宝阁-圣护殿</DisplayName>
+      <Desc>可以让圣物拥有圣护之力。护体技能提高5。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>护体技能提高3。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd4">
+      <DisplayName>圣宝阁-圣法殿</DisplayName>
+      <Desc>可以让圣物拥有圣法之力。术法技能提高5。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>术法技能提高3。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd5">
+      <DisplayName>圣宝阁-圣御殿</DisplayName>
+      <Desc>可以让圣物拥有圣御之力。御器技能提高5。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>御器技能提高3。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd6">
+      <DisplayName>圣宝阁-灵归殿</DisplayName>
+      <Desc>可以让圣物拥有灵归之力。造成伤害的3%会补充为法宝自身的灵气。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>造成伤害的3%会补充为法宝自身的灵气。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd7">
+      <DisplayName>圣宝阁-分光殿</DisplayName>
+      <Desc>可以让圣物拥有分光之力。每攻击15次，产生1道剑光分化，持续15秒。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>每攻击15次，产生1道剑光分化，持续15秒。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd8">
+      <DisplayName>圣宝阁-回息殿</DisplayName>
+      <Desc>可以让圣物拥有回息之力。每7次攻击会减少1秒技能CD。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>每7次攻击会减少1秒技能CD。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd9">
+      <DisplayName>圣宝阁-九极殿</DisplayName>
+      <Desc>可以让圣物拥有九极之力。造成伤害时，有4%的几率造成9倍伤害。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>造成伤害时，有4%的几率造成9倍伤害。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd10">
+      <DisplayName>圣宝阁-无极殿</DisplayName>
+      <Desc>可以让圣物拥有无极之力。第一剑威力增加3倍，法宝补充灵气重置。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>第一剑威力增加3倍，法宝补充灵气重置。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_GodFabaoAbilityAdd11">
+      <DisplayName>圣宝阁-破罡殿</DisplayName>
+      <Desc>可以让圣物拥有破罡之力。攻击敌方本体时，造成1.25倍伤害。</Desc>
+      <Levels.0.Effects.0.Ability.Desc>攻击敌方本体时，造成1.25倍伤害。</Levels.0.Effects.0.Ability.Desc>
+    </Text>
+    <Text Name="GodCity_WishTree">
+      <DisplayName>祈愿之树</DisplayName>
+      <Desc>由凡人愿望凝聚的树木，可借助这些红尘之气略微降低神性。</Desc>
+    </Text>
+    <Text Name="GodCity_XinyangShendian">
+      <DisplayName>信仰神殿</DisplayName>
+      <Desc>凝聚信仰之力的神殿，可以提高由神国产生信仰的效率。</Desc>
+    </Text>
+    <Text Name="GodCity_LiuLiShenDian">
+      <DisplayName>琉璃神殿</DisplayName>
+      <Desc>放大护法之力的神殿，可以提高由护法所带来能力的强度。</Desc>
+    </Text>
+    <Text Name="GodCity_ThunderDefend">
+      <DisplayName>御天殿</DisplayName>
+      <Desc>凝聚信仰之力，以摒天威，可以降低天劫威力。</Desc>
+    </Text>
+    <Text Name="GodCity_FengShenTai">
+      <DisplayName>封神台</DisplayName>
+      <Desc>神灵敕封从神之所，将完全信仰的核心信徒敕封为护法。</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_A">
+      <DisplayName>天金居</DisplayName>
+      <Desc>提高核心信徒上限</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_B">
+      <DisplayName>幽木居</DisplayName>
+      <Desc>提高核心信徒上限</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_C">
+      <DisplayName>玄水居</DisplayName>
+      <Desc>提高核心信徒上限</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_D">
+      <DisplayName>炽火居</DisplayName>
+      <Desc>提高核心信徒上限</Desc>
+    </Text>
+    <Text Name="GodCity_CoreHousing_E">
+      <DisplayName>厚土居</DisplayName>
+      <Desc>提高核心信徒上限</Desc>
+    </Text>
+    <Text Name="GodCity_Housing_Lv2">
+      <DisplayName>普化居</DisplayName>
+      <Desc>高级的神民居所，能容纳大量神民。</Desc>
+    </Text>
+    <Text Name="GodCity_Housing_Lv2_2">
+      <DisplayName>通化居</DisplayName>
+      <Desc>高级的神民居所，能容纳大量神民。</Desc>
+    </Text>
+    <Text Name="GodCity_HongChenKuHai">
+      <DisplayName>红尘苦海</DisplayName>
+      <Desc>引红尘众生之苦如神国，能大幅降低神性。</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_1">
+      <DisplayName>感召堂</DisplayName>
+      <Desc>在1级2级3级时分别提供神通：《感召术》《应愿术》《唯尊法》。可以在一段时间内提高自己神灵附身所在区域的基础物资产出。</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_2">
+      <DisplayName>通心阁</DisplayName>
+      <Desc>1级提供神通《静心》：对一个非神修角色释放，使其情绪放大系数降低25%，持续7天。\n2级提供神通《涤心》：为角色化解一个执念。并获得一个执念结晶。</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_3">
+      <DisplayName>神威阁</DisplayName>
+      <Desc>1级提供神通《神化》：施法使自身神性临时提高到极致，大幅提高战斗力。\n2级提供神通《神恩赐命》：消耗自身人性，尝试为植物通灵，通灵结果需要一段时间才能出现。植物在通灵中时不可被再次通灵。</Desc>
+    </Text>
+    <Text Name="GodCity_Magic_4">
+      <DisplayName>虔心堂</DisplayName>
+      <Desc>1级提供神通《劝化》：劝化友方或者中立内门角色，尝试将其转化为核心信徒。\n2级提供神通《神灵问踪法》：选择一个角色，尝试获取其行踪。神民数量越多，了解的信息越多，获取行踪的成功率越高。</Desc>
+    </Text>
+  </List>
+</Texts>

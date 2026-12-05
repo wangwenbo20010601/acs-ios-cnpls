@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="PuppetBody">
+      <Part.Parts.0.DisplayName>核心</Part.Parts.0.DisplayName>
+    </Text>
+    <Text Name="SYS_LOST">
+      <Part.Parts.0.DisplayName>核心</Part.Parts.0.DisplayName>
+    </Text>
+  </List>
+</Texts>

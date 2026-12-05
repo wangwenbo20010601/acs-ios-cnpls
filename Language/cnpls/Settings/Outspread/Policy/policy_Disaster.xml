@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Diaster_Drought">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>发生旱灾，需要食物支援百姓，以弥补收成不足。</Desc>
+    </Text>
+    <Text Name="Diaster_Flood">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>发生洪水，需要石料支援百姓，以建设防洪。</Desc>
+    </Text>
+    <Text Name="Diaster_Siberia">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>发生寒潮，需要原木支援百姓，以供取暖。</Desc>
+    </Text>
+    <Text Name="Diaster_EarthQuake">
+      <DisplayName>赈灾</DisplayName>
+      <Desc>发生地震，需要石料支援百姓，以重建家园。</Desc>
+    </Text>
+  </List>
+</Texts>

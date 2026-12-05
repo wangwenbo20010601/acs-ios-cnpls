@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Ls_OC">
+      <DisplayName>异界磁光</DisplayName>
+    </Text>
+    <Text Name="Ls_Erosion">
+      <DisplayName>阴阳侵蚀</DisplayName>
+      <Desc>使用阴阳之力大幅降低敌人的防御。</Desc>
+    </Text>
+  </List>
+</Texts>

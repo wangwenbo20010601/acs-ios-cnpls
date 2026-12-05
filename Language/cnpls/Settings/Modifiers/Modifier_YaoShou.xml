@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="MakeMapYaoShou">
+      <DisplayName>初始驻扎妖兽</DisplayName>
+      <Desc>初始驻扎妖兽-进攻用</Desc>
+    </Text>
+  </List>
+</Texts>

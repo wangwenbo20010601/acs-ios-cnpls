@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="DiMuWish">
+      <DisplayName>祭拜地母</DisplayName>
+      <Desc>向地母石碑献上灵石</Desc>
+      <Selections.0.Display>祈求灵石</Selections.0.Display>
+      <Selections.1.Display>祈求自然</Selections.1.Display>
+    </Text>
+    <Text Name="YinYangCanWu">
+      <DisplayName>阴阳参悟</DisplayName>
+      <Desc>阴阳奇石中蕴含天地阴阳法则，可从中参悟出修行之法。</Desc>
+      <Selections.0.Display>阴阳参悟</Selections.0.Display>
+      <Selections.1.Display>无事发生</Selections.1.Display>
+    </Text>
+    <Text Name="FeelQi">
+      <DisplayName>感受灵气</DisplayName>
+      <Desc>蕴灵树周围有不可思议的灵气，可与之共鸣。</Desc>
+      <Selections.0.Display>感受灵气</Selections.0.Display>
+      <Selections.1.Display>无事发生</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

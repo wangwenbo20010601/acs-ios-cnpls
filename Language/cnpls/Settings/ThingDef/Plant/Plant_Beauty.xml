@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Dandelion" sParam="Plant">
+      <ThingName>蒲公英</ThingName>
+      <Desc>美丽的小花。温度：-10℃~40℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="Flower1" sParam="Plant">
+      <ThingName>春希草</ThingName>
+      <Desc>美丽的植物，比较好看，有微弱的木属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="IceFlower1" sParam="Plant">
+      <ThingName>冰花</ThingName>
+      <Desc>美丽的植物，比较好看，有微弱的木属性。温度：-50℃~10℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="Flower2" sParam="Plant">
+      <ThingName>金霞花</ThingName>
+      <Desc>美丽的植物，比较好看，有微弱的金属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="Flower3" sParam="Plant">
+      <ThingName>赤染香</ThingName>
+      <Desc>美丽的植物，比较好看，有微弱的火属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="Flower4" sParam="Plant">
+      <ThingName>水蓝仙</ThingName>
+      <Desc>美丽的植物，比较好看，有微弱的水属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="Flower5" sParam="Plant">
+      <ThingName>沉烟花</ThingName>
+      <Desc>美丽的植物，比较好看，有微弱的土属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+    </Text>
+    <Text Name="ShiChe" sParam="Plant">
+      <ThingName>矢车菊</ThingName>
+      <Desc>美丽的植物，生长在沙漠中。温度：0℃~50℃，肥沃：0.1+。</Desc>
+    </Text>
+    <Text Name="CongRong" sParam="Plant">
+      <ThingName>苁蓉</ThingName>
+      <Desc>美丽的植物，生长在沙漠中。温度：0℃~50℃，肥沃：0.1+。</Desc>
+    </Text>
+    <Text Name="CamelSting" sParam="Plant">
+      <ThingName>骆驼刺</ThingName>
+      <Desc>美丽的植物，生长在沙漠中。温度：0℃~50℃，肥沃：0.1+。</Desc>
+    </Text>
+  </List>
+</Texts>

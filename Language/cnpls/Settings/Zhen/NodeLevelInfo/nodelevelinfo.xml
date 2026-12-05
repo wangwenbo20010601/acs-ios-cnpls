@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="0">
+      <DisplayName>零级阵眼</DisplayName>
+    </Text>
+    <Text Name="1">
+      <DisplayName>一级阵眼</DisplayName>
+    </Text>
+    <Text Name="2">
+      <DisplayName>二级阵眼</DisplayName>
+    </Text>
+    <Text Name="3">
+      <DisplayName>三级阵眼</DisplayName>
+    </Text>
+    <Text Name="4">
+      <DisplayName>四级阵眼</DisplayName>
+    </Text>
+  </List>
+</Texts>

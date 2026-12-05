@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Panda1">
+      <DisplayName>懒惰调皮</DisplayName>
+      <Desc>既懒惰又调皮，做事情慢且粗心，但却让人喜爱万分。提高魅力1成，全局工作速度倍数-0.2，治疗预期效果倍数-0.2，治疗成功率倍数-0.2，烹饪成功率倍数-0.2，建筑成功率倍数-0.2，制作品质加值倍数-0.2，产物预期品质倍数-0.2，救灾成功率倍数-0.2。</Desc>
+    </Text>
+    <Text Name="Panda2">
+      <DisplayName>阴阳躯体</DisplayName>
+      <Desc>身体为阴阳造化之物，淬体速度和学习速度均得到提高。提高悟性1成，学习速度根本倍数+0.3，淬体速度根本倍数+0.3。</Desc>
+    </Text>
+  </List>
+</Texts>

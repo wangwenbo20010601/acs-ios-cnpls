@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SlotSuit_School_1">
+      <DisplayName>丹霞意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_2">
+      <DisplayName>昆仑意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_3">
+      <DisplayName>极天意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_4">
+      <DisplayName>紫霄意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_5">
+      <DisplayName>正一意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_6">
+      <DisplayName>青莲意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_7">
+      <DisplayName>栖霞意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_8">
+      <DisplayName>百蛮意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_9">
+      <DisplayName>七千意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_10">
+      <DisplayName>七杀意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+    <Text Name="SlotSuit_School_11">
+      <DisplayName>合欢意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>稳定度额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>阵法效率额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>运转能力额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法灵机上限增加</SuitEffect.6.Description>
+    </Text>
+  </List>
+</Texts>

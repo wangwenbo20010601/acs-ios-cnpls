@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="FirstFrag_Target">
+      <DisplayName>模组丢失</DisplayName>
+    </Text>
+    <Text Name="InitalFrag">
+      <DisplayName>模组丢失</DisplayName>
+    </Text>
+    <Text Name="Emotion_Template">
+      <DisplayName>模板</DisplayName>
+    </Text>
+    <Text Name="Target_Template">
+      <DisplayName>模板</DisplayName>
+    </Text>
+    <Text Name="Scene_Template">
+      <DisplayName>模板</DisplayName>
+    </Text>
+  </List>
+</Texts>

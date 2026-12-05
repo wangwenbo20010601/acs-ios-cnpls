@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="WoodBase" sParam="Item">
+      <Item.FabaoSuffix>木,枝,柱,桩</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_Wood" sParam="Item">
+      <ThingName>原木</ThingName>
+      <Desc>优良的木材，常见的制作材料。
+易燃性：80%
+工具的工作速度系数：0.8
+材料五行属性系数：1
+炼宝物理标签：[color=#770000]粗糙2[/color]</Desc>
+      <Item.BeMaterial.NamePrefix>木</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_HardWood" sParam="Item">
+      <ThingName>金丝坚木</ThingName>
+      <Desc>珍贵的百年金丝木，质地坚硬，极其沉重。
+易燃性：60%
+工具的工作速度系数：0.8
+材料五行属性系数：3
+炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]</Desc>
+      <Item.BeMaterial.NamePrefix>金丝木</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_ParasolWood" sParam="Item">
+      <ThingName>梧桐神木</ThingName>
+      <Desc>凤凰栖息的神木，其表面光滑如洗，质地极其坚硬，富含灵气，举世罕见。
+易燃性：0%
+工具的工作速度系数：3
+材料五行属性系数：8
+炼宝物理标签：[color=#007700]光滑2[/color]、[color=#000077]坚硬2[/color]</Desc>
+      <Item.BeMaterial.NamePrefix>梧桐木</Item.BeMaterial.NamePrefix>
+    </Text>
+    <Text Name="Item_LingWood" sParam="Item">
+      <ThingName>灵木</ThingName>
+      <Desc>受灵气洗练的木材，十分坚硬而不易燃。
+易燃性：0%
+工具的工作速度系数：2
+材料五行属性系数：6
+炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]坚硬1[/color]</Desc>
+      <Item.BeMaterial.NamePrefix>灵木</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

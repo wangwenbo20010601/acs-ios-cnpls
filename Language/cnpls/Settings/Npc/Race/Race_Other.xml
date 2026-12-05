@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SYS_LOST">
+      <DisplayName>模组丢失</DisplayName>
+    </Text>
+    <Text Name="Puppet">
+      <DisplayName>傀儡</DisplayName>
+      <Desc>人形的人造工具，可被法力驱动。</Desc>
+    </Text>
+    <Text Name="NY_Zhuyao">
+      <DisplayName>春节猪妖</DisplayName>
+    </Text>
+    <Text Name="NY_Shuyao">
+      <DisplayName>春节鼠妖</DisplayName>
+    </Text>
+    <Text Name="NY_Jingguai">
+      <DisplayName>春节小妖</DisplayName>
+    </Text>
+    <Text Name="NY_Jingguai2">
+      <DisplayName>春节小妖</DisplayName>
+    </Text>
+    <Text Name="BodyPart">
+      <DisplayName>身体部件</DisplayName>
+    </Text>
+    <Text Name="MiniLong">
+      <DisplayName>幼龙</DisplayName>
+    </Text>
+    <Text Name="MiniFeng">
+      <DisplayName>幼凤</DisplayName>
+    </Text>
+    <Text Name="SP_Zhulong">
+      <DisplayName>春节烛龙</DisplayName>
+    </Text>
+    <Text Name="Hero1">
+      <DisplayName>英雄</DisplayName>
+    </Text>
+  </List>
+</Texts>

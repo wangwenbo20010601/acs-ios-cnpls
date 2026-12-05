@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="YGPanda">
+      <DisplayName>貊妖</DisplayName>
+      <Desc>觉醒灵智而化形为妖：貊妖</Desc>
+      <MaleName>男</MaleName>
+      <FemaleName>女</FemaleName>
+    </Text>
+    <Text Name="Panda">
+      <DisplayName>貊</DisplayName>
+      <Desc>普通的动物：貊</Desc>
+      <TalkBefore>嘤嘤，</TalkBefore>
+      <TalkAfter>，嘤!</TalkAfter>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="JYPanda">
+      <DisplayName>妖貊</DisplayName>
+      <Desc>未觉醒灵智而获得力量的动物：妖貊</Desc>
+      <MaleName>公</MaleName>
+      <FemaleName>母</FemaleName>
+    </Text>
+    <Text Name="LsPandaXian">
+      <DisplayName>天貊仙仙</DisplayName>
+      <Desc>天貊仙仙乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
+      <TalkBefore>嘤嘤，</TalkBefore>
+      <TalkAfter>，嘤!</TalkAfter>
+    </Text>
+    <Text Name="LsPandaXiu">
+      <DisplayName>天貊修修</DisplayName>
+      <Desc>天貊修修乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
+      <TalkBefore>嘤嘤，</TalkBefore>
+      <TalkAfter>，嘤!</TalkAfter>
+    </Text>
+  </List>
+</Texts>

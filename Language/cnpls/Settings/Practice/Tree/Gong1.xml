@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong1_a0">
+      <DisplayName>封灵术</DisplayName>
+    </Text>
+    <Text Name="Gong1_a1">
+      <DisplayName>傀儡赋灵</DisplayName>
+    </Text>
+    <Text Name="Gong1_a4">
+      <DisplayName>五泉涤心</DisplayName>
+    </Text>
+    <Text Name="Gong1_a6">
+      <DisplayName>先天罡气</DisplayName>
+    </Text>
+    <Text Name="Gong1_a8">
+      <DisplayName>化伤术</DisplayName>
+    </Text>
+    <Text Name="Gong1_b0">
+      <DisplayName>求雨术</DisplayName>
+    </Text>
+    <Text Name="Gong1_b1">
+      <DisplayName>甘霖术</DisplayName>
+    </Text>
+    <Text Name="Gong1_b2">
+      <DisplayName>风水鉴定</DisplayName>
+    </Text>
+    <Text Name="Gong1_b4">
+      <DisplayName>太和御气</DisplayName>
+    </Text>
+    <Text Name="Gong1_b5">
+      <DisplayName>清心咒</DisplayName>
+    </Text>
+    <Text Name="Gong1_b7">
+      <DisplayName>御木诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_b7_1">
+      <DisplayName>天霖诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_b8">
+      <DisplayName>天水化伤</DisplayName>
+    </Text>
+    <Text Name="Gong1_b8_1">
+      <DisplayName>天一真法</DisplayName>
+    </Text>
+    <Text Name="Gong1_b10">
+      <DisplayName>采水诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_c0">
+      <DisplayName>入定之术</DisplayName>
+    </Text>
+    <Text Name="Gong1_c0_1">
+      <DisplayName>水镜观心定</DisplayName>
+    </Text>
+    <Text Name="Gong1_c1">
+      <DisplayName>灵息诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_c2">
+      <DisplayName>玄牝重生</DisplayName>
+    </Text>
+    <Text Name="Gong1_c3">
+      <DisplayName>乘风诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_c3_1">
+      <DisplayName>同风诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_c4">
+      <DisplayName>奔流诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_c4_1">
+      <DisplayName>归海诀</DisplayName>
+    </Text>
+    <Text Name="Gong1_c9">
+      <DisplayName>水精真形</DisplayName>
+    </Text>
+    <Text Name="Gong1_c10">
+      <DisplayName>水气真形</DisplayName>
+    </Text>
+    <Text Name="Gong1_c11">
+      <DisplayName>水神真形</DisplayName>
+    </Text>
+    <Text Name="Gong1_d0">
+      <DisplayName>暴雨术</DisplayName>
+    </Text>
+    <Text Name="Gong1_d0_1">
+      <DisplayName>九阴真水界</DisplayName>
+    </Text>
+    <Text Name="Gong1_d1">
+      <DisplayName>玄魂造命</DisplayName>
+    </Text>
+    <Text Name="Gong1_d5">
+      <DisplayName>罡煞合流</DisplayName>
+    </Text>
+    <Text Name="Gong1_d5_1">
+      <DisplayName>罡煞合流</DisplayName>
+    </Text>
+    <Text Name="Gong1_d5_2">
+      <DisplayName>罡煞合流</DisplayName>
+    </Text>
+    <Text Name="Gong1_d8">
+      <DisplayName>醍醐灌顶</DisplayName>
+    </Text>
+    <Text Name="Gong1_1_e4">
+      <DisplayName>天道神丹</DisplayName>
+    </Text>
+    <Text Name="Gong1_1_e8">
+      <DisplayName>天道神器</DisplayName>
+    </Text>
+  </List>
+</Texts>

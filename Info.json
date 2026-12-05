@@ -1,0 +1,9 @@
+{
+  "Name": "ACSChineseDetailFormal",
+  "DisplayName": "中文文本细化 正式版 · 移动语言包",
+  "Version": 1.0,
+  "Desc": "启用后在语言设置选择「文本细化中文」，重新进入游戏。收录 426 张移动版匹配的静态文本表。帮助含原作「古书杂典」。",
+  "Author": "Army of Ruhu（原作）、地卒幼子（工坊上传）／移动版整理",
+  "UIPackage": null,
+  "Dependencies": null
+}

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_WuLian">
+      <Submiss.0>你的到来真是让此地蓬荜生辉啊。</Submiss.0>
+      <GiftLike.0>红颜易老，知己难寻啊。多谢多谢。</GiftLike.0>
+      <LowValueGift.0>此物还不如沧海之一粟。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+    </Text>
+  </List>
+</Texts>

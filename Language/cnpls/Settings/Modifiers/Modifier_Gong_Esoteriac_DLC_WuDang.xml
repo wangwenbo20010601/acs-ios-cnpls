@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_DLC_WuDang_YinYang1">
+      <DisplayName>纯阳</DisplayName>
+      <Desc>一身纯阳道行，精纯之极，以之御剑，无物不摧（御器技能及其最高等级+49）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang2">
+      <DisplayName>太阳</DisplayName>
+      <Desc>一身道行几近纯阳，可以从根本上提高御使法宝对敌的能力（法宝威力根本倍数+1，御器技能及其最高等级+7）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang3">
+      <DisplayName>老阳</DisplayName>
+      <Desc>全身道行阴阳失衡，不光影响心境，而且驾驭自身灵气护体时也会大受影响（心境的基础值-100，护体-15）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang4">
+      <DisplayName>少阳</DisplayName>
+      <Desc>全身道行虽有瑕疵，但亦基本平衡，可以提高心境，且提高护体能力（心境的基础值+50，护体技能及其最高等级+5，护体+10）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang5">
+      <DisplayName>太极</DisplayName>
+      <Desc>全身道行达成阴阳圆融的平衡之境，心境无暇无垢，周身罡气亦如阴阳轮转，辟易万法（心境的基础值+200，护体技能及其最高等级+15，护体+20）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang6">
+      <DisplayName>少阴</DisplayName>
+      <Desc>全身道行虽有瑕疵，但亦基本平衡，可以提高心境，且提高护体能力（心境的基础值+50，护体技能及其最高等级+5，护体+10）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang7">
+      <DisplayName>老阴</DisplayName>
+      <Desc>全身道行阴阳失衡，不光影响心境，而且驾驭自身灵气护体时也会大受影响（心境的基础值-100，护体-15）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang8">
+      <DisplayName>太阴</DisplayName>
+      <Desc>一身道行几近纯阴，可以从根本上提高施展法术对敌的能力（术法威力根本倍数+1，术法技能及其最高等级+7）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang9">
+      <DisplayName>纯阴</DisplayName>
+      <Desc>一身纯阴道行，精纯之极，以之施法，法御万物（术法技能及其最高等级+49）。</Desc>
+    </Text>
+    <Text Name="Modifier_DLC_WuDang_YinYang10">
+      <DisplayName>无</DisplayName>
+    </Text>
+  </List>
+</Texts>

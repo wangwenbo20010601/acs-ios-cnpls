@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Npc_QiXia_1">
+      <LastName>甘</LastName>
+      <FristName>鸣</FristName>
+    </Text>
+    <Text Name="Npc_QiXia_2">
+      <LastName>月</LastName>
+      <FristName>清愁</FristName>
+    </Text>
+    <Text Name="Npc_QiXia_3">
+      <LastName>林</LastName>
+      <FristName>思源</FristName>
+    </Text>
+    <Text Name="Npc_QiXia_4">
+      <LastName>宁</LastName>
+      <FristName>宵</FristName>
+    </Text>
+    <Text Name="Npc_BaiMan_1">
+      <LastName>巴</LastName>
+      <FristName>寒</FristName>
+    </Text>
+    <Text Name="Npc_BaiMan_2">
+      <LastName>漆雕</LastName>
+      <FristName>拙</FristName>
+    </Text>
+    <Text Name="Npc_BaiMan_3">
+      <LastName>白</LastName>
+      <FristName>芷</FristName>
+    </Text>
+    <Text Name="Npc_QiSha_1">
+      <LastName>赤</LastName>
+      <FristName>丹秋</FristName>
+    </Text>
+    <Text Name="Npc_QiSha_2">
+      <LastName>于</LastName>
+      <FristName>墨染</FristName>
+    </Text>
+    <Text Name="Npc_HeHuan_1">
+      <LastName>清</LastName>
+      <FristName>羽兰</FristName>
+    </Text>
+    <Text Name="Npc_HeHuan_2">
+      <LastName>殷</LastName>
+      <FristName>莲</FristName>
+    </Text>
+    <Text Name="Npc_QiQian_1">
+      <LastName>钟离</LastName>
+      <FristName>德</FristName>
+    </Text>
+    <Text Name="Npc_QiQian_2">
+      <LastName>朱</LastName>
+      <FristName>非</FristName>
+    </Text>
+    <Text Name="Npc_ZiXiao_1">
+      <LastName>申屠</LastName>
+      <FristName>息</FristName>
+    </Text>
+    <Text Name="Npc_ZiXiao_2">
+      <LastName>辛</LastName>
+      <FristName>旗</FristName>
+    </Text>
+    <Text Name="Npc_ZiXiao_3">
+      <LastName>秦</LastName>
+      <FristName>杰</FristName>
+    </Text>
+    <Text Name="Npc_ZhengYi_1">
+      <LastName>李</LastName>
+      <FristName>孙博</FristName>
+    </Text>
+    <Text Name="Npc_ZhengYi_2">
+      <LastName>叶</LastName>
+      <FristName>白雪</FristName>
+    </Text>
+    <Text Name="Npc_KunLun_1">
+      <LastName>季</LastName>
+      <FristName>劫</FristName>
+    </Text>
+    <Text Name="Npc_KunLun_2">
+      <LastName>离</LastName>
+      <FristName>尾燕</FristName>
+    </Text>
+    <Text Name="Npc_KunLun_3">
+      <LastName>古</LastName>
+      <FristName>聪</FristName>
+    </Text>
+    <Text Name="Npc_DanXia_1">
+      <LastName>苏</LastName>
+      <FristName>冰峦</FristName>
+    </Text>
+    <Text Name="Npc_DanXia_2">
+      <LastName>谢</LastName>
+      <FristName>思</FristName>
+    </Text>
+    <Text Name="Npc_DanXia_3">
+      <LastName>霍</LastName>
+      <FristName>离</FristName>
+    </Text>
+    <Text Name="Npc_JiTian_1">
+      <LastName>何</LastName>
+      <FristName>足道</FristName>
+    </Text>
+    <Text Name="Npc_Shu_1">
+      <LastName>应</LastName>
+      <FristName>扬</FristName>
+    </Text>
+  </List>
+</Texts>

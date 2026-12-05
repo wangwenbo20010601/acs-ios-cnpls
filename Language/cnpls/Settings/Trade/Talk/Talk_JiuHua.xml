@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_JiuHua">
+      <Submiss.0>请随意挑选，价格好商量。</Submiss.0>
+      <GiftLike.0>此物对我而言非同小可，我很喜欢。</GiftLike.0>
+      <LowValueGift.0>我不太想评论。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+      <LowValueGift.1>（看着你）这是什么？礼物吗？你只有把我的心仪之物送给我才能让我动容。</LowValueGift.1>
+    </Text>
+  </List>
+</Texts>

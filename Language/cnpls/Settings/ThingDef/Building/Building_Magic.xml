@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="FengShui" sParam="Building">
+      <ThingName>观星台</ThingName>
+      <Desc>用于观察五行风水和灵气分布的建筑。</Desc>
+    </Text>
+    <Text Name="TheGate" sParam="Building">
+      <ThingName>门派石碑</ThingName>
+      <Desc>门派的标志石碑。</Desc>
+    </Text>
+    <Text Name="Build_TheBigGate" sParam="Building">
+      <ThingName>门派山门</ThingName>
+      <Desc>门派的标志大门，气派而庄严。</Desc>
+    </Text>
+    <Text Name="Cushion" sParam="Building">
+      <ThingName>蒲团</ThingName>
+      <Desc>一张柔软的坐垫。</Desc>
+    </Text>
+    <Text Name="Building_MagicCushion" sParam="Building">
+      <ThingName>法座</ThingName>
+      <Desc>修炼专用的法座，能聚集灵气。</Desc>
+    </Text>
+    <Text Name="BasePracticePlace" sParam="Building">
+      <ThingName>练功点</ThingName>
+      <Desc>不需要什么制作材料，只是指定一个地点，供外门弟子练习拳脚。</Desc>
+    </Text>
+    <Text Name="PuppetPlace" sParam="Building">
+      <ThingName>傀儡停放点</ThingName>
+      <Desc>傀儡在无工作时会回到这里等待。</Desc>
+    </Text>
+    <Text Name="TrainingDummy" sParam="Building">
+      <ThingName>假人桩</ThingName>
+      <Desc>供外门弟子磨练拳脚筑基的器械。</Desc>
+    </Text>
+    <Text Name="ExploreBackPlace" sParam="Building">
+      <ThingName>历练归来点</ThingName>
+      <Desc>内门弟子在历练归来后会优先将收获放在这附近。</Desc>
+    </Text>
+    <Text Name="Building_Statue1" sParam="Building">
+      <ThingName>道德天尊雕像</ThingName>
+      <Desc>道德天尊的巨大塑像。</Desc>
+    </Text>
+    <Text Name="Building_Statue2" sParam="Building">
+      <ThingName>元始天尊雕像</ThingName>
+      <Desc>元始天尊的巨大塑像。</Desc>
+    </Text>
+    <Text Name="Building_Statue3" sParam="Building">
+      <ThingName>灵宝天尊雕像</ThingName>
+      <Desc>灵宝天尊的巨大塑像。</Desc>
+    </Text>
+    <Text Name="Building_SacrificialTable" sParam="Building">
+      <ThingName>祖师牌位</ThingName>
+      <Desc>祭祀祖师的牌位。</Desc>
+    </Text>
+    <Text Name="DanStove" sParam="Building">
+      <ThingName>丹炉</ThingName>
+      <Desc>炼制丹药的最佳环境。使用生益丹药属性的材料制作，能够增加炼丹产量，可惜不能用木材制作。据说其他门派有一种小丹炉，可以用木材制作，适合炼制火属性丹药。</Desc>
+    </Text>
+    <Text Name="DanStove_Part" sParam="Building">
+      <ThingName>丹炉部件 系统用</ThingName>
+    </Text>
+    <Text Name="RefiningCushion" sParam="Building">
+      <ThingName>炼宝台</ThingName>
+      <Desc>炼制法宝的最佳环境。</Desc>
+    </Text>
+    <Text Name="Building_SleeveSpace" sParam="Building">
+      <ThingName>小乾坤界</ThingName>
+      <Desc>以乾坤灵晶的空间之力为引，辅以五行宝材开辟出的不稳定小千世界，可以储存物品在其中。但是由于其空间并不稳定，只能存放一些性质平稳的普通之物。否则可能会导致其内空间崩塌。</Desc>
+      <StoryBnts.0.Name>收集</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>将地图上的所有不在迷雾中且非禁用的可以收入小乾坤界的物品收入其中。</StoryBnts.0.Desc>
+      <StoryBnts.1.Name>探查</StoryBnts.1.Name>
+      <StoryBnts.1.Desc>运用神念查探小乾坤界的玄妙。</StoryBnts.1.Desc>
+    </Text>
+    <Text Name="Building_SleeveSpace1" sParam="Building">
+      <ThingName>小乾坤界-门户</ThingName>
+      <Desc>小乾坤界的一个小门户，可以通过此物直接沟通小乾坤界，拿取事物。</Desc>
+    </Text>
+  </List>
+</Texts>

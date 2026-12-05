@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Esoterica_MiBao_1">
+      <DisplayName>诛仙剑典：残卷一</DisplayName>
+      <Desc>上古时代所传的剑道秘册，其上记载有古代仙人为仿制诛戮陷绝四仙剑而做的探索。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n诛仙剑 与法宝拼斗时，造成1.5倍伤害。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_2">
+      <DisplayName>诛仙剑典：残卷二</DisplayName>
+      <Desc>上古时代所传的剑道秘册，其上记载有古代仙人为仿制诛戮陷绝四仙剑而做的探索。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n戮仙剑 造成伤害时，有10%的几率造成5倍伤害。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_3">
+      <DisplayName>诛仙剑典：残卷三</DisplayName>
+      <Desc>上古时代所传的剑道秘册，其上记载有古代仙人为仿制诛戮陷绝四仙剑而做的探索。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n陷仙剑 攻击敌方本体时，造成1.5倍伤害。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_4">
+      <DisplayName>诛仙剑典：残卷四</DisplayName>
+      <Desc>上古时代所传的剑道秘册，其上记载有古代仙人为仿制诛戮陷绝四仙剑而做的探索。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n绝仙剑 攻击敌方本体时有1%几率额外造成目标当前灵气30%的附加伤害。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_5">
+      <DisplayName>百毒真经残卷</DisplayName>
+      <Desc>上古南方魔教镇派宝典道统所鉴，可惜大部分内容早已遗失，只有残卷流传。此册记录有三种魔门至宝的炼制方法。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n五毒诛仙剑 每15次攻击修行者本体，会穿透护盾造成额外伤害。\n代身珠 以破碎为代价，抵挡一次死亡并恢复所有伤害。\n十二煞神魔灵砂 每攻击同一个法宝12次，可使其失效，持续时间与其品阶有关。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_6">
+      <DisplayName>广成天书残卷</DisplayName>
+      <Desc>传闻广成子成道时留下的衣钵道统，可惜大部分内容早已遗失，只有残卷流传。此册记录有两件广成秘宝的炼制方法。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n九天元阳尺 每9次攻击会对目标敌人发动一次法术。\n五气雷符 术法技能提高10。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_7">
+      <DisplayName>两界十方大藏宝录残卷</DisplayName>
+      <Desc>本为佛门无上经典，如今只有残卷传世，其中只有几门秘宝的炼制方法依然完整。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n元神心剑 御器技能提高10\n金莲神座 环绕周身不会主动进攻，专注防御。\n青莲宝色旗 对土属性目标伤害加深100%。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_8">
+      <DisplayName>修罗血河宝录残卷</DisplayName>
+      <Desc>修罗界流传而出的秘册，其中记载了许多魔道秘宝的炼制方法。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n天狼蚊须钉 每攻击3次，产生9道蚊须分形，持续3秒。\n天魔化血神刀 健康值每低1%，法宝威力增加5%。\n饮魂珠 每击杀一个生灵威力提高一成，最高36层。如果1日未饮血就会效果清零。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_9">
+      <DisplayName>星河遗录</DisplayName>
+      <Desc>来自异界的书册，其创作者已不可考。其中记载有许多传统修行界前所未见之秘宝。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n吸星神梭 造成伤害的10%会补充为法宝自身的灵气。\n吞灵神剪 每消耗10000点灵气，伤害提高10%，最高提高1000%。法宝补充灵气时重置。[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_10">
+      <DisplayName>瑶池玉书</DisplayName>
+      <Desc>传闻乃是西王母所传，其中记载有天地五方旗之一的炼制之法。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n素色云界旗 对木属性目标伤害加深100%[/color][/size]</EffectDesc>
+    </Text>
+    <Text Name="Esoterica_MiBao_11">
+      <DisplayName>真武荡魔秘宝录</DisplayName>
+      <Desc>传闻乃是天庭真武大帝所传，其中记载有天地五方旗之一的炼制之法。</Desc>
+      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n真武皂雕旗 对火属性目标伤害加深100%[/color][/size]</EffectDesc>
+    </Text>
+  </List>
+</Texts>

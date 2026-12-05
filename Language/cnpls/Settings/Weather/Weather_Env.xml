@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="YinChaos">
+      <DisplayName>永夜（阴阳奇石）</DisplayName>
+	  </Text>
+    <Text Name="Hotpot_Heat">
+      <DisplayName>热浪（地肺之口）</DisplayName>
+      <StoryDesc>地肺之口最近不太稳定，不断喷出热浪。温度+12℃，火焰趋势-0.8，木、土瓶颈突破加成+0.04。</StoryDesc>
+    </Text>
+    <Text Name="ColdHole_Cold">
+      <DisplayName>寒气（玄冰丹炉）</DisplayName>
+      <StoryDesc>玄冰丹炉不太稳定，寒气不断从中喷出。温度-10℃，火焰趋势-1，金、水瓶颈突破加成+0.04。</StoryDesc>
+    </Text>
+    <Text Name="Lightning_DragonHole">
+      <DisplayName>雷暴（神秘洞穴）</DisplayName>
+    </Text>
+    <Text Name="DustStorm_Dimu">
+      <DisplayName>尘暴（地母石碑）</DisplayName>
+    </Text>
+  </List>
+</Texts>

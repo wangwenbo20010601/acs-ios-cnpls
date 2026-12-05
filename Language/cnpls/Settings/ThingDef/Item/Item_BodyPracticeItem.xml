@@ -1,0 +1,208 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_BodyPracticeBase" sParam="Item">
+      <ThingName>基础base</ThingName>
+    </Text>
+    <Text Name="Item_BodyPractice_TaiXu" sParam="Item">
+      <ThingName>太虚精华</ThingName>
+      <Desc>天地开辟之初创世之力的衍化残留，后世已经很难收集到此种奇特的精华了。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XuanTian" sParam="Item">
+      <ThingName>玄天紫气</ThingName>
+      <Desc>天地开辟之初创世之力的衍化残留，后世已经很难收集到此种奇特的精华了。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_JieMie" sParam="Item">
+      <ThingName>劫灭精华</ThingName>
+      <Desc>蕴含毁灭之力的精华，只有在天劫中才有收集的可能。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_JiuYang" sParam="Item">
+      <ThingName>九阳真华</ThingName>
+      <Desc>烈日之中最凝练的能量，十分难收集。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XuanYue" sParam="Item">
+      <ThingName>玄月真精</ThingName>
+      <Desc>凛月之中最凝练的能量，十分难收集。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_TaiYang" sParam="Item">
+      <ThingName>太阳精华</ThingName>
+      <Desc>日之精华，只有在正午时分才能采集。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_TaiYin" sParam="Item">
+      <ThingName>太阴精华</ThingName>
+      <Desc>月之精华，只有在午夜时分才能采集。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_EXJin" sParam="Item">
+      <ThingName>先天金精</ThingName>
+      <Desc>先天五行精华，只有在金属性异常浓烈的环境或物品中才有收集到的可能。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_EXMu" sParam="Item">
+      <ThingName>先天木精</ThingName>
+      <Desc>先天五行精华，只有在木属性异常浓烈的环境或物品中才有收集到的可能。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_EXShui" sParam="Item">
+      <ThingName>先天水精</ThingName>
+      <Desc>先天五行精华，只有在水属性异常浓烈的环境或物品中才有收集到的可能。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_EXHuo" sParam="Item">
+      <ThingName>先天火精</ThingName>
+      <Desc>先天五行精华，只有在火属性异常浓烈的环境或物品中才有收集到的可能。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_EXTu" sParam="Item">
+      <ThingName>先天土精</ThingName>
+      <Desc>先天五行精华，只有在土属性异常浓烈的环境或物品中才有收集到的可能。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Jin" sParam="Item">
+      <ThingName>金精</ThingName>
+      <Desc>后天五行的精华，遍布在世界各处，只要有心就能收集到。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Mu" sParam="Item">
+      <ThingName>木精</ThingName>
+      <Desc>后天五行的精华，遍布在世界各处，只要有心就能收集到。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Shui" sParam="Item">
+      <ThingName>水精</ThingName>
+      <Desc>后天五行的精华，遍布在世界各处，只要有心就能收集到。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Huo" sParam="Item">
+      <ThingName>火精</ThingName>
+      <Desc>后天五行的精华，遍布在世界各处，只要有心就能收集到。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Tu" sParam="Item">
+      <ThingName>土精</ThingName>
+      <Desc>后天五行的精华，遍布在世界各处，只要有心就能收集到。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_FengShuiLing" sParam="Item">
+      <ThingName>风水灵机</ThingName>
+      <Desc>只有在风水极佳的地方才能缓慢凝聚出来的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_FengShuiSha" sParam="Item">
+      <ThingName>风水煞力</ThingName>
+      <Desc>只有在风水极差的地方才能缓慢凝聚出来的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Chun" sParam="Item">
+      <ThingName>萌发之精华</ThingName>
+      <Desc>四季流转时，天地之间自然而生的精华，对应春日万物萌发之力。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Xia" sParam="Item">
+      <ThingName>盛放之精华</ThingName>
+      <Desc>四季流转时，天地之间自然而生的精华，对应夏日万物盛放之力。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Qiu" sParam="Item">
+      <ThingName>衰亡之精华</ThingName>
+      <Desc>四季流转时，天地之间自然而生的精华，对应秋日万物衰亡之力。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Dong" sParam="Item">
+      <ThingName>归藏之精华</ThingName>
+      <Desc>四季流转时，天地之间自然而生的精华，对应冬日万物沉寂之力。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_YongYe" sParam="Item">
+      <ThingName>永寂之精髓</ThingName>
+      <Desc>永夜之中弥漫在天地间的奇特精华，其来历成迷，似乎与本方世界格格不入。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_JiaoLongYuanJing" sParam="Item">
+      <ThingName>蛟龙元精</ThingName>
+      <Desc>蕴含蛟龙生命奥秘的精华，对体修之人有极佳的借鉴作用。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XiongFengYuanJing" sParam="Item">
+      <ThingName>凶凤元精</ThingName>
+      <Desc>蕴含凶凤生命奥秘的精华，对体修之人有极佳的借鉴作用。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_ZhuLongYuanJing" sParam="Item">
+      <ThingName>烛龙元精</ThingName>
+      <Desc>蕴含烛龙生命奥秘的精华，对体修之人有极佳的借鉴作用。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_GuShouJingXue" sParam="Item">
+      <ThingName>古兽精血</ThingName>
+      <Desc>上古之兽的一滴精血，蕴含上古之兽躯体强大的奥秘。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_GuShouGuFen" sParam="Item">
+      <ThingName>古兽骨粉</ThingName>
+      <Desc>上古之兽的一些骨质粉末，蕴含上古之兽躯体强大的奥秘。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_DaYaoYuanJing" sParam="Item">
+      <ThingName>大妖元精</ThingName>
+      <Desc>修为高深的妖兽体内的精华，也许包含有妖族身体天生强健的秘密。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_ShengMingLv1" sParam="Item">
+      <ThingName>生机精华</ThingName>
+      <Desc>纯粹的生机精华，最能补益体魄。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_ShengMingLv2" sParam="Item">
+      <ThingName>生命本源</ThingName>
+      <Desc>后天生命最初的一丝本源精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_ShengMingLv3" sParam="Item">
+      <ThingName>造化命元</ThingName>
+      <Desc>天地间自然蕴生的生命之息。亦是先天生命的起源。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_SiWang" sParam="Item">
+      <ThingName>死灵之息</ThingName>
+      <Desc>生灵消亡后，一部分生命本源归散天地，另一部分便会异变为此物。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_WuHui" sParam="Item">
+      <ThingName>污秽之精华</ThingName>
+      <Desc>此物虽出处晦涩，但亦为众生阴浊凝聚，隐含轮回堕变的玄妙。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_WuXing" sParam="Item">
+      <ThingName>无形之精</ThingName>
+      <Desc>一种奇特的精华，无形无体，却又真实存在，可以自无形之物中萃取。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XianDaoJingHua" sParam="Item">
+      <ThingName>仙道精华</ThingName>
+      <Desc>金丹法修行者以灵气加工天地间各种精华所生产物的总称，由于受到灵气所染，这些精华对体修而言无法生效。如果强行以此物淬炼躯体，则会因灵气排斥效应化散该部位的炼体之功，使之返归为最初的状态。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XianSui" sParam="Item">
+      <ThingName>仙髓</ThingName>
+      <Desc>金丹法修行者所凝聚仙体的精华。此物极其强烈的效果会对炼体者产生强烈的刺激，以此物淬炼不知道会发生什么事。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_ShenSui" sParam="Item">
+      <ThingName>神髓</ThingName>
+      <Desc>神道修行者所凝聚神体的精华。此物极其强烈的效果会对炼体者产生强烈的刺激，以此物淬炼不知道会发生什么事。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_BaBao" sParam="Item">
+      <ThingName>宇宙之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃宇宙之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_WanDao" sParam="Item">
+      <ThingName>天地开辟之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃天地开辟之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_QiQing" sParam="Item">
+      <ThingName>阴阳之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃阴阳之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_ZhouTian" sParam="Item">
+      <ThingName>时空衍生之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃时空衍生之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XuanYang" sParam="Item">
+      <ThingName>始终之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃始终之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_Jian" sParam="Item">
+      <ThingName>生灭之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃生灭之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_LingYu" sParam="Item">
+      <ThingName>万灵生发之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃万灵生发之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_WanGu" sParam="Item">
+      <ThingName>时空尽衰之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃时空尽衰之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XuanCi" sParam="Item">
+      <ThingName>天地归寂之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃天地归寂之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_QiSha" sParam="Item">
+      <ThingName>万物陨灭之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃万物陨灭之道衍化而具现出的精华。</Desc>
+    </Text>
+    <Text Name="Item_BodyPractice_XuanYin" sParam="Item">
+      <ThingName>造化之精华</ThingName>
+      <Desc>天地开辟之初，万道衍化。此乃造化之道衍化而具现出的精华。</Desc>
+    </Text>
+  </List>
+</Texts>

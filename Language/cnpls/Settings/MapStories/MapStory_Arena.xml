@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="RPGOnlineNpc">
+      <DisplayName>测试</DisplayName>
+      <Selections.0.Display>上传当前角色</Selections.0.Display>
+      <Selections.1.Display>召唤一个敌人</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+  </List>
+</Texts>

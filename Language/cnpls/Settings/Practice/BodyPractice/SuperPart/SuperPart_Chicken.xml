@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Chicken_1">
+      <Prefix>大日</Prefix>
+      <Suffix>神针</Suffix>
+      <Desc>鸡妖血脉传承中的秘体，凝聚九阳之力汇聚于喙，再赋予破灭之力。以此发动啄击，十分擅长击破灵气护盾。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+1000
+秘体灵气护盾穿透率+0.3</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Chicken_2">
+      <Prefix>天阳真形</Prefix>
+      <Suffix>冠</Suffix>
+      <Desc>鸡妖血脉传承中的秘体，以太阳之力淬炼头顶宝冠，练成此术，则淬体之时事半功倍。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>淬体速度+1</Levels.0.Desc>
+    </Text>
+    <Text Name="SuperPart_Chicken_3">
+      <Prefix>五色</Prefix>
+      <Suffix>神光</Suffix>
+      <Desc>鸡妖血脉传承中的秘体，原型乃孔雀妖圣领悟先天五行之道所炼的无根尾羽，一旦练成，无物不刷。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体法宝镇压几率+0.75</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

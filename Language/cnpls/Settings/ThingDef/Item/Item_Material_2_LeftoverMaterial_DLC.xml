@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_BambooLeftover" sParam="Item">
+      <ThingName>竹角料</ThingName>
+      <Desc>混杂了竹屑的建筑余料，可以用来铺地板或砌屋檐。
+材料五行属性系数：5
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]、[color=#000077]极小[/color]</Desc>
+      <Item.BeMaterial.NamePrefix>竹</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

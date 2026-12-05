@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Sys_Lost">
+      <DisplayName>模组丢失</DisplayName>
+    </Text>
+    <Text Name="SlotSuit_1">
+      <DisplayName>剑之意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+    </Text>
+    <Text Name="SlotSuit_2">
+      <DisplayName>法之意</DisplayName>
+      <SuitEffect.0.Description>术法能力额外增加</SuitEffect.0.Description>
+    </Text>
+    <Text Name="SlotSuit_3">
+      <DisplayName>罡之意</DisplayName>
+      <SuitEffect.0.Description>护御能力额外增加</SuitEffect.0.Description>
+    </Text>
+    <Text Name="SlotSuit_4">
+      <DisplayName>韧之意</DisplayName>
+      <SuitEffect.0.Description>稳定度额外增加</SuitEffect.0.Description>
+    </Text>
+    <Text Name="SlotSuit_5">
+      <DisplayName>衡之意</DisplayName>
+      <SuitEffect.0.Description>阵法规模额外减少</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷额外减少</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_6">
+      <DisplayName>乾天之境</DisplayName>
+      <SuitEffect.0.Description>稳定度额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_7">
+      <DisplayName>坤地之意</DisplayName>
+      <SuitEffect.0.Description>护御能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_8">
+      <DisplayName>震雷之意</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_9">
+      <DisplayName>巽风之意</DisplayName>
+      <SuitEffect.0.Description>术法能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_10">
+      <DisplayName>坎水之意</DisplayName>
+      <SuitEffect.0.Description>阵法效率额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_11">
+      <DisplayName>离火之意</DisplayName>
+      <SuitEffect.0.Description>运转能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_12">
+      <DisplayName>艮山之意</DisplayName>
+      <SuitEffect.0.Description>阵法规模额外减少</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_13">
+      <DisplayName>兑泽之意</DisplayName>
+      <SuitEffect.0.Description>阵法负荷额外减少</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_14">
+      <DisplayName>衍化先天</DisplayName>
+      <SuitEffect.0.Description>新增技能：衍化先天</SuitEffect.0.Description>
+    </Text>
+    <Text Name="SlotSuit_15">
+      <DisplayName>月隐风雷</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限额外增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_16">
+      <DisplayName>日耀天火</DisplayName>
+      <SuitEffect.0.Description>术法能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限额外增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_17">
+      <DisplayName>山水晴空</DisplayName>
+      <SuitEffect.0.Description>护御能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>护御能力增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_18">
+      <DisplayName>雷泽密云</DisplayName>
+      <SuitEffect.0.Description>护御能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限额外增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_19">
+      <DisplayName>山岳无疆</DisplayName>
+      <SuitEffect.0.Description>稳定度额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>稳定度增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_20">
+      <DisplayName>流水不息</DisplayName>
+      <SuitEffect.0.Description>稳定度额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法灵机上限额外增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_21">
+      <DisplayName>天地伊始</DisplayName>
+      <SuitEffect.0.Description>术法能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_22">
+      <DisplayName>山泽归终</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>御器能力增加</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_23">
+      <DisplayName>万物萌生</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外增加</SuitEffect.1.Description>
+      <SuitEffect.2.Description>运转能力额外增加</SuitEffect.2.Description>
+    </Text>
+    <Text Name="SlotSuit_24">
+      <DisplayName>水火湮灭</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外增加</SuitEffect.1.Description>
+      <SuitEffect.2.Description>阵法效率额外增加</SuitEffect.2.Description>
+    </Text>
+    <Text Name="SlotSuit_25">
+      <DisplayName>雷锻火炼</DisplayName>
+      <SuitEffect.0.Description>稳定度额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>护御能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>阵法规模额外降低</SuitEffect.2.Description>
+    </Text>
+    <Text Name="SlotSuit_26">
+      <DisplayName>水烙风蚀</DisplayName>
+      <SuitEffect.0.Description>稳定度额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>护御能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>阵法负荷额外降低</SuitEffect.2.Description>
+    </Text>
+    <Text Name="SlotSuit_27">
+      <DisplayName>太初</DisplayName>
+      <SuitEffect.0.Description>御器能力额外增加</SuitEffect.0.Description>
+      <SuitEffect.1.Description>术法能力额外增加</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>阵法效率额外增加</SuitEffect.3.Description>
+      <SuitEffect.4.Description>运转能力额外增加</SuitEffect.4.Description>
+      <SuitEffect.5.Description>稳定度额外增加</SuitEffect.5.Description>
+    </Text>
+    <Text Name="SlotSuit_28">
+      <DisplayName>鸿蒙</DisplayName>
+      <SuitEffect.0.Description>阵法规模额外提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>阵法灵机上限额外增加</SuitEffect.2.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_1">
+      <DisplayName>诛仙阵意</DisplayName>
+      <SuitEffect.0.Description>阵法规模提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>御器能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>术法能力额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>护御能力额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>阵法灵机上限额外增加</SuitEffect.5.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_2">
+      <DisplayName>七星荡魔阵意</DisplayName>
+      <SuitEffect.0.Description>阵法规模提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>御器能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>术法能力额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>护御能力额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>阵法灵机上限额外增加</SuitEffect.5.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_3">
+      <DisplayName>天地五方阵意</DisplayName>
+      <SuitEffect.0.Description>阵法规模提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>御器能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>术法能力额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>护御能力额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>阵法灵机上限额外增加</SuitEffect.5.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_4">
+      <DisplayName>六御仪轨阵意</DisplayName>
+      <SuitEffect.0.Description>阵法负荷提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法效率额外提高</SuitEffect.1.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_5">
+      <DisplayName>真龙阵意</DisplayName>
+      <SuitEffect.0.Description>阵法负荷提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>御器能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>术法能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>护御能力额外提高</SuitEffect.3.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_6">
+      <DisplayName>真凤阵意</DisplayName>
+      <SuitEffect.0.Description>阵法负荷提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>御器能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>术法能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>护御能力额外提高</SuitEffect.3.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_7">
+      <DisplayName>阴阳阵意</DisplayName>
+      <SuitEffect.0.Description>阵法规模提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>运转能力额外提高</SuitEffect.2.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_8">
+      <DisplayName>玄阴阵意</DisplayName>
+      <SuitEffect.0.Description>阵法规模提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>术法能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>护御能力额外提高</SuitEffect.3.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_9">
+      <DisplayName>玄金天劫阵意</DisplayName>
+      <SuitEffect.0.Description>阵法负荷提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>御器能力额外提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>护御能力额外提高</SuitEffect.2.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_10">
+      <DisplayName>先天甲乙木阵意</DisplayName>
+      <SuitEffect.0.Description>阵法规模提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>御器能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>术法能力额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>运转能力额外提高</SuitEffect.4.Description>
+    </Text>
+    <Text Name="SlotSuit_SpZhen_11">
+      <DisplayName>归墟阵意</DisplayName>
+      <SuitEffect.0.Description>阵法规模提高</SuitEffect.0.Description>
+      <SuitEffect.1.Description>阵法负荷提高</SuitEffect.1.Description>
+      <SuitEffect.2.Description>御器能力额外提高</SuitEffect.2.Description>
+      <SuitEffect.3.Description>术法能力额外提高</SuitEffect.3.Description>
+      <SuitEffect.4.Description>护御能力额外提高</SuitEffect.4.Description>
+      <SuitEffect.5.Description>稳定度额外提高</SuitEffect.5.Description>
+      <SuitEffect.6.Description>阵法效率额外提高</SuitEffect.6.Description>
+    </Text>
+  </List>
+</Texts>

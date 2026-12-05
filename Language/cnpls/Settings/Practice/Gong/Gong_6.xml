@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_6_Huo">
+      <DisplayName>九转金丹直指</DisplayName>
+      <Desc>老君嫡传真法，道门外丹术之无上宝典。修行此法不擅神通争斗，只求以外丹饵药辅佐，勇猛精进。此法共九重境界，九转功成大道坦途直指金仙。成仙前没有历练、化凡或渡劫瓶颈，但突破需要消耗精元丹、聚灵丹、通脉散、归源散、紫阳丹、血竭散、九转金丹。
+独门秘籍主要有炼丹之法、养生之法、潜力之法，也有灵气容纳之法、饮气之法、自愈之法。有独门神通造化塑体（精怪塑体）。有独门秘宝神农鼎、离地焰光旗。
+五维匹配度参数：神识6，根骨5，魅力-1，悟性6，机缘-1
+飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，为外门弟子淬体使其五维随机提升并完全痊愈，或者为弟子灌顶赐予其参悟值。
+适合担任炼丹堂堂主。</Desc>
+      <SelectDesc>此功法擅长炼丹术，每次突破需要外丹辅助。是否要选择修习此功法？</SelectDesc>
+      <Stages.0.DisplayName>九窍</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>九窍</Stages.0.Necks.0.DisplayName>
+      <Stages.0.Necks.0.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.0.Necks.0.Desc>
+      <Stages.1.DisplayName>周天</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>周天</Stages.1.Necks.0.DisplayName>
+      <Stages.1.Necks.0.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.2.DisplayName>铅汞</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>铅汞</Stages.2.Necks.0.DisplayName>
+      <Stages.2.Necks.0.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.2.Necks.0.Desc>
+      <Stages.3.DisplayName>金丸</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>金丸</Stages.3.Necks.0.DisplayName>
+      <Stages.4.DisplayName>摄御</Stages.4.DisplayName>
+      <Stages.4.Necks.0.DisplayName>摄御</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。[/color]</Stages.4.Necks.0.Desc>
+      <Stages.5.DisplayName>还珠</Stages.5.DisplayName>
+      <Stages.5.Necks.0.DisplayName>还珠</Stages.5.Necks.0.DisplayName>
+      <Stages.5.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。[/color]</Stages.5.Necks.0.Desc>
+      <Stages.6.DisplayName>婴孩</Stages.6.DisplayName>
+      <Stages.6.Necks.0.DisplayName>婴孩</Stages.6.Necks.0.DisplayName>
+      <Stages.6.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。[/color]</Stages.6.Necks.0.Desc>
+      <Stages.7.DisplayName>苦海</Stages.7.DisplayName>
+      <Stages.7.Necks.0.DisplayName>苦海</Stages.7.Necks.0.DisplayName>
+      <Stages.7.Necks.0.Desc>以元神游苦海觅天道之妙，一旦过此关，将直面天劫。</Stages.7.Necks.0.Desc>
+      <Stages.8.DisplayName>纯阳</Stages.8.DisplayName>
+      <Stages.8.Necks.0.DisplayName>纯阳</Stages.8.Necks.0.DisplayName>
+    </Text>
+  </List>
+</Texts>

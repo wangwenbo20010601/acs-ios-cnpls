@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_WuDang">
+      <Hate.0>说吧，你是来干什么的？</Hate.0>
+      <Normal.0>只要价格合理，想买什么都可以。</Normal.0>
+      <Like.0>你来了啊，这次买点什么？</Like.0>
+      <Submiss.0>稀客来了！有失远迎，还望海涵。</Submiss.0>
+      <GiftLike.0>此物正合我心意，我就不客气了！</GiftLike.0>
+      <LowValueGift.0>送我这个是什么意思？你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,393 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Story_LingZhiGet">
+      <DisplayName>历练于此</DisplayName>
+      <Desc>[NAME]来到[PLACE]，想起有传闻说此处有天地灵根生长，略微查看，发现此处地气旺盛，确实不似凡俗之地。
+[size=12][color=#007700]寻觅灵根：
+如果门派还没有找到此地的灵根，则可以寻觅灵根。如果角色功法属性生益灵根，则可能找到灵根，机缘越高越容易找到，机缘为10则必定找到；如果角色功法属性与灵根相同，则可能找到灵根，但机会只有前者的一半，机缘越高越容易找到；如果角色功法属性与灵根无关或相克，则不可能找到灵根
+布置阵法：
+角色携带青莲山的四象遮天图才能布置阵法，可以避免错过成熟时间后灵根减少、消失
+收获灵根：
+如果已经找到灵根，并且灵根已经再度成熟，则可以收获灵根，得到对应的五行灵根数个。但如果灵根成熟已超过5天，则无法得到灵根；如果灵植成熟已超过两天，则得到的灵根数量减少三分之二；如果布置了阵法，则不受前两者影响
+随便逛逛：
+得到除灵根之外的本地随机特产[/color][/size]</Desc>
+      <Selections.0.Display>寻觅灵根</Selections.0.Display>
+      <Selections.1.Display>布置阵法</Selections.1.Display>
+      <Selections.2.Display>收获灵根</Selections.2.Display>
+      <Selections.3.Display>随便逛逛</Selections.3.Display>
+      <Selections.4.Display>无视</Selections.4.Display>
+    </Text>	
+    <Text Name="Story_LingZhiBeg">
+      <DisplayName>历练于此</DisplayName>
+      <Desc>[NAME]来到[PLACE]，想起此地乃是种植天地灵根之所。
+[size=12][color=#007700]求取灵根：
+掌管灵根的门派好感度大于600或者门派已征服，且灵根已经成熟，才能求取灵根
+随便逛逛：
+得到除灵根之外的本地随机特产
+无视：
+直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>求取灵根</Selections.0.Display>
+      <Selections.1.Display>随便逛逛</Selections.1.Display>
+      <Selections.2.Display>无视</Selections.2.Display>
+    </Text>
+    <Text Name="Story_XiuLian_Jin">
+      <DisplayName>就地修炼</DisplayName>
+      <Desc>[NAME]发现此地富含充沛的金属性灵气，而且人迹罕至，是个修行的福地。
+[size=12][color=#007700]如果我方角色功法属性为木，则会受伤
+如果角色功法属性不为木，则获得修为，如果我方角色功法属性为金，则修为长进更多，如果我方角色功法属性为水，则修为大进[/color][/size]</Desc>
+      <Selections.0.Display>静坐参悟</Selections.0.Display>
+      <Selections.1.Display>静坐参悟</Selections.1.Display>
+      <Selections.2.Display>静坐参悟</Selections.2.Display>
+      <Selections.3.Display>静坐参悟     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>静坐参悟</Selections.4.Display>
+      <Selections.5.Display>无视</Selections.5.Display>
+    </Text>
+    <Text Name="Story_XiuLian_Mu">
+      <DisplayName>就地修炼</DisplayName>
+      <Desc>[NAME]发现此地富含充沛的木属性灵气，而且人迹罕至，是个修行的福地。
+[size=12][color=#007700]如果我方角色功法属性为土，则会受伤
+如果角色功法属性不为土，则获得修为，如果我方角色功法属性为木，则修为长进更多，如果我方角色功法属性为火，则修为大进[/color][/size]</Desc>
+      <Selections.0.Display>静坐参悟</Selections.0.Display>
+      <Selections.1.Display>静坐参悟</Selections.1.Display>
+      <Selections.2.Display>静坐参悟</Selections.2.Display>
+      <Selections.3.Display>静坐参悟     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>静坐参悟</Selections.4.Display>
+      <Selections.5.Display>无视</Selections.5.Display>
+    </Text>
+    <Text Name="Story_XiuLian_Shui">
+      <DisplayName>就地修炼</DisplayName>
+      <Desc>[NAME]发现此地富含充沛的水属性灵气，而且人迹罕至，是个修行的福地。
+[size=12][color=#007700]如果我方角色功法属性为火，则会受伤
+如果角色功法属性不为火，则获得修为，如果我方角色功法属性为水，则修为长进更多，如果我方角色功法属性为木，则修为大进[/color][/size]</Desc>
+      <Selections.0.Display>静坐参悟</Selections.0.Display>
+      <Selections.1.Display>静坐参悟</Selections.1.Display>
+      <Selections.2.Display>静坐参悟</Selections.2.Display>
+      <Selections.3.Display>静坐参悟     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>静坐参悟</Selections.4.Display>
+      <Selections.5.Display>无视</Selections.5.Display>
+    </Text>
+    <Text Name="Story_XiuLian_Huo">
+      <DisplayName>就地修炼</DisplayName>
+      <Desc>[NAME]发现此地富含充沛的火属性灵气，而且人迹罕至，是个修行的福地。
+[size=12][color=#007700]如果我方角色功法属性为金，则会受伤
+如果角色功法属性不为金，则获得修为，如果我方角色功法属性为火，则修为长进更多，如果我方角色功法属性为土，则修为大进[/color][/size]</Desc>
+      <Selections.0.Display>静坐参悟</Selections.0.Display>
+      <Selections.1.Display>静坐参悟</Selections.1.Display>
+      <Selections.2.Display>静坐参悟</Selections.2.Display>
+      <Selections.3.Display>静坐参悟     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>静坐参悟</Selections.4.Display>
+      <Selections.5.Display>无视</Selections.5.Display>
+    </Text>
+    <Text Name="Story_XiuLian_Tu">
+      <DisplayName>就地修炼</DisplayName>
+      <Desc>[NAME]发现此地富含充沛的土属性灵气，而且人迹罕至，是个修行的福地。
+[size=12][color=#007700]如果我方角色功法属性为水，则会受伤
+如果角色功法属性不为水，则获得修为，如果我方角色功法属性为土，则修为长进更多，如果我方角色功法属性为金，则修为大进[/color][/size]</Desc>
+      <Selections.0.Display>静坐参悟</Selections.0.Display>
+      <Selections.1.Display>静坐参悟</Selections.1.Display>
+      <Selections.2.Display>静坐参悟</Selections.2.Display>
+      <Selections.3.Display>静坐参悟     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>静坐参悟</Selections.4.Display>
+      <Selections.5.Display>无视</Selections.5.Display>
+    </Text>
+    <Text Name="HighFind_Jin">
+      <DisplayName>寻觅宝物</DisplayName>
+      <Desc>[NAME]听说此地颇有灵异，怀疑此处有通灵的宝物藏匿。
+[size=12][color=#007700]机缘越高越容易得到宝物，角色功法属性为土更易得到宝物，属性为金可以得到宝物，但机会仅为前者的一半，其余属性必然不能得到宝物；如果角色功法属性为土并且机缘为10，必定得到宝物。[/color][/size]</Desc>
+      <Selections.0.Display>寻觅宝物</Selections.0.Display>
+      <Selections.0.Tip>功法属性/机缘</Selections.0.Tip>
+      <Selections.1.Display>寻觅宝物</Selections.1.Display>
+      <Selections.1.Tip>功法属性/机缘</Selections.1.Tip>
+      <Selections.2.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.2.Display>
+      <Selections.3.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.4.Display>
+      <Selections.5.Display>寻觅宝物</Selections.5.Display>
+      <Selections.5.Tip>机缘</Selections.5.Tip>
+      <Selections.6.Display>离开</Selections.6.Display>
+    </Text>
+    <Text Name="HighFind_Mu">
+      <DisplayName>寻觅宝物</DisplayName>
+      <Desc>[NAME]听说此地颇有灵异，怀疑此处有通灵的宝物藏匿。
+[size=12][color=#007700]机缘越高越容易得到宝物，角色功法属性为水更易得到宝物，属性为木可以得到宝物，但机会仅为前者的一半，其余属性必然不能得到宝物；如果角色功法属性为水并且机缘为10，必定得到宝物。[/color][/size]</Desc>
+      <Selections.0.Display>寻觅宝物</Selections.0.Display>
+      <Selections.0.Tip>功法属性/机缘</Selections.0.Tip>
+      <Selections.1.Display>寻觅宝物</Selections.1.Display>
+      <Selections.1.Tip>功法属性/机缘</Selections.1.Tip>
+      <Selections.2.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.2.Display>
+      <Selections.3.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.4.Display>
+      <Selections.5.Display>寻觅宝物</Selections.5.Display>
+      <Selections.5.Tip>机缘</Selections.5.Tip>
+      <Selections.6.Display>离开</Selections.6.Display>
+    </Text>
+    <Text Name="HighFind_Shui">
+      <DisplayName>寻觅宝物</DisplayName>
+      <Desc>[NAME]听说此地颇有灵异，怀疑此处有通灵的宝物藏匿。
+[size=12][color=#007700]机缘越高越容易得到宝物，角色功法属性为金更易得到宝物，属性为水可以得到宝物，但机会仅为前者的一半，其余属性必然不能得到宝物；如果角色功法属性为金并且机缘为10，必定得到宝物。[/color][/size]</Desc>
+      <Selections.0.Display>寻觅宝物</Selections.0.Display>
+      <Selections.0.Tip>功法属性/机缘</Selections.0.Tip>
+      <Selections.1.Display>寻觅宝物</Selections.1.Display>
+      <Selections.1.Tip>功法属性/机缘</Selections.1.Tip>
+      <Selections.2.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.2.Display>
+      <Selections.3.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.4.Display>
+      <Selections.5.Display>寻觅宝物</Selections.5.Display>
+      <Selections.5.Tip>机缘</Selections.5.Tip>
+      <Selections.6.Display>离开</Selections.6.Display>
+    </Text>
+    <Text Name="HighFind_Huo">
+      <DisplayName>寻觅宝物</DisplayName>
+      <Desc>[NAME]听说此地颇有灵异，怀疑此处有通灵的宝物藏匿。
+[size=12][color=#007700]机缘越高越容易得到宝物，角色功法属性为木更易得到宝物，属性为火可以得到宝物，但机会仅为前者的一半，其余属性必然不能得到宝物；如果角色功法属性为木并且机缘为10，必定得到宝物。[/color][/size]</Desc>
+      <Selections.0.Display>寻觅宝物</Selections.0.Display>
+      <Selections.0.Tip>功法属性/机缘</Selections.0.Tip>
+      <Selections.1.Display>寻觅宝物</Selections.1.Display>
+      <Selections.1.Tip>功法属性/机缘</Selections.1.Tip>
+      <Selections.2.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.2.Display>
+      <Selections.3.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.4.Display>
+      <Selections.5.Display>寻觅宝物</Selections.5.Display>
+      <Selections.5.Tip>机缘</Selections.5.Tip>
+      <Selections.6.Display>离开</Selections.6.Display>
+    </Text>
+    <Text Name="HighFind_Tu">
+      <DisplayName>寻觅宝物</DisplayName>
+      <Desc>[NAME]听说此地颇有灵异，怀疑此处有通灵的宝物藏匿。
+[size=12][color=#007700]机缘越高越容易得到宝物，角色功法属性为火更易得到宝物，属性为土可以得到宝物，但机会仅为前者的一半，其余属性必然不能得到宝物；如果角色功法属性为火并且机缘为10，必定得到宝物。[/color][/size]</Desc>
+      <Selections.0.Display>寻觅宝物</Selections.0.Display>
+      <Selections.0.Tip>功法属性/机缘</Selections.0.Tip>
+      <Selections.1.Display>寻觅宝物</Selections.1.Display>
+      <Selections.1.Tip>功法属性/机缘</Selections.1.Tip>
+      <Selections.2.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.2.Display>
+      <Selections.3.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.3.Display>
+      <Selections.4.Display>寻觅宝物     [color=#FF0000](功法属性不合)[/color]</Selections.4.Display>
+      <Selections.5.Display>寻觅宝物</Selections.5.Display>
+      <Selections.5.Tip>机缘</Selections.5.Tip>
+      <Selections.6.Display>离开</Selections.6.Display>
+    </Text>
+    <Text Name="Story_MuBai">
+      <DisplayName>木白雨林</DisplayName>
+      <Desc>此地是千年木白仙人归隐之地，传闻仙人飞升后，此处就再也没有下过雨了。
+[size=12][color=#007700]求雨：
+如果角色满足元神期，并且已经习得神通求雨术或暴雨术，则得到白玉石和木雨剑
+搜索：
+不可能搜索到任何东西
+离去：
+直接离开，不会发生任何事情[/color][/size]</Desc>
+      <Selections.0.Display>求雨</Selections.0.Display>
+      <Selections.1.Display>搜索</Selections.1.Display>
+      <Selections.2.Display>离去</Selections.2.Display>
+    </Text>
+    <Text Name="Story_QiSha">
+      <DisplayName>七杀阵</DisplayName>
+      <Desc>此地被七杀阵笼罩，若无令牌妄入其中，恐怕性命难保。</Desc>
+      <Selections.0.Display>离去</Selections.0.Display>
+    </Text>
+    <Text Name="Story_JianZhong">
+      <DisplayName>剑冢</DisplayName>
+      <Desc>此处收藏有青莲剑宗历代高人的佩剑，守卫森严。若能进入其中，则有一次凭机缘获得古剑青睐的机会。
+[size=12][color=#007700]青莲剑宗好感高于600才能寻剑，机缘越高，寻得的法宝越好，每名角色都有一次寻剑机会，所寻法宝的属性必然是角色功法属性所生的属性[/color][/size]</Desc>
+      <Selections.0.Display>剑冢寻剑</Selections.0.Display>
+      <Selections.0.Tip>蜀山好感</Selections.0.Tip>
+      <Selections.1.Display>离去</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_YuJingTan">
+      <DisplayName>玉晶潭金匣宝藏</DisplayName>
+      <Desc>此处藏有魔帝付辟空的金匣宝藏，可惜宝藏被元磁之心吸住，无人能够取出。</Desc>
+      <Selections.0.Display>离去</Selections.0.Display>
+    </Text>
+    <Text Name="Story_YiJieLieFeng">
+      <DisplayName>异界裂缝</DisplayName>
+      <Desc>传说这片破碎的空间诞生于上古第二次仙魔大战，而后消失无踪，谁料时隔多年，竟然再度现世。不过此地异常凶险，如无特殊机缘，就算大罗金仙也会失陷其中。
+[size=12][color=#007700]设备时间为春节可以进入充满喜庆气息的裂缝，得到秘籍《迎春图册》，得到15000参悟值。
+设备时间为国庆节可以进入充满喜庆气息的裂缝，得到秘籍《炎黄通史》，得到50000参悟值。[/color][/size]</Desc>
+      <Selections.0.Display>充满喜庆气息的裂缝</Selections.0.Display>
+      <Selections.1.Display>充满威严气息的裂缝</Selections.1.Display>
+      <Selections.2.Display>离去</Selections.2.Display>
+    </Text>
+    <Text Name="BaoZang_LiHenHai">
+      <DisplayName>离恨海</DisplayName>
+      <Desc>想不到天地造化居然会有这么神奇的地方，真不知道此地藏有什么秘密。
+[size=12][color=#007700]如果角色满足金丹期，角色的悟性、根骨、神识均大于6，已经习得秘籍不昧真灵或者角色带有智障特质，则得到法宝-天缺神剑[/color][/size]</Desc>
+      <Selections.0.Display>进入其中</Selections.0.Display>
+      <Selections.1.Display>离去</Selections.1.Display>
+      <Selections.2.Display>离去</Selections.2.Display>
+    </Text>
+    <Text Name="BaoZang_XieDiLing">
+      <DisplayName>邪帝陵</DisplayName>
+      <Desc>此处是南方魔教教祖的陵寝，只是被九天十地灭神煞环绕，无人可以进入。</Desc>
+      <Selections.0.Display>离去</Selections.0.Display>
+    </Text>
+    <Text Name="BaoZang_TaoHuaZhang">
+      <DisplayName>万古桃花瘴</DisplayName>
+      <Desc>此地乃是南荒绝地，这些瘴气哪怕是修行有成之人也抵挡不住，吸入一口就会全身溃烂而死。只有将肉身修成非人之存在才能入其中存活。
+[size=12][color=#007700]如果角色已习得秘籍九幽返照，但没有习得秘籍灵视神观，则可以进入其中摸索，可能得到秘籍或珍贵材料，如果还没有得到秘籍《金古命集注》和《群仙录：卷二》，可能摸索出秘籍《金古命集注》和《群仙录：卷二》，机缘越高结果越好；如果角色已习得秘籍九幽返照和灵视神观，则可以进入其中找寻，必定可以得到秘籍或珍贵材料，初次找寻可以得到秘籍《金古命集注》和《群仙录：卷二》[/color][/size]</Desc>
+      <Selections.0.Display>进入其中</Selections.0.Display>
+      <Selections.1.Display>离去</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_ChiLianYuan">
+      <DisplayName>琼楼探秘</DisplayName>
+      <Desc>[NAME]按照秘法进入古仙南宫红遗留的洞府中。按照《群仙录》中记载着信息，南宫红所遗留的传承主要藏在三个地点：
+其一是琼楼仙府中枢所在的天命阁，其二是其炼器之地万宝殿，其三是其闭关参悟之处藏经楼。
+[size=12][color=#007700]进入天命阁：
+如果角色有命运之子特质，得到法宝-坤元乾坤刀
+进入万宝殿：
+如果角色炼器技能等级高于15，得到秘籍《坤离炼宝法》
+进入藏经楼：
+如果角色满足元神期，得到秘籍《秘传南宫渡厄宝录》[/color][/size]</Desc>
+      <Selections.0.Display>进入天命阁</Selections.0.Display>
+      <Selections.1.Display>进入万宝殿</Selections.1.Display>
+      <Selections.2.Display>进入藏经楼</Selections.2.Display>
+      <Selections.3.Display>离去</Selections.3.Display>
+    </Text>
+    <Text Name="BaoZang_XuanKong">
+      <DisplayName>琳琅仙府</DisplayName>
+      <Desc>[NAME]进入琳琅仙府，按照《群仙录》中指点的手法开启了仙府外围的禁制，进入仙府之中。
+[size=12][color=#007700]如果角色天谴值小于1，得到天通洞神符和秘籍《天机化运法》[/color][/size]</Desc>
+      <Selections.0.Display>搜索仙府</Selections.0.Display>
+      <Selections.1.Display>离去</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_QingLianShan">
+      <DisplayName>青莲山</DisplayName>
+      <Desc>[NAME]按照秘册指点来到南海，几经寻找，终于找到藏于万顷鲸波中的那一滴壬癸真水。[NAME]以神念触之，成功进入水中世界。一座高耸入云，色作纯青的仙山展现在眼前。远眺之下，山腰似有一竹庐，四周瑞草纷呈，云霞缭绕。然而山顶却被如墨黑云环绕，其中更有雷光闪动，十分诡异。
+[size=12][color=#007700]进入山中探索：
+如果角色满足元神期，可以得到参悟值，得到参悟值后，任何角色都无法再重复得到参悟
+前往山腰竹庐：
+修炼水、木、土、金属性功法的角色，需要分别在春、夏、秋、冬季节前来，点亮阵图的四分之一，直到四象阵图都被完全点亮，得到四象遮天图
+前往山顶查看：
+首次查看可以得到天劫之息×4[/color][/size]</Desc>
+      <Selections.0.Display>进入山中探索</Selections.0.Display>
+      <Selections.1.Display>前往山腰竹庐</Selections.1.Display>
+      <Selections.2.Display>前往山顶查看</Selections.2.Display>
+      <Selections.3.Display>离去</Selections.3.Display>
+    </Text>
+    <Text Name="BaoZang_QingLianShan1">
+      <DisplayName>山顶奇阵</DisplayName>
+      <Desc>[NAME]刚刚靠近山顶，就察觉到如狱如海的威压扑面而来，环绕在青莲山山顶的层层乌云竟然是一道被莫名力量束缚住的天劫！[NAME]胆战心惊的踏入山顶，发现整座山顶被大法力削平，其上刻画有一张无比复杂的阵图。
+[size=12][color=#007700]
+查看阵图：
+天劫之息×4[/color][/size]</Desc>
+      <Selections.0.Display>查看阵图</Selections.0.Display>
+      <Selections.1.Display>返回入口</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_QingLianShan2">
+      <DisplayName>山腰竹庐</DisplayName>
+      <Desc>[NAME]来到山腰竹庐之中，发现此处布置异常简洁，只有一张木床，一张木桌。看上去并没有什么奇异之处。[NAME]简单搜索一番，发现木桌之上似乎有什么东西在发光。
+[size=12][color=#007700]查看木桌：
+以相生属性激活阵图，修炼水、木、土、金属性功法的角色，需要分别在春、夏、秋、冬季节前来，点亮阵图的四分之一，直到四象阵图都被完全点亮，得到四象遮天图[/color][/size]</Desc>
+      <Selections.0.Display>查看木桌</Selections.0.Display>
+      <Selections.1.Display>返回入口</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_QingLianShan2_end">
+      <DisplayName>山腰竹庐</DisplayName>
+      <Desc>阵图已经被取走，这里也没什么好看的了。</Desc>
+      <Selections.0.Display>返回入口</Selections.0.Display>
+    </Text>
+    <Text Name="BaoZang_QingLianShan21">
+      <DisplayName>神秘阵图</DisplayName>
+      <Desc>[NAME]发现阵图之上有四个凹槽似乎是阵眼之类的关键所在，除去发光的凹槽外，其他三个凹槽似乎完全沉寂，无法触动。
+[size=12][color=#007700]注入法力：
+修炼水、木、土、金属性功法的角色，需要分别在春、夏、秋、冬季节前来，点亮阵图的四分之一，直到四象阵图都被完全点亮，得到四象遮天图[/color][/size]</Desc>
+      <Selections.0.Display>注入法力</Selections.0.Display>
+      <Selections.1.Display>离开桌前</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_QingLianShan3">
+      <DisplayName>山中美景</DisplayName>
+      <Desc>[NAME]循着山路进入山中，发现此山灵气值浓郁简直闻所未闻。如此庞大的洞天福地却仅仅藏于一滴水中，真的让人匪夷所思。
+[size=12][color=#007700]漫步游览：
+如果角色满足元神期，可以得到参悟值，但整个门派只能参悟一次，得到参悟值后任何角色都无法再在此处得到参悟值[/color][/size]</Desc>
+      <Selections.0.Display>漫步游览</Selections.0.Display>
+      <Selections.1.Display>返回入口</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_DengXian">
+      <DisplayName>探索遗迹</DisplayName>
+      <Desc>[NAME]听说登仙台有昔日东华帝君留下的道统，[IT]抱着试试看的心态寻觅了一番。
+[size=12][color=#007700]仔细探查：
+机缘越高越容易成功，神识低于6则不可能成功，成功探查可以得到秘宝图纸《东华秘典-紫薇剑》、造化神丹×1和随机法宝[/color][/size]</Desc>
+      <Selections.0.Display>仔细探查</Selections.0.Display>
+      <Selections.0.Tip>神识/机缘</Selections.0.Tip>
+      <Selections.1.Display>离去</Selections.1.Display>
+    </Text>
+    <Text Name="BaoZang_FeiLei">
+      <DisplayName>飞雷洞</DisplayName>
+      <Desc>听说青莲仙人曾于此闭关飞升，而且留下一个大秘密，[NAME]不禁动了好奇心，想入内一探。
+[size=12][color=#007700]青莲剑宗好感度高于600才能参观，探索过青莲山阵图才能有所发现[/color][/size]</Desc>
+      <Selections.0.Display>入内参观</Selections.0.Display>
+    </Text>
+    <Text Name="BaoZang_FeiLei1">
+      <DisplayName>蜀山委托</DisplayName>
+      <Desc>蜀山表明飞雷洞的关键乃是祖师所传一卷图册，如果能带来图册，必有厚报。
+[size=12][color=#007700]借出图册：
+需要角色身上携带从青莲山得到的四象遮天图，借出后青莲剑宗会立刻归还，青莲剑宗人情+100[/color][/size]</Desc>
+      <Selections.0.Display>借出图册</Selections.0.Display>
+	  <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+    <Text Name="LingWu_DanXia">
+      <DisplayName>丹霞落日</DisplayName>
+      <Desc>[NAME]在丹霞绝壁看万千霞光自云海喷涌，倍感震撼。
+[size=12][color=#007700]
+参悟：
+如果角色满足结丹期，悟性大于6，则可以成功参悟。如果角色功法属性为木，则习得秘籍松影千霞；如果角色功法属性为水，则习得秘籍紫霞丹霄[/color][/size]</Desc>
+      <Selections.0.Display>参悟</Selections.0.Display>
+      <Selections.0.Tip>悟性/境界</Selections.0.Tip>
+      <Selections.1.Display>参悟</Selections.1.Display>
+      <Selections.1.Tip>悟性/境界</Selections.1.Tip>
+      <Selections.2.Display>欣赏美景</Selections.2.Display>
+    </Text>
+    <Text Name="LingWu_JiuHua1">
+      <DisplayName>潜龙之地</DisplayName>
+      <Desc>[NAME]站立在潜龙渊之前，遥想上古之时，大能于此放牧神龙的绝世风姿，忍不住神往。
+[size=12][color=#007700]需要角色悟性大于8，可以记下龙纹，此后需要前往凤栖崖参悟凤纹，从而习得秘籍龙凤宝典；如果已经记下凤纹，则可以参悟龙纹习得秘籍龙凤宝典[/color][/size]</Desc>
+      <Selections.0.Display>若有所获</Selections.0.Display>
+      <Selections.1.Display>参悟</Selections.1.Display>
+      <Selections.2.Display>欣赏美景</Selections.2.Display>
+    </Text>
+    <Text Name="LingWu_JiuHua2">
+      <DisplayName>凤栖之地</DisplayName>
+      <Desc>[NAME]站在凤栖崖上的几颗早已石化的梧桐神木面前略有感慨，恍惚之中似乎听到有凤鸣在耳畔啼响。
+[size=12][color=#007700]需要角色悟性大于8，可以记下凤纹，此后需要前往潜龙渊参悟龙纹，从而习得秘籍龙凤宝典；如果已经记下龙纹，则可以参悟凤纹习得秘籍龙凤宝典[/color][/size]</Desc>
+      <Selections.0.Display>若有所获</Selections.0.Display>
+      <Selections.1.Display>参悟</Selections.1.Display>
+      <Selections.2.Display>欣赏美景</Selections.2.Display>
+    </Text>
+    <Text Name="LingWu_LongHu">
+      <DisplayName>飞流瀑</DisplayName>
+      <Desc>[NAME]见飞流瀑万丈白练从天而降的威势不禁乍舌，其澎湃的冲击力比起金丹期的修真者全力一击也不遑多让。
+[size=12][color=#007700]如果角色御器技能等级大于10，则习得秘籍奔流剑意；如果角色气感技能等级大于10，则习得秘籍飞流心法
+由于两秘籍均为水属性，因此不建议火属性角色进行参悟[/color][/size]</Desc>
+      <Selections.0.Display>若有所获</Selections.0.Display>
+      <Selections.0.Tip>御器</Selections.0.Tip>
+      <Selections.1.Display>若有所获</Selections.1.Display>
+      <Selections.1.Tip>气感</Selections.1.Tip>
+      <Selections.2.Display>欣赏美景</Selections.2.Display>
+    </Text>
+    <Text Name="Story_TianJi">
+      <DisplayName>奇特空洞</DisplayName>
+      <Desc>这是一处在龙脉洞窟中到处可见的空洞，虽然看上去平平无奇，但却有一种奇特的违和感。如果不是对龙脉洞窟十分了解的人绝对察觉不出来。这处空洞入口有一些似乎是天然的纹理，看上去十分奇特。
+[size=12][color=#007700]探查：
+没有意义，需要派修炼《太上忘情道》的角色调查天极老祖遗蜕后，才能参悟石壁或者查看造化玉籽
+参悟石壁：
+如果在极天宫之托中，选择将天极老祖遗蜕留在原地，则雅艺高于15，悟性高于8，满足元神期的角色可以参悟石壁，得到参悟值，修炼《太上忘情道》的角色得到的参悟值是修炼其他功法的角色的五倍，每人只可参悟一次
+查看造化玉籽：
+完成极天宫的任务后可以反复来此采集造化玉籽，得到造化玉籽×1，采集后造化玉籽需要一年时间才能再次凝结[/color][/size]</Desc>
+      <Selections.0.Display>探查</Selections.0.Display>
+      <Selections.1.Display>参悟石壁</Selections.1.Display>
+      <Selections.1.Tip>境界/雅艺/悟性</Selections.1.Tip>
+      <Selections.2.Display>查看造化玉籽</Selections.2.Display>
+      <Selections.3.Display>离去</Selections.3.Display>
+    </Text>
+    <Text Name="Story_HighFind_SpPlace">
+      <DisplayName>寻找机缘</DisplayName>
+      <Desc>[NAME]来到[PLACE]，以试图寻找一些机缘。
+[size=12][color=#007700]寻找机缘：
+机缘越高越容易成功。
+对于龙台，如果门派没有召唤过凶凤，且门派中没有凤纹古玉，成功后得到凤纹古玉，失败则重伤；如果门派召唤过凶凤，或门派中有凤纹古玉，则成功率巨幅降低，成功后得到法宝、丹药、秘籍或珍贵材料，失败则重伤。
+对于仙魔战场，如果门派没有召唤过烛龙，且门派中没有黑白色的古玉，成功后得到黑白色的古玉，失败则重伤；如果门派召唤过烛龙，或门派中有黑白色的古玉，则成功率巨幅降低，成功后得到法宝、丹药、秘籍或珍贵材料，失败则重伤。
+离开：
+直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>寻找机缘</Selections.0.Display>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

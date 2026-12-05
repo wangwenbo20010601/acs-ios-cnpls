@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="OutSpread_Start">
+      <DisplayName>重建代理势力</DisplayName>
+      <Desc>这里百姓以前都在供奉太一门，现在无人可供奉，不少人失去了职业。
+[size=12][color=#007700]解锁地点岭南，这是一个无需影响力就可以入驻的代理点[/color][/size]</Desc>
+      <Selections.0.Display>一问究竟</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_Accelerate">
+      <DisplayName>劳作事件</DisplayName>
+      <Desc>代理人[NAME]监督劳作归来。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_TreasureHunt">
+      <DisplayName>寻珍事件</DisplayName>
+      <Desc>代理人[NAME]寻珍归来。</Desc>
+      <Selections.0.Display>查看结果</Selections.0.Display>
+    </Text>
+    <Text Name="Outs1">
+      <DisplayName>在路上</DisplayName>
+      <Desc>代理人[NAME]遇到了抢劫。
+[size=12][color=#007700]送点灵石：
+代理人出发前携带的灵石-100
+说服：
+代理人到达代理点的时间推迟[/color][/size]</Desc>
+      <Selections.0.Display>送点灵石</Selections.0.Display>
+      <Selections.1.Display>说服</Selections.1.Display>
+    </Text>
+    <Text Name="Outs2">
+      <DisplayName>在路上</DisplayName>
+      <Desc>代理人[NAME]遇到一群流民。他们无家可归，十分可怜。
+[size=12][color=#007700][size=12][color=#007700]送点灵石：
+代理人出发前携带的灵石-100，难民跟随代理人一同前往代理点
+说服：
+代理人到达代理点的时间推迟[/color][/size][/color][/size]</Desc>
+      <Selections.0.Display>送点灵石</Selections.0.Display>
+      <Selections.1.Display>说服</Selections.1.Display>
+    </Text>
+    <Text Name="Outs3">
+      <DisplayName>在路上</DisplayName>
+      <Desc>代理人[NAME]遇到几个散修在欺负几个农民。
+[size=12][color=#007700][size=12][color=#007700]送点灵石：
+代理人出发前携带的灵石-100
+说服：
+代理人到达代理点的时间推迟[/color][/size][/color][/size]</Desc>
+      <Selections.0.Display>送点灵石</Selections.0.Display>
+      <Selections.1.Display>说服</Selections.1.Display>
+      <Selections.2.Display>装作没看见</Selections.2.Display>
+    </Text>
+    <Text Name="CollectFaith">
+      <DisplayName>收集信仰</DisplayName>
+      <Desc>在此地有我们的信徒，可收集信仰。
+[size=12][color=#007700]角色得到等同于信仰值和怨念值的参悟值，清空此地信仰值和怨念值，不受角色学习速度影响[/color][/size]</Desc>
+      <Selections.0.Display>收集</Selections.0.Display>
+    </Text>
+    <Text Name="OutSpread_GoodMood">
+      <DisplayName>绿楼坊</DisplayName>
+      <Desc>绿楼坊可供修仙弟子娱乐。</Desc>
+      <Selections.0.Display>娱乐</Selections.0.Display>
+    </Text>
+  </List>
+</Texts>

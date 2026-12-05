@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SlightlyFear">
+      <DisplayName>有点恐惧</DisplayName>
+      <SingleFormat.0>对其他动物感到{0}</SingleFormat.0>
+      <SingleFormat.1>对新的环境感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="Fear">
+      <DisplayName>恐惧</DisplayName>
+      <SingleFormat.0>对周围的人类感到{0}</SingleFormat.0>
+    </Text>
+    <Text Name="GreatlyFear">
+      <DisplayName>非常恐惧</DisplayName>
+      <SingleFormat.0>想起的天敌，感到{0}</SingleFormat.0>
+      <SingleFormat.1>想起惨遭杀害的同伴，感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="SlightlyHappy">
+      <DisplayName>有点高兴</DisplayName>
+      <SingleFormat.0>想起了晴天，感到{0}</SingleFormat.0>
+      <SingleFormat.1>想起了好吃的东西，感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="Happy">
+      <DisplayName>高兴</DisplayName>
+      <SingleFormat.0>对目前的环境感到{0}</SingleFormat.0>
+    </Text>
+    <Text Name="GreatlyHappy">
+      <DisplayName>非常高兴</DisplayName>
+      <SingleFormat.0>想起与亲人重逢的时刻，感到{0}</SingleFormat.0>
+    </Text>
+    <Text Name="SlightlyAnger">
+      <DisplayName>有点愤怒</DisplayName>
+      <SingleFormat.0>对时不时路过的人感到{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Anger">
+      <DisplayName>愤怒</DisplayName>
+      <SingleFormat.0>回想起只身涉险的同类，感到{0}</SingleFormat.0>
+    </Text>
+    <Text Name="GreatlyAnger">
+      <DisplayName>非常愤怒</DisplayName>
+      <SingleFormat.0>想起与其他动物争抢地盘的日子，感到{0}</SingleFormat.0>
+      <SingleFormat.1>想起以前欺负过自己的同类，感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="SlightlyWorry">
+      <DisplayName>有点担忧</DisplayName>
+      <SingleFormat.0>想起路过的陌生人，感到{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Worry">
+      <DisplayName>担忧</DisplayName>
+      <SingleFormat.0>想起深不见底的河流，感到{0}</SingleFormat.0>
+      <SingleFormat.1>想起在峡谷边缘奔跑，感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="GreatlyWorry">
+      <DisplayName>非常担忧</DisplayName>
+      <SingleFormat.0>想起生死攸关的野外生存，感到{0}</SingleFormat.0>
+      <SingleFormat.1>想起曾经差点被人捕杀，感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="SlightlyMiss">
+      <DisplayName>有点思念</DisplayName>
+      <SingleFormat.0>突然{0}几个模糊的身影</SingleFormat.0>
+      <SingleFormat.1>突然{0}模糊的风景</SingleFormat.1>
+    </Text>
+    <Text Name="Miss">
+      <DisplayName>思念</DisplayName>
+      <SingleFormat.0>突然对在野外生活的日子感到{0}</SingleFormat.0>
+      <SingleFormat.1>突然对几个同伴的身影感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="GreatlyMiss">
+      <DisplayName>非常思念</DisplayName>
+      <SingleFormat.0>脑海中浮现出亲属的模样，感到{0}</SingleFormat.0>
+      <SingleFormat.1>脑海中浮现出清澈的小溪，感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="Peace">
+      <DisplayName>平静</DisplayName>
+      <SingleFormat.0>脚踩着坚实的土地，感到{0}</SingleFormat.0>
+      <SingleFormat.1>望着来往的生灵，感到{0}</SingleFormat.1>
+    </Text>
+    <Text Name="Eruption">
+      <DisplayName>躁动</DisplayName>
+      <SingleFormat.0>在本能的驱使下，感到{0}</SingleFormat.0>
+    </Text>
+    <Text Name="Regret">
+      <DisplayName>后悔</DisplayName>
+      <SingleFormat.0>想起{0}的事，梅花便落了下来</SingleFormat.0>
+      <SingleFormat.1>想起{0}的事，梅花便落满南山</SingleFormat.1>
+    </Text>
+  </List>
+</Texts>

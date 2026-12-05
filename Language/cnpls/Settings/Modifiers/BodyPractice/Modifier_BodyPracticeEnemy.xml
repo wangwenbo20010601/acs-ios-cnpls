@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_BodyPractice_Boss_BaseValue">
+      <DisplayName>体修大能保底属性</DisplayName>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_BaseFightValue">
+      <DisplayName>体修大能战斗保底属性</DisplayName>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Atk">
+      <DisplayName>威</DisplayName>
+      <Desc>此人秘体摧山填海，威力无比（秘体威力全局倍数+10，秘体威力全局加值+50000）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Def">
+      <DisplayName>韧</DisplayName>
+      <Desc>此人秘体无物可破，坚韧无比（秘体坚韧全局倍数+10，秘体坚韧全局加值+50000）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Dodge">
+      <DisplayName>避</DisplayName>
+      <Desc>此人行动敏捷，灵动无影（战斗闪避+0.1）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_CatchFabao">
+      <DisplayName>夺</DisplayName>
+      <Desc>此人手法精妙，非常擅长镇压法宝（秘体法宝镇压概率全局加值+0.15，法宝镇压真炁消耗率-1）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_ArmorPenetration">
+      <DisplayName>穿</DisplayName>
+      <Desc>此人运劲巧妙，非常擅长穿透灵气护盾造成伤害（秘体灵气护盾穿透全局加值+0.15）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Boss_Strong">
+      <DisplayName>壮</DisplayName>
+      <Desc>此人肉体无比强壮，精深也异常强韧，不惧疼痛（疼痛极限+3，身体强大系数+3）。</Desc>
+    </Text>
+  </List>
+</Texts>

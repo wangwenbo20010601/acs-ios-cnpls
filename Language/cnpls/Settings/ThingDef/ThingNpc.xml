@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Npc_Puppet" sParam="Npc">
+      <Desc>一个傀儡</Desc>
+    </Text>
+  </List>
+</Texts>

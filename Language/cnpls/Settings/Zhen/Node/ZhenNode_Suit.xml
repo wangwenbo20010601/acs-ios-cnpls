@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="zhuxian_0">
+      <DisplayName>诛仙阵枢</DisplayName>
+    </Text>
+    <Text Name="zhuxian_1">
+      <DisplayName>诛仙</DisplayName>
+    </Text>
+    <Text Name="zhuxian_2">
+      <DisplayName>戮仙</DisplayName>
+    </Text>
+    <Text Name="zhuxian_3">
+      <DisplayName>陷仙</DisplayName>
+    </Text>
+    <Text Name="zhuxian_4">
+      <DisplayName>绝仙</DisplayName>
+    </Text>
+    <Text Name="qixing_0">
+      <DisplayName>天权</DisplayName>
+    </Text>
+    <Text Name="qixing_1">
+      <DisplayName>天枢</DisplayName>
+    </Text>
+    <Text Name="qixing_2">
+      <DisplayName>天璇</DisplayName>
+    </Text>
+    <Text Name="qixing_3">
+      <DisplayName>天玑</DisplayName>
+    </Text>
+    <Text Name="qixing_4">
+      <DisplayName>玉衡</DisplayName>
+    </Text>
+    <Text Name="qixing_5">
+      <DisplayName>开阳</DisplayName>
+    </Text>
+    <Text Name="qixing_6">
+      <DisplayName>摇光</DisplayName>
+    </Text>
+    <Text Name="wufang_0">
+      <DisplayName>天地五方灵枢</DisplayName>
+    </Text>
+    <Text Name="wufang_1">
+      <DisplayName>素色云界</DisplayName>
+    </Text>
+    <Text Name="wufang_2">
+      <DisplayName>青莲宝色</DisplayName>
+    </Text>
+    <Text Name="wufang_3">
+      <DisplayName>真武皂雕</DisplayName>
+    </Text>
+    <Text Name="wufang_4">
+      <DisplayName>离地焰光</DisplayName>
+    </Text>
+    <Text Name="wufang_5">
+      <DisplayName>戊己杏黄</DisplayName>
+    </Text>
+    <Text Name="liuyu_0">
+      <DisplayName>玄穹昊天玉皇仪轨</DisplayName>
+    </Text>
+    <Text Name="liuyu_1">
+      <DisplayName>勾陈上宫天皇仪轨</DisplayName>
+    </Text>
+    <Text Name="liuyu_2">
+      <DisplayName>北极紫薇太皇仪轨</DisplayName>
+    </Text>
+    <Text Name="liuyu_3">
+      <DisplayName>东极太乙救苦仪轨</DisplayName>
+    </Text>
+    <Text Name="liuyu_4">
+      <DisplayName>神宵玉清长生仪轨</DisplayName>
+    </Text>
+    <Text Name="liuyu_5">
+      <DisplayName>承天效法后土仪轨</DisplayName>
+    </Text>
+    <Text Name="longxing_0">
+      <DisplayName>逆鳞之印</DisplayName>
+    </Text>
+    <Text Name="longxing_1">
+      <DisplayName>龙角之印</DisplayName>
+    </Text>
+    <Text Name="longxing_2">
+      <DisplayName>龙角之印</DisplayName>
+    </Text>
+    <Text Name="longxing_3">
+      <DisplayName>龙爪之印</DisplayName>
+    </Text>
+    <Text Name="longxing_4">
+      <DisplayName>龙爪之印</DisplayName>
+    </Text>
+    <Text Name="longxing_5">
+      <DisplayName>龙鳞之印</DisplayName>
+    </Text>
+    <Text Name="longxing_6">
+      <DisplayName>龙爪之印</DisplayName>
+    </Text>
+    <Text Name="longxing_7">
+      <DisplayName>龙爪之印</DisplayName>
+    </Text>
+    <Text Name="longxing_8">
+      <DisplayName>龙尾之印</DisplayName>
+    </Text>
+    <Text Name="fengjian_0">
+      <DisplayName>真焱之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_1">
+      <DisplayName>烬灭之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_2">
+      <DisplayName>蔽天之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_3">
+      <DisplayName>玄骨之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_4">
+      <DisplayName>炽羽之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_5">
+      <DisplayName>炽羽之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_6">
+      <DisplayName>玄骨之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_7">
+      <DisplayName>炽羽之御</DisplayName>
+    </Text>
+    <Text Name="fengjian_8">
+      <DisplayName>炽羽之御</DisplayName>
+    </Text>
+    <Text Name="yinyang_0">
+      <DisplayName>阴阳混沌天道</DisplayName>
+    </Text>
+    <Text Name="yinyang_1">
+      <DisplayName>天道之阴律</DisplayName>
+    </Text>
+    <Text Name="yinyang_2">
+      <DisplayName>天道之阳律</DisplayName>
+    </Text>
+    <Text Name="sanyin_0">
+      <DisplayName>天阴绝道</DisplayName>
+    </Text>
+    <Text Name="sanyin_1">
+      <DisplayName>地阴绝命</DisplayName>
+    </Text>
+    <Text Name="sanyin_2">
+      <DisplayName>人阴绝运</DisplayName>
+    </Text>
+    <Text Name="bamen_0">
+      <DisplayName>开门</DisplayName>
+    </Text>
+    <Text Name="bamen_1">
+      <DisplayName>休门</DisplayName>
+    </Text>
+    <Text Name="bamen_2">
+      <DisplayName>生门</DisplayName>
+    </Text>
+    <Text Name="bamen_3">
+      <DisplayName>死门</DisplayName>
+    </Text>
+    <Text Name="bamen_4">
+      <DisplayName>惊门</DisplayName>
+    </Text>
+    <Text Name="bamen_5">
+      <DisplayName>伤门</DisplayName>
+    </Text>
+    <Text Name="bamen_6">
+      <DisplayName>杜门</DisplayName>
+    </Text>
+    <Text Name="bamen_7">
+      <DisplayName>景门</DisplayName>
+    </Text>
+    <Text Name="jiayimuzhen_0">
+      <DisplayName>玄木之干</DisplayName>
+    </Text>
+    <Text Name="jiayimuzhen_1">
+      <DisplayName>玄木之冠</DisplayName>
+    </Text>
+    <Text Name="jiayimuzhen_2">
+      <DisplayName>玄木之枝</DisplayName>
+    </Text>
+    <Text Name="jiayimuzhen_3">
+      <DisplayName>玄木之叶</DisplayName>
+    </Text>
+    <Text Name="jiayimuzhen_4">
+      <DisplayName>玄木之根</DisplayName>
+    </Text>
+    <Text Name="wushan_0">
+      <DisplayName>岱舆之形</DisplayName>
+    </Text>
+    <Text Name="wushan_1">
+      <DisplayName>员峤之形</DisplayName>
+    </Text>
+    <Text Name="wushan_2">
+      <DisplayName>方壶之形</DisplayName>
+    </Text>
+    <Text Name="wushan_3">
+      <DisplayName>瀛洲之形</DisplayName>
+    </Text>
+    <Text Name="wushan_4">
+      <DisplayName>蓬莱之形</DisplayName>
+    </Text>
+  </List>
+</Texts>

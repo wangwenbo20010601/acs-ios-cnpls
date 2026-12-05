@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="Secrets_Gong2">
+      <DisplayName>道统现世</DisplayName>
+      <Desc>[NAME]来到[PLACE]，发现此处竟然是《己寅九冲多宝真解》的道统传承，传承被一座前古仙阵围绕，似乎是古代仙人为挑选适合道统的传承者而设置的封印。阵法之中电光流转，似乎蕴含莫大的神通法力。
+[size=12][color=#007700]强行夺取：
+如果角色满足元神期，则有三分之一概率成功，门派声望+200，得到天道神丹，解锁功法《己寅九冲多宝真解》；如果角色满足元神期，但夺取失败，则道统消失，门派声望+100；如果角色不足元神期，则受伤，门派声望-300
+接受传承：
+如果角色五维与《己寅九冲多宝真解》功法匹配度高于100%，则得到天道神丹，解锁功法《己寅九冲多宝真解》
+离开：直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>强行夺取</Selections.0.Display>
+      <Selections.0.Tip>元神期 机缘</Selections.0.Tip>
+      <Selections.1.Display>接受传承</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_Gong3">
+      <DisplayName>道统现世</DisplayName>
+      <Desc>[NAME]来到[PLACE]，发现此处竟然是《七杀剑诀》的道统传承，传承被一座前古仙阵围绕，似乎是古代仙人为挑选适合道统的传承者而设置的封印。阵法之中电光流转，似乎蕴含莫大的神通法力。
+如果角色满足元神期，则有三分之一概率成功，门派声望+200，得到天道神丹，解锁功法《七杀剑诀》；如果角色满足元神期，但夺取失败，则道统消失，门派声望+100；如果角色不足元神期，则受伤，门派声望-300
+接受传承：
+如果角色五维与《七杀剑诀》功法匹配度高于100%，则得到天道神丹，解锁功法《七杀剑诀》
+离开：直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>强行夺取</Selections.0.Display>
+      <Selections.0.Tip>元神期 机缘</Selections.0.Tip>
+      <Selections.1.Display>接受传承</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_Gong4">
+      <DisplayName>道统现世</DisplayName>
+      <Desc>[NAME]来到[PLACE]，发现此处竟然是《玉清仙法》的道统传承，传承被一座前古仙阵围绕，似乎是古代仙人为挑选适合道统的传承者而设置的封印。阵法之中电光流转，似乎蕴含莫大的神通法力。
+如果角色满足元神期，则有三分之一概率成功，门派声望+200，得到天道神丹，解锁功法《玉清仙法》；如果角色满足元神期，但夺取失败，则道统消失，门派声望+100；如果角色不足元神期，则受伤，门派声望-300
+接受传承：
+如果角色五维与《玉清仙法》功法匹配度高于100%，则得到天道神丹，解锁功法《玉清仙法》
+离开：直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>强行夺取</Selections.0.Display>
+      <Selections.0.Tip>元神期 机缘</Selections.0.Tip>
+      <Selections.1.Display>接受传承</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_Gong5">
+      <DisplayName>道统现世</DisplayName>
+      <Desc>[NAME]来到[PLACE]，发现此处竟然是《偷天诀》的道统传承，传承被一座前古仙阵围绕，似乎是古代仙人为挑选适合道统的传承者而设置的封印。阵法之中电光流转，似乎蕴含莫大的神通法力。
+如果角色满足元神期，则有三分之一概率成功，门派声望+200，得到天道神丹，解锁功法《偷天诀》；如果角色满足元神期，但夺取失败，则道统消失，门派声望+100；如果角色不足元神期，则受伤，门派声望-300
+接受传承：
+如果角色五维与《偷天诀》功法匹配度高于100%，则得到天道神丹，解锁功法《偷天诀》
+离开：直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>强行夺取</Selections.0.Display>
+      <Selections.0.Tip>元神期 机缘</Selections.0.Tip>
+      <Selections.1.Display>接受传承</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_Gong6">
+      <DisplayName>道统现世</DisplayName>
+      <Desc>[NAME]来到[PLACE]，发现此处竟然是《九转金丹直指》的道统传承，传承被一座前古仙阵围绕，似乎是古代仙人为挑选适合道统的传承者而设置的封印。阵法之中电光流转，似乎蕴含莫大的神通法力。
+如果角色满足元神期，则有三分之一概率成功，门派声望+200，得到天道神丹，解锁功法《九转金丹直指》；如果角色满足元神期，但夺取失败，则道统消失，门派声望+100；如果角色不足元神期，则受伤，门派声望-300
+接受传承：
+如果角色五维与《九转金丹直指》功法匹配度高于100%，则得到天道神丹，解锁功法《九转金丹直指》
+离开：直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>强行夺取</Selections.0.Display>
+      <Selections.0.Tip>元神期 机缘</Selections.0.Tip>
+      <Selections.1.Display>接受传承</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_Gong7">
+      <DisplayName>道统现世</DisplayName>
+      <Desc>[NAME]来到[PLACE]，发现此处竟然是《太上忘情道》的道统传承，传承被一座前古仙阵围绕，似乎是古代仙人为挑选适合道统的传承者而设置的封印。阵法之中电光流转，似乎蕴含莫大的神通法力。
+如果角色满足元神期，则有三分之一概率成功，门派声望+200，得到天道神丹，解锁功法《太上忘情道》；如果角色满足元神期，但夺取失败，则道统消失，门派声望+100；如果角色不足元神期，则受伤，门派声望-300
+接受传承：
+如果角色五维与《太上忘情道》功法匹配度高于100%，则得到天道神丹，解锁功法《太上忘情道》
+离开：直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>强行夺取</Selections.0.Display>
+      <Selections.0.Tip>元神期 机缘</Selections.0.Tip>
+      <Selections.1.Display>接受传承</Selections.1.Display>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+    <Text Name="Secrets_GongRandom">
+      <DisplayName>道统现世</DisplayName>
+      <Desc>[NAME]来到[PLACE]，发现竟然有一套神妙的功法现世，不知传承自何处。
+如果角色满足元神期，则有三分之一概率成功，门派声望+200，得到天道神丹，解锁随机功法；如果角色满足元神期，但夺取失败，则道统消失，门派声望+100；如果角色不足元神期，则受伤，门派声望-300
+接受传承：
+机缘越高越容易成功，得到天道神丹，解锁随机功法
+离开：直接离开，什么也不会发生[/color][/size]</Desc>
+      <Selections.0.Display>强行夺取</Selections.0.Display>
+      <Selections.0.Tip>元神期 机缘</Selections.0.Tip>
+      <Selections.1.Display>接受传承</Selections.1.Display>
+      <Selections.1.Tip>机缘</Selections.1.Tip>
+      <Selections.2.Display>离开</Selections.2.Display>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_ShuShan">
+      <Hate.0>你来干什么？</Hate.0>
+      <Normal.0>你好，你想要交易吗？</Normal.0>
+      <Normal.1>要买点什么？</Normal.1>
+      <Like.0>说说你的要求吧，我在听。</Like.0>
+      <Submiss.0>看看有没有需要的物品？这是我们所有的珍藏。</Submiss.0>
+      <GiftLike.0>此非等闲之物，我很喜欢。</GiftLike.0>
+      <LowValueGift.0>这已经是你们唯一能拿得出手的东西了吗？真是寒碜啊。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+    </Text>
+  </List>
+</Texts>

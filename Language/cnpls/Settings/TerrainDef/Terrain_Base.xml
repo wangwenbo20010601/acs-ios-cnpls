@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="TerrainBase">
+      <DisplayName>地标基础</DisplayName>
+      <StoryDesc>道路上</StoryDesc>
+    </Text>
+    <Text Name="Null">
+      <DisplayName>无</DisplayName>
+    </Text>
+    <Text Name="Soil">
+      <DisplayName>土地</DisplayName>
+      <StoryDesc>松柏之侧,绿荫之下</StoryDesc>
+    </Text>
+    <Text Name="Soil_Sand">
+      <DisplayName>沙地</DisplayName>
+      <StoryDesc>黄沙之上</StoryDesc>
+    </Text>
+    <Text Name="Mud">
+      <DisplayName>泥地</DisplayName>
+      <StoryDesc>泥泞之中,污泥之上</StoryDesc>
+    </Text>
+    <Text Name="BlackB">
+      <DisplayName>虚空</DisplayName>
+      <StoryDesc>虚空之中</StoryDesc>
+    </Text>
+    <Text Name="WetLand">
+      <DisplayName>湿地</DisplayName>
+      <StoryDesc>泥泞之中,湿地之上</StoryDesc>
+    </Text>
+    <Text Name="FertileSoil">
+      <DisplayName>沃土</DisplayName>
+      <StoryDesc>松柏之侧,绿荫之下</StoryDesc>
+    </Text>
+    <Text Name="StoneLand">
+      <DisplayName>岩石地表</DisplayName>
+      <StoryDesc>山崖之畔,崎岖山路上</StoryDesc>
+    </Text>
+    <Text Name="SandLand">
+      <DisplayName>沙地</DisplayName>
+      <StoryDesc>山崖之畔,崎岖山路上</StoryDesc>
+    </Text>
+    <Text Name="LingSoil">
+      <DisplayName>灵土</DisplayName>
+      <StoryDesc>灵秀之所,灵气环绕中</StoryDesc>
+    </Text>
+    <Text Name="DepthDepthWater">
+      <DisplayName>深水</DisplayName>
+    </Text>
+    <Text Name="DepthWater">
+      <DisplayName>深水</DisplayName>
+    </Text>
+    <Text Name="YunHai">
+      <DisplayName>云海</DisplayName>
+    </Text>
+    <Text Name="ShallowWater">
+      <DisplayName>浅水</DisplayName>
+      <StoryDesc>湖畔树下,秀水之侧</StoryDesc>
+    </Text>
+    <Text Name="BloodWater">
+      <DisplayName>血水</DisplayName>
+      <StoryDesc>通常来自于屠杀生物</StoryDesc>
+    </Text>
+    <Text Name="DepthBloodWater">
+      <DisplayName>深血水</DisplayName>
+    </Text>
+    <Text Name="LingWater">
+      <DisplayName>灵水</DisplayName>
+      <StoryDesc>湖畔树下,秀水之侧</StoryDesc>
+    </Text>
+    <Text Name="Sand">
+      <DisplayName>沙地</DisplayName>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="TrousersBase" sParam="Item">
+      <Item.FabaoSuffix>衣,甲,御,衫</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_SummerTrousers" sParam="Item">
+      <ThingName>薄下裳</ThingName>
+      <Desc>比较透气的衣物，也可轻微御寒（透气程度：3，御寒能力：2）。</Desc>
+    </Text>
+    <Text Name="Item_SilkTrousers" sParam="Item">
+      <ThingName>清凉下裳</ThingName>
+      <Desc>清爽宽松的衣物，穿上去会觉得很凉快（透气程度：6，御寒能力：-3）。</Desc>
+    </Text>
+    <Text Name="Item_PracticeTrousers" sParam="Item">
+      <ThingName>修行下裳</ThingName>
+      <Desc>门派制式衣物，比较保暖，但是不太透气（透气程度：-2，御寒能力：5）。</Desc>
+    </Text>
+    <Text Name="Item_FormalTrousers" sParam="Item">
+      <ThingName>休闲下裳</ThingName>
+      <Desc>很日常的衣物，比较保暖，但是不透气（透气程度：-3，御寒能力：5）。</Desc>
+    </Text>
+    <Text Name="Item_WinterTrousers" sParam="Item">
+      <ThingName>厚制下裳</ThingName>
+      <Desc>做工厚实，十分保暖，但是极不透气（透气程度：-5，御寒能力：8）。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers1" sParam="Item">
+      <ThingName>龙鳞下裳</ThingName>
+      <Desc>以龙鳞编织的法衣，穿着可使护体等级及其上限+1，并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers2" sParam="Item">
+      <ThingName>阴寰下裳</ThingName>
+      <Desc>凝聚纯阴之力的法衣，穿着可使术法等级及其上限+1，并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers3" sParam="Item">
+      <ThingName>烬灭下裳</ThingName>
+      <Desc>凝聚纯阳之力的法衣，穿着可使御器等级及其上限+1，并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers4" sParam="Item">
+      <ThingName>蔽天下裳</ThingName>
+      <Desc>可以遮蔽天机的法衣，穿着可以降低道行（道行加值-8），并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers5" sParam="Item">
+      <ThingName>阳华下裳</ThingName>
+      <Desc>附有辟魔之力的法衣，穿着可以驱除心魔，提高心境（心境的基础值+15），并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers6" sParam="Item">
+      <ThingName>日炎下裳</ThingName>
+      <Desc>凝聚纯阳之力的法衣，穿着可使御器等级及其上限+1，并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers7" sParam="Item">
+      <ThingName>火浣下裳</ThingName>
+      <Desc>以异兽火光鼠之皮缝制的法衣，穿着可使护体等级及其上限+1，并有效降低火属性伤害（火属性伤害减免系数+0.05），并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers8" sParam="Item">
+      <ThingName>玄海流仙裙</ThingName>
+      <Desc>可以遮蔽天机的法衣，穿着可以降低道行（道行加值-8），并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers9" sParam="Item">
+      <ThingName>幽玄下裳</ThingName>
+      <Desc>凝聚纯阴之力的法衣，穿着可使术法等级及其上限+1，并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+    <Text Name="Item_SP_Trousers10" sParam="Item">
+      <ThingName>青鹤下裳</ThingName>
+      <Desc>附有辟魔之力的法衣，穿着可以驱除心魔，提高心境（心境的基础值+15），并可使人御风而行，十分玄妙。</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Panda">
+      <NaiveTalk>嘤嘤嘤，嘤嘤！</NaiveTalk>
+      <PeferEnvironment.PlantDesc>喜欢有竹子在附近</PeferEnvironment.PlantDesc>
+      <PeferEnvironment.LightDesc>喜欢室外</PeferEnvironment.LightDesc>
+      <PeferEnvironment.LiveDesc>只喜欢同类</PeferEnvironment.LiveDesc>
+      <PeferEnvironment.Desc>喜欢同类。喜欢室外。\n喜欢有竹子在附近。</PeferEnvironment.Desc>
+    </Text>
+  </List>
+</Texts>

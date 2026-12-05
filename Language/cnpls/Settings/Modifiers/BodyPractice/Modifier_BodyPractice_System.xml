@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="BodyPractice_Attitude_Atk">
+      <DisplayName>攻击姿态</DisplayName>
+      <Desc>全心全意攻击敌方本体，在这种姿态下，秘体的进攻性能上升25%，防御性能下降50%（秘体威力全局加成+0.25，秘体坚韧全局加成-0.5，秘体攻击命中率全局加成+0.25，秘体防御成功率全局加成-0.5）。</Desc>
+    </Text>
+    <Text Name="BodyPractice_Attitude_Normal">
+      <DisplayName>普通姿态</DisplayName>
+      <Desc>以炼体者的标准战斗方式进行战斗，各方面都能均衡发挥。</Desc>
+    </Text>
+    <Text Name="BodyPractice_Attitude_ManJi">
+      <DisplayName>蛮极战意</DisplayName>
+      <Desc>以强烈的战斗意识支配全身行动，直接突击敌人本体，大幅提高进攻力，并保持本能的防御能力。秘体的进攻性能上升30%，防御性能下降25%（秘体威力全局加成+0.30，秘体坚韧全局加成-0.25，秘体攻击命中率全局加成+0.30，秘体防御成功率全局加成-0.25）。</Desc>
+    </Text>
+    <Text Name="BodyPractice_Attitude_WangZhe">
+      <DisplayName>王者战意</DisplayName>
+      <Desc>以王道之心面对战斗，从容不迫。秘体的进攻性能上升15%，防御性能上升15%，秘体消耗下降20%（秘体威力全局加成+0.15，秘体坚韧全局加成+0.15，秘体攻击命中率全局加成+0.15，秘体防御成功率全局加成+0.15，秘体真炁消耗速度加成-0.2）。</Desc>
+    </Text>
+    <Text Name="BodyPractice_DefenseDebuff">
+      <DisplayName>虚弱</DisplayName>
+      <Desc>真炁耗尽，炼体者陷入虚弱中，全属性下降90%（秘体威力全局加成-0.95，秘体坚韧全局加成-0.95，秘体攻击命中率全局加成-0.95，秘体防御成功率全局加成-0.95）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_AngerFire">
+      <DisplayName>激狂之怒</DisplayName>
+      <Desc>回忆起封存的痛苦追忆，在一定时间内全面激化身体机能。每一层使得秘体威力全局加成+0.0025，秘体坚韧全局加成+0.0025。最高999层。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_JingXi">
+      <DisplayName>心肺过载</DisplayName>
+      <Desc>施展鲸息吐纳法后心肺过载，吐纳效率大幅度下降（额外吐纳效果加成-100）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_TunJin">
+      <DisplayName>吞尽之口</DisplayName>
+      <Desc>加速生命消耗，并从虚空中取摄元气，补充自身饥饿度（寿元流逝速度+500，饮气效率+2）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_XiuFu">
+      <DisplayName>搬运气血</DisplayName>
+      <Desc>搬运周身气血，加速伤势恢复（炼体者肉体自愈率+0.01）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_ChiYi1">
+      <DisplayName>此生倏忽</DisplayName>
+      <Desc>以斥异之体所产生的真炁运转周身，大幅提高生命消耗速度，大幅提高淬体速度（寿元流逝速度+500，淬体速度+5）。</Desc>
+    </Text>
+    <Text Name="Modifier_BodyPractice_Magic_ChiYi2">
+      <DisplayName>此生虚妄</DisplayName>
+      <Desc>以斥异之体所产生的真炁运转周身，大幅提高生命消耗速度，大幅提高淬体出现高级进化方案的可能性（寿元流逝速度+500，淬炼稀有进化方向出现概率加成+0.5，淬炼罕见进化方向出现概率加成+2，淬炼超凡进化方向出现概率加成+3，淬炼史诗进化方向出现概率加成+5）。</Desc>
+    </Text>
+  </List>
+</Texts>

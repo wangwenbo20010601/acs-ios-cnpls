@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Bear_1">
+      <Prefix>浑天气</Prefix>
+      <Suffix>腑</Suffix>
+      <Desc>上古熊妖血脉中流传下的秘体，以天劫之力淬炼心肺，一旦练成便可源源不绝的产生真炁。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体真炁恢复速度+30	</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体真炁恢复速度+60</Levels.1.Desc>
+      <Levels.2.Title>第三重</Levels.2.Title>
+      <Levels.2.Desc>秘体真炁恢复速度+120</Levels.2.Desc>
+    </Text>
+    <Text Name="SuperPart_Bear_2">
+      <Prefix>擎天碎灭</Prefix>
+      <Suffix>爪</Suffix>
+      <Desc>上古熊妖血脉中流传下的秘体，以天劫中的破灭之力淬炼双爪，有碎灭万象的威力。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体威力根本值+2500</Levels.0.Desc>
+    </Text>
+  </List>
+</Texts>

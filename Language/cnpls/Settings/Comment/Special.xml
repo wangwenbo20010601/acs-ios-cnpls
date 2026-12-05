@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SpecialZhen">
+      <Notes>关于阵法的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Title>阵法</Title>
+      <Desc>汇集众人之力为一体，此乃阵法之道的奥义。</Desc>
+    </Text>
+  </List>
+</Texts>

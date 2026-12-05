@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Story">
+  <List>
+    <Text Name="sys_getnothing">
+      <DisplayName>一无所获</DisplayName>
+      <Desc>我们没能得到任何有用的东西。</Desc>
+    </Text>
+    <Text Name="sys_noreaction">
+      <DisplayName>毫无反应</DisplayName>
+      <Desc>似乎毫无反应。</Desc>
+    </Text>
+    <Text Name="sys_brokenneck">
+      <DisplayName>顿悟</DisplayName>
+      <Desc>[NAME]突然有所感悟，久久没有反应的功法瓶颈瓶颈似乎有了松动的现象，[IT]赶紧坐了下来。</Desc>
+    </Text>
+    <Text Name="sys_openplacelink">
+      <DisplayName>初次抵达</DisplayName>
+      <Desc>第一次来到[PLACE]，[NAME]找人打探了一下周边的消息。</Desc>
+    </Text>
+    <Text Name="sys_openplace">
+      <DisplayName>解锁地点</DisplayName>
+      <Desc>多次来到[PLACE]，[NAME]对此地渐渐熟悉，发现了一个有趣的去处。</Desc>
+    </Text>
+    <Text Name="sys_test">
+      <DisplayName>顿悟</DisplayName>
+      <Desc>[NAME]突然有所感悟，久久没有反应的功法瓶颈似乎有了松动的现象，[IT]赶紧坐了下来。</Desc>
+    </Text>
+    <Text Name="Story_SoulSeach">
+      <DisplayName>搜魂</DisplayName>
+      <Desc>[NAME]对这个弥留的修行者施展了搜魂大法，试图获得一些有用的信息。
+[size=12][color=#007700]房间风水越差成功率越高，可能得到功法、秘籍或秘闻。[/color][/size]</Desc>
+    </Text>
+    <Text Name="Story_JiangDao">
+      <DisplayName>忽有所悟</DisplayName>
+      <Desc>[NAME]沉浸在玄妙之道中，</Desc>
+    </Text>
+    <Text Name="Story_TitleGold">
+      <DisplayName>成丹</DisplayName>
+      <Desc>[NAME]修为达到金丹之境，修行界的同道给予其一个称号。</Desc>
+    </Text>
+    <Text Name="Story_TitleRandom">
+      <DisplayName>渐有名号</DisplayName>
+      <Desc>[NAME]下山历练，在修行界也渐渐传开了名号。</Desc>
+    </Text>
+    <Text Name="Story_sys_BossLong_Wish">
+      <DisplayName>许愿</DisplayName>
+      <Desc>神秘洞穴中的意念似乎别具神通，可以付出一些代价来请求它做一些特殊的事。但如果不能满足它提出的要求，也会召来它的愤怒。\n警告：祭祀它会导致它出世后实力大增，并且，一旦你开始祭祀它，风水就不再能够镇压它。它的要求会随着祭祀次数的增多而越来越严苛，索取至宝甚至于索取弟子的性命都是有可能的。
+[size=12][color=#007700]祈求获得秘闻：满足要求后获得一条秘闻
+祈求灵气弥漫：满足要求后暂时提高门派灵气浓度
+祈求自我提升：满足要求后提升寿元，只能获得一次[/color][/size]</Desc>
+      <Selections.0.Display>祈求获得秘闻</Selections.0.Display>
+      <Selections.1.Display>祈求灵气弥漫</Selections.1.Display>
+      <Selections.2.Display>祈求自我提升</Selections.2.Display>
+      <Selections.3.Display>离开</Selections.3.Display>
+    </Text>
+    <Text Name="Story_sys_BossLong_WishSuccess">
+      <DisplayName>实现愿望</DisplayName>
+      <Desc>神秘洞穴很满意这次献祭，它实现了[NAME]的祈求。下一次它的要求会更严苛。</Desc>
+    </Text>
+    <Text Name="System_RobGreateBuilding">
+      <DisplayName>夺取奇观</DisplayName>
+      <Desc>[NAME]试图夺取镇派奇观中凝聚多年的精华。
+[size=12][color=#007700]夺取精华：
+如果此门派已经被征服，得到对应的奇观精华
+如果此门派没有被征服，激怒此门派，立刻开始攻击场景中我方角色[/color][/size]</Desc>
+      <Selections.0.Display>夺取精华</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="System_LearnGreateBuilding">
+      <DisplayName>参悟大道</DisplayName>
+      <Desc>传闻这座奇观中蕴含着某种阵法之道，[NAME]试图参悟该奇观中蕴含的天地法则以领悟什么。
+[size=12][color=#007700]如果角色满足在世真仙，且悟性与机缘之和大于18，阵法技能等级大于15，习得秘籍阵图《鸿蒙之阵：时空衍生》[/color][/size]</Desc>
+      <Selections.0.Display>参悟大道</Selections.0.Display>
+      <Selections.0.Tip>境界/悟性/机缘/阵法</Selections.0.Tip>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+    <Text Name="System_LearnGreateBuilding_WuDang">
+      <DisplayName>参悟大道</DisplayName>
+      <Desc>武当金殿，其中蕴含着一种玄妙的道韵，似乎在向参拜者传递着某种信息。
+[size=12][color=#007700]如果角色机缘与悟性之和高于16，且满足元神期，领悟功法《玄天真武两仪妙道》[/color][/size]</Desc>
+      <Selections.0.Display>参悟大道</Selections.0.Display>
+      <Selections.0.Tip>境界/悟性/机缘</Selections.0.Tip>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+    <Text Name="System_FightMap_ZhenWuShenXiang">
+      <DisplayName>祭拜</DisplayName>
+      <Desc>向真武大帝神像祭拜，以求取一丝神威灵引。
+[size=12][color=#007700]得到真武灵引，可以据此建造真武大帝雕像[/color][/size]</Desc>
+      <Selections.0.Display>祭拜</Selections.0.Display>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+    <Text Name="System_EnterQianKunJie">
+      <DisplayName>小乾坤界</DisplayName>
+      <Desc>由太一门密藏乾坤灵晶为核心建成的神奇建筑，其内自成空间，可以凭心念收纳取用万物。但其内有一种奇特的封界阻隔神念，任你多高的修为也无法强行查看内中详情，似乎隐藏着什么隐秘。
+[size=12][color=#007700]需要携带太一秘典且满足金丹期[/color][/size]</Desc>
+      <Selections.0.Display>神念探查</Selections.0.Display>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+    <Text Name="System_EnterQianKunJie1">
+      <DisplayName>小乾坤界</DisplayName>
+      <Desc>[NAME]简单查看了这个入口，发现封界的对面似乎是一个几尽停滞的空间，并无什么危险的迹象。</Desc>
+      <Selections.0.Display>进入其中</Selections.0.Display>
+      <Selections.1.Display>离开</Selections.1.Display>
+    </Text>
+    <Text Name="System_FightMap_NormalTalk">
+      <DisplayName>交谈</DisplayName>
+      <Desc>凡人的生活就是那么枯燥，且快乐。</Desc>
+      <Selections.0.Display>闲聊</Selections.0.Display>
+      <Selections.0.Say>近日有何新鲜事？</Selections.0.Say>
+      <Selections.1.Display>告辞</Selections.1.Display>
+    </Text>
+    <Text Name="System_FightMap_DiscipleTalk">
+      <DisplayName>交谈</DisplayName>
+      <Desc>修行之路，逆水行舟，不进则退………</Desc>
+      <Selections.0.Display>问询</Selections.0.Display>
+      <Selections.0.Say>道友，最近可有什么新鲜事？</Selections.0.Say>
+      <Selections.1.Display>告辞</Selections.1.Display>
+    </Text>
+    <Text Name="System_Tribute">
+      <DisplayName>进贡</DisplayName>
+      <Desc>[NAME]来到[PLACE]，准备收取每年的贡品。</Desc>
+      <Selections.0.Display>收取贡品</Selections.0.Display>
+      <Selections.1.Display>告辞</Selections.1.Display>
+    </Text>
+    <Text Name="System_FightMap_UnlockPlant">
+      <DisplayName>采样</DisplayName>
+      <Desc>[NAME]尝试采集此物的样本。</Desc>
+      <Selections.0.Display>采集</Selections.0.Display>
+    </Text>
+    <Text Name="System_FightMap_UnlockBuilding">
+      <DisplayName>观摩</DisplayName>
+      <Desc>[NAME]尝试了解该建筑的建造方法。</Desc>
+      <Selections.0.Display>观摩</Selections.0.Display>
+    </Text>
+    <Text Name="Story_SuperPartItem">
+      <DisplayName>参悟奥义</DisplayName>
+      <Desc>尝试参悟这块肢体中蕴含的锻体之法的奥义。</Desc>
+      <Selections.0.Display>参悟</Selections.0.Display>
+      <Selections.1.Display>放弃</Selections.1.Display>
+    </Text>
+    <Text Name="Story_Fight">
+      <DisplayName>切磋技艺</DisplayName>
+      <Desc>让弟子们在此处切磋技艺。不会产生伤亡。</Desc>
+      <Selections.0.Display>比武</Selections.0.Display>
+      <Selections.1.Display>算了</Selections.1.Display>
+    </Text>
+  </List>
+</Texts>

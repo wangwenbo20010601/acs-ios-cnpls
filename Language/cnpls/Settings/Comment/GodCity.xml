@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="GodCityGod_Gong_1">
+      <Title>神国 - 《九天应元雷声普化玉书》</Title>
+      <Desc>以《九天应元雷声普化玉书》开辟出的神国。</Desc>
+    </Text>
+    <Text Name="GodCityGod_Gong_2">
+      <Title>神国 - 《诸天八部成就法》</Title>
+      <Desc>以《诸天八部成就法》开辟出的神国。</Desc>
+    </Text>
+    <Text Name="GodCityGod_Gong_3">
+      <Title>神国 - 幽冥十方太乙救苦经</Title>
+      <Desc>以《幽冥十方太乙救苦经》开辟出的神国。</Desc>
+    </Text>
+  </List>
+</Texts>

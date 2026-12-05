@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_HeHuan">
+      <Hate.0>怎么又是你？</Hate.0>
+      <Hate.1>别跟我说话，我有洁癖。</Hate.1>
+      <Hate.2>快点，再多看你一眼我就瞎了。</Hate.2>
+      <Normal.0>哦，你好。你要干啥？</Normal.0>
+      <Normal.1>快点，一会我还要去洗澡。</Normal.1>
+      <Like.0>来，随便逛，看中了哪个弟子跟我说一下。</Like.0>
+      <Like.1>哎呀，什么风把你吹来了啊？</Like.1>
+      <Submiss.0>哎呀，仙人你来了啊，是要买东西？送东西？还是...？</Submiss.0>
+      <Submiss.1>哎呦，看看谁来了，姑娘们，出来接客！</Submiss.1>
+      <GiftLike.0>居然知道我喜欢这个，看来我们是有缘人啊。</GiftLike.0>
+      <GiftLike.1>突然有点心动，这个...我拿走了啊。</GiftLike.1>
+      <LowValueGift.0>那个谁？快把这个拿走，别让我再看见了。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+      <LowValueGift.1>真是低俗的礼物。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.1>
+      <LowValueGift.2>这东西真是玷污了本派的仪容。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.2>
+    </Text>
+  </List>
+</Texts>

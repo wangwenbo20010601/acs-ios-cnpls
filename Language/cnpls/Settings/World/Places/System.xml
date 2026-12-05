@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="_OnTheWay">
+      <DisplayName>路上</DisplayName>
+    </Text>
+    <Text Name="_GodOnTheWay">
+      <DisplayName>神在路上</DisplayName>
+    </Text>
+    <Text Name="_InMap">
+      <DisplayName>场景</DisplayName>
+    </Text>
+    <Text Name="_StayFree">
+      <DisplayName>四处历练，行踪不定</DisplayName>
+    </Text>
+    <Text Name="Place_OldSchool">
+      <DisplayName>老门派</DisplayName>
+    </Text>
+    <Text Name="_TestMap">
+      <DisplayName>路上</DisplayName>
+    </Text>
+    <Text Name="_LOSTPALCE">
+      <DisplayName>失落之地(模组丢失)</DisplayName>
+    </Text>
+  </List>
+</Texts>

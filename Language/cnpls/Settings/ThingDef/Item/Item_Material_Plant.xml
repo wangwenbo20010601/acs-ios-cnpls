@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_Grass" sParam="Item">
+      <ThingName>草</ThingName>
+      <Desc>一捆干草。
+炼宝物理标签：[color=#000077]柔软2[/color]、[color=#000077]轻盈2[/color]、[color=#000077]松散1[/color]</Desc>
+      <Item.FabaoSuffix>绳,索,草</Item.FabaoSuffix>
+      <Item.BeMaterial.NamePrefix>草</Item.BeMaterial.NamePrefix>
+    </Text>
+  </List>
+</Texts>

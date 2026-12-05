@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="t1">
+      <DisplayName>普通天气</DisplayName>
+      <Desc>普通天气</Desc>
+    </Text>
+    <Text Name="t2">
+      <DisplayName>罕见天气</DisplayName>
+      <Desc>罕见天气</Desc>
+    </Text>
+    <Text Name="t3">
+      <DisplayName>宝物坠落</DisplayName>
+      <Desc>宝物坠落</Desc>
+    </Text>
+    <Text Name="t8">
+      <DisplayName>弟子引荐</DisplayName>
+      <Desc>弟子引荐</Desc>
+    </Text>
+    <Text Name="t_vistor">
+      <DisplayName>访客事件</DisplayName>
+      <Desc>访客事件</Desc>
+    </Text>
+    <Text Name="t5">
+      <DisplayName>野兽进攻</DisplayName>
+      <Desc>野兽进攻</Desc>
+    </Text>
+    <Text Name="t6">
+      <DisplayName>敌人来袭</DisplayName>
+      <Desc>敌人来袭</Desc>
+    </Text>
+    <Text Name="t7">
+      <DisplayName>妖兽袭击</DisplayName>
+      <Desc>妖兽袭击</Desc>
+    </Text>
+    <Text Name="s_fabao">
+      <DisplayName>秘闻-法宝出土</DisplayName>
+      <Desc>秘闻-法宝出土</Desc>
+    </Text>
+    <Text Name="s_miji">
+      <DisplayName>秘闻-秘籍出土</DisplayName>
+      <Desc>秘闻-秘籍出土</Desc>
+    </Text>
+    <Text Name="s_daotong">
+      <DisplayName>秘闻-道统现世</DisplayName>
+      <Desc>秘闻-道统现世</Desc>
+    </Text>
+    <Text Name="s_dongfu">
+      <DisplayName>秘闻-洞府现世</DisplayName>
+      <Desc>秘闻-洞府现世</Desc>
+    </Text>
+    <Text Name="s_zhengxie">
+      <DisplayName>秘闻-正邪行踪</DisplayName>
+      <Desc>秘闻-正邪行踪</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Test3">
+      <DisplayName>防御姿态</DisplayName>
+      <Desc>防御姿态防御姿态</Desc>
+    </Text>
+  </List>
+</Texts>

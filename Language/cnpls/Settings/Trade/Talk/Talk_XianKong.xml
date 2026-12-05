@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Talk_XianKong">
+      <Hate.0>看到你，感觉一天的修行都白费了。</Hate.0>
+      <Hate.1>你怎么还是这个境界？突破又失败了？</Hate.1>
+      <Submiss.0>（一挥手）来，最好的都拿上来。</Submiss.0>
+      <Submiss.1>来啊来啊，这里的宝物随便挑。</Submiss.1>
+      <GiftLike.0>哇，不错不错。你是寄生虫吗？这都知道。</GiftLike.0>
+      <GiftLike.1>今天本来还挺抑郁的，这个让我精神振奋啊。</GiftLike.1>
+      <LowValueGift.0>这个拿来点烟不错。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.0>
+      <LowValueGift.1>你是认真的吗？一般来说我是不会要的。你只有把我的心仪之物送给我才能让我动容。</LowValueGift.1>
+    </Text>
+  </List>
+</Texts>

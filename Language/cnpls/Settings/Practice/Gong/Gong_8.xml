@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong_8_Jin">
+      <DisplayName>北斗洞心劫法</DisplayName>
+      <Desc>太一门镇派五行真诀之一，借助观想北斗星辰之形修炼的功法，北斗注死，此功法亦锋锐无匹，极擅争斗。初进元神需要历练。
+独门秘籍主要有御器之法、分御多宝之法，也有五维自淬之法。有独门神通北斗剑界（法宝威力结界）。有独门秘术北极剑煞（法宝威力）。有七柄独门秘宝北斗七剑。
+五维匹配度参数：神识7，根骨4，魅力-1，悟性5，机缘-1
+飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，下凡一天为门派除魔御敌，或者清除所有天气并庇护门派九天以增益结丹之天气加成。
+适合担任战斗堂堂主。</Desc>
+      <SelectDesc>此功法擅长剑术争斗，只是境界划分繁多，修炼较慢。是否要选择修习此功法？</SelectDesc>
+      <Stages.0.DisplayName>天枢境</Stages.0.DisplayName>
+      <Stages.0.Necks.0.DisplayName>天枢境</Stages.0.Necks.0.DisplayName>
+      <Stages.0.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。[/color]</Stages.0.Necks.0.Desc>
+      <Stages.1.DisplayName>天璇境</Stages.1.DisplayName>
+      <Stages.1.Necks.0.DisplayName>天璇境</Stages.1.Necks.0.DisplayName>
+      <Stages.1.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.2.DisplayName>天玑境</Stages.2.DisplayName>
+      <Stages.2.Necks.0.DisplayName>天玑境</Stages.2.Necks.0.DisplayName>
+      <Stages.2.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈根骨越低，越难突破。[/color]</Stages.2.Necks.0.Desc>
+      <Stages.3.DisplayName>天权境</Stages.3.DisplayName>
+      <Stages.3.Necks.0.DisplayName>天权境</Stages.3.Necks.0.DisplayName>
+      <Stages.4.DisplayName>玉衡境</Stages.4.DisplayName>
+      <Stages.4.Necks.0.DisplayName>玉衡境</Stages.4.Necks.0.DisplayName>
+      <Stages.4.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈根骨越低，越难突破。[/color]</Stages.4.Necks.0.Desc>
+      <Stages.5.DisplayName>开阳境</Stages.5.DisplayName>
+      <Stages.5.Necks.0.DisplayName>辅境</Stages.5.Necks.0.DisplayName>
+      <Stages.5.Necks.1.DisplayName>开阳境</Stages.5.Necks.1.DisplayName>
+      <Stages.5.Necks.1.Desc>以元神得天道之妙，一旦过此关，将直面天劫。此瓶颈很难突破。</Stages.5.Necks.1.Desc>
+      <Stages.6.DisplayName>摇光境</Stages.6.DisplayName>
+      <Stages.6.Necks.0.DisplayName>摇光境</Stages.6.Necks.0.DisplayName>
+      <Stages.6.Necks.0.Desc>褪去凡胎，飞升成仙。</Stages.6.Necks.0.Desc>
+    </Text>
+  </List>
+</Texts>

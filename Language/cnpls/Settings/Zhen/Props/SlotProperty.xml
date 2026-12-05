@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Sys_Lost">
+      <Descript>模组丢失</Descript>
+      <Tip>模组丢失</Tip>
+    </Text>
+    <Text Name="StabilityBasev">
+      <Descript>阵法稳定度基础值{1}{0}</Descript>
+    </Text>
+    <Text Name="StabilityBasep">
+      <Descript>阵法稳定度基础值{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="StabilityAddv">
+      <Descript>阵法稳定度{1}{0}</Descript>
+    </Text>
+    <Text Name="StabilityAddp">
+      <Descript>阵法稳定度{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="FabaoAtkPowerBasev">
+      <Descript>阵法御器能力基础值{1}{0}</Descript>
+    </Text>
+    <Text Name="FabaoAtkPowerBasep">
+      <Descript>阵法御器能力基础值{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="FabaoAtkPowerAddv">
+      <Descript>阵法御器能力{1}{0}</Descript>
+    </Text>
+    <Text Name="FabaoAtkPowerAddp">
+      <Descript>阵法御器能力{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="MagicPowerBasev">
+      <Descript>阵法术法能力基础值{1}{0}</Descript>
+    </Text>
+    <Text Name="MagicPowerBasep">
+      <Descript>阵法术法能力基础值{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="MagicPowerAddv">
+      <Descript>阵法术法能力{1}{0}</Descript>
+    </Text>
+    <Text Name="MagicPowerAddp">
+      <Descript>阵法术法能力{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="SheildBasev">
+      <Descript>阵法护御能力基础值{1}{0}</Descript>
+    </Text>
+    <Text Name="SheildBasep">
+      <Descript>阵法护御能力基础值{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="SheildAddv">
+      <Descript>阵法护御能力{1}{0}</Descript>
+    </Text>
+    <Text Name="SheildAddp">
+      <Descript>阵法护御能力{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="SkillCooldownBasev">
+      <Descript>阵法运转能力基础值{1}{0}</Descript>
+    </Text>
+    <Text Name="SkillCooldownBasep">
+      <Descript>阵法运转能力基础值{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="SkillCooldownAddv">
+      <Descript>阵法运转能力{1}{0}</Descript>
+    </Text>
+    <Text Name="SkillCooldownAddp">
+      <Descript>阵法运转能力{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="ReduceCostBasev">
+      <Descript>阵法效率基础值{1}{0}</Descript>
+    </Text>
+    <Text Name="ReduceCostBasep">
+      <Descript>阵法效率基础值{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="ReduceCostAddv">
+      <Descript>阵法效率{1}{0}</Descript>
+    </Text>
+    <Text Name="ReduceCostAddp">
+      <Descript>阵法效率{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="NpcNodeCountNumPowerupBasev">
+      <Descript>阵法规模{1}{0}</Descript>
+    </Text>
+    <Text Name="NpcNodeCountNumPowerupBasep">
+      <Descript>阵法规模{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="NpcNodeCountNumPowerupAddv">
+      <Descript>阵法规模{1}{0}</Descript>
+    </Text>
+    <Text Name="NpcNodeCountNumPowerupAddp">
+      <Descript>阵法规模{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="NpcZhenPressurePowerupBasev">
+      <Descript>阵法负荷{1}{0}</Descript>
+    </Text>
+    <Text Name="NpcZhenPressurePowerupBasep">
+      <Descript>阵法负荷{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="NpcZhenPressurePowerupAddv">
+      <Descript>阵法负荷{1}{0}</Descript>
+    </Text>
+    <Text Name="NpcZhenPressurePowerupAddp">
+      <Descript>阵法负荷{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="NpcZhenPointBasev">
+      <Descript>阵法灵机上限基础值{1}{0}</Descript>
+    </Text>
+    <Text Name="NpcZhenPointBasep">
+      <Descript>阵法灵机上限基础值{1}{0:P2}</Descript>
+    </Text>
+    <Text Name="NpcZhenPointAddv">
+      <Descript>阵法灵机上限{1}{0}</Descript>
+    </Text>
+    <Text Name="NpcZhenPointAddp">
+      <Descript>阵法灵机上限{1}{0:P2}</Descript>
+    </Text>
+  </List>
+</Texts>

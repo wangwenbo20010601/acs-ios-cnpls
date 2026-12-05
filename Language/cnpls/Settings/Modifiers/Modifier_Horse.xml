@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_Horse_All_0">
+      <DisplayName>基础历练速度加成</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_All_7">
+      <DisplayName>灵气加成</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Rabbit_10">
+      <DisplayName>兔</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Chicken_10">
+      <DisplayName>鸡</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Wolf_10">
+      <DisplayName>狼</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Snake_10">
+      <DisplayName>蛇</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Boar_10">
+      <DisplayName>豕</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Bear_10">
+      <DisplayName>熊</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Frog_10">
+      <DisplayName>蛙</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Turtle_10">
+      <DisplayName>龟</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Cat_10">
+      <DisplayName>猫</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Cattle_10">
+      <DisplayName>牛</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Tiger_10">
+      <DisplayName>虎</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Panda_10">
+      <DisplayName>貊</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_LuShu_0">
+      <DisplayName>鹿蜀</DisplayName>
+    </Text>
+    <Text Name="Modifier_Horse_Fei_0">
+      <DisplayName>蜚</DisplayName>
+    </Text>
+  </List>
+</Texts>

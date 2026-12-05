@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Default">
+      <Fragment.Random.0.Format.0>在{0}的时候，略有所悟。</Fragment.Random.0.Format.0>
+      <Fragment.Random.0.Format.1>在{0}时，有所感悟。</Fragment.Random.0.Format.1>
+      <Fragment.Random.0.Format.2>在{0}时，陷入沉思。</Fragment.Random.0.Format.2>
+      <Fragment.Random.1.Format.0>回忆起了{0}</Fragment.Random.1.Format.0>
+      <Fragment.Random.2.Format.0>冥冥中感受到了{0}</Fragment.Random.2.Format.0>
+    </Text>
+  </List>
+</Texts>

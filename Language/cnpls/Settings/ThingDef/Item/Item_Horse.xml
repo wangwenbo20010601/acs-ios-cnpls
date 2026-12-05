@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Item_HorseBase" sParam="Item">
+      <Item.FabaoSuffix>卷,图,契</Item.FabaoSuffix>
+    </Text>
+    <Text Name="Item_HorseFromJY_Rabbit" sParam="Item">
+      <ThingName>灵契:兔</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Chicken" sParam="Item">
+      <ThingName>灵契:雉</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Wolf" sParam="Item">
+      <ThingName>灵契:狼</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Snake" sParam="Item">
+      <ThingName>灵契:蛇</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Boar" sParam="Item">
+      <ThingName>灵契:豕</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Bear" sParam="Item">
+      <ThingName>灵契:熊</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Frog" sParam="Item">
+      <ThingName>灵契:蛙</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Turtle" sParam="Item">
+      <ThingName>灵契:龟</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Cat" sParam="Item">
+      <ThingName>灵契:猫</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Cattle" sParam="Item">
+      <ThingName>灵契:牛</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromJY_Tiger" sParam="Item">
+      <ThingName>灵契:虎</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromLuShu" sParam="Item">
+      <ThingName>灵契:鹿蜀</ThingName>
+    </Text>
+    <Text Name="Item_HorseFromFei" sParam="Item">
+      <ThingName>灵契:蜚</ThingName>
+    </Text>
+  </List>
+</Texts>

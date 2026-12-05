@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Item_WeaponDaoSword">
+      <List.0.Name>太极</List.0.Name>
+      <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。单论法宝威力的话，道剑是威力最大的炼宝材料。
+基础伤害：12
+基础攻击速度：1.5
+武器长度：1.5
+炼宝物理标签：[color=#007700]锐器[/color]</List.0.Desc>
+    </Text>
+    <Text Name="Item_WeaponFuChen">
+      <List.0.Name>云行</List.0.Name>
+      <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
+基础伤害：20
+基础攻击速度：1.1
+武器长度：1.5
+炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</List.0.Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="Panda_NormalAttack" sParam="Item">
+      <ThingName>貊攻击</ThingName>
+      <Item.Equip.AtkDamage.0.DescTags>爪击</Item.Equip.AtkDamage.0.DescTags>
+      <Item.Equip.AtkDamage.1.DescTags>爪击</Item.Equip.AtkDamage.1.DescTags>
+      <Item.Equip.AtkDamage.2.DescTags>爪击</Item.Equip.AtkDamage.2.DescTags>
+      <Item.Equip.AtkDamage.3.DescTags>撞击</Item.Equip.AtkDamage.3.DescTags>
+    </Text>
+    <Text Name="JYPanda_NormalAttack" sParam="Item">
+      <ThingName>貊飞掌</ThingName>
+      <Item.Equip.AtkDamage.0.DescTags>地煞妖雷</Item.Equip.AtkDamage.0.DescTags>
+      <Item.Equip.AtkDamage.1.DescTags>地煞妖雷</Item.Equip.AtkDamage.1.DescTags>
+      <Item.Equip.AtkDamage.2.DescTags>地煞妖雷</Item.Equip.AtkDamage.2.DescTags>
+    </Text>
+    <Text Name="LsPanda1_NormalAttack" sParam="Item">
+      <ThingName>天貊内丹</ThingName>
+      <Item.Equip.AtkDamage.0.DescTags>至阳异雷</Item.Equip.AtkDamage.0.DescTags>
+      <Item.Equip.AtkDamage.1.DescTags>至阳异雷</Item.Equip.AtkDamage.1.DescTags>
+      <Item.Equip.AtkDamage.2.DescTags>至阳异雷</Item.Equip.AtkDamage.2.DescTags>
+    </Text>
+    <Text Name="LsPanda2_NormalAttack" sParam="Item">
+      <ThingName>天貊内丹</ThingName>
+      <Item.Equip.AtkDamage.0.DescTags>至阴异雷</Item.Equip.AtkDamage.0.DescTags>
+      <Item.Equip.AtkDamage.1.DescTags>至阴异雷</Item.Equip.AtkDamage.1.DescTags>
+      <Item.Equip.AtkDamage.2.DescTags>至阴异雷</Item.Equip.AtkDamage.2.DescTags>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="SuperPart_Turtle_1">
+      <Prefix>道化神归</Prefix>
+      <Suffix>甲</Suffix>
+      <Desc>上古龟族妖圣所传之秘体，以道化之力淬炼甲壳，一旦练成，几乎是万法难侵。</Desc>
+      <Levels.0.Title>第一重</Levels.0.Title>
+      <Levels.0.Desc>秘体坚韧根本值+1500
+秘体防御成功率+0.2</Levels.0.Desc>
+      <Levels.1.Title>第二重</Levels.1.Title>
+      <Levels.1.Desc>秘体坚韧根本值+2500</Levels.1.Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Modifier_WaitLeave">
+      <DisplayName>离开倒计时</DisplayName>
+    </Text>
+    <Text Name="Modifier_SpringBox">
+      <DisplayName>新春宝箱</DisplayName>
+    </Text>
+  </List>
+</Texts>

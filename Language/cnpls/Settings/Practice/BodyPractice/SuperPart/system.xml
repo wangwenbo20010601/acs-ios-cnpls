@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LostPart">
+      <Prefix>失落之物</Prefix>
+      <Desc>失落之物</Desc>
+    </Text>
+    <Text Name="_SYS_CORE_">
+      <Prefix>身躯</Prefix>
+      <Desc>身躯</Desc>
+    </Text>
+  </List>
+</Texts>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="IronOre" sParam="Plant">
+      <ThingName>铁矿脉</ThingName>
+      <Desc>富含铁矿的山体，可以从中开采出铁矿石。</Desc>
+    </Text>
+    <Text Name="CopperOre" sParam="Plant">
+      <ThingName>火铜矿脉</ThingName>
+      <Desc>富含火铜矿的山体，可以从中开采出火铜矿。\n中心热量7.5，范围3，房间热量-40（没写错）。</Desc>
+    </Text>
+    <Text Name="SilverOre" sParam="Plant">
+      <ThingName>寒晶矿脉</ThingName>
+      <Desc>富含寒晶矿的山体，可以从中开采出寒晶矿。\n中心热量-7.5，范围3，房间热量-40。</Desc>
+    </Text>
+    <Text Name="RockLing" sParam="Plant">
+      <ThingName>灵石矿脉</ThingName>
+      <Desc>含有灵石的山体，可以从中开采出灵石。</Desc>
+    </Text>
+  </List>
+</Texts>

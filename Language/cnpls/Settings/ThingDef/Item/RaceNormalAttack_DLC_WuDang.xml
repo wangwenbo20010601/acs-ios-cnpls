@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="XuanWu_NormalAttack" sParam="Item">
+      <ThingName>玄武阴丹</ThingName>
+      <Item.Equip.AtkDamage.0.DescTags>癸水元龙</Item.Equip.AtkDamage.0.DescTags>
+      <Item.Equip.AtkDamage.1.DescTags>癸水元龙</Item.Equip.AtkDamage.1.DescTags>
+      <Item.Equip.AtkDamage.2.DescTags>癸水元龙</Item.Equip.AtkDamage.2.DescTags>
+      <Item.Equip.AtkDamage.3.DescTags>癸水元龙</Item.Equip.AtkDamage.3.DescTags>
+    </Text>
+    <Text Name="XuanWu_NormalAttack2" sParam="Item">
+      <ThingName>玄武阳丹</ThingName>
+      <Item.Equip.AtkDamage.0.DescTags>丙火元龙</Item.Equip.AtkDamage.0.DescTags>
+      <Item.Equip.AtkDamage.1.DescTags>丙火元龙</Item.Equip.AtkDamage.1.DescTags>
+      <Item.Equip.AtkDamage.2.DescTags>丙火元龙</Item.Equip.AtkDamage.2.DescTags>
+      <Item.Equip.AtkDamage.3.DescTags>丙火元龙</Item.Equip.AtkDamage.3.DescTags>
+    </Text>
+	<Text Name="WuDangYa_NormalAttack" sParam="Item">
+      <ThingName>武当鸭攻击</ThingName>
+      <Item.Equip.AtkDamage.0.DescTags>无极剑式</Item.Equip.AtkDamage.0.DescTags>
+      <Item.Equip.AtkDamage.1.DescTags>先天少阳剑气</Item.Equip.AtkDamage.1.DescTags>
+      <Item.Equip.AtkDamage.2.DescTags>无极剑式</Item.Equip.AtkDamage.2.DescTags>
+      <Item.Equip.AtkDamage.3.DescTags>先天少阳剑气</Item.Equip.AtkDamage.3.DescTags>
+	  <Item.Equip.AtkDamage.4.DescTags>紫阳正气拳</Item.Equip.AtkDamage.4.DescTags>
+	  <Item.Equip.AtkDamage.5.DescTags>太极拳</Item.Equip.AtkDamage.5.DescTags>
+	  <Item.Equip.AtkDamage.6.DescTags>玄空神拂</Item.Equip.AtkDamage.6.DescTags>
+	  <Item.Equip.AtkDamage.7.DescTags>紫阳正气拳</Item.Equip.AtkDamage.7.DescTags>
+	  <Item.Equip.AtkDamage.8.DescTags>太极拳</Item.Equip.AtkDamage.8.DescTags>
+	  <Item.Equip.AtkDamage.9.DescTags>玄空神拂</Item.Equip.AtkDamage.9.DescTags>
+    </Text>
+  </List>
+</Texts>

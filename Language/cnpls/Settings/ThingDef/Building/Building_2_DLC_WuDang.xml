@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Thing">
+  <List>
+    <Text Name="RedWallDownLeftS" sParam="Building">
+      <ThingName>红墙转角</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+      <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
+      <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
+    </Text>
+    <Text Name="RedWallUpLeftS" sParam="Building">
+      <ThingName>红墙转角</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+    <Text Name="RedWallMidUpS" sParam="Building">
+      <ThingName>弯曲红墙</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+    <Text Name="RedWallMidRightS" sParam="Building">
+      <ThingName>弯曲红墙</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+    <Text Name="RedWallVerticalS" sParam="Building">
+      <ThingName>红墙中段</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+    <Text Name="RedWallVerticalHalfS" sParam="Building">
+      <ThingName>红墙末端</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+    <Text Name="RedWallHorizontalS" sParam="Building">
+      <ThingName>红墙</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+    <Text Name="RedWallDownLeftTinyS" sParam="Building">
+      <ThingName>红墙小转角</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+    <Text Name="RedWallUpLeftTinyS" sParam="Building">
+      <ThingName>红墙小转角</ThingName>
+      <Desc>武当派特有的墙壁，采取了同样的建筑方法，但对规模进行了缩小，可以围成房间。</Desc>
+    </Text>
+  </List>
+</Texts>

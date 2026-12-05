@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="LcSchoolPanda">
+      <DisplayName>仙界大使</DisplayName>
+      <Desc>派其前往一个门派，改善对方与我派的关系。</Desc>
+      <sParam2>貊</sParam2>
+    </Text>
+    <Text Name="PandaLingXi">
+      <DisplayName>自然之友</DisplayName>
+      <Desc>驯化一只野兽。</Desc>
+      <TargetDesc>请选择一个非友方动物</TargetDesc>
+    </Text>
+    <Text Name="Magic_YG_RealYinYang">
+      <DisplayName>原身真力（混）</DisplayName>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高御器威力，秘体威力，灵气护盾和秘体坚韧（寿元流逝速度+1000，护盾强度加值根本倍数+0.25，秘体坚韧全局加成+0.25，法宝威力根本倍数+0.25，秘体威力全局加成+0.25）。再次释放技能会停止此效果。</Desc>
+    </Text>
+  </List>
+</Texts>

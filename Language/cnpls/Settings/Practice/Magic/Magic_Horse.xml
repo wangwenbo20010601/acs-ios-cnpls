@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Magic_MakeHorse">
+      <DisplayName>封灵术</DisplayName>
+      <Desc>对低于自己境界的昏迷或倒地的妖兽使用，将其封印为灵契。妖兽境界越高，灵契效果越好。</Desc>
+      <TargetDesc>请选择一个昏迷的妖兽</TargetDesc>
+    </Text>
+  </List>
+</Texts>

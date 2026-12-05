@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="BornComa">
+      <DisplayName>昏迷</DisplayName>
+      <Desc>陷入昏迷。</Desc>
+    </Text>
+    <Text Name="FightPowerUp">
+      <DisplayName>实力增长</DisplayName>
+      <Desc>攻击和防御从根本上得到提升。每一层使得法宝威力加成根本值+0.1，术法威力加成根本值+0.1，护盾强度加成根本值+0.1，秘体坚韧全局加值+50，秘体威力全局加值+50。最多99层。如果时空被意外扰动过，则最多可以达到9999层。</Desc>
+    </Text>
+    <Text Name="FightPowerUp_DiMu">
+      <DisplayName>地母煞气</DisplayName>
+      <Desc>在地母煞气的作用下，实力得到大幅提升。每一层使得法宝威力加成根本值+0.3，术法威力加成根本值+0.3，护盾强度加成根本值+0.3，灵气最大值根本倍数+0.3，秘体坚韧全局加值+50，秘体威力全局加值+50。最多9999层。</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp">
+      <DisplayName>玄水之力</DisplayName>
+      <Desc>蛟龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1。</Desc>
+    </Text>
+    <Text Name="XiongFengFightPowerUp">
+      <DisplayName>炽火之力</DisplayName>
+      <Desc>凶凤的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1。</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp">
+      <DisplayName>阴阳之力</DisplayName>
+      <Desc>烛龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1。</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp2">
+      <DisplayName>玄水之力</DisplayName>
+      <Desc>蛟龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1，灵气最大值根本值+5000。</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp3">
+      <DisplayName>玄水之力</DisplayName>
+      <Desc>蛟龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1，灵气最大值根本值+10000。</Desc>
+    </Text>
+    <Text Name="JiaoLongFightPowerUp4">
+      <DisplayName>玄水之力</DisplayName>
+      <Desc>蛟龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1，灵气最大值根本值+15000。</Desc>
+    </Text>
+    <Text Name="XiongFengFightPowerUp2">
+      <DisplayName>炽火之力</DisplayName>
+      <Desc>凶凤的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1根本值+40000。</Desc>
+    </Text>
+    <Text Name="XiongFengFightPowerUp3">
+      <DisplayName>炽火之力</DisplayName>
+      <Desc>凶凤的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1，灵气最大值根本值+25000。</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp2">
+      <DisplayName>阴阳之力</DisplayName>
+      <Desc>烛龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1，灵气最大值根本值+20000。</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp3">
+      <DisplayName>阴阳之力</DisplayName>
+      <Desc>烛龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1，灵气最大值根本值+90000。</Desc>
+    </Text>
+    <Text Name="ZhulongFightPowerUp4">
+      <DisplayName>阴阳之力</DisplayName>
+      <Desc>烛龙的灵气和攻击提高了，每一层使得法宝威力根本倍数+1，术法威力根本倍数+1，灵气最大值根本倍数+1，灵气最大值根本值+60000。</Desc>
+    </Text>
+    <Text Name="Dan_LingTree">
+      <DisplayName>灵气共鸣</DisplayName>
+      <Desc>与蕴灵树中的灵气产生共鸣，能提高灵气恢复速度。修炼速度加成根本值+0.1。</Desc>
+    </Text>
+  </List>
+</Texts>

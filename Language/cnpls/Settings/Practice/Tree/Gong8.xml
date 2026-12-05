@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Texts Type="Other">
+  <List>
+    <Text Name="Gong8_a0">
+      <DisplayName>化伤术</DisplayName>
+    </Text>
+    <Text Name="Gong8_a6">
+      <DisplayName>真武录</DisplayName>
+    </Text>
+    <Text Name="Gong8_a11">
+      <DisplayName>清心咒</DisplayName>
+    </Text>
+    <Text Name="Gong8_b6">
+      <DisplayName>司南经</DisplayName>
+    </Text>
+    <Text Name="Gong8_b11">
+      <DisplayName>洞心咒</DisplayName>
+    </Text>
+    <Text Name="Gong8_c0">
+      <DisplayName>入定之术</DisplayName>
+    </Text>
+    <Text Name="Gong8_c1">
+      <DisplayName>吸星掌</DisplayName>
+    </Text>
+    <Text Name="Gong8_c2">
+      <DisplayName>玄牝重生</DisplayName>
+    </Text>
+    <Text Name="Gong8_c3">
+      <DisplayName>天枢诀</DisplayName>
+    </Text>
+    <Text Name="Gong8_c3_1">
+      <DisplayName>天枢剑意</DisplayName>
+    </Text>
+    <Text Name="Gong8_c3_2">
+      <DisplayName>秘宝：天枢剑</DisplayName>
+    </Text>
+    <Text Name="Gong8_c4">
+      <DisplayName>天璇诀</DisplayName>
+    </Text>
+    <Text Name="Gong8_c4_1">
+      <DisplayName>天璇剑意</DisplayName>
+    </Text>
+    <Text Name="Gong8_c4_2">
+      <DisplayName>秘宝：天璇剑</DisplayName>
+    </Text>
+    <Text Name="Gong8_c5">
+      <DisplayName>天玑诀</DisplayName>
+    </Text>
+    <Text Name="Gong8_c5_1">
+      <DisplayName>天玑剑意</DisplayName>
+    </Text>
+    <Text Name="Gong8_c5_2">
+      <DisplayName>秘宝：天玑剑</DisplayName>
+    </Text>
+    <Text Name="Gong8_c6">
+      <DisplayName>天权诀</DisplayName>
+    </Text>
+    <Text Name="Gong8_c6_1">
+      <DisplayName>天权剑意</DisplayName>
+    </Text>
+    <Text Name="Gong8_c6_2">
+      <DisplayName>秘宝：天权剑</DisplayName>
+    </Text>
+    <Text Name="Gong8_c7">
+      <DisplayName>玉衡诀</DisplayName>
+    </Text>
+    <Text Name="Gong8_c7_1">
+      <DisplayName>玉衡剑意</DisplayName>
+    </Text>
+    <Text Name="Gong8_c7_2">
+      <DisplayName>秘宝：玉衡剑</DisplayName>
+    </Text>
+    <Text Name="Gong8_c8">
+      <DisplayName>开阳诀</DisplayName>
+    </Text>
+    <Text Name="Gong8_c8_1">
+      <DisplayName>开阳剑意</DisplayName>
+    </Text>
+    <Text Name="Gong8_c8_2">
+      <DisplayName>秘宝：开阳剑</DisplayName>
+    </Text>
+    <Text Name="Gong8_c9">
+      <DisplayName>摇光诀</DisplayName>
+    </Text>
+    <Text Name="Gong8_c9_1">
+      <DisplayName>摇光剑意</DisplayName>
+    </Text>
+    <Text Name="Gong8_c9_2">
+      <DisplayName>秘宝：摇光剑</DisplayName>
+    </Text>
+    <Text Name="Gong8_c11">
+      <DisplayName>劫心咒</DisplayName>
+    </Text>
+    <Text Name="Gong8_c11_1">
+      <DisplayName>赦心咒</DisplayName>
+    </Text>
+    <Text Name="Gong8_d0">
+      <DisplayName>雷暴术</DisplayName>
+    </Text>
+    <Text Name="Gong8_d0_1">
+      <DisplayName>北斗剑界</DisplayName>
+    </Text>
+    <Text Name="Gong8_d1">
+      <DisplayName>星斗之眼</DisplayName>
+    </Text>
+    <Text Name="Gong8_d6">
+      <DisplayName>北斗绝式</DisplayName>
+    </Text>
+    <Text Name="Gong8_d6_1">
+      <DisplayName>北斗绝式</DisplayName>
+    </Text>
+    <Text Name="Gong8_d6_2">
+      <DisplayName>北斗绝式</DisplayName>
+    </Text>
+    <Text Name="Gong8_d10">
+      <DisplayName>周天神算</DisplayName>
+    </Text>
+    <Text Name="Gong8_d11">
+      <DisplayName>天心咒</DisplayName>
+    </Text>
+    <Text Name="Gong8_e4">
+      <DisplayName>天道神丹</DisplayName>
+    </Text>
+    <Text Name="Gong8_e8">
+      <DisplayName>天道神器</DisplayName>
+    </Text>
+  </List>
+</Texts>
