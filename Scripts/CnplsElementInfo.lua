@@ -59,7 +59,8 @@ end
 
 local function refresh()
     local language=CS.TFMgr and CS.TFMgr.Instance
-    if not language or language.lan~="cnpls" then restore();return end
+    local locale=language and (language.Language or language.lan)
+    if locale~="cn" and locale~="cnpls" then restore();return end
     local pane,item=card()
     if not pane or not item or not item.IsValid then restore();return end
     local title=pane:GetChild("n3")
