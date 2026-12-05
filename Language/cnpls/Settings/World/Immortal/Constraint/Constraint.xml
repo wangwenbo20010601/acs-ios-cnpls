@@ -19,15 +19,21 @@
     </Text>
     <Text Name="HotSummer">
       <DisplayName>酷暑</DisplayName>
-      <Desc>此地天候异常，夏天更加炎热，温度提高10℃。</Desc>
+      <Desc>此地天候异常，夏天更加炎热。
+
+&lt;font color=#B85A28&gt;温度提高10℃。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="ColdWinter">
       <DisplayName>寒冬</DisplayName>
-      <Desc>此地天候异常，冬天更加寒冷，温度降低10℃。</Desc>
+      <Desc>此地天候异常，冬天更加寒冷。
+
+&lt;font color=#B85A28&gt;温度降低10℃。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="OffensiveThunder">
       <DisplayName>狂雷</DisplayName>
-      <Desc>此地地理异常，一旦发生雷电，就会特别猛烈，更容易击中人。雷电比例×300%。</Desc>
+      <Desc>此地地理异常，一旦发生雷电，就会特别猛烈，更容易击中人。
+
+&lt;font color=#B85A28&gt;雷电比例变为原来的3倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="HardNature">
       <DisplayName>恶劣环境</DisplayName>
@@ -59,7 +65,7 @@
     </Text>
     <Text Name="BuildLessHp">
       <DisplayName>物料风化</DisplayName>
-      <Desc>建筑耐久度变的很低。建筑耐久度×10%。</Desc>
+      <Desc>建筑耐久度变得很低。建筑耐久度变为原来的0.1倍。</Desc>
     </Text>
     <Text Name="HardBuild">
       <DisplayName>艰难建设</DisplayName>
@@ -71,7 +77,9 @@
     </Text>
     <Text Name="InferiorDan">
       <DisplayName>丹道失传</DisplayName>
-      <Desc>炼丹时有额外的20%失败几率，炼丹消耗的材料加倍。此失败率独立计算，无法被加成值抵消。</Desc>
+      <Desc>炼丹时有额外的20%失败几率，炼丹消耗的材料加倍。
+
+&lt;font color=#B85A28&gt;此失败率独立计算，无法被加成值抵消。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LostPractice">
       <DisplayName>失传</DisplayName>
@@ -87,7 +95,9 @@
     </Text>
     <Text Name="LessGain">
       <DisplayName>稀缺之物</DisplayName>
-      <Desc>野外地图物品数量变少。野外地图物品数量×40%</Desc>
+      <Desc>野外地图物品数量变少。
+
+&lt;font color=#B85A28&gt;野外地图物品数量变为原来的0.4倍&lt;/font&gt;</Desc>
     </Text>
     <Text Name="SourceLimit">
       <DisplayName>物资短缺</DisplayName>
@@ -99,7 +109,9 @@
     </Text>
     <Text Name="LessMember">
       <DisplayName>精简门派</DisplayName>
-      <Desc>门派弟子数量上限减少。门派弟子数量上限×50%。</Desc>
+      <Desc>门派弟子数量上限减少。
+
+&lt;font color=#B85A28&gt;门派弟子数量上限变为原来的0.5倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LessZhaolan">
       <DisplayName>浮躁时代</DisplayName>
@@ -107,19 +119,25 @@
     </Text>
     <Text Name="LessFiveBase">
       <DisplayName>人才难寻</DisplayName>
-      <Desc>凡人资质变差。凡人五维×70%。</Desc>
+      <Desc>凡人资质变差。
+
+&lt;font color=#B85A28&gt;凡人五维变为原来的0.7倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="DaoShuai">
       <DisplayName>道衰之世</DisplayName>
-      <Desc>优秀的修行资质更加难得。	</Desc>
+      <Desc>优秀的修行资质更加难得。</Desc>
     </Text>
     <Text Name="LessWalkTrader">
       <DisplayName>路途艰险</DisplayName>
-      <Desc>行商前来的频率减少。行商来往间隔×200%。</Desc>
+      <Desc>行商前来的频率减少。
+
+&lt;font color=#B85A28&gt;行商来往间隔变为原来的2倍（行商来得更慢）。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LessWalkLStone">
       <DisplayName>货币危机</DisplayName>
-      <Desc>行商携带的灵石变少。行商携带灵石数×50%。</Desc>
+      <Desc>行商携带的灵石变少。
+
+&lt;font color=#B85A28&gt;行商携带灵石数变为原来的0.5倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="StrictWalker">
       <DisplayName>无商不奸</DisplayName>
@@ -147,15 +165,21 @@
     </Text>
     <Text Name="PetReviveInterval">
       <DisplayName>黄泉路长</DisplayName>
-      <Desc>灵宠复活时间变长。灵宠复活时间+1800秒。</Desc>
+      <Desc>灵宠复活时间变长。
+
+&lt;font color=#B85A28&gt;灵宠复活时间+1800秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PetLingMax">
       <DisplayName>灵脉断裂</DisplayName>
-      <Desc>灵宠灵气上限降低。灵宠灵气上限×70%。</Desc>
+      <Desc>灵宠灵气上限降低。
+
+&lt;font color=#B85A28&gt;灵宠灵气上限变为原来的0.7倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PetFabao">
       <DisplayName>内丹难成</DisplayName>
-      <Desc>灵宠内丹和术法威力降低。灵宠法宝威力×25%，灵宠术法威力×25%。</Desc>
+      <Desc>灵宠内丹和术法威力降低。
+
+&lt;font color=#B85A28&gt;灵宠法宝威力变为原来的0.25倍，灵宠术法威力变为原来的0.25倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PetWeak">
       <DisplayName>羸弱灵宠</DisplayName>
@@ -167,7 +191,9 @@
     </Text>
     <Text Name="ColdMan">
       <DisplayName>人心冷漠</DisplayName>
-      <Desc>红尘中有更多人是冷漠性格。冷漠比例×300%。</Desc>
+      <Desc>红尘中有更多人是冷漠性格。
+
+&lt;font color=#B85A28&gt;冷漠比例变为原来的3倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="NoTeacher">
       <DisplayName>无依无靠</DisplayName>
@@ -243,7 +269,9 @@
     </Text>
     <Text Name="LowerPointEvent">
       <DisplayName>政令难行</DisplayName>
-      <Desc>政策事件频率降低。政策事件间隔×200%。</Desc>
+      <Desc>政策事件频率降低。
+
+&lt;font color=#B85A28&gt;政策事件间隔变为原来的2倍（事件触发更慢）。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="MoreBuilding">
       <DisplayName>奢靡享受</DisplayName>
@@ -259,15 +287,21 @@
     </Text>
     <Text Name="LowFavor">
       <DisplayName>高门大派</DisplayName>
-      <Desc>其他门派初始好感度降低。门派初始好感-100。</Desc>
+      <Desc>其他门派初始好感度降低。
+
+&lt;font color=#B85A28&gt;门派初始好感-100。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="HardFavor">
       <DisplayName>戒心十足</DisplayName>
-      <Desc>其他门派好感度提高速度变慢。门派好感度增加量×50%</Desc>
+      <Desc>其他门派好感度提高速度变慢。
+
+&lt;font color=#B85A28&gt;门派好感度增加量变为原来的0.5倍&lt;/font&gt;</Desc>
     </Text>
     <Text Name="MorePoint">
       <DisplayName>不讲情面</DisplayName>
-      <Desc>其他门派交易人情需求提高。门派交易所需人情×200%。</Desc>
+      <Desc>其他门派交易人情需求提高。
+
+&lt;font color=#B85A28&gt;门派交易所需人情变为原来的2倍。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="ColdRealm">
       <DisplayName>仙家无情</DisplayName>
@@ -275,7 +309,9 @@
     </Text>
     <Text Name="NoLimit1">
       <DisplayName>日渐艰难</DisplayName>
-      <Desc>前来的敌人会越来越强。每个季度增强一层，使敌人法宝威力加成根本值+0.1，术法威力加成根本值+0.1，护盾强度加成根本值+0.1，秘体坚韧全局加值+50，秘体威力全局加值+50。最多增强99层。</Desc>
+      <Desc>前来的敌人会越来越强。
+
+&lt;font color=#B85A28&gt;每个季度增强一层，使敌人法宝威力加成根本值+0.1，术法威力加成根本值+0.1，护盾强度加成根本值+0.1，秘体坚韧全局加值+50，秘体威力全局加值+50。最多增强99层。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="NoLimit">
       <DisplayName>日渐艰难</DisplayName>

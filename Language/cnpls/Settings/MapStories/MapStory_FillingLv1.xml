@@ -75,19 +75,22 @@
     </Text>
     <Text Name="Visit_Base">
       <DisplayName>偶遇</DisplayName>
-      <Desc>[NAME]走在路上，发现了一群[SCHOOL]的弟子迎面走来。
-[size=11][color=#007700]热情交谈：
-门派未征服，双方不为正邪之敌，对方门派好感高于400，才能热情交谈。对方门派好感+5，如果我方不足结丹期，还会得到法宝、丹药、秘籍或珍贵材料
-寒暄：
-门派未征服，双方不为正邪之敌，对方门派好感高于-100，但低于400，可以寒暄。对方门派好感+1，如果对方门派好感高于100，对方门派好感+2
-嘲讽正派：
-如果对方门派好感高于400，对方门派好感-5；如果对方门派好感低于400，对方门派好感-40
-嘲讽邪派：
-如果对方门派好感高于400，对方门派好感-50；如果对方门派好感低于400，会被打伤，对方门派好感-100
-无视：
-双方不为正邪之敌的情况下，如果对方门派好感低于400，无事发生，如果对方门派好感高于400，对方门派好感-10；敌邪我正的情况下，如果我方满足金丹期，无事发生，如果我方不足金丹期，会被打伤，对方门派好感-100，门派声望-40；敌正我邪的情况下，如果我方满足金丹期，战胜，得到宝物，对方门派好感-200，门派声望+30，门派恶名+30，门派声望下限+30，但如果我方不足元神期，受伤，而如果我方不足金丹期，会被打伤，对方门派好感-100，门派声望-40
-挑衅：
-如果我方满足金丹期，战胜，得到法宝、丹药、秘籍或珍贵材料，对方门派好感-150，门派声望+20，门派善名或门派恶名+20，门派声望下限+20，如果我方不足元神期，受伤；如果我方不足金丹期，战败受伤，对方门派好感-150，门派声望-40，门派善名或门派恶名+20，门派声望下限+20[/color][/size]</Desc>
+      <Desc>[NAME]遇到了[SCHOOL]的弟子。
+
+&lt;font color=#B85A28&gt;【交谈与离开】
+上前：拜见已征服门派的弟子。
+热情交谈（好感至少400）：好感+5；境界层级低于6时，还有机会获得随机物品。
+寒暄（好感－100～400）：好感至少100时+2，否则+1。
+无视：离开；好感至少400时，好感－10。
+
+【嘲讽】
+好感至多400：非邪派好感－40；邪派好感－100，并受伤。
+好感大于400：非邪派好感－5；邪派好感－50。
+
+【遇到正邪宿敌】
+挑衅：好感－150，对正派恶名+20，对邪派善名+20。境界层级至少7时，声望+20，有机会获得随机物品；不足7时，声望－40，并受伤。
+无视：层级不足7时仍被攻击，好感－100、声望－40，并受伤。层级至少7时，对邪派可离开；对正派会冲突，好感－200、声望+30、恶名+30，有机会获得随机物品。
+获胜后，层级7～9仍会受伤。&lt;/font&gt;</Desc>
       <Selections.0.Display>上前</Selections.0.Display>
       <Selections.1.Display>热情交谈</Selections.1.Display>
       <Selections.2.Display>寒暄</Selections.2.Display>
@@ -95,65 +98,69 @@
       <Selections.4.Display>嘲讽</Selections.4.Display>
       <Selections.5.Display>无视</Selections.5.Display>
       <Selections.6.Display>挑衅</Selections.6.Display>
-      <Selections.6.Tip>金丹期</Selections.6.Tip>
+      <Selections.6.Tip><![CDATA[]]></Selections.6.Tip>
       <Selections.7.Display>挑衅</Selections.7.Display>
-      <Selections.7.Tip>金丹期</Selections.7.Tip>
+      <Selections.7.Tip><![CDATA[]]></Selections.7.Tip>
       <Selections.8.Display>无视</Selections.8.Display>
-      <Selections.8.Tip>金丹期</Selections.8.Tip>
+      <Selections.8.Tip><![CDATA[]]></Selections.8.Tip>
       <Selections.9.Display>无视</Selections.9.Display>
-      <Selections.9.Tip>金丹期</Selections.9.Tip>
+      <Selections.9.Tip><![CDATA[]]></Selections.9.Tip>
     </Text>
     <Text Name="Visit_1">
       <DisplayName>偶遇</DisplayName>
       <Desc>[NAME]走在路上，偶遇一名[SCHOOL]的长老。
-[size=11][color=#007700]拜会：
-门派未征服，双方不为正邪之敌，对方门派好感高于400，才能拜会。如果我方满足结丹期，对方门派好感+5，得到法宝；如果我方不足结丹期，对方门派好感+5，得到修为
-寒暄：
-门派未征服，双方不为正邪之敌，对方门派好感高于-100，但低于400，可以寒暄。对方门派好感+1，如果对方门派好感高于100，对方门派好感+2
-袭击：
-如果我方满足金丹期，战胜，对方门派好感-200，门派声望+100~150，得到对方的法宝，得到法宝、丹药、秘籍或珍贵材料，如果我方不足元神期，受伤，如果对方是正派，门派恶名+100，门派声望下限+100；如果我方不足金丹期，战败，对方门派好感-100，门派声望-50~100，如果对方是正派，门派恶名+100，门派声望下限+100
-攻击：
-如果我方满足金丹期，战胜，得到对方的法宝，得到法宝、丹药、秘籍或珍贵材料，对方门派好感-200，门派声望+150，如果我方不足元神期，受伤
-无视：
-双方不为正邪之敌的情况下，如果对方门派好感低于400，无事发生，如果对方门派好感高于400，对方门派好感-30；如果我方满足金丹期，无事发生，如果我方不足金丹期，会被打伤，门派声望-100
-挑衅：
-如果我方满足金丹期，战胜，得到对方的法宝，得到法宝、丹药、秘籍或珍贵材料，对方门派好感-200，门派声望+150，如果我方不足元神期，受伤；如果我方不足金丹期，战败受伤，对方门派好感-200，门派声望-150，门派善名或门派恶名+50，门派声望下限+50[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【交谈与离开】
+上前：拜见已征服门派的长老。
+拜会（好感至少400）：好感+5。境界层级至少6时获赠法宝；不足6时获得修为，数量为层级×50。
+寒暄（好感－100～400）：好感至少100时+2，否则+1。
+无视：非宿敌，好感至少400时好感－30；正邪宿敌，层级至少7可离开，不足7时受伤、声望－100。
+
+【袭击、攻击或挑衅】
+境界层级至少7可获胜，获得法宝，并有机会获得其他物品；层级7～9仍会受伤。
+袭击：获胜好感－200，非邪派声望+100、恶名+100，邪派声望+150。失败受伤、好感－100；非邪派声望－50、恶名+100，邪派声望－100。
+攻击：获胜好感－200、声望+150；失败受伤、好感－100、声望－100。
+挑衅：好感－200。获胜声望+150，对邪派善名+50；失败心脏重伤、声望－150，对正派恶名+50，对邪派善名+50。&lt;/font&gt;</Desc>
       <Selections.0.Display>上前</Selections.0.Display>
       <Selections.1.Display>拜会</Selections.1.Display>
       <Selections.2.Display>寒暄</Selections.2.Display>
       <Selections.3.Display>袭击</Selections.3.Display>
-      <Selections.3.Tip>金丹期</Selections.3.Tip>
+      <Selections.3.Tip><![CDATA[]]></Selections.3.Tip>
       <Selections.4.Display>袭击</Selections.4.Display>
-      <Selections.4.Tip>金丹期</Selections.4.Tip>
+      <Selections.4.Tip><![CDATA[]]></Selections.4.Tip>
       <Selections.5.Display>攻击</Selections.5.Display>
-      <Selections.5.Tip>金丹期</Selections.5.Tip>
+      <Selections.5.Tip><![CDATA[]]></Selections.5.Tip>
       <Selections.6.Display>无视</Selections.6.Display>
       <Selections.7.Display>挑衅</Selections.7.Display>
-      <Selections.7.Tip>金丹期</Selections.7.Tip>
+      <Selections.7.Tip><![CDATA[]]></Selections.7.Tip>
       <Selections.8.Display>挑衅</Selections.8.Display>
-      <Selections.8.Tip>金丹期</Selections.8.Tip>
+      <Selections.8.Tip><![CDATA[]]></Selections.8.Tip>
       <Selections.9.Display>无视</Selections.9.Display>
-      <Selections.9.Tip>金丹期</Selections.9.Tip>
+      <Selections.9.Tip><![CDATA[]]></Selections.9.Tip>
       <Selections.10.Display>无视</Selections.10.Display>
-      <Selections.10.Tip>金丹期</Selections.10.Tip>
+      <Selections.10.Tip><![CDATA[]]></Selections.10.Tip>
     </Text>
     <Text Name="Visit_2">
       <DisplayName>拜访山门</DisplayName>
-      <Desc>[NAME]正在御剑赶路，突然想起[SCHOOL]的山门就在附近。
-[size=11][color=#007700]拜访掌门：
-对方门派好感达到1200或者征服该门派，可以拜访掌门，得到镇派宝物，如果对方是万妖殿，得到《蛮极金身》，如果对方是武当山，得到灵兽召唤物玄武灵玉
-拜山：
-门派未征服，双方不为正邪之敌才能拜山
-双方均为正派，或均为邪派，或我方非正非邪而对方不为邪派的情况下，如果对方门派好感高于800，得到珍贵材料，得到修为，对方门派好感+5；如果对方门派好感高于0，但低于800，对方门派好感+5；如果对方门派好感高于-200，但低于0，对方门派好感+1；如果对方门派好感低于-200，对方门派好感-10
-我方非正非邪而对方为邪派时，如果我方满足元神期或对方门派好感高于100，对方门派好感+5，门派恶名+50，门派声望下限+50；如果我方不足元神期且对方门派好感低于100，被暗算，重伤残疾，对方门派好感-100，门派声望-100
-潜入盗宝：
-门派未征服才能潜入盗宝。无论是否成功，对方门派好感-500；与机缘有关，如果走运且我方满足元神期，成功，得到法宝、秘籍、丹药或珍贵材料，如果对方是极天宫，得到《群仙录：卷三》；如果我方不足元神期或者机缘低于5，必定失败，或者如果不走运，失败，则门派声望-200，双目被挖，四肢俱碎
-极天宫之托：
-极天宫好感高于200，门派声望高于6000才能接取。
-飞雷洞之谜：
-参观过飞雷洞，青莲剑宗好感高于900，门派声望高于6000才能接取。
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+      <Desc>[NAME]正在御剑赶路，想起[SCHOOL]的山门就在附近。
+
+&lt;font color=#B85A28&gt;【拜访掌门】
+好感至少1200，或已征服门派：领取镇派宝物，每派一次。万妖殿赠《蛮极金身》，武当山赠玄武灵玉。
+
+【拜山】
+立场相容：好感至少800时，好感+5、获得材料和层级×100修为，并解锁门派附属地点；0～不足800时好感+5；－200～不足0时好感+1；低于－200时好感－10。
+我方无正邪立场、对方是邪派：层级至少10或好感大于100，好感+5、恶名+50；否则受重伤、好感－100、声望－100。
+
+【潜入盗宝】
+境界层级至少10，且机缘大于5～13的随机数才能成功。成功获得1～4次随机物品，好感－500。
+极天宫：声望至少6000、尚未领过《群仙录：卷三》时，成功潜入改为领取此书。
+失败：好感－500、声望－200、失去双眼并折断四肢。
+
+【门派秘闻】
+极天宫之托：好感至少200、声望至少6000，领取《群仙录：卷三》。
+飞雷洞之谜：先调查飞雷洞，好感至少900、声望至少6000，开启后续探宝。
+
+无视：离开。&lt;/font&gt;</Desc>
       <Selections.0.Display>进入</Selections.0.Display>
       <Selections.1.Display>拜访掌门</Selections.1.Display>
 	  <Selections.2.Display>拜访掌门</Selections.2.Display>
@@ -164,20 +171,23 @@
       <Selections.7.Display>拜山</Selections.7.Display>
       <Selections.8.Display>拜山</Selections.8.Display>
       <Selections.9.Display>拜山</Selections.9.Display>
-      <Selections.9.Tip>元神期或双方关系良好</Selections.9.Tip>
+      <Selections.9.Tip><![CDATA[]]></Selections.9.Tip>
       <Selections.10.Display>潜入盗宝</Selections.10.Display>
-      <Selections.10.Tip>元神期及机缘不错</Selections.10.Tip>
+      <Selections.10.Tip><![CDATA[]]></Selections.10.Tip>
       <Selections.11.Display>无视</Selections.11.Display>
     </Text>
     <Text Name="Story_Base">
       <DisplayName>游戏红尘</DisplayName>
       <Desc>[NAME]路过一个小城，突然起了凡心，[IT]施展神通，变化成了一个凡人的样子，混到了城里。
-[size=12][color=#007700]游戏红尘：
+
+&lt;font color=#B85A28&gt;【游戏红尘】
 门派声望+30，得到修为
-搅乱红尘：
+
+【搅乱红尘】
 门派善名+10，门派声望下限+10，门派恶名+30，门派声望下限+30，得到修为
-中止离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【中止离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>游戏红尘</Selections.0.Display>
       <Selections.1.Display>搅乱红尘</Selections.1.Display>
       <Selections.2.Display>中止离开</Selections.2.Display>
@@ -185,14 +195,18 @@
     <Text Name="Story_1">
       <DisplayName>游戏红尘</DisplayName>
       <Desc>[NAME]在河边看到一个老太太在磨铁杵。
-[size=12][color=#007700]询问（善意）：
+
+&lt;font color=#B85A28&gt;【询问（善意）】
 门派善名+10，门派声望下限+10
-询问（恶意）：
+
+【询问（恶意）】
 痛下杀手，门派恶名+20，门派声望下限+20
-有所悟：
+
+【有所悟】
 门派善名+10，门派声望下限+10,修炼速度加成+0.05
-又是她：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【又是她】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>询问（善意）</Selections.0.Display>
       <Selections.1.Display>有所悟</Selections.1.Display>
       <Selections.2.Display>询问（恶意）</Selections.2.Display>
@@ -203,113 +217,134 @@
     <Text Name="Story_2">
       <DisplayName>游戏红尘</DisplayName>
       <Desc>[NAME]路遇一处自然造化的绝景，[IT]被突如其来的感动震慑，立刻盘膝坐下，不知道是否会有所感悟。
-[size=12][color=#007700]参悟玄妙：
+
+&lt;font color=#B85A28&gt;【参悟玄妙】
 可能得到修为，悟性越高越容易成功
-吸纳灵气：
-恢复全部灵气，如果此前已经吸纳过三次灵气，从根本上提高2%灵气最大值[/color][/size]</Desc>
+
+【吸纳灵气】
+恢复全部灵气，如果此前已经吸纳过三次灵气，从根本上提高2%灵气最大值&lt;/font&gt;</Desc>
       <Selections.0.Display>参悟玄妙</Selections.0.Display>
-      <Selections.0.Tip>悟性</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>吸纳灵气</Selections.1.Display>
     </Text>
     <Text Name="Story_3">
       <DisplayName>游戏红尘</DisplayName>
       <Desc>[NAME]偶然间看到两只异兽在空中争斗，二兽各展神通，你来我往，妙招如天成。[NAME]福至心灵，觉得这两只异兽的争斗中，似乎隐藏着什么奥秘。
-[size=12][color=#007700]模仿异兽：
+
+&lt;font color=#B85A28&gt;【模仿异兽】
 神识越高越容易成功，成功后领悟某种属性加成，但如果此前已经成功领悟过四次，则无法再领悟，而且会被异兽发现，受伤
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>模仿异兽</Selections.0.Display>
-      <Selections.0.Tip>神识</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="GoodFight_Base">
       <DisplayName>瘟疫肆虐</DisplayName>
       <Desc>[NAME]御剑路过一座城镇，发现此处瘟疫肆虐。在城门口似乎有几个修行者在帮助这些凡人抵御瘟疫，只是情况越来越危急，似乎快要抵御不住了。
-[size=12][color=#007700]帮忙：
+
+&lt;font color=#B85A28&gt;【帮忙】
 门派声望+30，门派善名+20，门派声望下限+20
-假意帮忙：
+假意
+
+【帮忙】
 如果成功，得到法宝或秘籍，对方门派好感-150，门派恶名+200，门派声望下限+200；如果失败，对方门派好感-150，门派恶名+100，门派声望下限+100
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
       <Selections.1.Display>假意帮忙</Selections.1.Display>
-      <Selections.1.Tip>练气期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>假意帮忙</Selections.2.Display>
-      <Selections.2.Tip>结丹期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>无视</Selections.3.Display>
     </Text>
     <Text Name="GoodFight_1">
       <DisplayName>正邪之斗</DisplayName>
       <Desc>[NAME]远远看到远处剑光闪动，似乎有人在斗法。
-[size=12][color=#007700]攻击：
+
+&lt;font color=#B85A28&gt;【攻击】
 修为越高，结果越顺利。可能增加被帮助门派好感，可能减少被攻击门派好感，可能弄巧成拙降低双方好感，可能得到法宝、秘籍或丹药，可能增加或降低门派声望，可能增加门派善名或门派恶名，增加门派声望下限，可能受伤
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>攻击邪派弟子</Selections.0.Display>
-      <Selections.0.Tip>结丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>攻击邪派弟子</Selections.1.Display>
-      <Selections.1.Tip>结丹期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>攻击正派弟子</Selections.2.Display>
-      <Selections.2.Tip>结丹期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>攻击正派弟子</Selections.3.Display>
-      <Selections.3.Tip>结丹期</Selections.3.Tip>
+      <Selections.3.Tip><![CDATA[]]></Selections.3.Tip>
       <Selections.4.Display>无视</Selections.4.Display>
     </Text>
     <Text Name="BadFight_Base">
       <DisplayName>邪阵炼魂</DisplayName>
       <Desc>[NAME]御剑路过一座城镇，发现此处怨气冲天。似乎有人在运炼某种邪术。
-[size=12][color=#007700]帮忙：
+
+&lt;font color=#B85A28&gt;【帮忙】
 对方门派好感+5，门派恶名+50，门派声望下限+50，得到修为
-假意帮忙：
-如果我方满足金丹期，则成功，门派恶名+200，门派声望下限+200，得到法宝或秘籍，得到修为，对方门派好感-150；如果我方不足金丹期，则失败，门派恶名+100，门派声望下限+100，对方门派好感-150，受伤
-阻止他们：
-如果我方满足金丹期，则战胜，门派善名+200，门派声望下限+200，对方门派好感-150，得到法宝或秘籍；如果我方不满金丹期，对方门派好感-150，受伤
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+假意
+
+【帮忙】
+如果我方达到金丹期，则成功，门派恶名+200，门派声望下限+200，得到法宝或秘籍，得到修为，对方门派好感-150；如果我方不足金丹期，则失败，门派恶名+100，门派声望下限+100，对方门派好感-150，受伤
+
+【阻止他们】
+如果我方达到金丹期，则战胜，门派善名+200，门派声望下限+200，对方门派好感-150，得到法宝或秘籍；如果我方不满金丹期，对方门派好感-150，受伤
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
       <Selections.1.Display>假意帮忙</Selections.1.Display>
-      <Selections.1.Tip>金丹期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>阻止他们</Selections.2.Display>
-      <Selections.2.Tip>金丹期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>无视</Selections.3.Display>
     </Text>
     <Text Name="BadFight_1">
       <DisplayName>正邪之斗</DisplayName>
       <Desc>[NAME]远远看到远处剑光闪动，似乎有人在斗法。
-[size=12][color=#007700]攻击：
+
+&lt;font color=#B85A28&gt;【攻击】
 修为越高，结果越顺利。可能增加被帮助门派好感，可能减少被攻击门派好感，可能弄巧成拙降低双方好感，可能得到宝物，可能得到礼物，可能增加或降低门派声望，可能增加门派善名或门派恶名，增加门派声望下限，可能受伤
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>攻击邪派弟子</Selections.0.Display>
-      <Selections.0.Tip>结丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>攻击邪派弟子</Selections.1.Display>
-      <Selections.1.Tip>结丹期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>攻击正派弟子</Selections.2.Display>
-      <Selections.2.Tip>结丹期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>攻击正派弟子</Selections.3.Display>
-      <Selections.3.Tip>结丹期</Selections.3.Tip>
+      <Selections.3.Tip><![CDATA[]]></Selections.3.Tip>
       <Selections.4.Display>无视</Selections.4.Display>
     </Text>
     <Text Name="Treasure_Base">
       <DisplayName>遗迹寻宝</DisplayName>
       <Desc>[NAME]无意之间发现一名修行者的隐居之地，看上去似乎已经荒废很久。
-[size=12][color=#007700]进去看看：
+
+&lt;font color=#B85A28&gt;【进去看看】
 机缘越高越容易成功，可能得到法宝、秘籍、丹药或珍贵材料
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>进去看看</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Treasure_1">
       <DisplayName>深潭奇遇</DisplayName>
       <Desc>[NAME]连日赶路，有些疲惫，这日傍晚寻得一处风景清丽的深潭，便决定在此潭边休息一晚。到了夜晚，[NAME]惊奇的发现潭水深处似乎有点奇异的闪光。
-[size=12][color=#007700]下去看看：
+
+&lt;font color=#B85A28&gt;【下去看看】
 修为越高越容易成功，可能得到法宝、秘籍、丹药或珍贵材料
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>下去看看</Selections.0.Display>
-      <Selections.0.Tip>修行境界</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Find_Base">
@@ -321,16 +356,20 @@
     <Text Name="City_Base">
       <DisplayName>城市</DisplayName>
       <Desc>[NAME]来到了[PLACE]，发现此地人烟稠密，贸易兴盛。
-[size=12][color=#007700]寻觅弟子：
+
+&lt;font color=#B85A28&gt;【寻觅弟子】
 机缘与魅力之和越高，越容易成功，寻得凡人
-掳掠凡人：
+
+【掳掠凡人】
 掳走凡人，与机缘有关，如果走运，则不会有名誉影响；如果不走运，则会走漏风声，门派声望-100，门派恶名+100，门派声望下限+100；如果机缘小于9，则门派有可能召来正派的攻击
-助人行善：
+
+【助人行善】
 神道修行者可以得到信徒和信仰值
-采购物资：
-可以得到对应物资，不需要花费灵石[/color][/size]</Desc>
+
+【采购物资】
+可以得到对应物资，不需要花费灵石&lt;/font&gt;</Desc>
       <Selections.0.Display>寻觅弟子</Selections.0.Display>
-      <Selections.0.Tip>机缘/魅力</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>掳掠凡人</Selections.1.Display>
       <Selections.2.Display>助人行善</Selections.2.Display>
       <Selections.3.Display>采购物资</Selections.3.Display>
@@ -339,12 +378,13 @@
     <Text Name="Business_Base">
       <DisplayName>采购物资</DisplayName>
       <Desc>[NAME]发现此处货商业发达，物美价廉，便决定采购一批物资回山门。
-[size=12][color=#007700]可以得到对应物资，不需要花费灵石
+
+&lt;font color=#B85A28&gt;可以得到对应物资，不需要花费灵石
 采购食物：面粉×60或肉干×40或面饼×40或野猪肉×60或牛肉×40，概率均为五分之一
 采购大理石：大理石×40
 采购木料：木料×60
 采购铁矿石：铁矿石×20
-采购棉花：棉花×60[/color][/size]</Desc>
+采购棉花：棉花×60&lt;/font&gt;</Desc>
       <Selections.0.Display>采购食物</Selections.0.Display>
       <Selections.1.Display>采购大理石</Selections.1.Display>
       <Selections.2.Display>采购木料</Selections.2.Display>
@@ -354,194 +394,215 @@
     <Text Name="Highfind_Base">
       <DisplayName>收集宝物</DisplayName>
       <Desc>[NAME]听说[PLACE]出产一些于修行大有用处的珍物。
-[size=12][color=#007700]寻觅一番：
+
+&lt;font color=#B85A28&gt;【寻觅一番】
 机缘越高越容易成功，可能得到宝物
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>寻觅一番</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Secret_Base">
       <DisplayName>发现线索</DisplayName>
       <Desc>[NAME]游历中路过[PLACE]，发现很多当地人兴致勃勃的谈论着什么。
-[size=12][color=#007700]寻找传闻：
+
+&lt;font color=#B85A28&gt;【寻找传闻】
 得到秘闻
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>寻找传闻</Selections.0.Display>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Place_Base">
       <DisplayName>发现地点</DisplayName>
       <Desc>[NAME]在[PLACE]听说附近有不少特别的地方，突然起了游兴。
-[size=12][color=#007700]寻幽访道：
+
+&lt;font color=#B85A28&gt;【寻幽访道】
 可能解锁未发现过的新地点，或者得到参悟值
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>寻幽访道</Selections.0.Display>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Story_Cold">
       <DisplayName>雪原奇遇</DisplayName>
       <Desc>[NAME]路遇一处自然造化的绝景，[IT]被突如其来的感动震慑，立刻盘膝坐下，不知道是否会有所感悟。
-[size=12][color=#007700]如果最低极限温度高于-80℃，则只能离开
-参悟玄妙：
+
+&lt;font color=#B85A28&gt;如果最低极限温度大于-80℃，则只能离开
+
+【参悟玄妙】
 可能得到修为，悟性越高越容易成功
-吸纳灵气：
-恢复全部灵气，如果此前已经吸纳过三次灵气，从根本上提高2%灵气最大值[/color][/size]</Desc>
+
+【吸纳灵气】
+恢复全部灵气，如果此前已经吸纳过三次灵气，从根本上提高2%灵气最大值&lt;/font&gt;</Desc>
       <Selections.0.Display>参悟玄妙</Selections.0.Display>
-      <Selections.0.Tip>悟性</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>吸纳灵气</Selections.1.Display>
       <Selections.2.Display>太冷了</Selections.2.Display>
     </Text>
     <Text Name="Story_Cold2">
       <DisplayName>雪原奇遇</DisplayName>
       <Desc>[NAME]偶然间看到两只异兽在空中争斗，二兽各展神通，你来我往，妙招如天成。[NAME]福至心灵，觉得这两只异兽的争斗中，似乎隐藏着什么奥秘。
-[size=12][color=#007700]如果最低极限温度高于-80℃，则只能离开
-模仿异兽：
+
+&lt;font color=#B85A28&gt;如果最低极限温度大于-80℃，则只能离开
+
+【模仿异兽】
 神识越高越容易成功，成功后领悟某种属性加成，但如果此前已经成功领悟过四次，则无法再领悟，而且会被异兽发现，受伤
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>模仿异兽</Selections.0.Display>
-      <Selections.0.Tip>神识</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
       <Selections.2.Display>太冷了</Selections.2.Display>
     </Text>
     <Text Name="Secret_Cold_Base">
       <DisplayName>发现线索</DisplayName>
       <Desc>[NAME]游历到[PLACE]，[IT]听说此处有不少神奇的传闻。
-[size=12][color=#007700]如果最低极限温度高于-80℃，则只能离开
-寻找传闻：
+
+&lt;font color=#B85A28&gt;如果最低极限温度大于-80℃，则只能离开
+
+【寻找传闻】
 得到秘闻
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>寻找传闻</Selections.0.Display>
-      <Selections.0.Tip>寒冷抵抗</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Place_Cold_Base">
       <DisplayName>发现地点</DisplayName>
       <Desc>[NAME]在[PLACE]听说附近有不少特别的地方，突然起了游兴。
-[size=12][color=#007700]如果最低极限温度高于-80℃，则只能离开
-寻幽访道：
+
+&lt;font color=#B85A28&gt;如果最低极限温度大于-80℃，则只能离开
+
+【寻幽访道】
 可能解锁未发现过的新地点，或者得到参悟值
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>寻幽访道</Selections.0.Display>
-      <Selections.0.Tip>寒冷抵抗</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Find_Cold_Base">
       <DisplayName>收集资源</DisplayName>
       <Desc>[NAME]游历时发现[PLACE]物产颇丰。
-[size=12][color=#007700]如果最低极限温度高于-80℃，则只能离开[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果最低极限温度大于-80℃，则只能离开&lt;/font&gt;</Desc>
       <Selections.0.Display>收集特产</Selections.0.Display>
-      <Selections.0.Tip>寒冷抵抗</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Highfind_Cold_Base">
       <DisplayName>收集宝物</DisplayName>
       <Desc>[NAME]听说[PLACE]出产一些于修行大有用处的珍物。
-[size=12][color=#007700]如果最低极限温度高于-80℃，则只能离开
-寻觅一番：
+
+&lt;font color=#B85A28&gt;如果最低极限温度大于-80℃，则只能离开
+
+【寻觅一番】
 机缘越高越容易成功，可能得到宝物
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>寻觅一番</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
       <Selections.2.Display>太冷了</Selections.2.Display>
     </Text>
     <Text Name="Visit_Old_Base">
       <DisplayName>偶遇</DisplayName>
-      <Desc>[NAME]走在路上，发现了一群[SCHOOL]的弟子迎面走来。
-[size=11][color=#007700]热情交谈：
-门派未征服，双方不为正邪之敌，对方门派好感高于400，才能热情交谈。对方门派好感+5，如果我方不足结丹期，还会得到法宝、丹药、秘籍或珍贵材料
-寒暄：
-门派未征服，双方不为正邪之敌，对方门派好感高于-100，但低于400，可以寒暄。对方门派好感+1，如果对方门派好感高于100，对方门派好感+2
-嘲讽正派：
-如果对方门派好感高于400，对方门派好感-5；如果对方门派好感低于400，对方门派好感-40
-嘲讽邪派：
-如果对方门派好感高于400，对方门派好感-50；如果对方门派好感低于400，会被打伤，对方门派好感-100
-无视：
-双方不为正邪之敌的情况下，如果对方门派好感低于400，无事发生，如果对方门派好感高于400，对方门派好感-10；敌邪我正的情况下，如果我方满足金丹期，无事发生，如果我方不足金丹期，会被打伤，对方门派好感-100，门派声望-40；敌正我邪的情况下，如果我方满足金丹期，战胜，得到宝物，对方门派好感-200，门派声望+30，门派恶名+30，门派声望下限+30，但如果我方不足元神期，受伤，而如果我方不足金丹期，会被打伤，对方门派好感-100，门派声望-40
-挑衅：
-如果我方满足金丹期，战胜，得到法宝、丹药、秘籍或珍贵材料，对方门派好感-150，门派声望+20，门派善名或门派恶名+20，门派声望下限+20，如果我方不足元神期，受伤；如果我方不足金丹期，战败受伤，对方门派好感-150，门派声望-40，门派善名或门派恶名+20，门派声望下限+20[/color][/size]</Desc>
+      <Desc>[NAME]遇到了[SCHOOL]的弟子。
+
+&lt;font color=#B85A28&gt;【交谈与离开】
+热情交谈（好感至少400）：好感+5；境界层级低于6时，还有机会获得随机物品。
+寒暄（好感－100～400）：好感至少100时+2，否则+1。
+无视：离开；好感至少400时，好感－10。
+
+【嘲讽】
+好感至多400：非邪派好感－40；邪派好感－100，并受伤。
+好感大于400：非邪派好感－5；邪派好感－50。
+
+【遇到正邪宿敌】
+挑衅：好感－150，对正派恶名+20，对邪派善名+20。境界层级至少7时，声望+20，有机会获得随机物品；不足7时，声望－40，并受伤。
+无视：层级不足7时仍被攻击，好感－100、声望－40，并受伤。层级至少7时，对邪派可离开；对正派会冲突，好感－200、声望+30、恶名+30，有机会获得随机物品。
+获胜后，层级7～9仍会受伤。&lt;/font&gt;</Desc>
       <Selections.0.Display>热情交谈</Selections.0.Display>
       <Selections.1.Display>寒暄</Selections.1.Display>
       <Selections.2.Display>嘲讽</Selections.2.Display>
       <Selections.3.Display>嘲讽</Selections.3.Display>
       <Selections.4.Display>无视</Selections.4.Display>
       <Selections.5.Display>挑衅</Selections.5.Display>
-      <Selections.5.Tip>金丹期</Selections.5.Tip>
+      <Selections.5.Tip><![CDATA[]]></Selections.5.Tip>
       <Selections.6.Display>挑衅</Selections.6.Display>
-      <Selections.6.Tip>金丹期</Selections.6.Tip>
+      <Selections.6.Tip><![CDATA[]]></Selections.6.Tip>
       <Selections.7.Display>无视</Selections.7.Display>
-      <Selections.7.Tip>金丹期</Selections.7.Tip>
+      <Selections.7.Tip><![CDATA[]]></Selections.7.Tip>
       <Selections.8.Display>无视</Selections.8.Display>
-      <Selections.8.Tip>金丹期</Selections.8.Tip>
+      <Selections.8.Tip><![CDATA[]]></Selections.8.Tip>
     </Text>
     <Text Name="Visit_Old_1">
       <DisplayName>偶遇</DisplayName>
       <Desc>[NAME]走在路上，偶遇一名[SCHOOL]的长老。
-[NAME]走在路上，偶遇一名[SCHOOL]的长老。
-[size=11][color=#007700]拜会：
-门派未征服，双方不为正邪之敌，对方门派好感高于400，才能拜会。如果我方满足结丹期，对方门派好感+5，得到法宝；如果我方不足结丹期，对方门派好感+5，得到修为
-寒暄：
-门派未征服，双方不为正邪之敌，对方门派好感高于-100，但低于400，可以寒暄。对方门派好感+1，如果对方门派好感高于100，对方门派好感+2
-袭击：
-如果我方满足金丹期，战胜，对方门派好感-200，门派声望+100~150，得到对方的法宝，得到法宝、丹药、秘籍或珍贵材料，如果我方不足元神期，受伤，如果对方是正派，门派恶名+100，门派声望下限+100；如果我方不足金丹期，战败，对方门派好感-100，门派声望-50~100，如果对方是正派，门派恶名+100，门派声望下限+100
-攻击：
-如果我方满足金丹期，战胜，得到对方的法宝，得到法宝、丹药、秘籍或珍贵材料，对方门派好感-200，门派声望+150，如果我方不足元神期，受伤
-无视：
-双方不为正邪之敌的情况下，如果对方门派好感低于400，无事发生，如果对方门派好感高于400，对方门派好感-30；如果我方满足金丹期，无事发生，如果我方不足金丹期，会被打伤，门派声望-100
-挑衅：
-如果我方满足金丹期，战胜，得到对方的法宝，得到法宝、丹药、秘籍或珍贵材料，对方门派好感-200，门派声望+150，如果我方不足元神期，受伤；如果我方不足金丹期，战败受伤，对方门派好感-200，门派声望-150，门派善名或门派恶名+50，门派声望下限+50[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【交谈与离开】
+拜会（好感至少400）：好感+5。境界层级至少6时获赠法宝；不足6时获得修为，数量为层级×50。
+寒暄（好感－100～400）：好感至少100时+2，否则+1。
+无视：非宿敌，好感至少400时好感－30；正邪宿敌，层级至少7可离开，不足7时受伤、声望－100。
+
+【袭击、攻击或挑衅】
+境界层级至少7可获胜，获得法宝，并有机会获得其他物品；层级7～9仍会受伤。
+袭击：获胜好感－200，非邪派声望+100、恶名+100，邪派声望+150。失败受伤、好感－100；非邪派声望－50、恶名+100，邪派声望－100。
+攻击：获胜好感－200、声望+150；失败受伤、好感－100、声望－100。
+挑衅：好感－200。获胜声望+150，对邪派善名+50；失败心脏重伤、声望－150，对正派恶名+50，对邪派善名+50。&lt;/font&gt;</Desc>
       <Selections.0.Display>拜会</Selections.0.Display>
       <Selections.1.Display>寒暄</Selections.1.Display>
       <Selections.2.Display>袭击</Selections.2.Display>
-      <Selections.2.Tip>金丹期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>袭击</Selections.3.Display>
-      <Selections.3.Tip>金丹期</Selections.3.Tip>
+      <Selections.3.Tip><![CDATA[]]></Selections.3.Tip>
       <Selections.4.Display>攻击</Selections.4.Display>
-      <Selections.4.Tip>金丹期</Selections.4.Tip>
+      <Selections.4.Tip><![CDATA[]]></Selections.4.Tip>
       <Selections.5.Display>无视</Selections.5.Display>
       <Selections.6.Display>挑衅</Selections.6.Display>
-      <Selections.6.Tip>金丹期</Selections.6.Tip>
+      <Selections.6.Tip><![CDATA[]]></Selections.6.Tip>
       <Selections.7.Display>挑衅</Selections.7.Display>
-      <Selections.7.Tip>金丹期</Selections.7.Tip>
+      <Selections.7.Tip><![CDATA[]]></Selections.7.Tip>
       <Selections.8.Display>无视</Selections.8.Display>
-      <Selections.8.Tip>金丹期</Selections.8.Tip>
+      <Selections.8.Tip><![CDATA[]]></Selections.8.Tip>
       <Selections.9.Display>无视</Selections.9.Display>
-      <Selections.9.Tip>金丹期</Selections.9.Tip>
+      <Selections.9.Tip><![CDATA[]]></Selections.9.Tip>
     </Text>
     <Text Name="Visit_Old_2">
       <DisplayName>拜访山门</DisplayName>
-      <Desc>[NAME]正在御剑赶路，突然想起[SCHOOL]的山门就在附近。
-[size=11][color=#007700]拜访掌门：
-对方门派好感达到1200或者征服该门派，可以拜访掌门，得到镇派宝物，如果对方是万妖殿，得到《蛮极金身》，如果对方是武当山，得到灵兽召唤物玄武灵玉
-拜山：
-门派未征服，双方不为正邪之敌才能拜山
-双方均为正派，或均为邪派，或我方非正非邪而对方不为邪派的情况下，如果对方门派好感高于800，得到珍贵材料，得到修为，对方门派好感+5；如果对方门派好感高于0，但低于800，对方门派好感+5；如果对方门派好感高于-200，但低于0，对方门派好感+1；如果对方门派好感低于-200，对方门派好感-10
-我方非正非邪而对方为邪派时，如果我方满足元神期或对方门派好感高于100，对方门派好感+5，门派恶名+50，门派声望下限+50；如果我方不足元神期且对方门派好感低于100，被暗算，重伤残疾，对方门派好感-100，门派声望-100
-潜入盗宝：
-门派未征服才能潜入盗宝。无论是否成功，对方门派好感-500；与机缘有关，如果走运且我方满足元神期，成功，得到法宝、秘籍、丹药或珍贵材料，如果对方是极天宫，得到《群仙录：卷三》；如果我方不足元神期或者机缘低于5，必定失败，或者如果不走运，失败，则门派声望-200，双目被挖，四肢俱碎
-极天宫之托：
-极天宫好感高于200，门派声望高于6000才能接取。
-飞雷洞之谜：
-参观过飞雷洞，青莲剑宗好感高于900，门派声望高于6000才能接取。
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+      <Desc>[NAME]正在御剑赶路，想起[SCHOOL]的山门就在附近。
+
+&lt;font color=#B85A28&gt;【拜访掌门】
+好感至少1200：领取镇派法宝，仅一次。
+
+【拜山】
+立场相容：好感至少800时，好感+5、获得材料和层级×100修为，并解锁门派附属地点；0～不足800时好感+5；－200～不足0时好感+1；低于－200时好感－10。
+我方无正邪立场、对方是邪派：层级至少10或好感大于100，好感+5、恶名+50；否则受重伤、好感－100、声望－100。
+
+【潜入盗宝】
+境界层级至少10，且机缘大于5～13的随机数才能成功。成功获得1～4次随机物品，好感－500。
+失败：好感－500；原好感大于0时获释，否则声望－200、失去双眼并折断四肢。
+
+无视：离开。&lt;/font&gt;</Desc>
       <Selections.0.Display>拜访掌门</Selections.0.Display>
       <Selections.1.Display>拜山</Selections.1.Display>
       <Selections.2.Display>拜山</Selections.2.Display>
       <Selections.3.Display>拜山</Selections.3.Display>
       <Selections.4.Display>拜山</Selections.4.Display>
       <Selections.5.Display>拜山</Selections.5.Display>
-      <Selections.5.Tip>元神期或双方关系良好</Selections.5.Tip>
+      <Selections.5.Tip><![CDATA[]]></Selections.5.Tip>
       <Selections.6.Display>潜入</Selections.6.Display>
-      <Selections.6.Tip>元神期及机缘不错</Selections.6.Tip>
+      <Selections.6.Tip><![CDATA[]]></Selections.6.Tip>
       <Selections.7.Display>无视</Selections.7.Display>
     </Text>
   </List>

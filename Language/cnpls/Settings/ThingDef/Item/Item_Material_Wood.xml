@@ -7,37 +7,57 @@
     <Text Name="Item_Wood" sParam="Item">
       <ThingName>原木</ThingName>
       <Desc>优良的木材，常见的制作材料。
-易燃性：80%
-工具的工作速度系数：0.8
-材料五行属性系数：1
-炼宝物理标签：[color=#770000]粗糙2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：80%
+
+【材料基础参数】
+工具工作速度系数：0.8
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙2&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>木</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_HardWood" sParam="Item">
       <ThingName>金丝坚木</ThingName>
       <Desc>珍贵的百年金丝木，质地坚硬，极其沉重。
-易燃性：60%
-工具的工作速度系数：0.8
-材料五行属性系数：3
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：60%
+
+【材料基础参数】
+工具工作速度系数：0.8
+武器攻击速度修正：0
+材料五行系数：3
+
+炼宝物理标签：粗糙1、沉重1、坚硬1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>金丝木</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_ParasolWood" sParam="Item">
       <ThingName>梧桐神木</ThingName>
       <Desc>凤凰栖息的神木，其表面光滑如洗，质地极其坚硬，富含灵气，举世罕见。
-易燃性：0%
-工具的工作速度系数：3
-材料五行属性系数：8
-炼宝物理标签：[color=#007700]光滑2[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：0%
+
+【材料基础参数】
+工具工作速度系数：3
+武器攻击速度修正：0
+材料五行系数：8
+
+炼宝物理标签：光滑2、坚硬2&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>梧桐木</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_LingWood" sParam="Item">
       <ThingName>灵木</ThingName>
       <Desc>受灵气洗练的木材，十分坚硬而不易燃。
-易燃性：0%
-工具的工作速度系数：2
-材料五行属性系数：6
-炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]坚硬1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：0%
+
+【材料基础参数】
+工具工作速度系数：2
+武器攻击速度修正：0
+材料五行系数：6
+
+炼宝物理标签：光滑1、坚硬1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>灵木</Item.BeMaterial.NamePrefix>
     </Text>
   </List>

@@ -3,57 +3,109 @@
   <List>
     <Text Name="Dan_BasePracticeDrug">
       <DisplayName>筑基丹</DisplayName>
-      <Desc>激活身体之潜力，暂时提高神识，根骨，悟性各3成。</Desc>
+      <Desc>激活身体之潜力，暂时提高神识，根骨，悟性。
+
+&lt;font color=#B85A28&gt;【每层效果】
+神识基础值+3点
+根骨基础值+3点
+悟性基础值+3点
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Dan_JingYuan">
       <DisplayName>精元丹</DisplayName>
-      <Desc>服用精元丹，在7天之内提高身体产生精元的能力，增加饱食度消耗速度，提高精元转化率（食物消耗倍数+1，精元获得率+0.005）。</Desc>
+      <Desc>服用精元丹，提高身体产生精元的能力，增加饱食度消耗速度，提高精元转化率。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成+100%
+精元获得率：直接加值+0.005
+持续时间：4200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Dan_JingYuan2">
       <DisplayName>参芝九窍丸</DisplayName>
-      <Desc>服用参芝九窍丸，在14天之内提高身体产生精元的能力，增加饱食度消耗速度，提高精元转化率（食物消耗倍数+1.5，精元获得率+0.005）。</Desc>
+      <Desc>服用参芝九窍丸，提高身体产生精元的能力，增加饱食度消耗速度，提高精元转化率。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成+150%
+精元获得率：直接加值+0.005
+持续时间：8400游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Dan_JingYuan3">
       <DisplayName>血竭散</DisplayName>
-      <Desc>服用血竭散，在28天之内提高身体产生精元的能力，增加饱食度消耗速度，提高精元转化率（食物消耗倍数+2，精元获得率+0.005）。</Desc>
+      <Desc>服用血竭散，提高身体产生精元的能力，增加饱食度消耗速度，提高精元转化率。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成+200%
+精元获得率：直接加值+0.005
+持续时间：16800游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_Ling1">
       <DisplayName>聚灵丹</DisplayName>
-      <Desc>灵气恢复速度提高2000%（灵气吸收速度倍数+20）。</Desc>
+      <Desc>&lt;font color=#B85A28&gt;【每层效果】
+灵气吸收速度加成：倍率加成+2000%
+持续时间：300游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_Ling2">
       <DisplayName>紫阳丹</DisplayName>
     </Text>
     <Text Name="Dan_Ling3">
       <DisplayName>万灵散</DisplayName>
-      <Desc>灵气上限提高100000点。</Desc>
+      <Desc>&lt;font color=#B85A28&gt;【每层效果】
+灵气最大值：直接加值+100000
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_Defense">
       <DisplayName>真罡丹</DisplayName>
-      <Desc>基础护体真气强度提高30%（护盾强度加值倍数+0.3）。</Desc>
+      <Desc>&lt;font color=#B85A28&gt;【每层效果】
+护盾强度加值：倍率加成+30%
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_FiveBaseFromLife">
       <DisplayName>五毒五蕴五炁丸</DisplayName>
     </Text>
     <Text Name="Dan_FiveBase1">
       <DisplayName>通天丸</DisplayName>
-      <Desc>二十四个时辰内增强神识3成。</Desc>
+      <Desc>二十四个时辰内增强神识。
+
+&lt;font color=#B85A28&gt;【每层效果】
+寿元：直接加值－3年
+神识基础值+3点
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_FiveBase2">
       <DisplayName>纳地丸</DisplayName>
-      <Desc>二十四个时辰内增强根骨3成。</Desc>
+      <Desc>二十四个时辰内增强根骨。
+
+&lt;font color=#B85A28&gt;【每层效果】
+寿元：直接加值－3年
+根骨基础值+3点
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_FiveBase3">
       <DisplayName>逸仙丸</DisplayName>
-      <Desc>二十四个时辰内增强魅力3成。</Desc>
+      <Desc>二十四个时辰内增强魅力。
+
+&lt;font color=#B85A28&gt;【每层效果】
+寿元：直接加值－3年
+魅力基础值+3点
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_FiveBase4">
       <DisplayName>明通丸</DisplayName>
-      <Desc>二十四个时辰内增强悟性3成。</Desc>
+      <Desc>二十四个时辰内增强悟性。
+
+&lt;font color=#B85A28&gt;【每层效果】
+寿元：直接加值－3年
+悟性基础值+3点
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_FiveBase5">
       <DisplayName>神佑丸</DisplayName>
-      <Desc>二十四个时辰内增强机缘3成。</Desc>
+      <Desc>二十四个时辰内增强机缘。
+
+&lt;font color=#B85A28&gt;【每层效果】
+寿元：直接加值－3年
+机缘基础值+3点
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_PracticeRate">
       <DisplayName>提高瓶颈突破概率</DisplayName>
@@ -66,27 +118,56 @@
 	  </Text>
     <Text Name="Dan_CalmDown">
       <DisplayName>清心丹</DisplayName>
-      <Desc>食用清心丹，一定程度上平复心境，且再一天之内降低心境波动（心境的基础值+15，心境波动程度倍数-0.5）。</Desc>
+      <Desc>食用清心丹，一定程度上平复心境，且再一天之内降低心境波动。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心境的基础值：直接加值+15
+心境稳定程度：倍率加成－50%
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_Happiness">
       <DisplayName>极乐丹</DisplayName>
-      <Desc>食用极乐丹，在两天之内会沉浸在快乐之中，但是工作效率大受影响（全局工作速度倍数-0.5，娱乐消耗倍数-1）。</Desc>
+      <Desc>食用极乐丹，在两天之内会沉浸在快乐之中，但是工作效率大受影响。
+
+&lt;font color=#B85A28&gt;【每层效果】
+全局工作速度：倍率加成－50%
+娱乐消耗加成：倍率加成－100%
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_NoHunger">
       <DisplayName>饮气丹</DisplayName>
-      <Desc>服用饮气丹，在两天之内获得饮气能力，自动回复饮食度（饮气效率+0.4）。</Desc>
+      <Desc>服用饮气丹，在两天之内获得饮气能力，自动回复饮食度。
+
+&lt;font color=#B85A28&gt;【每层效果】
+饮气效率：直接加值+0.4点/秒
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_NoHunger1">
       <DisplayName>兵粮丸</DisplayName>
-      <Desc>服用兵粮丸，两天之内饥饿速度降低，疲劳速度降低（食物消耗倍数-0.5，精力消耗倍数-0.5）。</Desc>
+      <Desc>服用兵粮丸，两天之内饥饿速度降低，疲劳速度降低。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成－50%
+精力消耗加成：倍率加成－50%
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_NoHunger2">
       <DisplayName>辟谷丹</DisplayName>
-      <Desc>服用辟谷丹，大幅降低食物和饮水消耗速度（食物消耗倍数-1，饮水消耗倍数-1）。</Desc>
+      <Desc>服用辟谷丹，大幅降低食物和饮水消耗速度。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成－100%
+饮水消耗加成：倍率加成－100%
+持续时间：1200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_NoHunger3">
       <DisplayName>五气辟谷丹</DisplayName>
-      <Desc>服用五气辟谷丹，大幅降低食物和饮水消耗速度（食物消耗倍数-1，饮水消耗倍数-1）。</Desc>
+      <Desc>服用五气辟谷丹，大幅降低食物和饮水消耗速度。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成－100%
+饮水消耗加成：倍率加成－100%
+持续时间：18000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_LostSoul">
       <DisplayName>摄神丹</DisplayName>
@@ -118,7 +199,12 @@
     </Text>
     <Text Name="Modifier_Item_Anodyne">
       <DisplayName>止痛药</DisplayName>
-      <Desc>缓解疼痛，药效持续五天左右（疼痛极限+2）。</Desc>
+      <Desc>缓解疼痛，药效持续五天左右。
+
+&lt;font color=#B85A28&gt;【每层效果】
+疼痛极限：直接加值+200%
+疼痛极限：倍率加成+0%
+持续时间：3000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_Mint">
       <DisplayName>清心草</DisplayName>
@@ -140,38 +226,73 @@
     </Text>
     <Text Name="Modifier_Item_Ginseng">
       <DisplayName>人参</DisplayName>
-      <Desc>自然恢复力倍数+1。</Desc>
+      <Desc>短时间内提高自然恢复力。
+
+&lt;font color=#B85A28&gt;【每层效果】
+自然恢复力：倍率加成+100%
+持续时间：300游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_RedGinseng">
       <DisplayName>赤参</DisplayName>
-      <Desc>自然恢复力倍数+4。</Desc>
+      <Desc>短时间内大幅度提高自然恢复力。
+
+&lt;font color=#B85A28&gt;【每层效果】
+自然恢复力：倍率加成+400%
+持续时间：300游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_RedGinseng1">
       <DisplayName>赤参（子）</DisplayName>
-      <Desc>灵气最大值+100。</Desc>
+      <Desc>提高灵气最大值
+
+&lt;font color=#B85A28&gt;【每层效果】
+灵气最大值：直接加值+100&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_Laxative">
       <DisplayName>通泻丸</DisplayName>
       </Text>
     <Text Name="Modifier_Item_Laxative1">
       <DisplayName>虚弱</DisplayName>
-      <Desc>吃了通泻丸后，十分虚弱，工作效率极低（全局工作速度倍数-0.5，移动速度倍数-0.5）。</Desc>
+      <Desc>吃了通泻丸后，十分虚弱，工作效率极低。
+
+&lt;font color=#B85A28&gt;【每层效果】
+全局工作速度：倍率加成－50%
+移动速度：倍率加成－50%
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_LongXianGuo">
       <DisplayName>龙涎果</DisplayName>
-      <Desc>服用龙涎果，半天之内不会饥饿，不会疲劳（食物消耗倍数-1，精力消耗倍数-1）。</Desc>
+      <Desc>服用龙涎果，半天之内不会饥饿，不会疲劳
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成－100%
+精力消耗加成：倍率加成－100%
+持续时间：300游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_LingWater">
       <DisplayName>灵初露</DisplayName>
-      <Desc>服用灵初露，短时间内大幅提高伤势的恢复速度（自然恢复力倍数+3）。</Desc>
+      <Desc>服用灵初露，短时间内大幅提高伤势的恢复速度。
+
+&lt;font color=#B85A28&gt;【每层效果】
+自然恢复力：倍率加成+300%
+持续时间：100游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_LingStone">
       <DisplayName>灵气共鸣</DisplayName>
-      <Desc>利用灵石修炼，与灵气产生共鸣，能提高灵气恢复速度，并从根本上提高修炼速度（修炼速度加成根本值+0.1，灵气吸收速度倍数+5）。</Desc>
+      <Desc>利用灵石修炼，与灵气产生共鸣，能提高灵气恢复速度，并从根本上提高修炼速度。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：根本加值+10%
+灵气吸收速度加成：倍率加成+500%
+持续时间：1800游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_LingCrystal">
       <DisplayName>灵气共鸣</DisplayName>
-      <Desc>利用灵晶修炼，与灵气深度共鸣，能提高灵气恢复速度，并从根本上提高修炼速度（修炼速度加成根本值+0.2，灵气吸收速度倍数+15）。</Desc>
+      <Desc>利用灵晶修炼，与灵气深度共鸣，能提高灵气恢复速度，并从根本上提高修炼速度。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：根本加值+20%
+灵气吸收速度加成：倍率加成+1500%
+持续时间：9000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_IncreaseNeckCountdown1">
       <DisplayName>乾元避劫丹</DisplayName>
@@ -207,7 +328,15 @@
     </Text>
     <Text Name="Dan_Soul4">
       <DisplayName>燃魂丹</DisplayName>
-      <Desc>燃烧寿命，在1个时辰内获取超凡的智慧（学习速度倍数+2），但之后会永久损伤智慧（寿元-100，悟性降低2成）。</Desc>
+      <Desc>燃烧寿命，短暂获得超凡的智慧。
+
+&lt;font color=#B85A28&gt;【每层效果】
+学习速度：倍率加成+200%
+持续时间：50游戏秒。
+
+【结束效果（永久）】
+寿元：直接加值－100年
+悟性基础值－2点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Dan_Soul4_D">
       <DisplayName>燃魂丹负面</DisplayName>
@@ -233,7 +362,12 @@
     </Text>
     <Text Name="Modifier_Item_XieHunLu">
       <DisplayName>邪魂露</DisplayName>
-      <Desc>服用邪魂露，悟性提高一成，学习能力提高（学习速度倍数+0.5）。</Desc>
+      <Desc>服用邪魂露，学习能力提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+学习速度：倍率加成+50%
+悟性基础值+1点
+持续时间：16800游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_XieHunLu1">
       <DisplayName>邪魂露（伤害）</DisplayName>
@@ -259,7 +393,11 @@
     </Text>
     <Text Name="Modifier_Item_Boss_Meat">
       <DisplayName>神兽血肉</DisplayName>
-      <Desc>从根本上提高灵气最大值，提高寿命</Desc>
+      <Desc>从根本上提高灵气最大值提高寿命
+
+&lt;font color=#B85A28&gt;【每层效果】
+灵气最大值：根本加值+25
+寿元：直接加值+10年&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_BossZhuLong_Meat">
       <DisplayName>原初血肉</DisplayName>

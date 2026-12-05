@@ -3,49 +3,67 @@
   <List>
     <Text Name="Item_MiBao_WuDuZhuXianSword" sParam="Item">
       <ThingName>五毒诛仙剑</ThingName>
-      <Desc>百毒真经中记载的邪门飞剑。以九枝梧桐神木混合六六之数的妖灵血炼制剑胎，又采五条蛇妖的剧毒元神方能成器。以此剑攻人，剧毒之息甚至能透过灵气护盾直接伤人。每15次攻击修行者本体，会穿透护盾造成额外伤害。
-物理标签：[color=#007700]锐器[/color]、[color=#007700]光滑2[/color]、[color=#000077]坚硬2[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Desc>百毒真经中记载的邪门飞剑。以九枝梧桐神木混合六六之数的妖灵血炼制剑胎，又采五条蛇妖的剧毒元神方能成器。以此剑攻人，剧毒之息甚至能透过灵气护盾直接伤人。
+
+&lt;font color=#B85A28&gt;每15次攻击修行者本体，会穿透护盾造成额外伤害。
+
+炼宝物理标签：锐器、光滑2、坚硬2、圣物-灵&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎并击杀元神蛇妖5只</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每15次攻击修行者本体，会穿透护盾造成额外伤害。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_BaiLingZhanXianSword" sParam="Item">
       <ThingName>百灵斩仙剑</ThingName>
-      <Desc>上古五台剑派所传练剑之法，以十枚灵晶融玄牝之珠成剑胎，再以百名生灵灵性祭剑而成。此剑每次祭出，灵性会逐渐增强，威力也会同步提高，直到重新注入灵气为止。飞剑每飞行1秒，基础威力就提高1%，返回后清空。
-物理标签：[color=#007700]锐器[/color]、[color=#000077]沉重1[/color]、[color=#000077]坚硬2[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Desc>上古五台剑派所传练剑之法，以十枚灵晶融玄牝之珠成剑胎，再以百名生灵灵性祭剑而成。此剑每次祭出，灵性会逐渐增强，威力也会同步提高，直到重新注入灵气为止。
+
+&lt;font color=#B85A28&gt;飞剑每飞行1秒，基础威力就提高1%，返回后清空。
+
+炼宝物理标签：锐器、沉重1、坚硬2、圣物-灵&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎击杀100个生灵</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>飞剑每飞行1秒，基础威力就提高1%，返回后清空。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_ShiErShaShenMoLingSha" sParam="Item">
       <ThingName>十二煞神魔灵砂</ThingName>
-      <Desc>百毒真经中记载的歹毒法宝，以数千斤火铜砂寒晶砂混合五种天地灵液合练为一小袋灵砂，再以十二名元神修为的生灵为祭品激发凶性。御使此宝可污秽对方法宝，使之一段时间无法祭出。每攻击同一个法宝12次，可使其失效，持续时间与其品阶有关。
-物理标签：[color=#000077]砂砾[/color]、[color=#D06508]圣物-灵[/color]、[color=#000077]极小[/color]</Desc>
+      <Desc>百毒真经中记载的歹毒法宝，以数千斤火铜砂寒晶砂混合五种天地灵液合练为一小袋灵砂，再以十二名元神修为的生灵为祭品激发凶性。御使此宝可污秽对方法宝，使之一段时间无法祭出。
+
+&lt;font color=#B85A28&gt;每攻击同一个法宝12次，可使其失效，持续时间与其品阶有关。
+
+炼宝物理标签：砂砾状、圣物-灵、极小物件&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎击杀12名元神生灵</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每攻击同一个法宝12次，可使其失效，持续时间与其品阶有关。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TianMoHuaXueShenDao" sParam="Item">
       <ThingName>天魔化血神刀</ThingName>
-      <Desc>传自魔界的邪门法宝，需先提取数千斤火铜精华炼为胚胎，再混合27名男性生灵之元阳淬炼成灵。御此宝时，自身健康越恶劣，法宝威力越高。健康值每低1%，法宝威力增加5%。
-物理标签：[color=#007700]锐器[/color]、[color=#000077]沉重2[/color]、[color=#000077]坚硬2[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+      <Desc>传自魔界的邪门法宝，需先提取数千斤火铜精华炼为胚胎，再混合27名男性生灵之元阳淬炼成灵。御此宝时，自身健康越恶劣，法宝威力越高。
+
+&lt;font color=#B85A28&gt;健康值每低1%，法宝威力增加5%。
+
+炼宝物理标签：锐器、沉重2、坚硬2、圣物-攻&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎击杀27男性生灵</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>健康值每低1%，法宝威力增加5%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_YinHunZhu" sParam="Item">
       <ThingName>饮魂珠</ThingName>
       <Desc>古代魔门血魂宗所传秘宝，先以9枚玄牝珠以怨念为引合练为一小球，在借36道元神修为的生灵性命淬炼成灵。以此珠击杀生灵可逐步唤醒其凶性，每杀一人都会提高1成威力，最多36层。然而如果1日未饮血就会重新陷入沉睡。
-物理标签：[color=#000077]极小[/color]、[color=#D06508]圣物-灵[/color]、[color=#007700]光滑2[/color]、[color=#000077]坚硬1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：极小物件、圣物-灵、光滑2、坚硬1&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎击杀36个元神生灵</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每击杀一个生灵威力提高一成，最高36层。如果1日未饮血就会效果清零。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_JiuTianYuanYangChi" sParam="Item">
       <ThingName>九天元阳尺</ThingName>
-      <Desc>阐教金仙广成子所传之护道之宝，其上蕴含九朵金花一道紫气，每朵金花为一枚星髓精华凝练，一道紫气却是天劫之息炼成。祭出此宝每攻击九次便会对目标本体发动一道元阳真气攻其本体，威力骇人。每9次攻击会对目标敌人发动一次法术。
-物理标签：[color=#000077]沉重2[/color]、[color=#000077]坚硬2[/color]、[color=#000077]紧密2[/color]、[color=#D06508]圣物-攻[/color]、[color=#D06508]圣物-灵[/color]、[color=#007700]锐器[/color]</Desc>
+      <Desc>阐教金仙广成子所传之护道之宝，其上蕴含九朵金花一道紫气，每朵金花为一枚星髓精华凝练，一道紫气却是天劫之息炼成。祭出此宝每攻击九次便会对目标本体发动一道元阳真气攻其本体，威力骇人。
+
+&lt;font color=#B85A28&gt;每9次攻击会对目标敌人发动一次法术。
+
+炼宝物理标签：沉重2、坚硬2、紧密2、圣物-攻、圣物-灵、锐器&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>对胚胎灵粹9次</Item.Fabao.ActiveCondition.0.des>
-      <Item.Fabao.SpecialAbility.0.Desc>每9次攻击会对目标敌人发动一次法术。</Item.Fabao.SpecialAbility.0.Desc>
+      <Item.Fabao.SpecialAbility.0.Desc>累计攻击9次后会对目标敌人发动一次法术。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_LongXinYinYangGui" sParam="Item">
       <ThingName>龙心阴阳圭</ThingName>
-      <Desc>自烛龙残留元神中领悟的秘宝，此宝以百斤玉髓加烛龙阴阳本源凝练本体，再借助连续九日子午之时的灵机变化才能成灵。可以大幅提高对护体之道的领悟。护体技能提高10。</Desc>
+      <Desc>自烛龙残留元神中领悟的秘宝，此宝以百斤玉髓加烛龙阴阳本源凝练本体，再借助连续九日子午之时的灵机变化才能成灵。可以大幅提高对护体之道的领悟。
+
+&lt;font color=#B85A28&gt;护体技能提高10。&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>在正午或者午夜幽粹成功且持续9天</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>护体技能提高10。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
@@ -57,28 +75,37 @@
     </Text>
     <Text Name="Item_MiBao_QiJueShenZhen" sParam="Item">
       <ThingName>偷天七绝针</ThingName>
-      <Desc>上古修士为与天搏命而炼制的法宝，以七种天材地宝分别凝练七根神针，反复淬炼至有形无形之间，合而为一成为针胎，此时因物性相冲湮灭之故，神针反而如凡物一般。需以幽粹之法将其威力逐渐重新激发，最终成器。御使此宝，自身越接近寿命之限，威力越强。使用者越接近寿命极限法宝威力越大，最高达到350%。
-物理标签：[color=#007700]锐器[/color]、[color=#000077]轻盈2[/color]、[color=#007700]光滑2[/color]、[color=#000077]极小[/color]、[color=#000077]坚硬2[/color]、[color=#000077]紧密2[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Desc>上古修士为与天搏命而炼制的法宝，以七种天材地宝分别凝练七根神针，反复淬炼至有形无形之间，合而为一成为针胎，此时因物性相冲湮灭之故，神针反而如凡物一般。需以幽粹之法将其威力逐渐重新激发，最终成器。御使此宝，自身越接近寿命之限，威力越强。
+
+&lt;font color=#B85A28&gt;使用者越接近寿命极限法宝威力越大，最高达到350%。
+
+炼宝物理标签：锐器、轻盈2、光滑2、极小物件、坚硬2、紧密2、圣物-灵&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>将宝物成功幽粹11次</Item.Fabao.ActiveCondition.0.des>
-      <Item.Fabao.SpecialAbility.0.Desc>使用者越接近寿命极限法宝威力越大，最高达到350%。</Item.Fabao.SpecialAbility.0.Desc>
+      <Item.Fabao.SpecialAbility.0.Desc>使用者越接近寿命极限法宝威力越大，最高达到原来的350%（3.5倍）。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_XiXingShenSuo" sParam="Item">
       <ThingName>吸星神梭</ThingName>
       <Desc>上古太阴教的秘传之宝，以寒晶之精结合蛟龙尾部的经络打造成胚胎，再以少女先天之息蕴养成灵。以此宝发动攻击，可将造成伤害的10%转为法宝自身的灵气。
-物理标签：[color=#000077]坚硬2[/color]、[color=#007700]光滑2[/color]、[color=#000077]钝器[/color]、[color=#007700]弹性[/color]、[color=#D06508]圣物-冲击[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬2、光滑2、钝器、弹性、圣物-冲击&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>由童女携带蕴养一年</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>造成伤害的10%会补充为法宝自身的灵气。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TaiYiFenGuangJian" sParam="Item">
       <ThingName>太乙分光剑</ThingName>
-      <Desc>上古道门所传神剑。提炼千斤玉石混以百两玉髓凝练剑胎，以天劫之力淬炼剑灵分化。祭出后剑光会分化多条，神妙非常。每攻击7次，产生1道剑光分化，持续7秒。
-物理标签：[color=#007700]光滑1[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+      <Desc>上古道门所传神剑。提炼千斤玉石混以百两玉髓凝练剑胎，以天劫之力淬炼剑灵分化。祭出后剑光会分化多条，神妙非常。
+
+&lt;font color=#B85A28&gt;每攻击7次，产生1道剑光分化，持续7秒。
+
+炼宝物理标签：光滑1、圣物-灵&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎度过7次飞升天劫</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每攻击7次，产生1道剑光分化，持续7秒。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_WuqiLeiFu" sParam="Item">
       <ThingName>五气雷符</ThingName>
-      <Desc>玄一道古传秘宝，以仙识神念绘制符印，再借助五行天劫之力成灵。可大幅提高对术法之道的感悟。术法技能提高10。</Desc>
+      <Desc>玄一道古传秘宝，以仙识神念绘制符印，再借助五行天劫之力成灵。可大幅提高对术法之道的感悟。。
+
+&lt;font color=#B85A28&gt;术法技能提高10。&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎度过金属性的天劫</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.ActiveCondition.1.des>携带胚胎度过木属性的天劫</Item.Fabao.ActiveCondition.1.des>
       <Item.Fabao.ActiveCondition.2.des>携带胚胎度过水属性的天劫</Item.Fabao.ActiveCondition.2.des>
@@ -89,160 +116,190 @@
     <Text Name="Item_MiBao_JinFabao" sParam="Item">
       <ThingName>素色云界旗</ThingName>
       <Desc>天地五方旗之一，以凶凤的坚骨为杆，妖兽的韧皮与琅琊果榨取之精华绘制为旗面，再借一品土系金丹成丹时的天地之力成灵。以虽为仿制品，但依然神妙非常。此宝对木属性可造成加倍伤害。
-物理标签：[color=#D06508]圣物-攻[/color]、[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-攻、粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎结土1品金丹</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>对木属性目标伤害加深100%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_MuFabao" sParam="Item">
       <ThingName>青莲宝色旗</ThingName>
       <Desc>天地五方旗之一，以凶凤的坚骨为杆，妖兽的韧皮与木枯藤榨取之精华绘制为旗面，再借一品水系金丹成丹时的天地之力成灵。虽为仿制品，但依然神妙非常。此宝对土属性可造成加倍伤害。
-物理标签：[color=#D06508]圣物-攻[/color]、[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-攻、粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎结水1品金丹</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>对土属性目标伤害加深100%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_ShuiFabao" sParam="Item">
       <ThingName>真武皂雕旗</ThingName>
       <Desc>天地五方旗之一，以凶凤的坚骨为杆，妖兽的韧皮与五色金莲榨取之精华绘制为旗面，再借一品金系金丹成丹时的天地之力成灵。虽为仿制品，但依然神妙非常。此宝对火属性可造成加倍伤害。
-物理标签：[color=#D06508]圣物-攻[/color]、[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-攻、粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎结金1品金丹</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>对火属性目标伤害加深100%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_HuoFabao" sParam="Item">
       <ThingName>离地焰光旗</ThingName>
       <Desc>天地五方旗之一，以凶凤的坚骨为杆，妖兽的韧皮与朱果榨取之精华绘制为旗面，再借一品木系金丹成丹时的天地之力成灵。虽为仿制品，但依然神妙非常。此宝对金属性可造成加倍伤害。
-物理标签：[color=#D06508]圣物-攻[/color]、[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-攻、粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎结木1品金丹</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>对金属性目标伤害加深100%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TuFabao" sParam="Item">
       <ThingName>戊己杏黄旗</ThingName>
       <Desc>天地五方旗之一，以凶凤的坚骨为杆，妖兽的韧皮与赭黄精榨取之精华绘制为旗面，再借一品火系金丹成丹时的天地之力成灵。虽为仿制品，但依然神妙非常。此宝对水属性可造成加倍伤害。
-物理标签：[color=#D06508]圣物-攻[/color]、[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-攻、粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎结火1品金丹</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>对水属性目标伤害加深100%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_JinLianShenZuo" sParam="Item">
       <ThingName>金莲神座</ThingName>
-      <Desc>早已遗失的佛宗护身秘宝，以五色金莲为胎，炼入六六之数蛟龙玄鳞，以本身精元蕴养灵性而成。此宝灵气容量极其浑厚，祭出之后虽无伤敌之能，但可护御周身不受敌人飞剑侵害。环绕周身不会主动进攻，专注防御。
-物理标签：[color=#D06508]圣物-冲击[/color]、[color=#D06508]圣物-灵敏[/color]、[color=#D06508]圣物-迅疾[/color]、[color=#AA00AA]金莲神座[/color]</Desc>
+      <Desc>早已遗失的佛宗护身秘宝，以五色金莲为胎，炼入六六之数蛟龙玄鳞，以本身精元蕴养灵性而成。此宝灵气容量极其浑厚，祭出之后虽无伤敌之能，但可护御周身不受敌人飞剑侵害。
+
+&lt;font color=#B85A28&gt;环绕周身不会主动进攻，专注防御。
+
+炼宝物理标签：圣物-冲击、圣物-灵敏、圣物-快、圣物-灵-金莲神作&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎消耗10W精元</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>环绕周身不会主动进攻，专注防御。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TunLingShenJian" sParam="Item">
       <ThingName>吞灵神剪</ThingName>
-      <Desc>上古道门仿制吞灵兽所炼制的奇宝，此宝以2支蛟龙天角为基，熔炼万斤灵石淬炼而成。御此宝时消耗灵气越多，此宝威力越强。每消耗10000点灵气，伤害提高10%，最高提高1000%。法宝补充灵气时重置。
-物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+      <Desc>上古道门仿制吞灵兽所炼制的奇宝，此宝以2支蛟龙天角为基，熔炼万斤灵石淬炼而成。御此宝时消耗灵气越多，此宝威力越强。
+
+&lt;font color=#B85A28&gt;每消耗10000点灵气，伤害提高10%，最高提高1000%。法宝补充灵气时重置。
+
+炼宝物理标签：沉重1、坚硬1、锐器、圣物-攻&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎总计消耗100000000点灵气</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每消耗10000点灵气，伤害提高10%，最高提高1000%。法宝补充灵气时重置。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_ShenNongDing" sParam="Item">
       <ThingName>神农鼎</ThingName>
-      <Desc>据说是仿造上古神农炼药之鼎所制，以千棱神玉雕琢鼎身，凶凤的真焱玉为火种，再融合万斤灵仙草之醇厚药性练成。驾驭此宝时，服用过的丹药类型越多，越能激活此宝威力。每服用过一种丹药，威力提高5%。
-物理标签：[color=#000077]钝器[/color]、[color=#000077]坚硬2[/color]、[color=#000077]沉重2[/color]、[color=#D06508]圣物-冲击[/color]</Desc>
+      <Desc>据说是仿造上古神农炼药之鼎所制，以千棱神玉雕琢鼎身，凶凤的真焱玉为火种，再融合万斤灵仙草之醇厚药性练成。驾驭此宝时，服用过的丹药类型越多，越能激活此宝威力。
+
+&lt;font color=#B85A28&gt;每服用过一种丹药，威力提高5%。
+
+炼宝物理标签：钝器、坚硬2、沉重2、圣物-冲击&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎炼制36炉丹药</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每服用过一种丹药，威力提高5%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_QingNingFeiYu" sParam="Item">
       <ThingName>清宁飞羽</ThingName>
       <Desc>自异界中流传出的宝物。以凶凤的烬灭之羽和蔽天之羽合练，再以万斤清心草之精华中和其火气最终成胎。而后又需在人迹罕至，气息清宁之处闭关淬炼成灵。此宝每2次攻击可以激发清宁之息反馈自身，减少1秒调息时间。
-物理标签：[color=#D06508]圣物-灵敏[/color]、[color=#000077]柔软2[/color]、[color=#000077]轻盈2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-灵敏、柔软2、轻盈2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎于天极峰驻扎36天</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每2次攻击会减少1秒技能CD。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_YuanShenXinJian" sParam="Item">
       <ThingName>元神心剑</ThingName>
-      <Desc>据说是佛门秘宝，以飞升仙人遗留的骨骸为核心，融入99把剑器，再以一颗剑心入定百余年成灵。可以大幅提高对御剑之道的领悟。御剑技能提高10。</Desc>
+      <Desc>据说是佛门秘宝，以飞升仙人遗留的骨骸为核心，融入99把剑器，再以一颗剑心入定百余年成灵。可以大幅提高对御剑之道的领悟。
+
+&lt;font color=#B85A28&gt;御剑技能提高10。&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>携带胚胎入定直至年龄增长360岁</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>御器技能提高10。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_ZhuXianJian" sParam="Item">
       <ThingName>诛仙剑</ThingName>
       <Desc>传自上古的神剑，虽为仿制，但依然拥有无比凌厉之杀机。此剑以蛟龙之天角为核心，九枚星髓凝练剑胎，五行属金，吸收天雷成灵，与敌人飞剑法宝对拼可造成150%的伤害。（装备后右键以尝试吸收雷暴天气）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>吸收雷暴天气9次</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>与法宝拼斗时，造成1.5倍伤害。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_LuXianJian" sParam="Item">
       <ThingName>戮仙剑</ThingName>
       <Desc>传自上古的神剑，虽为仿制，但依然拥有无比凌厉之杀机。此剑以蛟龙之天角为核心，百斤火精矿凝练剑胎，五行属火，吸收焚风成灵，造成伤害时，有10%的几率造成5倍伤害。（装备后右键以尝试吸收焚风天气）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>吸收焚风天气9次</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>造成伤害时，有10%的几率造成5倍伤害。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_XianXianJian" sParam="Item">
       <ThingName>陷仙剑</ThingName>
       <Desc>传自上古的神剑，虽为仿制，但依然拥有无比凌厉之杀机。此剑以蛟龙之天角为核心，九枝梧桐神木凝练剑胎，五行属木，吸收瘴气成灵，发动攻击时含腐蚀之力，可对灵气护盾造成额外伤害。攻击敌方本体时，造成1.5倍伤害。（装备后右键以尝试吸收瘴气天气）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>吸收瘴气天气9次</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>攻击敌方本体时，造成1.5倍伤害。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_JueXianJian" sParam="Item">
       <ThingName>绝仙剑</ThingName>
       <Desc>传自上古的神剑，虽为仿制，但依然拥有无比凌厉之杀机。此剑以蛟龙之天角为核心，九枚天柱石凝练剑胎，五行属土，吸收沙暴成灵，发动攻击时有可能基于对方灵气多寡造成杀伤。攻击敌方本体时有1%几率额外造成目标当前灵气30%的附加伤害。（装备后右键以尝试吸收沙暴天气）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>吸收尘暴天气9次</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>攻击敌方本体时有1%几率额外造成目标当前灵气30%的附加伤害。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TianLangDing" sParam="Item">
       <ThingName>天狼蚊须钉</ThingName>
       <Desc>传自外域的邪门法宝，以仙人飞升后遗留之邪念为引，凝练木枯藤之精华于妖狼尖牙之上，再以自身精血蕴养其灵性。驾驭此宝对敌，细如蚊须，一旦触发就会分裂为9道分形攻击敌人，歹毒非常。每攻击3次，产生9道蚊须分形，持续3秒。（装备后右键以喂养精血）
-物理标签：[color=#AA00AA]天狼蚊须钉[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-攻-天狼钉&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>以精血喂养宝物18次</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>每攻击3次，产生9道蚊须分形，持续3秒。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TianShu" sParam="Item">
       <ThingName>天枢剑</ThingName>
       <Desc>上古所传北斗神兵之一，以蛟龙之爪辅以七七之数玄铁练成剑胎，再借助北斗星力凝练成灵，能从根本上提高自身法宝威力加成30%。（装备后右键以尝试吸收北斗星光）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻、坚硬2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>连续吸收7天的北斗星光</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>从根本上提高自身法宝威力加成30%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TianQuan" sParam="Item">
       <ThingName>天权剑</ThingName>
       <Desc>上古所传北斗神兵之一，以蛟龙之爪辅以七七之数玄铁练成剑胎，再借助北斗星力凝练成灵，能从根本上提高自身法宝灵气加成30%。（装备后右键以尝试吸收北斗星光）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻、坚硬2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>连续吸收7天的北斗星光</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>从根本上提高自身法宝灵气加成30%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TianJi" sParam="Item">
       <ThingName>天玑剑</ThingName>
       <Desc>上古所传北斗神兵之一，以蛟龙之爪辅以七七之数玄铁练成剑胎，再借助北斗星力凝练成灵，能从根本上提高自身法宝抗击退30%。（装备后右键以尝试吸收北斗星光）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻、坚硬2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>连续吸收7天的北斗星光</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>从根本上提高自身法宝抗击退30%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_TianXuan" sParam="Item">
       <ThingName>天璇剑</ThingName>
       <Desc>上古所传北斗神兵之一，以蛟龙之爪辅以七七之数玄铁练成剑胎，再借助北斗星力凝练成灵，能从根本上提高自身法宝转弯速度30%。（装备后右键以尝试吸收北斗星光）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻、坚硬2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>连续吸收7天的北斗星光</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>从根本上提高自身法宝转弯速度30%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_YuHeng" sParam="Item">
       <ThingName>玉衡剑</ThingName>
       <Desc>上古所传北斗神兵之一，以蛟龙之爪辅以七七之数玄铁练成剑胎，再借助北斗星力凝练成灵，能从根本上提高自身法宝灵气恢复30%。（装备后右键以尝试吸收北斗星光）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻、坚硬2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>连续吸收7天的北斗星光</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>从根本上提高自身法宝灵气恢复30%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_KaiYang" sParam="Item">
       <ThingName>开阳剑</ThingName>
       <Desc>上古所传北斗神兵之一，以蛟龙之爪辅以七七之数玄铁练成剑胎，再借助北斗星力凝练成灵，能从根本上提高自身法宝击退距离30%。（装备后右键以尝试吸收北斗星光）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻、坚硬2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>连续吸收7天的北斗星光</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>从根本上提高自身法宝击退距离30%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_YaoGuang" sParam="Item">
       <ThingName>摇光剑</ThingName>
       <Desc>上古所传北斗神兵之一，以蛟龙之爪辅以七七之数玄铁练成剑胎，再借助北斗星力凝练成灵，能从根本上提高自身法宝飞行速度30%。（装备后右键以尝试吸收北斗星光）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-攻[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-攻、坚硬2&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>连续吸收7天的北斗星光</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>从根本上提高自身法宝飞行速度30%。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>
     <Text Name="Item_MiBao_KuiHuaShenJian" sParam="Item">
       <ThingName>一剑</ThingName>
       <Desc>葵花炼神大法所传秘剑，以3枚千棱神玉雕琢拼合而成，再镶嵌1颗造化玉籽，吸收永夜未央之息成灵。以此剑对敌，每次出剑第一击可发挥数倍威力。第一剑威力增加500%，补充灵气后重置。（装备后右键以尝试吸收永夜之息）
-物理标签：[color=#007700]锐器[/color]、[color=#D06508]圣物-灵[/color]、[color=#000077]坚硬2[/color]、[color=#007700]光滑2[/color]、[color=#000077]沉重1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、圣物-灵、坚硬2、光滑2、沉重1&lt;/font&gt;</Desc>
       <Item.Fabao.ActiveCondition.0.des>吸收12次永夜的气息</Item.Fabao.ActiveCondition.0.des>
       <Item.Fabao.SpecialAbility.0.Desc>第一剑威力增加500%，法宝补充灵气重置。</Item.Fabao.SpecialAbility.0.Desc>
     </Text>

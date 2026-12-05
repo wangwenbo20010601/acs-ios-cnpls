@@ -317,13 +317,17 @@
     </Text>
     <Text Name="Building_HuangLongDengTai" sParam="Building">
       <ThingName>黄龙灯台</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
     <Text Name="Building_LianHuaDengTai" sParam="Building">
       <ThingName>莲心灯</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
@@ -353,13 +357,17 @@
     </Text>
     <Text Name="Building_XieXiDeng" sParam="Building">
       <ThingName>邪骨幽光</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
     <Text Name="Building_KuLouDeng" sParam="Building">
       <ThingName>幽冥灯</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
@@ -371,7 +379,9 @@
     </Text>
     <Text Name="Building_DiMuJiDeng" sParam="Building">
       <ThingName>地母祭灯</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
@@ -389,7 +399,9 @@
     </Text>
     <Text Name="Building_XiongKuiDeng" sParam="Building">
       <ThingName>凶傀灯</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
@@ -401,7 +413,9 @@
     </Text>
     <Text Name="Building_QingShaDeng" sParam="Building">
       <ThingName>轻纱灯</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
@@ -431,13 +445,17 @@
     </Text>
     <Text Name="Building_YaoHuoPen" sParam="Building">
       <ThingName>异首兽型炉</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：110。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
     <Text Name="Building_ChangMingDeng" sParam="Building">
       <ThingName>长明兽神灯</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：130。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：130。&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>观摩</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试了解该建筑的建造方法</StoryBnts.0.Desc>
     </Text>
@@ -477,43 +495,63 @@
     </Text>
     <Text Name="Building_Spring2021_1" sParam="Building">
       <ThingName>灯楼坊</ThingName>
-      <Desc>挂满灯笼的门坊，会在夜晚点亮，十分漂亮。中心点光强：110。</Desc>
+      <Desc>挂满灯笼的门坊，会在夜晚点亮，十分漂亮。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_2" sParam="Building">
       <ThingName>花灯：庆余</ThingName>
-      <Desc>充满春意的照明建筑，寄寓着年年有余的祝福。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑，寄寓着年年有余的祝福。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_3" sParam="Building">
       <ThingName>花灯：祝荷</ThingName>
-      <Desc>充满春意的照明建筑，寄寓着团圆和美的祝福。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑，寄寓着团圆和美的祝福。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_4" sParam="Building">
       <ThingName>花灯：宝莲</ThingName>
-      <Desc>充满春意的照明建筑，寄寓着同心同愿的祝福。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑，寄寓着同心同愿的祝福。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_5" sParam="Building">
       <ThingName>花灯：报暖</ThingName>
-      <Desc>充满春意的照明建筑，寄寓着万物苏生的祝福。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑，寄寓着万物苏生的祝福。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_6" sParam="Building">
       <ThingName>花灯：狮舞</ThingName>
-      <Desc>充满春意的照明建筑，寄寓着诸邪辟易的祝福。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑，寄寓着诸邪辟易的祝福。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_7" sParam="Building">
       <ThingName>灯笼-含苞</ThingName>
-      <Desc>充满春意的照明建筑。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_8" sParam="Building">
       <ThingName>灯笼-傲雪</ThingName>
-      <Desc>充满春意的照明建筑。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_9" sParam="Building">
       <ThingName>花灯：上重霄</ThingName>
-      <Desc>充满春意的照明建筑，寄寓着新年步步高升的祝福。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑，寄寓着新年步步高升的祝福。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Spring2021_10" sParam="Building">
       <ThingName>花灯：跃龙门</ThingName>
-      <Desc>充满春意的照明建筑，寄寓着新年脱胎换骨的祝福。中心点光强：110。</Desc>
+      <Desc>充满春意的照明建筑，寄寓着新年脱胎换骨的祝福。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

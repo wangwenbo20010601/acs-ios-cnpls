@@ -3,15 +3,21 @@
   <List>
     <Text Name="God_Xiuwei">
       <DisplayName>天心观</DisplayName>
-      <Desc>静坐并将自身积累的信仰转化为修为。比例：100%，速度上限：500修为/秒。</Desc>
+      <Desc>静坐并将自身积累的信仰转化为修为。
+
+&lt;font color=#B85A28&gt;比例：100%，速度上限：500修为/秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="God_Xiuwei1">
       <DisplayName>神心观</DisplayName>
-      <Desc>静坐并极快速将自身积累的信仰转化为修为，但转化比率较低。比例：80%，速度上限：100000修为/秒。</Desc>
+      <Desc>静坐并极快速将自身积累的信仰转化为修为，但转化比率较低。
+
+&lt;font color=#B85A28&gt;比例：80%，速度上限：100000修为/秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="God_Xiuwei2">
       <DisplayName>归一观</DisplayName>
-      <Desc>静坐并快速将自身积累的信仰转化为修为，但转化比率略低。比例：90%，速度上限：20000修为/秒。</Desc>
+      <Desc>静坐并快速将自身积累的信仰转化为修为，但转化比率略低。
+
+&lt;font color=#B85A28&gt;比例：90%，速度上限：20000修为/秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="God_XinZhai">
       <DisplayName>心斋</DisplayName>
@@ -24,7 +30,9 @@
     </Text>
     <Text Name="God_ResurrectionB">
       <DisplayName>阴阳逆转</DisplayName>
-      <Desc>将场景中所有我方的弥留、死亡角色全部复活。自身获得100点神性，立即飞升成神，离开人间。</Desc>
+      <Desc>将场景中所有我方的弥留、死亡角色全部复活。自身获得100点神性。
+
+&lt;font color=#B85A28&gt;立即飞升成神，离开人间。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="God_DefuseZhinian">
       <DisplayName>涤心</DisplayName>

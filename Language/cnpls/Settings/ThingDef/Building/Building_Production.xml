@@ -11,11 +11,15 @@
     </Text>
     <Text Name="Bonfire" sParam="Building">
       <ThingName>篝火</ThingName>
-      <Desc>将木头堆起来形成的简单火源，可以为周围带来光和热。利用它可以进行一些简单的烹饪。\n中心热量10，范围5，房间热量120。</Desc>
+      <Desc>将木头堆起来形成的简单火源，可以为周围带来光和热。利用它可以进行一些简单的烹饪。
+
+&lt;font color=#B85A28&gt;中心热量10，范围5，房间热量120。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Kitchen" sParam="Building">
       <ThingName>炉灶</ThingName>
-      <Desc>用来烹饪食物的工作台。\n中心热量8，范围4，房间热量95。</Desc>
+      <Desc>用来烹饪食物的工作台。
+
+&lt;font color=#B85A28&gt;中心热量8，范围4，房间热量95。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="StoneMaker" sParam="Building">
       <ThingName>石匠台</ThingName>

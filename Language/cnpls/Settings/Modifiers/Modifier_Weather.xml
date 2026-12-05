@@ -93,15 +93,152 @@
     </Text>
     <Text Name="Modifier_Weather_Magic_ZhenShuiJieJie">
       <DisplayName>九阴真水界</DisplayName>
-      <Desc>在九阴真水界中，自然恢复力，灵气恢复速度大幅提高（灵气吸收速度倍数+15，自然恢复力倍数+3）。</Desc>
+      <Desc>在九阴真水界中，自然恢复力。
+
+&lt;font color=#B85A28&gt;【每层效果】
+灵气吸收速度加成：倍率加成+1500%
+自然恢复力：倍率加成+300%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Weather_Magic_BeiDouJianJie">
       <DisplayName>北斗剑界</DisplayName>
-      <Desc>在北斗剑界中，法宝威力大幅提高（法宝威力倍数+15）。</Desc>
+      <Desc>在北斗剑界中。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝威力加成：倍率加成+1500%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Weather_Magic_ZhenHuoJieJie">
       <DisplayName>九阳神火界</DisplayName>
-      <Desc>在九阳神火界中，术法威力大幅提高（术法威力根本倍数+0.3）。</Desc>
+      <Desc>在九阳神火界中。
+
+&lt;font color=#B85A28&gt;【每层效果】
+术法威力加成：根本倍率加成+30%&lt;/font&gt;</Desc>
     </Text>
-  </List>
+  <Text Name="Modifier_Weather_Elixir_Wu"><Desc>被浓郁的丹气围绕，道行降低。
+
+&lt;font color=#B85A28&gt;【每层效果】
+道行加值：直接加值－30
+学习速度：直接加值+300%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinMu"><Desc>被浓郁的丹气围绕，伐木、收获速度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+割除速度：倍率加成+300%
+收获速度：倍率加成+200%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinShui"><Desc>被浓郁的丹气围绕，手工、缝纫速度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+手工速度：倍率加成+150%
+缝纫速度：倍率加成+150%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinHuo"><Desc>被浓郁的丹气围绕。
+
+&lt;font color=#B85A28&gt;【每层效果】
+采掘速度：倍率加成+400%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinTu"><Desc>被浓郁的丹气围绕。
+
+&lt;font color=#B85A28&gt;【每层效果】
+采掘产量：倍率加成+50%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_MuShui"><Desc>被浓郁的丹气围绕。
+
+&lt;font color=#B85A28&gt;【每层效果】
+收获产量：倍率加成+50%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_MuHuo"><Desc>被浓郁的丹气围绕，锻造、烹饪速度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+锻造速度：倍率加成+30%
+烹饪速度：倍率加成+30%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_MuTu"><Desc>被浓郁的丹气围绕。
+
+&lt;font color=#B85A28&gt;【每层效果】
+建筑速度：倍率加成+200%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_ShuiHuo"><Desc>被浓郁的丹气围绕，救灾速度、成功率提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+救灾速度：倍率加成+30%
+救灾成功率：倍率加成+30%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_ShuiTu"><Desc>被浓郁的丹气围绕，治疗预期效果、自然恢复力提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+治疗预期效果：倍率加成+100%
+自然恢复力：倍率加成+300%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_HuoTu"><Desc>被浓郁的丹气围绕，拆除、石料加工速度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+拆除速度：倍率加成+200%
+石料加工速度：倍率加成+50%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinMuShui"><Desc>被浓郁的丹气围绕，木属性功法适配度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+木属性功法匹配度加成：直接加值+0.5&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinMuHuo"><Desc>被浓郁的丹气围绕，炼丹产量提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+丹药炼制产量加值：直接加值+50%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinMuTu"><Desc>被浓郁的丹气围绕，筑基速度、修炼速度、心境值提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：倍率加成+100%
+筑基速度加成：倍率加成+30%
+心境的基础值：直接加值+30&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinShuiHuo"><Desc>被浓郁的丹气围绕。
+
+&lt;font color=#B85A28&gt;【每层效果】
+神器炼成基础几率：直接加值+80%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinShuiTu"><Desc>被浓郁的丹气围绕，水属性功法适配度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+水属性功法匹配度加成：直接加值+0.5&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_JinHuoTu"><Desc>被浓郁的丹气围绕，金属性功法适配度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+金属性功法匹配度加成：直接加值+0.5&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_MuShuiHuo"><Desc>被浓郁的丹气围绕，火属性功法适配度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+火属性功法匹配度加成：直接加值+0.5&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_MuShuiTu"><Desc>被浓郁的丹气围绕。
+
+&lt;font color=#B85A28&gt;【每层效果】
+丹药炼制速度：直接加值+50%&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_MuHuoTu"><Desc>被浓郁的丹气围绕，土属性功法适配度提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+土属性功法匹配度加成：直接加值+0.5&lt;/font&gt;</Desc></Text><Text Name="Modifier_Weather_Elixir_ShuiHuoTu"><Desc>被浓郁的丹气围绕。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝炼制速度加值：直接加值+50%&lt;/font&gt;</Desc></Text>	<!-- 本地补漏：Modifier_Weather_Season_DanQi（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Season_DanQi">
+		<DisplayName>丹气四溢</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_Jin（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_Jin">
+		<DisplayName>丹气四溢（金盈之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_Mu（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_Mu">
+		<DisplayName>丹气四溢（木盈之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_Shui（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_Shui">
+		<DisplayName>丹气四溢（水盈之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_Huo（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_Huo">
+		<DisplayName>丹气四溢（火盈之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_Tu（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_Tu">
+		<DisplayName>丹气四溢（土盈之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_NoJin（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_NoJin">
+		<DisplayName>丹气四溢（金绝之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_NoMu（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_NoMu">
+		<DisplayName>丹气四溢（木绝之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_NoShui（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_NoShui">
+		<DisplayName>丹气四溢（水绝之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_NoHuo（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_NoHuo">
+		<DisplayName>丹气四溢（火绝之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+	<!-- 本地补漏：Modifier_Weather_Elixir_NoTu（原 mod 未覆盖，会回退显示英文） -->
+	<Text Name="Modifier_Weather_Elixir_NoTu">
+		<DisplayName>丹气四溢（土绝之气）</DisplayName>
+		<Desc>被浓郁的丹气围绕。</Desc>
+	</Text>
+</List>
 </Texts>

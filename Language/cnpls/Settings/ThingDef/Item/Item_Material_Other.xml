@@ -53,7 +53,7 @@
       <Item.BeMaterial.NamePrefix>麋踵</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_SPStuffCategories_1" sParam="Item">
-      <ThingName>未知</ThingName>
+      <ThingName>许愿之力</ThingName>
     </Text>
   </List>
 </Texts>

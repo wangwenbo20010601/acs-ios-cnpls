@@ -11,51 +11,110 @@
     </Text>
     <Text Name="Numbness">
       <DisplayName>麻木</DisplayName>
-      <Desc>奔波于生活让这个人的精神已经麻木，[IT]不会思考，也不会因为情绪过低而怠工。悟性降低5成，情绪放大系数倍数-0.3。</Desc>
+      <Desc>奔波于生活让这个人的精神已经麻木，[IT]不会思考，也不会因为情绪过低而怠工。
+
+&lt;font color=#B85A28&gt;【实际影响】
+情绪放大系数：直接加值+0
+情绪放大系数：倍率加成－30%
+悟性基础值－5点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sensitive">
       <DisplayName>敏感</DisplayName>
-      <Desc>[IT]对世界充满好奇，对乏味的生活尤其不能容忍。情绪放大系数倍数+0.3。</Desc>
+      <Desc>[IT]对世界充满好奇，对乏味的生活尤其不能容忍。
+
+&lt;font color=#B85A28&gt;【实际影响】
+情绪放大系数：直接加值+0
+情绪放大系数：倍率加成+30%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Enthusiasm">
       <DisplayName>热情</DisplayName>
-      <Desc>[IT]对所有人都很热情。好感度变化速度倍数+0.5。</Desc>
+      <Desc>[IT]对所有人都很热情。
+
+&lt;font color=#B85A28&gt;【实际影响】
+好感度变化速度：直接加值+0
+好感度变化速度：倍率加成+50%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Distrust">
       <DisplayName>冷漠</DisplayName>
-      <Desc>[IT]不相信人和人之间有真感情，对谁都不信任。好感度变化速度倍数-0.5。</Desc>
+      <Desc>[IT]不相信人和人之间有真感情，对谁都不信任。
+
+&lt;font color=#B85A28&gt;【实际影响】
+好感度变化速度：直接加值+0
+好感度变化速度：倍率加成－50%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Strong">
       <DisplayName>坚强</DisplayName>
-      <Desc>[IT]的意志十分坚定，更能忍耐痛苦。疼痛极限+0.5。</Desc>
+      <Desc>[IT]的意志十分坚定，更能忍耐痛苦。
+
+&lt;font color=#B85A28&gt;【实际影响】
+疼痛极限：直接加值+50%
+疼痛极限：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Weak">
       <DisplayName>柔弱</DisplayName>
-      <Desc>[IT]从没吃过什么苦，轻微的疼痛都让[IT]无法忍受。疼痛极限-0.5。</Desc>
+      <Desc>[IT]从没吃过什么苦，轻微的疼痛都让[IT]无法忍受。
+
+&lt;font color=#B85A28&gt;【实际影响】
+疼痛极限：直接加值－50%
+疼痛极限：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="BadMentality">
       <DisplayName>心浮气躁</DisplayName>
-      <Desc>[IT]总是心浮气躁，静不下心做事。情绪放大系数倍数+0.3，心境的基础值-5。</Desc>
+      <Desc>[IT]总是心浮气躁，静不下心做事。
+
+&lt;font color=#B85A28&gt;【实际影响】
+情绪放大系数：倍率加成+30%
+心境的基础值：直接加值－5&lt;/font&gt;</Desc>
     </Text>
     <Text Name="GoodMentality">
       <DisplayName>心如止水</DisplayName>
-      <Desc>[IT]的心态十分好，不以物喜不以己悲。情绪放大系数倍数-0.3，心境的基础值+5。</Desc>
+      <Desc>[IT]的心态十分好，不以物喜不以己悲。
+
+&lt;font color=#B85A28&gt;【实际影响】
+情绪放大系数：倍率加成－30%
+心境的基础值：直接加值+5&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Rugged">
       <DisplayName>粗心</DisplayName>
-      <Desc>[IT]做事大大咧咧，总是很快做完，不求细节。全局工作速度倍数+0.2，治疗预期效果倍数-0.3，治疗成功率倍数-0.3，烹饪成功率倍数-0.3，建筑成功率倍数-0.3，制作品质加值倍数-0.3，产物预期品质倍数-0.3，救灾成功率倍数-0.3。</Desc>
+      <Desc>[IT]做事大大咧咧，总是很快做完，不求细节。
+
+&lt;font color=#B85A28&gt;【实际影响】
+全局工作速度：倍率加成+20%
+治疗预期效果：倍率加成－30%
+治疗成功率：倍率加成－30%
+烹饪成功率：倍率加成－30%
+建筑成功率：倍率加成－30%
+制作品质加值：倍率加成－30%
+产物预期品质：倍率加成－30%
+救灾成功率：倍率加成－30%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Careful">
       <DisplayName>细心</DisplayName>
-      <Desc>[IT]做事十分细心，而且很谨慎，做的慢，但是做得好。全局工作速度倍数-0.2，治疗预期效果倍数+0.3，治疗成功率倍数+0.3，烹饪成功率倍数+0.3，建筑成功率倍数+0.3，制作品质加值倍数+0.3，产物预期品质倍数+0.3，救灾成功率倍数+0.3。</Desc>
+      <Desc>[IT]做事十分细心，而且很谨慎，做的慢，但是做得好。
+
+&lt;font color=#B85A28&gt;【实际影响】
+全局工作速度：倍率加成－20%
+治疗预期效果：倍率加成+30%
+治疗成功率：倍率加成+30%
+烹饪成功率：倍率加成+30%
+建筑成功率：倍率加成+30%
+制作品质加值：倍率加成+30%
+产物预期品质：倍率加成+30%
+救灾成功率：倍率加成+30%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lazy">
       <DisplayName>懒惰</DisplayName>
-      <Desc>[IT]很懒，不想干活。全局工作速度倍数-0.2。</Desc>
+      <Desc>[IT]很懒，不想干活。
+
+&lt;font color=#B85A28&gt;【实际影响】
+全局工作速度：倍率加成－20%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Industrious">
       <DisplayName>勤快</DisplayName>
-      <Desc>[IT]很勤快，做事很有效率。全局工作速度倍数+0.2。</Desc>
+      <Desc>[IT]很勤快，做事很有效率。
+
+&lt;font color=#B85A28&gt;【实际影响】
+全局工作速度：倍率加成+20%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Feminization">
       <DisplayName>娘炮</DisplayName>
@@ -75,7 +134,13 @@
     </Text>
     <Text Name="HeartKnot">
       <DisplayName>心结</DisplayName>
-      <Desc>此人有很重的心结，终日郁郁，睡眠不好，被噩梦困扰。精力补充倍数-0.4，噩梦发生几率倍数+30。</Desc>
+      <Desc>此人有很重的心结，终日郁郁，睡眠不好，被噩梦困扰。
+
+&lt;font color=#B85A28&gt;【实际影响】
+精力补充加成：直接加值+0
+精力补充加成：倍率加成－40%
+噩梦发生几率：直接加值+0%
+噩梦发生几率：倍率加成+3000%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Depressed">
       <DisplayName>消沉</DisplayName>
@@ -83,12 +148,17 @@
     </Text>
     <Text Name="Anatman">
       <DisplayName>天人合一</DisplayName>
-      <Desc>此人的心境修为已经到达无我之境。心境的基础值+10。</Desc>
+      <Desc>此人的心境修为已经到达无我之境。
+
+&lt;font color=#B85A28&gt;【实际影响】
+心境的基础值：直接加值+10&lt;/font&gt;</Desc>
     </Text>
     <Text Name="FearFlame">
       <DisplayName>畏火</DisplayName>
       <Desc>此人特别害怕火焰，无法从事与火打交道的工作。
-禁用工作：烹饪 铁匠 灭火</Desc>
+
+&lt;font color=#B85A28&gt;【实际影响】
+无法从事：烹饪、铁匠、灭火&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

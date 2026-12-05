@@ -4,298 +4,345 @@
     <Text Name="Item_WeaponKnife">
       <List.0.Name>狂战</List.0.Name>
       <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：1.1
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.0.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.0.Desc>
       <List.1.Name>炎狱</List.1.Name>
       <List.1.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：1.1
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.1.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.1.Desc>
       <List.2.Name>斩电</List.2.Name>
       <List.2.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：1.1
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.2.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.2.Desc>
       <List.3.Name>青霜</List.3.Name>
       <List.3.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：1.1
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.3.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.3.Desc>
       <List.4.Name>星辰</List.4.Name>
       <List.4.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：1.1
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.4.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.4.Desc>
     </Text>
     <Text Name="Item_WeaponSword">
       <List.0.Name>松风</List.0.Name>
       <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.0.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.0.Desc>
       <List.1.Name>麒麟</List.1.Name>
       <List.1.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.1.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.1.Desc>
       <List.2.Name>蛇影</List.2.Name>
       <List.2.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.2.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.2.Desc>
       <List.3.Name>青冥</List.3.Name>
       <List.3.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.3.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.3.Desc>
       <List.4.Name>蔽日</List.4.Name>
       <List.4.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.4.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.4.Desc>
       <List.5.Name>斩罡</List.5.Name>
       <List.5.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.5.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.5.Desc>
       <List.6.Name>巨阙</List.6.Name>
       <List.6.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.6.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.6.Desc>
       <List.7.Name>百豸</List.7.Name>
       <List.7.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.7.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.7.Desc>
       <List.8.Name>饮血</List.8.Name>
       <List.8.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：12
+
+&lt;font color=#B85A28&gt;基础伤害：12
 基础攻击速度：1.5
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.8.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.8.Desc>
     </Text>
     <Text Name="Item_WeaponLance">
       <List.0.Name>震山河</List.0.Name>
       <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.0.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.0.Desc>
       <List.1.Name>百战</List.1.Name>
       <List.1.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.1.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.1.Desc>
       <List.2.Name>流星</List.2.Name>
       <List.2.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.2.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.2.Desc>
       <List.3.Name>断狱</List.3.Name>
       <List.3.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.3.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.3.Desc>
       <List.4.Name>千屠</List.4.Name>
       <List.4.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.4.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.4.Desc>
       <List.5.Name>洞玄</List.5.Name>
       <List.5.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.5.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.5.Desc>
       <List.6.Name>千棘</List.6.Name>
       <List.6.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.6.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.6.Desc>
       <List.7.Name>辟魔刃</List.7.Name>
       <List.7.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.7.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.7.Desc>
       <List.8.Name>大日</List.8.Name>
       <List.8.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.8.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.8.Desc>
       <List.9.Name>炎煌</List.9.Name>
       <List.9.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.9.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.9.Desc>
       <List.10.Name>凶神</List.10.Name>
       <List.10.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：20
+
+&lt;font color=#B85A28&gt;基础伤害：20
 基础攻击速度：0.9
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.10.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.10.Desc>
     </Text>
     <Text Name="Item_WeaponHalbert">
       <List.0.Name>如意</List.0.Name>
       <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.0.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.0.Desc>
       <List.1.Name>邪爪</List.1.Name>
       <List.1.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.1.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.1.Desc>
       <List.2.Name>蛰魂</List.2.Name>
       <List.2.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.2.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.2.Desc>
       <List.3.Name>定海</List.3.Name>
       <List.3.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.3.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.3.Desc>
       <List.4.Name>龙雀</List.4.Name>
       <List.4.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.4.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.4.Desc>
       <List.5.Name>蝎</List.5.Name>
       <List.5.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.5.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.5.Desc>
       <List.6.Name>神临</List.6.Name>
       <List.6.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.6.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.6.Desc>
       <List.7.Name>镇狱</List.7.Name>
       <List.7.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：30
+
+&lt;font color=#B85A28&gt;基础伤害：30
 基础攻击速度：0.6
 基础长度：1.5
-炼宝物理标签：[color=#000077]钝器[/color]</List.7.Desc>
+炼宝物理标签：钝器&lt;/font&gt;</List.7.Desc>
     </Text>
     <Text Name="Item_WeaponAxeRing">
       <List.0.Name>分水</List.0.Name>
       <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：8
+
+&lt;font color=#B85A28&gt;基础伤害：8
 基础攻击速度：2
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.0.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.0.Desc>
       <List.1.Name>烈风</List.1.Name>
       <List.1.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：8
+
+&lt;font color=#B85A28&gt;基础伤害：8
 基础攻击速度：2
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.1.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.1.Desc>
       <List.2.Name>炼狱</List.2.Name>
       <List.2.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：8
+
+&lt;font color=#B85A28&gt;基础伤害：8
 基础攻击速度：2
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.2.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.2.Desc>
       <List.3.Name>追星</List.3.Name>
       <List.3.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：8
+
+&lt;font color=#B85A28&gt;基础伤害：8
 基础攻击速度：2
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.3.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.3.Desc>
       <List.4.Name>青空</List.4.Name>
       <List.4.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：8
+
+&lt;font color=#B85A28&gt;基础伤害：8
 基础攻击速度：2
 基础长度：1.5
-炼宝物理标签：[color=#007700]锐器[/color]</List.4.Desc>
+炼宝物理标签：锐器&lt;/font&gt;</List.4.Desc>
     </Text>
     <Text Name="Item_WeaponBow">
       <List.0.Name>龙弓</List.0.Name>
       <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：15
+
+&lt;font color=#B85A28&gt;基础伤害：15
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.0.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.0.Desc>
       <List.1.Name>飞星</List.1.Name>
       <List.1.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：15
+
+&lt;font color=#B85A28&gt;基础伤害：15
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.1.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.1.Desc>
       <List.2.Name>凶牙</List.2.Name>
       <List.2.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：15
+
+&lt;font color=#B85A28&gt;基础伤害：15
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.2.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.2.Desc>
       <List.3.Name>千刑</List.3.Name>
       <List.3.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：15
+
+&lt;font color=#B85A28&gt;基础伤害：15
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.3.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.3.Desc>
       <List.4.Name>射魄</List.4.Name>
       <List.4.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：15
+
+&lt;font color=#B85A28&gt;基础伤害：15
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.4.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.4.Desc>
       <List.5.Name>幽命</List.5.Name>
       <List.5.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：15
+
+&lt;font color=#B85A28&gt;基础伤害：15
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.5.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.5.Desc>
       <List.6.Name>未央</List.6.Name>
       <List.6.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：15
+
+&lt;font color=#B85A28&gt;基础伤害：15
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.6.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.6.Desc>
     </Text>
     <Text Name="Item_WeaponWoodBow">
       <List.0.Name>神木弓</List.0.Name>
       <List.0.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：10
+
+&lt;font color=#B85A28&gt;基础伤害：10
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.0.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.0.Desc>
       <List.1.Name>千韧弓</List.1.Name>
       <List.1.Desc>巧夺天工的神兵，融合制作者的心血与灵感而成。
-基础伤害：10
+
+&lt;font color=#B85A28&gt;基础伤害：10
 基础攻击速度：0.5
 射程：10
-炼宝物理标签：[color=#007700]弹性[/color]</List.1.Desc>
+炼宝物理标签：弹性&lt;/font&gt;</List.1.Desc>
     </Text>
   </List>
 </Texts>

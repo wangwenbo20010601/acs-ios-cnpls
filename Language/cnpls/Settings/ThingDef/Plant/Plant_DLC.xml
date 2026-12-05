@@ -3,7 +3,17 @@
   <List>
     <Text Name="Plant_Bamboo" sParam="Plant">
       <ThingName>竹子</ThingName>
-      <Desc>一种常见植物，生长较快，可用来制作特别的建筑和物品，成熟后根部会长出可食用的竹笋。温度：0℃~40℃，肥沃：0.6+。</Desc>
+      <Desc>一种常见植物，生长较快，可用来制作特别的建筑和物品，成熟后根部会长出可食用的竹笋。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：0～40℃
+土壤肥沃度至少0.6
+最低光照：40
+最高光照：140
+所需最低灵气：0
+
+【收获物品】
+竹竿×2。&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

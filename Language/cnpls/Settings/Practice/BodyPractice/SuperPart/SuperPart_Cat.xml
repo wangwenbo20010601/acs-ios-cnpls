@@ -6,15 +6,17 @@
       <Suffix>体</Suffix>
       <Desc>猫妖天赋所传之秘体，以玄月之力淬炼心脑，练成此法可大幅提高身体强度，很难受伤致命。猫有九命也是从此而来。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>身体强大系数+3</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+身体强大系数：直接加值+3&lt;/font&gt;</Levels.0.Desc>
     </Text>
     <Text Name="SuperPart_Cat_2">
       <Prefix>九夜玄晶</Prefix>
       <Suffix>眼</Suffix>
       <Desc>猫妖天赋所传之秘体，以玄天紫气淬炼双眼，练成此体可洞彻一切薄弱之处，全面提高灵气护盾穿透率。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体攻击命中率全局加值+0.05
-秘体防御成功率全局加值+0.05</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体攻击命中率全局加值：直接加值+5%
+秘体防御成功率全局加值：直接加值+5%&lt;/font&gt;</Levels.0.Desc>
     </Text>
   </List>
 </Texts>

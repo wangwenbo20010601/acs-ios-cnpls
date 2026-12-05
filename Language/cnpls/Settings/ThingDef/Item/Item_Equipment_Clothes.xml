@@ -6,63 +6,106 @@
     </Text>
     <Text Name="Item_SummerClothes" sParam="Item">
       <ThingName>薄衣衫</ThingName>
-      <Desc>比较透气的衣物，也可轻微御寒（透气程度：3，御寒能力：1）。</Desc>
+      <Desc>比较透气的衣物，也可轻微御寒。
+
+&lt;font color=#B85A28&gt;（透气程度：3，御寒能力：1）。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SilkClothes" sParam="Item">
       <ThingName>清凉衣衫</ThingName>
-      <Desc>清爽宽松的衣物，穿上去会觉得很凉快（透气程度：5，御寒能力：-2）。</Desc>
+      <Desc>清爽宽松的衣物，穿上去会觉得很凉快。
+
+&lt;font color=#B85A28&gt;（透气程度：5，御寒能力：-2）。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_PracticeClothes" sParam="Item">
       <ThingName>修行衣衫</ThingName>
-      <Desc>门派制式衣物，比较保暖，但是不太透气（透气程度：-1，御寒能力：4）。</Desc>
+      <Desc>门派制式衣物，比较保暖，但是不太透气。
+
+&lt;font color=#B85A28&gt;（透气程度：-1，御寒能力：4）。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_FormalClothes" sParam="Item">
       <ThingName>休闲衣衫</ThingName>
-      <Desc>很日常的衣物，比较保暖，但是不透气（透气程度：-2，御寒能力：4）。</Desc>
+      <Desc>很日常的衣物，比较保暖，但是不透气。
+
+&lt;font color=#B85A28&gt;【效果数值】
+透气程度：-2
+御寒能力：4&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_WinterClothes" sParam="Item">
       <ThingName>厚制衣衫</ThingName>
-      <Desc>做工厚实，十分保暖，但是极不透气（透气程度：-4，御寒能力：6）。</Desc>
+      <Desc>做工厚实，十分保暖。
+
+&lt;font color=#B85A28&gt;但是极不透气（透气程度：-4，御寒能力：6）。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes1" sParam="Item">
       <ThingName>龙鳞法衣</ThingName>
-      <Desc>以龙鳞编织的法衣，穿着可使护体等级及其上限+1。</Desc>
+      <Desc>以龙鳞编织的法衣。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+护体技能等级及其上限+1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes2" sParam="Item">
       <ThingName>阴寰法衣</ThingName>
-      <Desc>凝聚纯阴之力的法衣，穿着可使术法等级及其上限+1。</Desc>
+      <Desc>凝聚纯阴之力的法衣。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+术法技能等级及其上限+1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes3" sParam="Item">
       <ThingName>烬灭法衣</ThingName>
-      <Desc>凝聚纯阳之力的法衣，穿着可使御器等级及其上限+1。</Desc>
+      <Desc>凝聚纯阳之力的法衣。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+御器技能等级及其上限+1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes4" sParam="Item">
       <ThingName>蔽天法衣</ThingName>
-      <Desc>可以遮蔽天机的法衣，穿着可以降低道行（道行加值-8）。</Desc>
+      <Desc>可以遮蔽天机的法衣，穿着可以降低道行。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+道行加值：直接加值－8&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes5" sParam="Item">
       <ThingName>阳华羽衣</ThingName>
-      <Desc>附有辟魔之力的法衣，穿着可以驱除心魔，提高心境（心境的基础值+15）。</Desc>
+      <Desc>附有辟魔之力的法衣，穿着可以驱除心魔，提高心境。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+心境的基础值：直接加值+15&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes6" sParam="Item">
       <ThingName>日炎金袍</ThingName>
-      <Desc>凝聚纯阳之力的法衣，穿着可使御器等级及其上限+1。</Desc>
+      <Desc>凝聚纯阳之力的法衣。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+御器技能等级及其上限+1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes7" sParam="Item">
       <ThingName>火浣衣</ThingName>
-      <Desc>以异兽火光鼠之皮缝制的法衣，穿着可使护体等级及其上限+1，并有效降低火属性伤害（火属性伤害减免系数+0.05）。</Desc>
+      <Desc>以异兽火光鼠之皮缝制的法衣，并有效降低火属性伤害。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+火属性伤害减免：直接加值+5%
+护体技能等级及其上限+1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes8" sParam="Item">
       <ThingName>玄海流仙袍</ThingName>
-      <Desc>可以遮蔽天机的法衣，穿着可以降低道行（道行加值-8）。</Desc>
+      <Desc>可以遮蔽天机的法衣，穿着可以降低道行。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+道行加值：直接加值－8&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes9" sParam="Item">
       <ThingName>幽玄法衣</ThingName>
-      <Desc>凝聚纯阴之力的法衣，穿着可使术法等级及其上限+1。</Desc>
+      <Desc>凝聚纯阴之力的法衣。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+术法技能等级及其上限+1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SP_Clothes10" sParam="Item">
       <ThingName>青鹤云裳</ThingName>
-      <Desc>附有辟魔之力的法衣，穿着可以驱除心魔，提高心境（心境的基础值+15）。</Desc>
+      <Desc>附有辟魔之力的法衣，穿着可以驱除心魔，提高心境。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+心境的基础值：直接加值+15&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

@@ -146,5 +146,10 @@
       <Desc>祖师降下庇护，门派中仙气弥漫。</Desc>
       <StoryDesc>正沉浸在仙界降下的气息中</StoryDesc>
     </Text>
+  <!-- 本地补漏：Weather_DanQi（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Weather_DanQi">
+  	<DisplayName>丹气四溢</DisplayName>
+  	<Desc>浓郁的丹气弥漫</Desc>
+  </Text>
   </List>
 </Texts>

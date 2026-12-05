@@ -7,7 +7,7 @@
       <Events.2.Story>[name][rand_string=运转了下灵气,默念了几次口诀,回忆了一遍心法]。</Events.2.Story>
       <Events.3.Story>[name]突然觉得[rand_string=右眼,左眼]跳了跳。</Events.3.Story>
       <Events.4.Story>[name]好像听到有谁在喊自己的名字。</Events.4.Story>
-      <Events.5.Story>[name]有些关于[rand_lable=obj_friend,obj_nearthing,other=obj,obj_action]的事想找人聊聊，</Events.5.Story>
+      <Events.5.Story>[name]有些关于[rand_lable=obj_friend,obj_nearthing,other=obj,obj_action]的事想找人聊聊。</Events.5.Story>
       <Events.6.Story>[name]很喜欢[rand_lable=obj_weather,obj_action]。</Events.6.Story>
       <Events.7.Story>[name]看着旁边的[rand_lable=obj_friend,obj_nearthing][rand_string=发呆,笑起来,若有所思]。</Events.7.Story>
       <Events.8.Story>[name]想把[obj_equip][rand_string=换掉,清洁一下,整理一下]。</Events.8.Story>

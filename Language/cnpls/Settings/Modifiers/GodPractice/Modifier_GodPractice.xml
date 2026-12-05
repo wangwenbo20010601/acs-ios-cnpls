@@ -3,7 +3,11 @@
   <List>
     <Text Name="GodPractice_GodPowerEffect">
       <DisplayName>神性</DisplayName>
-      <Desc>随着神性提高，角色对神力的掌控就越高，战斗能力也越强，同时心情的缩放系数也会提高。每一层使得情绪放大系数根本倍数-0.005。最高100层。</Desc>
+      <Desc>随着神性提高，角色对神力的掌控就越高，战斗能力也越强，同时心情的缩放系数也会提高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+情绪放大系数：根本倍率加成－0.5%
+最多叠加100层。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="GodPractice_GodPowerEffect_A">
       <DisplayName>神性</DisplayName>
@@ -15,7 +19,11 @@
     </Text>
     <Text Name="GodPractice_Xinzhai">
       <DisplayName>心斋</DisplayName>
-      <Desc>通过心斋，暂时降低心情的影响，心斋所花的时间越长，心斋成功后效果持续时间越长。在心斋过程中，心境不会改变。每一层使得情绪放大系数根本倍数-0.009。最高100层。</Desc>
+      <Desc>通过心斋，暂时降低心情的影响，心斋所花的时间越长，心斋成功后效果持续时间越长。在心斋过程中，心境不会改变。
+
+&lt;font color=#B85A28&gt;【每层效果】
+情绪放大系数：根本倍率加成－0.9%
+最多叠加100层。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="GodPractice_GodLike">
       <DisplayName>神化</DisplayName>

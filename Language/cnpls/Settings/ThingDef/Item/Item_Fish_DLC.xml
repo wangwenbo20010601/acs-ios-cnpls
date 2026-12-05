@@ -8,336 +8,411 @@
     <Text Name="Fish_StoneCrab" sParam="Item">
       <ThingName>石蟹</ThingName>
       <Desc>常见的螃蟹，生活在泥土和岩石之中。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_Ji" sParam="Item">
       <ThingName>鲤鱼</ThingName>
       <Desc>常见的淡水鱼，生活在各种水域中。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t6" sParam="Item">
       <ThingName>冰蓝短鲷</ThingName>
       <Desc>昆仑一带山上常见的鱼类。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t8" sParam="Item">
       <ThingName>红头鳉</ThingName>
       <Desc>在山上才有的鳉，体型大，不惧寒冷。
-中心热量50，范围5，房间热量200。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量50，范围5，房间热量200。
+
+炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s3" sParam="Item">
       <ThingName>蓝鳊</ThingName>
       <Desc>天极峰才有的鳊鱼，非常喜欢吃冰花。
-中心热量-50，范围5，房间热量-100。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量-50，范围5，房间热量-100。
+
+炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s7" sParam="Item">
       <ThingName>高山鲽</ThingName>
       <Desc>西北方的山上才有的鲽鱼。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s9" sParam="Item">
       <ThingName>黑山鲽</ThingName>
       <Desc>只有黑山才有的鲽鱼，受到七杀剑阵的影响而浑身发黑而坚硬，偏好金属性的物品。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]、[color=#000077]钝器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、松散1、钝器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_ChillyCrab" sParam="Item">
       <ThingName>寒冰蟹</ThingName>
       <Desc>只有在寒冷的地方才能见到的螃蟹，肉质鲜嫩。
-中心热量-50，范围5，房间热量-200。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量-50，范围5，房间热量-200。
+
+炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>糜,壳,刺</Item.FabaoSuffix>
     </Text>
     <Text Name="Fish_BaiHuang" sParam="Item">
       <ThingName>雪湟鱼</ThingName>
       <Desc>只在玉晶潭生活的湟鱼，非常稀有，冬季才会出没。肉质劲道，可直接食用。
-中心热量-150，范围5，房间热量-600。
-炼宝物理标签：[color=#000077]精密[/color]、[color=#007700]锐器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量-150，范围5，房间热量-600。
+
+炼宝物理标签：精密物件、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s1" sParam="Item">
       <ThingName>泥白灵鳉</ThingName>
       <Desc>在寒冷的水域较少出没的鱼类，体行较大，浑身雪白。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r6" sParam="Item">
       <ThingName>红鳍青鳅</ThingName>
       <Desc>寒冷的地方稀有的泥鳅，有传闻只在冬季出没，红色的鳍非常锋利。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]、[color=#007700]锐器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、松散1、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_QingHei" sParam="Item">
       <ThingName>青头鱼</ThingName>
       <Desc>头部呈青色的黑鱼，不容易上钩。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t2" sParam="Item">
       <ThingName>鲫鱼</ThingName>
       <Desc>常见的鱼类，主要分布在岭南一带。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s2" sParam="Item">
       <ThingName>鳊鱼</ThingName>
       <Desc>岭南一带江河溪流中常见的鱼类，身体扁平。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r8" sParam="Item">
       <ThingName>蓝鳍炎鳝</ThingName>
       <Desc>据说只有在太一门附近出现，会随着永夜一起前来。富含精元，有水中仙之称。
-中心热量-150，范围5，房间热量-600。
-炼宝物理标签：[color=#000077]液状[/color]、[color=#007700]锐器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量-150，范围5，房间热量-600。
+
+炼宝物理标签：液状、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s5" sParam="Item">
       <ThingName>粉鳊</ThingName>
       <Desc>通体粉色的鳊鱼，据说是鲤鱼和鳊鱼的杂交诞生的鱼类。秋天会从海中游到河流中繁衍后代，身体也会变软来适应淡水中嶙峋的石头。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]、[color=#007700]弹性[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、松散1、弹性&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t1" sParam="Item">
       <ThingName>月光鱼</ThingName>
       <Desc>稀有的鱼类，以肉质甜美著称。生活在天池的水中，只在秋季的深夜出没。
-炼宝物理标签：[color=#007700]弹性[/color]、[color=#000077]钝器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：弹性、钝器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t5" sParam="Item">
       <ThingName>粉红短鲷</ThingName>
       <Desc>在五莲山附近常出没的短小鱼类。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r2" sParam="Item">
       <ThingName>泥鳅</ThingName>
       <Desc>一种长条型的鱼，山涧的泥土中。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r1" sParam="Item">
       <ThingName>红吻白鲽</ThingName>
       <Desc>在蜀山中生活的鲽鱼，较为罕见。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r11" sParam="Item">
       <ThingName>玉髓长鱼</ThingName>
       <Desc>在蜀山周围少见的鱼类，喜好玉髓，也许是被其中的土属性灵气吸引。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑2[/color]、[color=#007700]锐器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、光滑2、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_FenLi" sParam="Item">
       <ThingName>粉鲤</ThingName>
       <Desc>通体粉色的鲤鱼，有人认为是受到当地桃花的影响。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t11" sParam="Item">
       <ThingName>邪灵鳉</ThingName>
       <Desc>生活在南荒沼泽中的鳉，据说是海里的鳉鱼吸入了邪帝气息而变得浑身斑纹，只有春天才会出现。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑2[/color]、[color=#000077]精密[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、光滑2、精密物件&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r3" sParam="Item">
       <ThingName>乌泥鳅</ThingName>
       <Desc>身体乌青的泥鳅，体型较大，只在南荒出没。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_Black" sParam="Item">
       <ThingName>黑鱼</ThingName>
       <Desc>常见的淡水鱼，主要生活在河流中。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_BlueFish" sParam="Item">
       <ThingName>蓝鲤</ThingName>
       <Desc>较为少见的蓝色鲤鱼，存在于大江之中，身体由于长期吸收水属性灵气而变为蓝色。
-中心热量-50，范围5，房间热量-100。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑2[/color]、[color=#000077]液状[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量-50，范围5，房间热量-100。
+
+炼宝物理标签：轻盈1、光滑2、液状&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_Huang" sParam="Item">
       <ThingName>湟鱼</ThingName>
       <Desc>通体金黄的鱼，主要生活在大河之中。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_HongHuang" sParam="Item">
       <ThingName>红头湟鱼</ThingName>
       <Desc>头部发红的湟鱼，在大河之中鲜有出没。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r13" sParam="Item">
       <ThingName>白玉鳝</ThingName>
       <Desc>大江中特有的鳝鱼，身体发白，肉质劲道。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_RedFish" sParam="Item">
       <ThingName>虹鳟</ThingName>
       <Desc>通体发红的淡水鱼，只在寒山镇旁的大江深处栖息，冬季会上浮到温暖的地方。
-中心热量50，范围5，房间热量200。
-炼宝物理标签：[color=#000077]精密[/color]、[color=#000077]钝器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量50，范围5，房间热量200。
+
+炼宝物理标签：精密物件、钝器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t10" sParam="Item">
       <ThingName>玉灵鳉</ThingName>
       <Desc>生活在灵水中的鳉鱼。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_JadeCrab" sParam="Item">
       <ThingName>玉蟹</ThingName>
       <Desc>非常罕见的螃蟹，身体受到灵水作用而变得像玉一般，只有白天出没。一些修行者在五莲山上饲养。
-炼宝物理标签：[color=#000077]精密[/color]、[color=#000077]坚硬1[/color]、[color=#007700]锐器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：精密物件、坚硬1、锐器&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>糜,壳,刺</Item.FabaoSuffix>
     </Text>
     <Text Name="Fish_s6" sParam="Item">
       <ThingName>孔雀鳊</ThingName>
       <Desc>生活在灵水中的鳊鱼，身体透着绿色非常好看，各大门派都有养殖以用作观赏。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑2[/color]、[color=#000077]液状[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、光滑2、液状&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r5" sParam="Item">
       <ThingName>淡梅鳅</ThingName>
       <Desc>灵水中才有的泥鳅，偏好食用灵石。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r12" sParam="Item">
       <ThingName>闪灵仙鳝</ThingName>
       <Desc>灵水中少见的鳝鱼，只能食用珍贵灵根，只在夏季出没。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑2[/color]、[color=#007700]锐器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、光滑2、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_XieLi" sParam="Item">
       <ThingName>邪鲤</ThingName>
       <Desc>血水中才会出现的鲤鱼，身体上有邪恶的斑纹。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t3" sParam="Item">
       <ThingName>乌瞳鱼</ThingName>
       <Desc>眼睛漆黑且巨大的黑鱼，只在血水中出没。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s4" sParam="Item">
       <ThingName>赤鳊</ThingName>
       <Desc>血水中特有的鳊鱼，常常会攻击路过的动物。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s11" sParam="Item">
       <ThingName>恶纹鲽</ThingName>
       <Desc>血水中稀有的鲽鱼，身上有一种恶臭的气味，正因如此才得以在血水中远离捕食者，这使得春季血水通常都散发出臭味。
-炼宝物理标签：精密（回灵速度倍数+0.4，击退抗性-0.2，体积比例倍数-0.2，拖尾长度倍数-0.2，攻击间隔-0.1、[color=#000077]钝器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：精密物件、钝器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_FireCrab" sParam="Item">
       <ThingName>火岩蟹</ThingName>
       <Desc>生活在炎热地区的螃蟹，外壳有很好的驱寒效果。
-中心热量50，范围5，房间热量200。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量50，范围5，房间热量200。
+
+炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>糜,壳,刺</Item.FabaoSuffix>
     </Text>
     <Text Name="Fish_HongGui" sParam="Item">
       <ThingName>红鲑</ThingName>
       <Desc>头部发白的红色鲑鱼，出没在大漠附近。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t4" sParam="Item">
       <ThingName>金黄短鲷</ThingName>
       <Desc>生活在沙漠中的一种鱼。天生比较耐旱耐饿，据说是因为它只食用木属性的食物。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑2[/color]、[color=#000077]钝器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、光滑2、钝器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s10" sParam="Item">
       <ThingName>棕鲽</ThingName>
       <Desc>大漠中出没的鲽鱼。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r4" sParam="Item">
       <ThingName>深岩火鳅</ThingName>
       <Desc>在火铜矿附近生活的泥鳅，以火铜矿中的矿物为食，身体会发热。
-中心热量50，范围5，房间热量200。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量50，范围5，房间热量200。
+
+炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r7" sParam="Item">
       <ThingName>沙鳅</ThingName>
       <Desc>在沙漠中生活的一种泥鳅。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t7" sParam="Item">
       <ThingName>厚吻鳉</ThingName>
       <Desc>嘴看起来很厚的鱼类，常见于海中。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t9" sParam="Item">
       <ThingName>乌鳉</ThingName>
       <Desc>海中的鳉鱼，较为少见。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_t12" sParam="Item">
       <ThingName>火纹灵鳉</ThingName>
       <Desc>只有夏季才出没的鳉鱼，只有少数人在毒龙潭见过。
-中心热量50，范围5，房间热量200。
-炼宝物理标签：[color=#000077]钝器[/color]、[color=#007700]弹性[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量50，范围5，房间热量200。
+
+炼宝物理标签：钝器、弹性&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s12" sParam="Item">
       <ThingName>黑瞳红鲽</ThingName>
       <Desc>深海中生活的一种大鱼，会在浅海处产卵。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_s8" sParam="Item">
       <ThingName>蓝鳍鲽</ThingName>
       <Desc>大海中常见的的鲽鱼。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r9" sParam="Item">
       <ThingName>海鳗</ThingName>
       <Desc>海中常见的鳗鱼。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_r10" sParam="Item">
       <ThingName>斑点鳗</ThingName>
       <Desc>海中稀有的鳗鱼品种，身上的斑点据猜测是长期食用海底的火山灰所致。
-中心热量50，范围5，房间热量200。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑2[/color]、[color=#007700]锐器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;中心热量50，范围5，房间热量200。
+
+炼宝物理标签：轻盈1、光滑2、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp1" sParam="Item">
       <ThingName>河虾</ThingName>
       <Desc>常见的虾类，生活在各种淡水中。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp2" sParam="Item">
       <ThingName>海虾</ThingName>
       <Desc>深海里常见的虾类，体型偏大。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp3" sParam="Item">
       <ThingName>紫虾</ThingName>
       <Desc>极天宫附近的山地才有的虾类。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp4" sParam="Item">
       <ThingName>赤虾</ThingName>
       <Desc>特殊的红壳虾，能在高温下存活。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp5" sParam="Item">
       <ThingName>沙虾</ThingName>
       <Desc>沙漠里的虾类，体型较小。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp6" sParam="Item">
       <ThingName>毛虾</ThingName>
       <Desc>大江附近里常见的虾类，体型较小。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp7" sParam="Item">
       <ThingName>青纹虾</ThingName>
       <Desc>中原附近的虾，不太容易上钩。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp8" sParam="Item">
       <ThingName>黄斑虾</ThingName>
       <Desc>南荒特有的虾类，肉有点苦。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp9" sParam="Item">
       <ThingName>血虾</ThingName>
       <Desc>血水里才有的虾，性情凶恶。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp10" sParam="Item">
       <ThingName>山血虾</ThingName>
       <Desc>山上血水里才有的虾，由于其侵略性其他水里也有，只会吃火属性食物。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]、[color=#000077]钝器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1、钝器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp11" sParam="Item">
       <ThingName>荧光虾</ThingName>
       <Desc>只在五龙池夏季才出现的虾，身体会发光，晚上看起来荧光点点，据说是因为只吃金属性食物。
-炼宝物理标签：[color=#000077]钝器[/color]、[color=#007700]弹性[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：钝器、弹性&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Shrimp12" sParam="Item">
       <ThingName>桃花虾</ThingName>
       <Desc>桃花瘴春季才出现的虾，身体颜色似乎是因为桃花瘴气的影响。
-炼宝物理标签：[color=#000077]坚硬1[/color]、[color=#000077]松散1[/color]、[color=#000077]钝器[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：坚硬1、松散1、钝器&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

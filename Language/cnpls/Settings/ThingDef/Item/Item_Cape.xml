@@ -7,72 +7,86 @@
     <Text Name="Item_Cape_Nomal1" sParam="Item">
       <ThingName>火纹披风</ThingName>
       <Desc>装饰用披风，是修行界广为流行的款式。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Nomal2" sParam="Item">
       <ThingName>云纹披风</ThingName>
       <Desc>装饰用披风，是修行界广为流行的款式。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Nomal3" sParam="Item">
       <ThingName>幽纹披风</ThingName>
       <Desc>装饰用披风，是修行界广为流行的款式。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Nomal4" sParam="Item">
       <ThingName>明纹披风</ThingName>
       <Desc>装饰用披风，是修行界广为流行的款式。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp1" sParam="Item">
       <ThingName>周流</ThingName>
       <Desc>纹理精美的装饰用披风，是昆仑法会斗法优胜者之标志。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp2" sParam="Item">
       <ThingName>天火烬灭</ThingName>
       <Desc>战胜凶凤的标志。其上图案为凶凤体内精华显化的自然呈现，看上去很是玄妙。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp3" sParam="Item">
       <ThingName>寒云荡雪</ThingName>
       <Desc>战胜蛟龙的标志。其上图案为蛟龙体内精华显化的自然呈现，看上去很是玄妙。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp4" sParam="Item">
       <ThingName>造化</ThingName>
       <Desc>纹理精美的装饰用披风，是昆仑法会炼器优胜者之标志。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp5" sParam="Item">
       <ThingName>丹羲</ThingName>
       <Desc>纹理精美的装饰用披风，是昆仑法会炼丹优胜者之标志。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp6" sParam="Item">
       <ThingName>不盈</ThingName>
       <Desc>纹理精美的装饰用披风，是昆仑法会论剑优胜者之标志。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp7" sParam="Item">
       <ThingName>诸象生迹</ThingName>
       <Desc>来自异界的装饰用披风，寓意着冬去春来，万物生发。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp8" sParam="Item">
       <ThingName>幽蚩化影</ThingName>
       <Desc>战胜烛龙的标志。其上图案为烛龙体内混沌精华显化为阴的自然呈现，看上去很是玄妙。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp9" sParam="Item">
       <ThingName>明羽含光</ThingName>
       <Desc>战胜烛龙的标志。其上图案为烛龙体内混沌精华显化为阳的自然呈现，看上去很是玄妙。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Cape_Sp10" sParam="Item">
       <ThingName>道纪</ThingName>
       <Desc>纹理精美的装饰用披风，是昆仑法会论道优胜者之标志。所谓：执古之道，以御今之有，能知古始，是谓道纪。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软2&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

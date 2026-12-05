@@ -5,7 +5,13 @@
       <Prefix>五行</Prefix>
       <Suffix>大擒拿</Suffix>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体攻击命中率+0.01</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体攻击命中率：直接加值+1%
+全局工作速度：倍率加成+20%
+移动速度：倍率加成+30%
+自然恢复力：倍率加成+20%
+最低极限温度：直接加值－4℃
+最高极限温度：直接加值+4℃&lt;/font&gt;</Levels.0.Desc>
     </Text>
   </List>
 </Texts>

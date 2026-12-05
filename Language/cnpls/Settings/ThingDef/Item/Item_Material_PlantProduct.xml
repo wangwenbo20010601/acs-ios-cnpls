@@ -4,7 +4,12 @@
     <Text Name="Item_Cotton" sParam="Item">
       <ThingName>棉花</ThingName>
       <Desc>一筐棉花，是纺织布匹的主要材料。除了可以通过种植棉花获得外，还可以通过历练前往小凉山收集。
-炼宝物理标签：[color=#000077]柔软2[/color]、[color=#000077]轻盈2[/color]、[color=#000077]松散2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+武器攻击速度修正：5
+材料五行系数：1
+
+炼宝物理标签：柔软2、轻盈2、松散2&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>丝,绳,索,绫,线</Item.FabaoSuffix>
     </Text>
   </List>

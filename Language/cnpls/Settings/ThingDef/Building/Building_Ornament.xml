@@ -55,7 +55,9 @@
     </Text>
     <Text Name="Building_ItemShelf" sParam="Building">
       <ThingName>置物台</ThingName>
-      <Desc>可以将指定物品摆放在置物台上。摆放在置物台上的物品不会被盗。拆除置物台时，置物台上的物品会掉落在原地。</Desc>
+      <Desc>可以将指定物品摆放在置物台上。
+
+&lt;font color=#B85A28&gt;摆放在置物台上的物品不会被盗。拆除置物台时，置物台上的物品会掉落在原地。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_ShuZhuangTai" sParam="Building">
       <ThingName>梳妆台</ThingName>
@@ -105,7 +107,9 @@
     </Text>
     <Text Name="Building_BookShelf_CangJing" sParam="Building">
       <ThingName>藏经阁书架</ThingName>
-      <Desc>用来存放秘籍的书架，每个藏经阁书架容量为100，越艰深的秘籍，录入所占的容量就越多。秘籍或功法录入后，所有内门弟子都可以来此学习。内门弟子录入功法能得到一定量的参悟值。无法录入各个功法的独门秘籍，即进阶技能。</Desc>
+      <Desc>用来存放秘籍的书架，每个藏经阁书架容量为100，越艰深的秘籍，录入所占的容量就越多。
+
+&lt;font color=#B85A28&gt;秘籍或功法录入后，所有内门弟子都可以来此学习。内门弟子录入功法能得到一定量的参悟值。无法录入各个功法的独门秘籍，即进阶技能。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_StoneYiJi1" sParam="Building">
       <ThingName>赑屃玄碑</ThingName>

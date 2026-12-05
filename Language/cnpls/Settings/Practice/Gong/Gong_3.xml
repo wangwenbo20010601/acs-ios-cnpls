@@ -3,18 +3,32 @@
   <List>
     <Text Name="Gong_3_Jin">
       <DisplayName>七杀剑诀</DisplayName>
-      <Desc>相传是从魔界流出的专修剑术之修行秘法。有七层境界，入门艰难，进阶也极难。修此秘法战斗力极其惊人，但却因杀意过重，有三重雷劫考验，凶险万分。乃是不折不扣的杀伐之术。初进金丹需要渡劫，将入元神需要渡劫，初进元神需要渡劫。突破需要消耗剑丸。
+      <Desc>相传是从魔界流出的专修剑术之修行秘法。有七层境界，入门艰难，进阶也极难。修此秘法战斗力极其惊人，但却因杀意过重，有三重雷劫考验，凶险万分。乃是不折不扣的杀伐之术。
+
+&lt;font color=#B85A28&gt;初进金丹需要渡劫，将入元神需要渡劫，初进元神需要渡劫。突破需要消耗剑丸。
 独门秘籍主要有御器之法、分御多宝之法，也有调心之法、回灵之法、分神之法。有独门秘宝百灵斩仙剑。
-五维匹配度参数：神识7，根骨7，魅力-1，悟性-1，机缘4
+
 飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，下凡一天为门派除魔御敌，或者清除所有天气并庇护门派九天以增益结丹之天气加成。
-适合担任战斗堂堂主。</Desc>
+适合担任战斗堂堂主。
+
+【五维匹配参数】
+神识 7；根骨 7；机缘 4。
+
+【修行顺序】
+剑心（事件判断层级3）→剑气（事件判断层级5）→剑丸（事件判断层级6）→剑意（事件判断层级7）→剑胎（事件判断层级9）→剑魂（事件判断层级11）→剑神（事件判断层级12）&lt;/font&gt;</Desc>
       <SelectDesc>此功法擅长御器之术，战斗力惊人，然而因杀劫太重，要经历层层天劫。是否要选择修习此功法？</SelectDesc>
       <Stages.0.DisplayName>剑心</Stages.0.DisplayName>
       <Stages.0.Necks.0.DisplayName>剑心</Stages.0.Necks.0.DisplayName>
-      <Stages.0.Necks.0.Desc>以心证剑，寻找属于自己的剑之道。一旦失败，则需要从头再来。[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。\n突破失败可能会受伤。[/color]</Stages.0.Necks.0.Desc>
+      <Stages.0.Necks.0.Desc>以心证剑，寻找属于自己的剑之道。一旦失败，则需要从头再来。[color=#B85A28]
+此瓶颈需反复尝试，方能逐步突破。
+此瓶颈神识越低，越难突破。
+突破失败可能会受伤。[/color]</Stages.0.Necks.0.Desc>
       <Stages.1.DisplayName>剑气</Stages.1.DisplayName>
       <Stages.1.Necks.0.DisplayName>剑气</Stages.1.Necks.0.DisplayName>
-      <Stages.1.Necks.0.Desc>凝聚一身精血，燃烧寿命，化为剑气，以大决心斩开玄关。[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈神识越低，越难突破。\n突破失败可能会受伤。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.1.Necks.0.Desc>凝聚一身精血，燃烧寿命，化为剑气，以大决心斩开玄关。[color=#B85A28]
+此瓶颈需反复尝试，方能逐步突破。
+此瓶颈神识越低，越难突破。
+突破失败可能会受伤。[/color]</Stages.1.Necks.0.Desc>
       <Stages.2.DisplayName>剑丸</Stages.2.DisplayName>
       <Stages.2.Desc>神气凝结为一粒剑丸，如道家金丹，混元如一。</Stages.2.Desc>
       <Stages.2.Necks.0.DisplayName>剑丸</Stages.2.Necks.0.DisplayName>

@@ -3,7 +3,9 @@
   <List>
     <Text Name="jiaolong_baoyu">
       <DisplayName>暴雨(蛟龙)</DisplayName>
-      <StoryDesc>暴雨如瀑中，这将会强化蛟龙，可使用驱云诀消除</StoryDesc>
+      <StoryDesc>暴雨如瀑中。
+
+&lt;font color=#B85A28&gt;这将会强化蛟龙，可使用驱云诀消除&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="xiongfeng_lieyang">
       <DisplayName>烈阳术(凶凤)</DisplayName>

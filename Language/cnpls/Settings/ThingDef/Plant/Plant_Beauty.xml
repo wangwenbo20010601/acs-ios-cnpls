@@ -3,43 +3,113 @@
   <List>
     <Text Name="Dandelion" sParam="Plant">
       <ThingName>蒲公英</ThingName>
-      <Desc>美丽的小花。温度：-10℃~40℃，肥沃：0.6+。</Desc>
+      <Desc>美丽的小花。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：-10～40℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Flower1" sParam="Plant">
       <ThingName>春希草</ThingName>
-      <Desc>美丽的植物，比较好看，有微弱的木属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+      <Desc>美丽的植物，比较好看，有微弱的木属性。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：5～45℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="IceFlower1" sParam="Plant">
       <ThingName>冰花</ThingName>
-      <Desc>美丽的植物，比较好看，有微弱的木属性。温度：-50℃~10℃，肥沃：0.6+。</Desc>
+      <Desc>美丽的植物，比较好看，有微弱的木属性。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：-50～10℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Flower2" sParam="Plant">
       <ThingName>金霞花</ThingName>
-      <Desc>美丽的植物，比较好看，有微弱的金属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+      <Desc>美丽的植物，比较好看，有微弱的金属性。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：5～45℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Flower3" sParam="Plant">
       <ThingName>赤染香</ThingName>
-      <Desc>美丽的植物，比较好看，有微弱的火属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+      <Desc>美丽的植物，比较好看，有微弱的火属性。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：5～45℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Flower4" sParam="Plant">
       <ThingName>水蓝仙</ThingName>
-      <Desc>美丽的植物，比较好看，有微弱的水属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+      <Desc>美丽的植物，比较好看，有微弱的水属性。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：5～45℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Flower5" sParam="Plant">
       <ThingName>沉烟花</ThingName>
-      <Desc>美丽的植物，比较好看，有微弱的土属性。温度：5℃~45℃，肥沃：0.6+。</Desc>
+      <Desc>美丽的植物，比较好看，有微弱的土属性。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：5～45℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="ShiChe" sParam="Plant">
       <ThingName>矢车菊</ThingName>
-      <Desc>美丽的植物，生长在沙漠中。温度：0℃~50℃，肥沃：0.1+。</Desc>
+      <Desc>美丽的植物，生长在沙漠中。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：0～50℃
+土壤肥沃度至少0.1
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="CongRong" sParam="Plant">
       <ThingName>苁蓉</ThingName>
-      <Desc>美丽的植物，生长在沙漠中。温度：0℃~50℃，肥沃：0.1+。</Desc>
+      <Desc>美丽的植物，生长在沙漠中。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：0～50℃
+土壤肥沃度至少0.1
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="CamelSting" sParam="Plant">
       <ThingName>骆驼刺</ThingName>
-      <Desc>美丽的植物，生长在沙漠中。温度：0℃~50℃，肥沃：0.1+。</Desc>
+      <Desc>美丽的植物，生长在沙漠中。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：0～50℃
+土壤肥沃度至少0.1
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

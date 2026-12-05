@@ -3,19 +3,41 @@
   <List>
     <Text Name="YinYangErosion">
       <DisplayName>阴阳侵蚀</DisplayName>
-      <Desc>使用阴阳之力降低敌人的防御（护盾强度加成根本值-0.5，秘体坚韧全局加值-40）。</Desc>
+      <Desc>使用阴阳之力降低敌人的防御。
+
+&lt;font color=#B85A28&gt;【每层效果】
+护盾强度加成：根本加值－50%
+秘体坚韧全局加值：直接加值－40
+持续时间：1000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="BambooBedFeel">
       <DisplayName>凉意</DisplayName>
-      <Desc>竹床带来了阵阵凉意（最低舒适温度+10，最高舒适温度+10，最低极限温度+10，最高极限温度+10）。</Desc>
+      <Desc>竹床带来了阵阵凉意
+
+&lt;font color=#B85A28&gt;【每层效果】
+最低舒适温度：直接加值+10℃
+最高舒适温度：直接加值+10℃
+最低极限温度：直接加值+10℃
+最高极限温度：直接加值+10℃&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_YG_YinYangForce">
       <DisplayName>原身真力（混）</DisplayName>
-      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高御器威力，秘体威力，灵气护盾和秘体坚韧（寿元流逝速度+1000，护盾强度加值根本倍数+0.25，秘体坚韧全局加成+0.25，法宝威力根本倍数+0.25，秘体威力全局加成+0.25）。</Desc>
+      <Desc>急剧燃烧生命本源，催发妖族原身的力量，大幅提高御器威力，秘体威力，灵气护盾和秘体坚韧。
+
+&lt;font color=#B85A28&gt;【每层效果】
+寿元流逝速度：直接加值+100000%
+护盾强度加值：根本倍率加成+25%
+秘体坚韧全局加成：直接加值+25%
+法宝威力加成：根本倍率加成+25%
+秘体威力全局加成：直接加值+25%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Fish_EndureHunger">
       <DisplayName>耐饿</DisplayName>
-      <Desc>吃了金黄短鲷，更加耐饿（食物消耗倍数-0.35）。</Desc>
+      <Desc>吃了金黄短鲷，更加耐饿。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成－35%
+持续时间：300游戏秒。&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

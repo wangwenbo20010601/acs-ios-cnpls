@@ -2,12 +2,16 @@
 <Texts Type="Other">
   <List>
     <Text Name="MainMenuEnv">
-      <Notes>关于主菜单UI中地图环境编辑的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于主菜单UI中地图环境编辑的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>地图环境编辑</Title>
       <Desc>通过选择奇异灵兽，洞天环境，古代遗物来改变地图的环境，使得游戏从一开始就有不一样的体验。</Desc>
     </Text>
     <Text Name="MainMenuImmortal">
-      <Notes>关于主菜单UI中真仙模式的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于主菜单UI中真仙模式的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>真仙模式</Title>
       <Desc>通过一些选项来提高游戏难度，可完成类型丰富的挑战与成就。</Desc>
     </Text>

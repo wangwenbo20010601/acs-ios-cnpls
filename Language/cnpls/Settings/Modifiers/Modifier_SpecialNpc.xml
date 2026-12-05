@@ -9,43 +9,84 @@
     </Text>
     <Text Name="Modifier_SpNpc_Ling">
       <DisplayName>灵</DisplayName>
-      <Desc>此人根基深厚，灵气深不可测（灵气最大值+1500000，灵气最大值倍数+150）。</Desc>
+      <Desc>此人根基深厚，灵气深不可测。
+
+&lt;font color=#B85A28&gt;【每层效果】
+灵气最大值：直接加值+1500000
+灵气最大值：倍率加成+15000%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_Shield">
       <DisplayName>护</DisplayName>
-      <Desc>此人铜躯铁干，极擅护体之术（护盾强度加值+0.25）。</Desc>
+      <Desc>此人铜躯铁干，极擅护体之术。
+
+&lt;font color=#B85A28&gt;【每层效果】
+护盾强度加值：直接加值+0.25点伤害/灵气&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_FabaoAtk">
       <DisplayName>锐</DisplayName>
-      <Desc>此人御器如雷，威力惊世骇俗（法宝威力倍数+200）。</Desc>
+      <Desc>此人御器如雷，威力惊世骇俗。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝威力加成：倍率加成+20000%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_FabaoLing">
       <DisplayName>重</DisplayName>
-      <Desc>此人御器如山，其势极为浑厚（法宝灵气最大值倍数+100，法宝灵气恢复速度倍数+100）。</Desc>
+      <Desc>此人御器如山，其势极为浑厚。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝灵气最大值加成：倍率加成+10000%
+法宝灵气恢复速度加成：倍率加成+10000%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_FabaoSpeed">
       <DisplayName>速</DisplayName>
-      <Desc>此人御器如电，其速快如奔雷（法宝飞行速度倍数+1，法宝转向速度倍数+1）。</Desc>
+      <Desc>此人御器如电，其速快如奔雷。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝飞行速度加成：倍率加成+100%
+法宝转向速度加成：倍率加成+100%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_FabaoDisp">
       <DisplayName>秀</DisplayName>
-      <Desc>此人御器之法华丽无双（法宝数量倍数+0.5，法宝拖尾长度倍数+2）。</Desc>
+      <Desc>此人御器之法华丽无双。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝数量：倍率加成+50%
+法宝拖尾长度加成：倍率加成+200%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_FabaoNum">
       <DisplayName>分</DisplayName>
-      <Desc>此人剑光分化，可御六合之器（法宝数量倍数+1.5，法宝回灵倍率+2）。</Desc>
+      <Desc>此人剑光分化，可御六合之器。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝数量：倍率加成+150%
+法宝回灵倍率：直接加值+2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_FightSkillAtk">
       <DisplayName>法</DisplayName>
-      <Desc>此人术法威力天下无双（术法威力倍数+100）。</Desc>
+      <Desc>此人术法威力天下无双
+
+&lt;font color=#B85A28&gt;【每层效果】
+术法威力加成：倍率加成+10000%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_FightSkillCD">
       <DisplayName>迅</DisplayName>
-      <Desc>此人术法调息极快（术法冷却时间加成-0.2）。</Desc>
+      <Desc>此人术法调息极快。
+
+&lt;font color=#B85A28&gt;【每层效果】
+术法冷却时间加成：直接加值－20%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_SpNpc_Comeback">
       <DisplayName>宿敌</DisplayName>
-      <Desc>宿敌见面，仇恨之下实力比以往更胜一筹（灵气最大值+1500000，灵气最大值倍数+150，法宝威力倍数+240，法宝灵气最大值倍数+120，法宝灵气恢复速度倍数+120，术法威力倍数+150）。</Desc>
+      <Desc>宿敌见面，仇恨之下实力比以往更胜一筹。
+
+&lt;font color=#B85A28&gt;【每层效果】
+灵气最大值：直接加值+1500000
+灵气最大值：倍率加成+15000%
+法宝威力加成：倍率加成+24000%
+法宝灵气最大值加成：倍率加成+12000%
+法宝灵气恢复速度加成：倍率加成+12000%
+术法威力加成：倍率加成+15000%
+最多叠加999层。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_NomalNpc_BasePropertie_Qi">
       <DisplayName>练气期保底</DisplayName>

@@ -3,11 +3,19 @@
   <List>
     <Text Name="Gong_7_Huo">
       <DisplayName>太上忘情道</DisplayName>
-      <Desc>极天宫所传秘法，修行此法必须容貌俊美，魅力惊人之辈才能入门。修行者入门之后需入红尘历练，先有情，再忘情，苦海之中了悟本心真我，飞升成仙。因此法修行方式特殊，常常惹得缘分纠葛，情孽缠身。将入结丹需要历练，初进结丹需要历练，将入元神需要历练，元神之中需要历练。
+      <Desc>极天宫所传秘法，修行此法必须容貌俊美，魅力惊人之辈才能入门。修行者入门之后需入红尘历练，先有情，再忘情，苦海之中了悟本心真我，飞升成仙。因此法修行方式特殊，常常惹得缘分纠葛，情孽缠身。
+
+&lt;font color=#B85A28&gt;将入结丹需要历练，初进结丹需要历练，将入元神需要历练，元神之中需要历练。
 独门秘籍主要有全面飞跃之法、调心之法、速修之法，也有潜力之法。有独门神通如意幻境（忤天之法修炼）。有独门秘术斩念剑（杀伤性术法）。有独门秘宝清宁飞羽。
-五维匹配度参数：神识5，根骨-1，魅力9，悟性5，机缘-1
+
 飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，落地讲道一天增加所有内门弟子参悟，或者下凡一天为门派除魔御敌。
-适合担任战斗堂、修炼堂堂主。</Desc>
+适合担任战斗堂、修炼堂堂主。
+
+【五维匹配参数】
+神识 5；魅力 9；悟性 5。
+
+【修行顺序】
+养吾（事件判断层级3）→破妄（事件判断层级6）→极情（事件判断层级9）→得真（事件判断层级10）→太上（事件判断层级12）&lt;/font&gt;</Desc>
       <SelectDesc>此功法擅长剑术与操弄人心之术，只是突破需要频繁历练。是否要选择修习此功法？</SelectDesc>
       <Stages.0.DisplayName>养吾</Stages.0.DisplayName>
       <Stages.0.Necks.0.DisplayName>灵犀</Stages.0.Necks.0.DisplayName>
@@ -16,15 +24,20 @@
       <Stages.1.Necks.1.DisplayName>真丹</Stages.1.Necks.1.DisplayName>
       <Stages.2.DisplayName>极情</Stages.2.DisplayName>
       <Stages.2.Necks.0.DisplayName>大欲</Stages.2.Necks.0.DisplayName>
-      <Stages.2.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈魅力越低，越难突破。[/color]</Stages.2.Necks.0.Desc>
+      <Stages.2.Necks.0.Desc>[color=#B85A28]
+此瓶颈需反复尝试，方能逐步突破。
+此瓶颈魅力越低，越难突破。[/color]</Stages.2.Necks.0.Desc>
       <Stages.2.Necks.1.DisplayName>新生</Stages.2.Necks.1.DisplayName>
       <Stages.3.DisplayName>得真</Stages.3.DisplayName>
       <Stages.3.Necks.0.DisplayName>五蕴</Stages.3.Necks.0.DisplayName>
-      <Stages.3.Necks.0.Desc>[color=#D06508]\n此瓶颈需反复尝试，方能逐步突破。\n此瓶颈魅力越低，越难突破。[/color]</Stages.3.Necks.0.Desc>
+      <Stages.3.Necks.0.Desc>[color=#B85A28]
+此瓶颈需反复尝试，方能逐步突破。
+此瓶颈魅力越低，越难突破。[/color]</Stages.3.Necks.0.Desc>
       <Stages.3.Necks.1.DisplayName>劫空</Stages.3.Necks.1.DisplayName>
       <Stages.4.DisplayName>太上</Stages.4.DisplayName>
       <Stages.4.Necks.0.DisplayName>斩念</Stages.4.Necks.0.DisplayName>
-      <Stages.4.Necks.0.Desc>[color=#D06508]\n此瓶颈很难突破，且无经验加成。[/color]</Stages.4.Necks.0.Desc>
+      <Stages.4.Necks.0.Desc>[color=#B85A28]
+此瓶颈很难突破，且无经验加成。[/color]</Stages.4.Necks.0.Desc>
       <Stages.4.Necks.1.DisplayName>忘情</Stages.4.Necks.1.DisplayName>
     </Text>
   </List>

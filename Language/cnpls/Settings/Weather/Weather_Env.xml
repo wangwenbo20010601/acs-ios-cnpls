@@ -6,11 +6,25 @@
 	  </Text>
     <Text Name="Hotpot_Heat">
       <DisplayName>热浪（地肺之口）</DisplayName>
-      <StoryDesc>地肺之口最近不太稳定，不断喷出热浪。温度+12℃，火焰趋势-0.8，木、土瓶颈突破加成+0.04。</StoryDesc>
+      <StoryDesc>地肺之口最近不太稳定，不断喷出热浪。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+0.8
+光照倍率加成+0%
+温度变化+12℃
+木属性瓶颈突破加成：系数+0.04
+火属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="ColdHole_Cold">
       <DisplayName>寒气（玄冰丹炉）</DisplayName>
-      <StoryDesc>玄冰丹炉不太稳定，寒气不断从中喷出。温度-10℃，火焰趋势-1，金、水瓶颈突破加成+0.04。</StoryDesc>
+      <StoryDesc>玄冰丹炉不太稳定，寒气不断从中喷出。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势－1
+光照倍率加成+0%
+温度变化－10℃
+金属性瓶颈突破加成：系数+0.04
+水属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Lightning_DragonHole">
       <DisplayName>雷暴（神秘洞穴）</DisplayName>

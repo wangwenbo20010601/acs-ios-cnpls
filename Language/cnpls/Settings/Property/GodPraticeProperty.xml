@@ -3,7 +3,11 @@
   <List>
     <Text Name="GodCity_MaxResident">
       <DisplayName>神民上限</DisplayName>
-      <Desc>神道修行者所能接受的信徒上限，最高20000000。</Desc>
+      <Desc>神道修行者所能接受的信徒上限。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：0
+最高值：20000000&lt;/font&gt;</Desc>
       <FunctionKind>修炼属性</FunctionKind>
     </Text>
     <Text Name="GodCity_MaxCoreBeliever">
@@ -13,12 +17,20 @@
     </Text>
     <Text Name="GodCity_PracticeEffect">
       <DisplayName>神国信仰获取加成</DisplayName>
-      <Desc>神道修行者从神国获得的信仰值的加成，最高1000%。</Desc>
+      <Desc>神道修行者从神国获得的信仰值的加成。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：0
+最高值：10&lt;/font&gt;</Desc>
       <FunctionKind>修炼属性</FunctionKind>
     </Text>
     <Text Name="GodPractice_GodPowerAddV">
       <DisplayName>神性</DisplayName>
-      <Desc>神道修行者的神性加值，最低-100，最高100。</Desc>
+      <Desc>神道修行者的神性加值。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-100
+最高值：100&lt;/font&gt;</Desc>
       <FunctionKind>修炼属性</FunctionKind>
     </Text>
   </List>

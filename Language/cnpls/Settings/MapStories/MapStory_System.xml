@@ -28,11 +28,12 @@
     <Text Name="Story_SoulSeach">
       <DisplayName>搜魂</DisplayName>
       <Desc>[NAME]对这个弥留的修行者施展了搜魂大法，试图获得一些有用的信息。
-[size=12][color=#007700]房间风水越差成功率越高，可能得到功法、秘籍或秘闻。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;房间风水越差成功率越高，可能得到功法、秘籍或秘闻。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Story_JiangDao">
       <DisplayName>忽有所悟</DisplayName>
-      <Desc>[NAME]沉浸在玄妙之道中，</Desc>
+      <Desc>[NAME]沉浸在玄妙之道中。</Desc>
     </Text>
     <Text Name="Story_TitleGold">
       <DisplayName>成丹</DisplayName>
@@ -44,10 +45,12 @@
     </Text>
     <Text Name="Story_sys_BossLong_Wish">
       <DisplayName>许愿</DisplayName>
-      <Desc>神秘洞穴中的意念似乎别具神通，可以付出一些代价来请求它做一些特殊的事。但如果不能满足它提出的要求，也会召来它的愤怒。\n警告：祭祀它会导致它出世后实力大增，并且，一旦你开始祭祀它，风水就不再能够镇压它。它的要求会随着祭祀次数的增多而越来越严苛，索取至宝甚至于索取弟子的性命都是有可能的。
-[size=12][color=#007700]祈求获得秘闻：满足要求后获得一条秘闻
+      <Desc>神秘洞穴中的意念似乎别具神通，可以付出一些代价来请求它做一些特殊的事。但如果不能满足它提出的要求，也会召来它的愤怒。
+
+&lt;font color=#B85A28&gt;警告：祭祀它会导致它出世后实力大增，并且，一旦你开始祭祀它，风水就不再能够镇压它。它的要求会随着祭祀次数的增多而越来越严苛，索取至宝甚至于索取弟子的性命都是有可能的。
+祈求获得秘闻：满足要求后获得一条秘闻
 祈求灵气弥漫：满足要求后暂时提高门派灵气浓度
-祈求自我提升：满足要求后提升寿元，只能获得一次[/color][/size]</Desc>
+祈求自我提升：满足要求后提升寿元，只能获得一次&lt;/font&gt;</Desc>
       <Selections.0.Display>祈求获得秘闻</Selections.0.Display>
       <Selections.1.Display>祈求灵气弥漫</Selections.1.Display>
       <Selections.2.Display>祈求自我提升</Selections.2.Display>
@@ -55,44 +58,59 @@
     </Text>
     <Text Name="Story_sys_BossLong_WishSuccess">
       <DisplayName>实现愿望</DisplayName>
-      <Desc>神秘洞穴很满意这次献祭，它实现了[NAME]的祈求。下一次它的要求会更严苛。</Desc>
+      <Desc>神秘洞穴很满意这次献祭，它实现了[NAME]的祈求。
+
+&lt;font color=#B85A28&gt;下一次它的要求会更严苛。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="System_RobGreateBuilding">
       <DisplayName>夺取奇观</DisplayName>
       <Desc>[NAME]试图夺取镇派奇观中凝聚多年的精华。
-[size=12][color=#007700]夺取精华：
+
+&lt;font color=#B85A28&gt;【夺取精华】
 如果此门派已经被征服，得到对应的奇观精华
-如果此门派没有被征服，激怒此门派，立刻开始攻击场景中我方角色[/color][/size]</Desc>
+如果此门派没有被征服，激怒此门派，立刻开始攻击场景中我方角色&lt;/font&gt;</Desc>
       <Selections.0.Display>夺取精华</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="System_LearnGreateBuilding">
       <DisplayName>参悟大道</DisplayName>
-      <Desc>传闻这座奇观中蕴含着某种阵法之道，[NAME]试图参悟该奇观中蕴含的天地法则以领悟什么。
-[size=12][color=#007700]如果角色满足在世真仙，且悟性与机缘之和大于18，阵法技能等级大于15，习得秘籍阵图《鸿蒙之阵：时空衍生》[/color][/size]</Desc>
+      <Desc>[NAME]尝试参悟奇观中的阵法。
+
+&lt;font color=#B85A28&gt;【三项都要满足】
+境界层级达到12；悟性＋机缘达到18；阵法技能达到15。达到门槛即可，不要求再高一点。
+
+【成功奖励】
+领悟《鸿蒙之阵：时空衍生》。&lt;/font&gt;</Desc>
       <Selections.0.Display>参悟大道</Selections.0.Display>
-      <Selections.0.Tip>境界/悟性/机缘/阵法</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="System_LearnGreateBuilding_WuDang">
       <DisplayName>参悟大道</DisplayName>
-      <Desc>武当金殿，其中蕴含着一种玄妙的道韵，似乎在向参拜者传递着某种信息。
-[size=12][color=#007700]如果角色机缘与悟性之和高于16，且满足元神期，领悟功法《玄天真武两仪妙道》[/color][/size]</Desc>
+      <Desc>武当金殿中蕴含《玄天真武两仪妙道》的传承。
+
+&lt;font color=#B85A28&gt;【谁能参悟】
+境界层级达到9，并且悟性＋机缘达到16。层级9属于功法的金丹阶段最高层级；有的功法结成金丹即可，有的要推进到后段。
+
+【怎么拿】
+选“参悟大道”。两项条件满足且门派尚未解锁该功法时，直接解锁。&lt;/font&gt;</Desc>
       <Selections.0.Display>参悟大道</Selections.0.Display>
-      <Selections.0.Tip>境界/悟性/机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="System_FightMap_ZhenWuShenXiang">
       <DisplayName>祭拜</DisplayName>
       <Desc>向真武大帝神像祭拜，以求取一丝神威灵引。
-[size=12][color=#007700]得到真武灵引，可以据此建造真武大帝雕像[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;得到真武灵引，可以据此建造真武大帝雕像&lt;/font&gt;</Desc>
       <Selections.0.Display>祭拜</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="System_EnterQianKunJie">
       <DisplayName>小乾坤界</DisplayName>
       <Desc>由太一门密藏乾坤灵晶为核心建成的神奇建筑，其内自成空间，可以凭心念收纳取用万物。但其内有一种奇特的封界阻隔神念，任你多高的修为也无法强行查看内中详情，似乎隐藏着什么隐秘。
-[size=12][color=#007700]需要携带太一秘典且满足金丹期[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;需要携带太一秘典且达到金丹期&lt;/font&gt;</Desc>
       <Selections.0.Display>神念探查</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
@@ -140,7 +158,9 @@
     </Text>
     <Text Name="Story_Fight">
       <DisplayName>切磋技艺</DisplayName>
-      <Desc>让弟子们在此处切磋技艺。不会产生伤亡。</Desc>
+      <Desc>让弟子们在此处切磋技艺。
+
+&lt;font color=#B85A28&gt;不会产生伤亡。&lt;/font&gt;</Desc>
       <Selections.0.Display>比武</Selections.0.Display>
       <Selections.1.Display>算了</Selections.1.Display>
     </Text>

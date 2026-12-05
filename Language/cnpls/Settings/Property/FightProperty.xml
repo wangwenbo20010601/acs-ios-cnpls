@@ -3,17 +3,33 @@
   <List>
     <Text Name="NpcFight_BaseHitChance">
       <DisplayName>战斗命中</DisplayName>
-      <Desc>外门攻击命中敌人的几率，最高95%。与战斗有关。</Desc>
+      <Desc>外门攻击命中敌人的几率。
+
+&lt;font color=#B85A28&gt;与战斗有关。
+
+【属性范围】
+最低值：0%
+最高值：95%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_BaseDodgeChance">
       <DisplayName>战斗闪避</DisplayName>
-      <Desc>炼体者直接闪避攻击的几率，最高95%。与战斗有关。</Desc>
+      <Desc>炼体者直接闪避攻击的几率。
+
+&lt;font color=#B85A28&gt;与战斗有关。
+
+【属性范围】
+最低值：0%
+最高值：95%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoNum">
       <DisplayName>法宝数量</DisplayName>
-      <Desc>角色可以携带的法宝数量，最低1，最高6。</Desc>
+      <Desc>角色可以携带的法宝数量。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：1
+最高值：6&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoLingRecoverK">
@@ -23,62 +39,122 @@
     </Text>
     <Text Name="NpcFight_FabaoPowerAddP">
       <DisplayName>法宝威力加成</DisplayName>
-      <Desc>法宝造成伤害的能力。与御器、战斗有关。</Desc>
+      <Desc>法宝造成伤害的能力。
+
+&lt;font color=#B85A28&gt;与御器、战斗有关。
+
+【属性范围】
+最低值：0.1%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoLingRecoverAddP">
       <DisplayName>法宝灵气恢复速度加成</DisplayName>
-      <Desc>法宝恢复灵气的速度。与御器有关。</Desc>
+      <Desc>法宝恢复灵气的速度。
+
+&lt;font color=#B85A28&gt;与御器有关。
+
+【属性范围】
+最低值：0.1%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoCoolDownAddP">
       <DisplayName>法宝攻击间隔加成</DisplayName>
-      <Desc>法宝发动攻击的最小间隔，最低-60%。与御器、战斗有关，御器、战斗越高，间隔越短。</Desc>
+      <Desc>法宝发动攻击的最小间隔。
+
+&lt;font color=#B85A28&gt;与御器、战斗有关，御器、战斗越高，间隔越短。
+
+【属性范围】
+最低值：-60%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoMaxLingAddP">
       <DisplayName>法宝灵气最大值加成</DisplayName>
-      <Desc>法宝容纳灵气的最大值。与御器有关。</Desc>
+      <Desc>法宝容纳灵气的最大值。
+
+&lt;font color=#B85A28&gt;与御器有关。
+
+【属性范围】
+最低值：1%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoRepelDistanceAddV">
       <DisplayName>法宝击退距离加成</DisplayName>
-      <Desc>法宝与其他法宝争斗时，将其击退的距离。与御器、战斗有关。</Desc>
+      <Desc>法宝与其他法宝争斗时，将其击退的距离。
+
+&lt;font color=#B85A28&gt;与御器、战斗有关。
+
+【属性范围】
+最低值：0%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoFlySpeedAddP">
       <DisplayName>法宝飞行速度加成</DisplayName>
-      <Desc>驾驭法宝飞行的速度，最低25%。与御器、战斗有关。</Desc>
+      <Desc>驾驭法宝飞行的速度。
+
+&lt;font color=#B85A28&gt;与御器、战斗有关。
+
+【属性范围】
+最低值：25%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoTurnSpeedAddP">
       <DisplayName>法宝转向速度加成</DisplayName>
-      <Desc>驾驭法宝转弯的速度，最低25%。与御器、战斗有关。</Desc>
+      <Desc>驾驭法宝转弯的速度。
+
+&lt;font color=#B85A28&gt;与御器、战斗有关。
+
+【属性范围】
+最低值：25%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoRepelResistanceAddV">
       <DisplayName>法宝击退距离抗性</DisplayName>
-      <Desc>法宝与其他法宝争斗时，抵抗其击退的能力。与御器有关。</Desc>
+      <Desc>法宝与其他法宝争斗时，抵抗其击退的能力。
+
+&lt;font color=#B85A28&gt;与御器有关。
+
+【属性范围】
+最低值：0%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_FabaoTrailingLengthAddP">
       <DisplayName>法宝拖尾长度加成</DisplayName>
-      <Desc>法宝飞行时，拖尾的长度，最低25%。与御器有关。</Desc>
+      <Desc>法宝飞行时，拖尾的长度。
+
+&lt;font color=#B85A28&gt;与御器有关。
+
+【属性范围】
+最低值：25%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_SpellPowerAddP">
       <DisplayName>术法威力加成</DisplayName>
-      <Desc>释放伤害或恢复类术法时，术法的效果大小。与术法、战斗有关。</Desc>
+      <Desc>释放伤害或恢复类术法时，术法的效果大小。
+
+&lt;font color=#B85A28&gt;与术法、战斗有关。
+
+【属性范围】
+最低值：0.1%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_SpellLingCostAddP">
       <DisplayName>术法灵气消耗加成</DisplayName>
-      <Desc>释放术法时，消耗的灵气。与术法有关，术法等级越高，灵气消耗越多。</Desc>
+      <Desc>释放术法时，消耗的灵气。
+
+&lt;font color=#B85A28&gt;与术法有关，术法等级越高，灵气消耗越多。
+
+【属性范围】
+最低值：0.1%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_SpellCastTimeAddP">
       <DisplayName>术法吟唱时间加成</DisplayName>
-      <Desc>释放术法时准备所属的时间长短,最低20%。与术法有关，术法等级越高，吟唱时间越短。</Desc>
+      <Desc>释放术法时准备所属的时间长短。
+
+&lt;font color=#B85A28&gt;与术法有关，术法等级越高，吟唱时间越短。
+
+【属性范围】
+最低值：20%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_SpellCoolDownAddP">
@@ -86,53 +162,89 @@
     </Text>
     <Text Name="NpcFight_FightSkillSoul">
       <DisplayName>术法元灵</DisplayName>
-      <Desc>术法之道登峰造极的人才能凝练而出，最高9。将之附着到法术上，法术就会在战斗中自动释放。与术法有关。</Desc>
+      <Desc>术法之道登峰造极的人才能凝练而出。将之附着到法术上，法术就会在战斗中自动释放。
+
+&lt;font color=#B85A28&gt;与术法有关。
+
+【属性范围】
+最低值：0
+最高值：9&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ShieldConversionRate">
       <DisplayName>护盾强度加值</DisplayName>
       <DisplayValue>{0:N3}点伤害/灵气</DisplayValue>
-      <Desc>遭受攻击时，灵气护盾每点灵气抵挡伤害的加值。与护体、战斗有关。</Desc>
+      <Desc>遭受攻击时，灵气护盾每点灵气抵挡伤害的加值。
+
+&lt;font color=#B85A28&gt;与护体、战斗有关。
+
+【属性范围】
+最低值：0点伤害/灵气&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ShieldConversionRateAddP">
       <DisplayName>护盾强度加成</DisplayName>
-      <Desc>遭受攻击时，灵气护盾每点灵气抵挡伤害的加成。与护体有关。</Desc>
+      <Desc>遭受攻击时，灵气护盾每点灵气抵挡伤害的加成。
+
+&lt;font color=#B85A28&gt;与护体有关。
+
+【属性范围】
+最低值：0%&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ZhenKeyPointNum">
       <DisplayName>阵法规模</DisplayName>
-      <Desc>此人作为阵枢时，能驾驭的阵法规模，最低4。阵法人数越多，规模越大。与阵法有关。</Desc>
+      <Desc>此人作为阵枢时，能驾驭的阵法规模。阵法人数越多，规模越大。
+
+&lt;font color=#B85A28&gt;与阵法有关。
+
+【属性范围】
+最低值：4&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ZhenEnginePower">
       <DisplayName>阵法负荷能力</DisplayName>
-      <Desc>此人作为阵枢时，能承担的阵法负荷，最低14。阵法越复杂，负荷越高。与阵法有关。</Desc>
+      <Desc>此人作为阵枢时，能承担的阵法负荷。阵法越复杂，负荷越高。
+
+&lt;font color=#B85A28&gt;与阵法有关。
+
+【属性范围】
+最低值：14&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ShieldResistanceToJin">
       <DisplayName>金属性伤害减免系数</DisplayName>
-      <Desc>修行者遭受金属性伤害时的减免程度。与护体有关。</Desc>
+      <Desc>修行者遭受金属性伤害时的减免程度。
+
+&lt;font color=#B85A28&gt;与护体有关。&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ShieldResistanceToMu">
       <DisplayName>木属性伤害减免系数</DisplayName>
-      <Desc>修行者遭受木属性伤害时的减免程度。与护体有关。</Desc>
+      <Desc>修行者遭受木属性伤害时的减免程度。
+
+&lt;font color=#B85A28&gt;与护体有关。&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ShieldResistanceToShui">
       <DisplayName>水属性伤害减免系数</DisplayName>
-      <Desc>修行者遭受水属性伤害时的减免程度。与护体有关。</Desc>
+      <Desc>修行者遭受水属性伤害时的减免程度。
+
+&lt;font color=#B85A28&gt;与护体有关。&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ShieldResistanceToHuo">
       <DisplayName>火属性伤害减免系数</DisplayName>
-      <Desc>修行者遭受火属性伤害时的减免程度。与护体有关。</Desc>
+      <Desc>修行者遭受火属性伤害时的减免程度。
+
+&lt;font color=#B85A28&gt;与护体有关。&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
     <Text Name="NpcFight_ShieldResistanceToTu">
       <DisplayName>土属性伤害减免系数</DisplayName>
-      <Desc>修行者遭受土属性伤害时的减免程度。与护体有关。</Desc>
+      <Desc>修行者遭受土属性伤害时的减免程度。
+
+&lt;font color=#B85A28&gt;与护体有关。&lt;/font&gt;</Desc>
       <FunctionKind>战斗属性</FunctionKind>
     </Text>
   </List>

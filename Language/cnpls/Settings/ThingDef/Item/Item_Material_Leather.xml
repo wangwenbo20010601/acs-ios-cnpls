@@ -8,99 +8,169 @@
     <Text Name="Item_BoarLeather" sParam="Item">
       <ThingName>野猪皮</ThingName>
       <Desc>野猪的皮，质地粗糙，但是比较结实。
-易燃性：40%
+
+&lt;font color=#B85A28&gt;易燃性：40%
 透气程度：1
 御寒能力：1
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>野猪皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_RabbitLeather" sParam="Item">
       <ThingName>兔皮</ThingName>
       <Desc>兔子的毛皮，毛质柔软，十分温暖。
-易燃性：40%
+
+&lt;font color=#B85A28&gt;易燃性：40%
 透气程度：-10
 御寒能力：8
-炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：光滑1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>兔皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_BearLeather" sParam="Item">
       <ThingName>熊皮</ThingName>
       <Desc>熊的毛皮，毛质柔软，十分温暖。
-易燃性：40%
+
+&lt;font color=#B85A28&gt;易燃性：40%
 透气程度：-12
 御寒能力：12
-炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：光滑1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>熊皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_WolfLeather" sParam="Item">
       <ThingName>狼皮</ThingName>
       <Desc>一块狼皮，结实耐用。
-易燃性：40%
+
+&lt;font color=#B85A28&gt;易燃性：40%
 透气程度：-4
 御寒能力：6
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>狼皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_FeiLeather" sParam="Item">
       <ThingName>蜚之皮</ThingName>
       <Desc>妖兽蜚的毛皮，含有神奇的力量，冬暖夏凉，甚至可以隔绝灵气造成的伤害。
-易燃性：0%
+
+&lt;font color=#B85A28&gt;易燃性：0%
 透气程度：10
 御寒能力：14
-	  灵气伤害抗性：0.03
+灵气伤害抗性：0.03
 材料消耗量倍数：0.3
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>蜚皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_LuShuLeather" sParam="Item">
       <ThingName>鹿蜀之皮</ThingName>
       <Desc>灵兽鹿蜀的毛皮，含有神奇的力量，冬暖夏凉，甚至可以隔绝灵气造成的伤害。
-易燃性：0%
+
+&lt;font color=#B85A28&gt;易燃性：0%
 透气程度：10
 御寒能力：14
-	  灵气伤害抗性：0.03
+灵气伤害抗性：0.03
 材料消耗量倍数：0.3
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>鹿蜀皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_CattleLeather" sParam="Item">
       <ThingName>牛皮</ThingName>
       <Desc>一块牛皮，结实耐用。
-易燃性：40%
+
+&lt;font color=#B85A28&gt;易燃性：40%
 透气程度：-4
 御寒能力：6
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>牛皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_TigerLeather" sParam="Item">
       <ThingName>虎皮</ThingName>
       <Desc>一块虎皮，结实耐用。
-易燃性：40%
+
+&lt;font color=#B85A28&gt;易燃性：40%
 透气程度：-4
 御寒能力：6
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>虎皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_YaoLeather" sParam="Item">
       <ThingName>妖化的兽皮</ThingName>
       <Desc>妖兽的毛皮，蕴含妖力，冬暖夏凉，甚至可以隔绝灵气造成的伤害。
-易燃性：0%
+
+&lt;font color=#B85A28&gt;易燃性：0%
 透气程度：14
 御寒能力：18
 灵气伤害抗性：0.02
 材料消耗量倍数：0.3
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>妖皮</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_YaoLeather1" sParam="Item">
       <ThingName>妖兽的韧皮</ThingName>
       <Desc>大妖的坚韧皮，蕴含庞大的妖力，冬暖夏凉，甚至可以有效隔绝灵气造成的伤害。
-易燃性：0%
+
+&lt;font color=#B85A28&gt;易燃性：0%
 透气程度：34
 御寒能力：22
 灵气伤害抗性：0.05
 材料消耗量倍数：0.3
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：粗糙1、柔软1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>妖韧皮</Item.BeMaterial.NamePrefix>
     </Text>
   </List>

@@ -3,698 +3,808 @@
   <List>
     <Text Name="Gong1_LvUpEsoterica_1">
       <DisplayName>天霖诀</DisplayName>
-      <EffectDesc>[size=10][color=#D06508]习得神通：天霖诀
-引动天地生发之气，灌注到目标植物中，将其生长速度少量提高，持续7天。目标植物品阶越高，效果越差。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+天霖诀
+
+【用法与限制】
+引动天地生发之气，灌注到目标植物中，将其生长速度少量提高，持续7天。目标植物品阶越高，效果越差。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_2">
       <DisplayName>天一真法</DisplayName>
       <Desc>以法力引动天地灵气，为所有友方恢复大量灵气，但是调息时间极长。</Desc>
       <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]习得秘术：天一真法[/color][/size]</EffectDesc>
+
+&lt;font color=#B85A28&gt;习得秘术：天一真法&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_3">
       <DisplayName>水镜观心定</DisplayName>
-      <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]习得秘术：水镜观心定
-太和十六洞天所记载的入定秘法，在元神定境中观想水镜，进入定中之定，快速消耗寿元炼化精元，提升灵气最大值。在这一状态下，修行者元神进入空无之境，思虑静止，因此修为不会提升。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+水镜观心定
+
+【用法与限制】
+元神期才能进阶。
+太和十六洞天所记载的入定秘法，在元神定境中观想水镜，进入定中之定，快速消耗寿元炼化精元，提升灵气最大值。在这一状态下，修行者元神进入空无之境，思虑静止，因此修为不会提升。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_4">
       <DisplayName>同风诀</DisplayName>
       <Desc>研习此术可以御风同调，身剑合一，彻底化入风中，巨幅提高历练飞行的速度。</Desc>
-      <EffectDesc>[size=10][color=#D06508]
-历练飞行速度倍数+6[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;历练飞行速度加成：直接加值+600%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_5">
       <DisplayName>归海诀</DisplayName>
       <Desc>真元如海，万脉归流，修习此法可以大幅提高角色气感。</Desc>
-      <EffectDesc>[size=10][color=#D06508]气感+8[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;气感技能等级+8&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_6">
       <DisplayName>九阴真水界</DisplayName>
-      <EffectDesc>在世真仙才能进阶。
-[size=10][color=#D06508]习得神通：九阴真水界
-以大法力在此方区域布下真水结界，使场景温度大幅下降，所有我方角色自然恢复力，灵气恢复速度大幅提高。同一时间只能存在一个结界。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+九阴真水界
+
+【用法与限制】
+在世真仙才能进阶。
+以大法力在此方区域布下真水结界，使场景温度大幅下降，所有我方角色自然恢复力，灵气恢复速度大幅提高。同一时间只能存在一个结界。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_7">
       <DisplayName>罡煞合流</DisplayName>
       <Desc>将天地间的罡气煞气炼化入元神之中的秘法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值倍数+8
-术法威力倍数+5
-术法灵气消耗倍数+5[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：普通倍率加成+800%
+术法威力加成：普通倍率加成+500%
+术法灵气消耗加成：普通倍率加成+500%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_8">
       <DisplayName>罡煞合流</DisplayName>
       <Desc>将天地间的罡气煞气炼化入元神之中的秘法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值倍数+12
-术法威力倍数+8
-术法灵气消耗倍数+8[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：普通倍率加成+1200%
+术法威力加成：普通倍率加成+800%
+术法灵气消耗加成：普通倍率加成+800%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong1_LvUpEsoterica_9">
       <DisplayName>风水凝练</DisplayName>
-      <EffectDesc>[size=10][color=#D06508]习得神通：风水凝练
-  消耗本源精血为一件物品赋予风水镇物属性。然而未经岁月凝练，使用此法生成的镇物效果较弱，且永远不可能生成通灵镇物。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+风水凝练
+
+【用法与限制】
+消耗本源精血为一件物品赋予风水镇物属性。然而未经岁月凝练，使用此法生成的镇物效果较弱，且永远不可能生成通灵镇物。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_1">
       <DisplayName>天枢剑意</DisplayName>
       <Desc>采集天枢星之力为己用，将其化为凌然剑意，突破剑道极限。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_2">
       <DisplayName>天璇剑意</DisplayName>
       <Desc>采集天璇星之力为己用，将其化为凌然剑意，突破剑道极限。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_3">
       <DisplayName>天玑剑意</DisplayName>
       <Desc>采集天玑星之力为己用，将其化为凌然剑意，突破剑道极限。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_4">
       <DisplayName>天权剑意</DisplayName>
       <Desc>采集天权星之力为己用，将其化为凌然剑意，突破剑道极限。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_5">
       <DisplayName>玉衡剑意</DisplayName>
       <Desc>采集玉衡星之力为己用，将其化为凌然剑意，突破剑道极限。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_6">
       <DisplayName>开阳剑意</DisplayName>
       <Desc>采集开阳星之力为己用，将其化为凌然剑意，突破剑道极限。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_7">
       <DisplayName>摇光剑意</DisplayName>
       <Desc>采集摇光星之力为己用，将其化为凌然剑意，突破剑道极限。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_8">
       <DisplayName>赦心咒</DisplayName>
       <Desc>逆转劫心之力，近一步提升五维。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高五维各2成[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+2点
+根骨基础值+2点
+魅力基础值+2点
+悟性基础值+2点
+机缘基础值+2点&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_9">
       <DisplayName>北斗剑界</DisplayName>
-      <EffectDesc>在世真仙才能进阶。
-[size=10][color=#D06508]习得神通：北斗剑界
-以大法力在此方区域布下北斗剑界，使场景中所有我方角色法宝威力大幅提高。同一时间只能存在一个结界。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+北斗剑界
+
+【用法与限制】
+在世真仙才能进阶。
+以大法力在此方区域布下北斗剑界，使场景中所有我方角色法宝威力大幅提高。同一时间只能存在一个结界。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_10">
       <DisplayName>北斗绝式-北极剑</DisplayName>
       <Desc>北斗洞心劫法最高秘诀，威力绝伦。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝威力倍数+12
-习得秘术：北极剑煞[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+法宝威力加成：倍率加成+1200%
+
+【用法与限制】
+习得秘术：北极剑煞&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_11">
       <DisplayName>北斗绝式-归一剑</DisplayName>
       <Desc>北斗洞心劫法最高秘诀，威力绝伦。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝数量+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝数量：直接加值+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_12">
       <DisplayName>秘宝：天枢剑</DisplayName>
       <Desc>记录秘宝：天枢剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n天枢剑 从根本上提高自身法宝威力加成30%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+天枢剑：从根本上提高自身法宝威力加成30%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_13">
       <DisplayName>秘宝：天璇剑</DisplayName>
       <Desc>记录秘宝：天璇剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n天璇剑 从根本上提高自身法宝转弯速度30%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+天璇剑：从根本上提高自身法宝转弯速度30%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_14">
       <DisplayName>秘宝：天玑剑</DisplayName>
       <Desc>记录秘宝：天玑剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n天玑剑 从根本上提高自身法宝抗击退30%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+天玑剑：从根本上提高自身法宝抗击退30%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_15">
       <DisplayName>秘宝：天权剑</DisplayName>
       <Desc>记录秘宝：天权剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n天权剑 从根本上提高自身法宝灵气加成30%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+天权剑：从根本上提高自身法宝灵气加成30%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_16">
       <DisplayName>秘宝：玉衡剑</DisplayName>
       <Desc>记录秘宝：玉衡剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n玉衡剑 从根本上提高自身法宝灵气恢复30%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+玉衡剑：从根本上提高自身法宝灵气恢复30%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_17">
       <DisplayName>秘宝：开阳剑</DisplayName>
       <Desc>记录秘宝：开阳剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n开阳剑 从根本上提高自身法宝击退距离30%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+开阳剑：从根本上提高自身法宝击退距离30%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong8_LvUpEsoterica_18">
       <DisplayName>秘宝：摇光剑</DisplayName>
       <Desc>记录秘宝：摇光剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n摇光剑 从根本上提高自身法宝飞行速度30%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+摇光剑：从根本上提高自身法宝飞行速度30%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_1">
       <DisplayName>万木回春</DisplayName>
-      <EffectDesc>结丹期才能进阶。
-[size=10][color=#D06508]习得神通：万木回春
-以精纯的木属性灵气激发植株全部的生机，可以在一天内大幅提高其生长速度。目标植物品阶越高，效果越差。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+万木回春
+
+【用法与限制】
+结丹期才能进阶。
+以精纯的木属性灵气激发植株全部的生机，可以在一天内大幅提高其生长速度。目标植物品阶越高，效果越差。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_2">
       <DisplayName>六道轮回丹</DisplayName>
       <Desc>以轮回之力炼制的神丹，服用可以重回凡人之身，再造身躯，并保留全部参悟。</Desc>
-      <EffectDesc>在世真仙才能进阶。
-[size=10][color=#D06508]习得 丹方：
-六道轮回丹[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁丹方】
+六道轮回丹。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_3">
       <DisplayName>元央归息法</DisplayName>
-      <EffectDesc>[size=10][color=#D06508]习得神通：元央归息法
-忤天邪法。利用轮回之力催动鼎炉吸真的法诀，可以更高效的吸取一个无修为活物的寿命，并增加自身修为，并同时获取参悟。目标体质越高，效果越强。增加0.1天谴值/秒，增加50门派恶名。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+元央归息法
+
+【用法与限制】
+忤天邪法。利用轮回之力催动鼎炉吸真的法诀，可以更高效的吸取一个无修为活物的寿命，并增加自身修为，并同时获取参悟。目标体质越高，效果越强。增加0.1天谴值/秒，增加50门派恶名。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_4">
       <DisplayName>不昧真灵</DisplayName>
-      <Desc>凝聚万世记忆，抵达不昧心境。修习此法可使心境通明，永不退转，并大幅提高法术调息时间与释放速度。</Desc>
-      <EffectDesc>[size=10][color=#D06508]心境的基础值+80
-术法吟唱时间倍数-0.4[/color][/size]</EffectDesc>
+      <Desc>凝聚万世记忆，抵达不昧心境。修习此法可使心境通明，永不退转，并缩短术法吟唱时间。</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;心境的基础值：直接加值+80
+术法吟唱时间加成：普通倍率加成-40%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_5">
       <DisplayName>逆转轮回·秘</DisplayName>
       <Desc>彻底洞彻轮回之秘，运用轮回之力，极大的恢复灵气最低的友方角色之灵气。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得秘术：轮回逆转·秘[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]习得秘术：轮回逆转·秘[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_6">
       <DisplayName>天人之体·二阶</DisplayName>
-      <Desc>将身躯转化为天人之体，大幅提高寿命以及自然恢复力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]寿元+500
-自然恢复力倍数+5
-术法威力倍数+12
-术法灵气消耗倍数+12[/color][/size]</EffectDesc>
+      <Desc>将身躯转化为天人之体，大幅提高寿命以及自然恢复力。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+真吾之体·一阶、真吾之体·二阶、真吾之体·三阶、修罗之体·一阶、修罗之体·二阶、修罗之体·三阶。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;寿元：直接加值+500年
+自然恢复力：普通倍率加成+500%
+术法威力加成：普通倍率加成+1200%
+术法灵气消耗加成：普通倍率加成+1200%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_7">
       <DisplayName>真吾之体·二阶</DisplayName>
-      <Desc>将自身身躯借六道神妙凝练完美，适宜快速突破境界后，根基不稳之人学习，可从根本上大幅提高灵气最大值，弥补根基。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值根本值+250[/color][/size]</EffectDesc>
+      <Desc>将自身身躯借六道神妙凝练完美，适宜快速突破境界后，根基不稳之人学习，可从根本上大幅提高灵气最大值，弥补根基。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+天人之体·一阶、天人之体·二阶、天人之体·三阶、修罗之体·一阶、修罗之体·二阶、修罗之体·三阶。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：根本加值+250&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_8">
       <DisplayName>修罗之体·二阶</DisplayName>
-      <Desc>借修罗道之神妙将身躯转化为修罗之体，大幅提高战斗能力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]战斗+20
-法宝威力倍数+10
-护盾强度加成+0.2
-术法威力倍数+25[/color][/size]</EffectDesc>
+      <Desc>借修罗道之神妙将身躯转化为修罗之体，大幅提高战斗能力。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+天人之体·一阶、天人之体·二阶、天人之体·三阶、真吾之体·一阶、真吾之体·二阶、真吾之体·三阶。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝威力加成：普通倍率加成+1000%
+护盾强度加成：直接加值+20%
+术法威力加成：普通倍率加成+2500%
+战斗技能等级+20&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_9">
       <DisplayName>天人之体·三阶</DisplayName>
-      <Desc>将身躯转化为天人之体，大幅提高法术威力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]术法威力倍数+25
-术法灵气消耗倍数+25[/color][/size]</EffectDesc>
+      <Desc>将身躯转化为天人之体，大幅提高法术威力。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+真吾之体·一阶、真吾之体·二阶、真吾之体·三阶、修罗之体·一阶、修罗之体·二阶、修罗之体·三阶。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;术法威力加成：普通倍率加成+2500%
+术法灵气消耗加成：普通倍率加成+2500%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_10">
       <DisplayName>真吾之体·三阶</DisplayName>
-      <Desc>将自身身躯借六道神妙凝练完美，适宜快速突破境界后，根基不稳之人学习，可从根本上大幅提高灵气最大值，弥补根基。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值根本值+500[/color][/size]</EffectDesc>
+      <Desc>将自身身躯借六道神妙凝练完美，适宜快速突破境界后，根基不稳之人学习，可从根本上大幅提高灵气最大值，弥补根基。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+天人之体·一阶、天人之体·二阶、天人之体·三阶、修罗之体·一阶、修罗之体·二阶、修罗之体·三阶。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：根本加值+500&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong9_LvUpEsoterica_11">
       <DisplayName>修罗之体·三阶</DisplayName>
-      <Desc>借修罗道之神妙将身躯转化为修罗之体，大幅提高战斗能力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]战斗等级及其上限+5[/color][/size]</EffectDesc>
+      <Desc>借修罗道之神妙将身躯转化为修罗之体，大幅提高战斗能力。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+天人之体·一阶、天人之体·二阶、天人之体·三阶、真吾之体·一阶、真吾之体·二阶、真吾之体·三阶。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+战斗技能等级及其上限+5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong10_LvUpEsoterica_1">
       <DisplayName>五内蕴火</DisplayName>
       <Desc>凝聚丙火之力淬炼五脏，提高脏器功能，可提高五维，并大幅提高精元转化率。</Desc>
-      <EffectDesc>金丹期才能进阶。
-[size=10][color=#D06508]提高五维各半成
-精元获得率+0.005[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+0.5点
+根骨基础值+0.5点
+魅力基础值+0.5点
+悟性基础值+0.5点
+机缘基础值+0.5点
+精元获得率：直接加值+0.005&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong10_LvUpEsoterica_2">
       <DisplayName>五内蕴火</DisplayName>
       <Desc>凝聚丙火之力淬炼五脏，提高脏器功能，可大幅提高五维，并巨幅提高精元转化率。</Desc>
-      <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]提高五维各1成
-精元获得率+0.01[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+1点
+根骨基础值+1点
+魅力基础值+1点
+悟性基础值+1点
+机缘基础值+1点
+精元获得率：直接加值+0.01&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong10_LvUpEsoterica_3">
       <DisplayName>焚日真法</DisplayName>
       <Desc>借助天地间至阳之力，使法术威力大幅增强。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得秘术：焚日真法[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]习得秘术：焚日真法[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Gong10_LvUpEsoterica_4">
       <DisplayName>九阳神火界</DisplayName>
-      <EffectDesc>在世真仙才能进阶。
-[size=10][color=#D06508]习得神通：九阳神火界
-以大法力在此方区域布下九阳神火之界，使场景温度大幅上升，所有我方角色法术威力大幅提高。同一时间只能存在一个结界。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+九阳神火界
+
+【用法与限制】
+在世真仙才能进阶。
+以大法力在此方区域布下九阳神火之界，使场景温度大幅上升，所有我方角色法术威力大幅提高。同一时间只能存在一个结界。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong10_LvUpEsoterica_5">
       <DisplayName>心炎</DisplayName>
       <Desc>点燃心念之火，大幅度降低施法间隔和施法消耗。</Desc>
-      <EffectDesc>[size=10][color=#D06508]术法灵气消耗加成根本倍数-0.3[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;术法灵气消耗加成：根本倍率加成-30%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong10_LvUpEsoterica_6">
       <DisplayName>火真之体</DisplayName>
       <Desc>借助天地真火转化为火真之体。</Desc>
-      <EffectDesc>[size=10][color=#D06508]获得一定的内门伤害的自愈能力
-内门伤自然恢复力+0.5
-最高极限温度+500
-术法威力倍数+20
-术法灵气消耗倍数+20[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;最高极限温度：直接加值+500℃
+内门伤自然恢复力：直接加值+0.5
+术法威力加成：普通倍率加成+2000%
+术法灵气消耗加成：普通倍率加成+2000%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong10_LvUpEsoterica_7">
       <DisplayName>天火同人</DisplayName>
       <Desc>天火同人，天下大同。修习此法可大幅提高机缘。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高机缘2成[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;机缘基础值+2点&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_1">
       <DisplayName>少阴锻体</DisplayName>
       <Desc>以少阴之气淬炼身躯。如是男儿身修炼，性别会在某种意义上发生逆转。</Desc>
-      <EffectDesc>结丹期才能进阶。
-[size=10][color=#D06508]转化为少阴之体
-男性角色修习会将阳根除去并丢下
-灵气最大值根本值+15
-法宝威力加成根本倍数+0.1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+灵气最大值：根本加值+15
+法宝威力加成：根本倍率加成+10%
+
+【用法与限制】
+结丹期才能进阶。
+转化为少阴之体
+男性角色修习会将阳根除去并丢下&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_2">
       <DisplayName>玄阴锻体</DisplayName>
       <Desc>以玄阴之气淬炼身躯。如是男儿身修炼，性别会在某种意义上发生逆转。</Desc>
-      <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]转化为玄阴之体
-男性角色修习会将阳根除去并丢下
-灵气最大值根本值+120
-御器等级及其上限+3[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+灵气最大值：根本加值+120
+御器技能等级及其上限+3&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_3">
       <DisplayName>瞬形法</DisplayName>
       <Desc>缩地成寸，以为神行。</Desc>
-      <EffectDesc>金丹期才能进阶。
-[size=10][color=#D06508]历练飞行速度倍数+6[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;历练飞行速度加成：直接加值+600%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_4">
       <DisplayName>九幽炼神</DisplayName>
-      <EffectDesc>[size=10][color=#D06508]习得神通：九幽炼神
-忤天邪法。以九幽之力炼化一个无修为生物的魂魄，以此增加自身修为，并同时获取参悟。目标悟性越高，效果越强。增加2天谴值，增加50门派恶名。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+九幽炼神
+
+【用法与限制】
+忤天邪法。以九幽之力炼化一个无修为生物的魂魄，以此增加自身修为，并同时获取参悟。目标悟性越高，效果越强。增加2天谴值，增加50门派恶名。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_5">
       <DisplayName>太虚神盾</DisplayName>
       <Desc>讲述借助坤元之力凝练灵气护盾的秘册。</Desc>
-      <EffectDesc>[size=10][color=#D06508]护盾强度加成+0.35
-习得秘术：太虚神盾[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+护盾强度加成：直接加值+35%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_6">
       <DisplayName>少阴诀</DisplayName>
       <Desc>传承自幽冥的剑法，以少阴之息凝聚剑意，能极大的提高飞剑击退能力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝击退距离倍数+4[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝击退距离加成：普通倍率加成+400%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_7">
       <DisplayName>玄阴诀</DisplayName>
       <Desc>传承自幽冥的剑法，以玄阴之息凝聚剑意，是自己驾驭法宝的数量增加。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝数量+1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝数量：直接加值+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_8">
       <DisplayName>幽狱诀</DisplayName>
       <Desc>传承自幽冥的剑法，通过修习此法可领悟御器真意，使御器技能极限大幅提高。</Desc>
-      <EffectDesc>[size=10][color=#D06508]御器等级及其上限+7[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+御器技能等级及其上限+7&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_9">
       <DisplayName>坤元真气</DisplayName>
       <Desc>炼化一缕先天坤元之气，大幅提高灵气最大值。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值+30000[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：直接加值+30000&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_10">
       <DisplayName>坤元真气</DisplayName>
       <Desc>炼化一缕先天坤元之气，大幅提高灵气最大值。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值+60000[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：直接加值+60000&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_11">
       <DisplayName>坤元真气</DisplayName>
       <Desc>炼化一缕先天坤元之气，大幅提高灵气最大值。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值+120000[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：直接加值+120000&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_12">
       <DisplayName>一剑</DisplayName>
       <Desc>幽冥绝剑，一次出剑只有一击。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝威力倍数+50
-法宝威力加成根本倍数+0.5
-法宝灵气最大值倍数-9999
-法宝灵气恢复速度倍数-9999
-如果法宝位多于11个，则法宝数量-10
-如果法宝位不足12个，则只能驾驭一个法宝[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝威力加成：普通倍率加成+5000%
+法宝威力加成：根本倍率加成+50%
+法宝灵气最大值加成：普通倍率加成-999900%
+法宝灵气恢复速度加成：普通倍率加成-999900%
+法宝数量：直接加值-10&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong11_LvUpEsoterica_13">
       <DisplayName>秘宝：一剑</DisplayName>
       <Desc>记录秘宝：一剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n一剑 第一剑威力增加500%，法宝补充灵气重置。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+一剑：第一剑威力增加500%，法宝补充灵气重置。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong2_LvUpEsoterica_1">
       <DisplayName>百炼诀</DisplayName>
       <Desc>丹霞山入门功课，可反复修炼淬炼身躯，夯实基础。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高神识半成
-提高根骨半成
-灵气最大值倍数+0.2
-法宝炼制成功率加值+0.1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+0.5点
+根骨基础值+0.5点
+灵气最大值：普通倍率加成+20%
+法宝炼制成功率加值：直接加值+10%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong2_LvUpEsoterica_2">
       <DisplayName>百炼诀</DisplayName>
       <Desc>丹霞山入门功课，可反复修炼淬炼身躯，夯实基础。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高神识半成
-提高根骨半成
-灵气最大值倍数+0.3
-法宝炼制成功率加值+0.15[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+0.5点
+根骨基础值+0.5点
+灵气最大值：普通倍率加成+30%
+法宝炼制成功率加值：直接加值+15%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong2_LvUpEsoterica_4">
       <DisplayName>百炼诀</DisplayName>
       <Desc>丹霞山入门功课，可反复修炼淬炼身躯，夯实基础。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高神识1成
-提高根骨1成
-灵气最大值倍数+0.4
-法宝炼制成功率加值+0.2[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+1点
+根骨基础值+1点
+灵气最大值：普通倍率加成+40%
+法宝炼制成功率加值：直接加值+20%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong2_LvUpEsoterica_5">
       <DisplayName>上清真气</DisplayName>
       <Desc>采先天清气凝练成上清真气。可以提升气感。</Desc>
-      <EffectDesc>[size=10][color=#D06508]气感+5[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;气感技能等级+5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong2_LvUpEsoterica_6">
       <DisplayName>神火合一·雷泽</DisplayName>
-      <Desc>以元神合雷泽之火，神火合一。</Desc>
-      <EffectDesc>[size=10][color=#D06508]术法威力倍数+40[/color][/size]</EffectDesc>
+      <Desc>以元神合雷泽之火，神火合一。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+上清先天真焰、神火合一·上清、心焰、神火合一·心焰。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;术法威力加成：普通倍率加成+4000%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong2_LvUpEsoterica_7">
       <DisplayName>神火合一·上清</DisplayName>
-      <Desc>以元神合上清先天真焰，神火合一。</Desc>
-      <EffectDesc>[size=10][color=#D06508]神器炼成基础几率倍数+5[/color][/size]</EffectDesc>
+      <Desc>以元神合上清先天真焰，神火合一。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+丙丁雷泽火、神火合一·雷泽、心焰、神火合一·心焰。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神器炼成基础几率：普通倍率加成+500%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong2_LvUpEsoterica_8">
       <DisplayName>神火合一·心焰</DisplayName>
-      <Desc>以元神合心焰，神火合一。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值倍数+40
-提高悟性2成[/color][/size]</EffectDesc>
+      <Desc>以元神合心焰，神火合一。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+丙丁雷泽火、神火合一·雷泽、上清先天真焰、神火合一·上清。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;悟性基础值+2点
+灵气最大值：普通倍率加成+4000%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_1">
       <DisplayName>杀意</DisplayName>
       <Desc>七杀剑诀之入门，凝练纯粹的杀意，可以从根本上提高法宝威力。</Desc>
-      <EffectDesc>金丹期才能进阶。
-[size=10][color=#D06508]心境的基础值+5
-法宝威力加成根本倍数+0.1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;心境的基础值：直接加值+5
+法宝威力加成：根本倍率加成+10%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_2">
       <DisplayName>杀意</DisplayName>
       <Desc>七杀剑诀之入门，凝练纯粹的杀意，可以从根本上提高法宝威力。</Desc>
-      <EffectDesc>金丹期才能进阶。
-[size=10][color=#D06508]心境的基础值+5
-法宝威力加成根本倍数+0.1[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;心境的基础值：直接加值+5
+法宝威力加成：根本倍率加成+10%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_3">
       <DisplayName>御剑术</DisplayName>
       <Desc>七杀剑诀记载的御器入门之术，依此法御物可使气脉悠长。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝回灵倍率+0.5[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝回灵倍率：直接加值+0.5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_4">
       <DisplayName>御剑术</DisplayName>
       <Desc>七杀剑诀记载的御器入门之术，依此法御物可使气脉悠长。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝回灵倍率+0.5[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝回灵倍率：直接加值+0.5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_5">
       <DisplayName>剑灵</DisplayName>
       <Desc>以魔流剑意凝聚剑灵，可提升御器数量。并以此为引，分化一条元神分神。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝数量+1
-增加一条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+法宝数量：直接加值+1
+
+【用法与限制】
+增加一条元神分神&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_6">
       <DisplayName>极剑·二</DisplayName>
-      <Desc>以剑唯一，舍剑无物，此法可大幅提升法宝威力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝威力倍数+15[/color][/size]</EffectDesc>
+      <Desc>以剑唯一，舍剑无物，此法可大幅提升法宝威力。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+我剑·一、我剑·二、我剑·三。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝威力加成：普通倍率加成+1500%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_7">
       <DisplayName>我剑·二</DisplayName>
-      <Desc>以元神合剑的绝世剑法秘诀，此法可大幅提升法宝威力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝威力倍数+15[/color][/size]</EffectDesc>
+      <Desc>以元神合剑的绝世剑法秘诀，此法可大幅提升法宝威力。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+极剑·一、极剑·二、极剑·三。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝威力加成：普通倍率加成+1500%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_8">
       <DisplayName>极剑·三</DisplayName>
-      <Desc>以剑唯一，舍剑无物，修到极致可提高驾驭法宝数量。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝数量+1[/color][/size]</EffectDesc>
+      <Desc>以剑唯一，舍剑无物，修到极致可提高驾驭法宝数量。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+我剑·一、我剑·二、我剑·三。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝数量：直接加值+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_9">
       <DisplayName>我剑·三</DisplayName>
-      <Desc>以元神合剑的绝世剑法秘诀，修到极致可提高驾驭法宝数量。</Desc>
-      <EffectDesc>[size=10][color=#D06508]法宝数量+1[/color][/size]</EffectDesc>
+      <Desc>以元神合剑的绝世剑法秘诀，修到极致可提高驾驭法宝数量。
+
+&lt;font color=#B85A28&gt;[color=#FF5555]【互斥秘籍】
+极剑·一、极剑·二、极剑·三。同一角色不能与它们共存。[/color]&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝数量：直接加值+1&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong3_LvUpEsoterica_10">
       <DisplayName>秘宝：百灵斩仙剑</DisplayName>
       <Desc>记录秘宝：百灵斩仙剑的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n百灵斩仙剑 飞剑每飞行1秒，基础威力就提高1%，返回后清空。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+百灵斩仙剑：飞剑每飞行1秒，基础威力就提高1%，返回后清空。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_1">
       <DisplayName>元磁灭绝神光</DisplayName>
       <Desc>凝聚元磁之力化为神光射出，虽然极耗灵气，但调息迅速威力惊人。</Desc>
       <EffectDesc>金丹期才能进阶。
-[size=10][color=#D06508]习得秘术：元磁灭绝神光[/color][/size]</EffectDesc>
+
+&lt;font color=#B85A28&gt;习得秘术：元磁灭绝神光&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_2">
       <DisplayName>玉清定境</DisplayName>
-      <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]习得秘术：玉清定境
-玉清仙法所记载的入定秘法，可以以元神遨游天地初开的元始之境，快速获得修为，并提升灵气最大值。相比世传入定之法而言效率更高，消耗寿元更少。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+玉清定境
+
+【用法与限制】
+元神期才能进阶。
+玉清仙法所记载的入定秘法，可以以元神遨游天地初开的元始之境，快速获得修为，并提升灵气最大值。相比世传入定之法而言效率更高，消耗寿元更少。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_3">
       <DisplayName>万法归藏</DisplayName>
       <Desc>将自身所学融会贯通，以盗天机。可以在不影响实力的情况下，降低自身道行。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-15[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;道行加值：直接加值-15&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_4">
       <DisplayName>万法归藏</DisplayName>
       <Desc>将自身所学融会贯通，以盗天机。可以在不影响实力的情况下，降低自身道行。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-20[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;道行加值：直接加值-20&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_5">
       <DisplayName>万法归藏</DisplayName>
       <Desc>将自身所学融会贯通，以盗天机。可以在不影响实力的情况下，降低自身道行。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-30[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;道行加值：直接加值-30&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_6">
       <DisplayName>庚金元神·圆满</DisplayName>
       <Desc>凝练庚金元神，提高神识，大幅提高御器威力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高神识1成
-法宝威力倍数+15[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+1点
+法宝威力加成：普通倍率加成+1500%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_7">
       <DisplayName>甲木元神·圆满</DisplayName>
       <Desc>凝练甲木元神，提高根骨，大幅提高寿命。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高根骨1成
-寿元+640[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;根骨基础值+1点
+寿元：直接加值+640年&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_8">
       <DisplayName>壬水元神·圆满</DisplayName>
       <Desc>凝练壬水元神，提高魅力，提高灵气最大值。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高魅力1成
-灵气最大值倍数+40[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;魅力基础值+1点
+灵气最大值：普通倍率加成+4000%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_9">
       <DisplayName>丙火元神·圆满</DisplayName>
       <Desc>凝练丙火元神，提高悟性，提高法术威力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高悟性1成
-术法威力倍数+35
-术法灵气消耗倍数+35[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;悟性基础值+1点
+术法威力加成：普通倍率加成+3500%
+术法灵气消耗加成：普通倍率加成+3500%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_10">
       <DisplayName>戊土元神·圆满</DisplayName>
       <Desc>凝练戊土元神，提高机缘，提高灵气护盾强度。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高机缘1成
-护盾强度加成+0.3[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;机缘基础值+1点
+护盾强度加成：直接加值+30%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong4_LvUpEsoterica_11">
       <DisplayName>秘宝：戊己杏黄旗</DisplayName>
       <Desc>玉虚元始天尊执掌天地五方旗之戊己杏黄旗。其道统传人以其特征摸索出仿制之法，记录于此。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n戊己杏黄旗 对水属性目标伤害加深100%。
-[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+戊己杏黄旗。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_1">
       <DisplayName>形容返照</DisplayName>
-      <Desc>凝练浊之躯后偷天换日，将形容返照，并借此提升潜力。</Desc>
-      <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]潜力加值+0.5
-提高魅力2成[/color][/size]</EffectDesc>
+      <Desc>凝练浊之躯后偷天换日，将形容返照，并借此提升潜力。
+
+&lt;font color=#B85A28&gt;【前置学习】
+九幽返照。&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;魅力基础值+2点
+潜力加值：直接加值+0.5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_2">
       <DisplayName>五感返照</DisplayName>
-      <Desc>凝练浊之躯后偷天换日，将五感返照，并借此提升潜力。</Desc>
-      <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]潜力加值+0.5
-提高神识2成[/color][/size]</EffectDesc>
+      <Desc>凝练浊之躯后偷天换日，将五感返照，并借此提升潜力。
+
+&lt;font color=#B85A28&gt;【前置学习】
+九幽返照。&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+2点
+潜力加值：直接加值+0.5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_3">
       <DisplayName>神智返照</DisplayName>
-      <Desc>凝练浊之躯后偷天换日，将神智返照，并借此提升潜力。</Desc>
-      <EffectDesc>元神期才能进阶。
-[size=10][color=#D06508]潜力加值+0.5
-提高悟性2成[/color][/size]</EffectDesc>
+      <Desc>凝练浊之躯后偷天换日，将神智返照，并借此提升潜力。
+
+&lt;font color=#B85A28&gt;【前置学习】
+九幽返照。&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;悟性基础值+2点
+潜力加值：直接加值+0.5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_4">
       <DisplayName>气运返照</DisplayName>
-      <Desc>凝练浊之躯后偷天换日，将气运返照，并借此提升潜力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]潜力加值+0.5
-提高机缘2成[/color][/size]</EffectDesc>
+      <Desc>凝练浊之躯后偷天换日，将气运返照，并借此提升潜力。
+
+&lt;font color=#B85A28&gt;【前置学习】
+九幽返照。&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;机缘基础值+2点
+潜力加值：直接加值+0.5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_5">
       <DisplayName>浊之躯</DisplayName>
-      <Desc>四返之后，借助偷天之力，彻底凝练浊之躯。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值倍数+30
-食物消耗倍数+4
-饮气效率+1
-潜力加值+2[/color][/size]</EffectDesc>
+      <Desc>四返之后，借助偷天之力，彻底凝练浊之躯。
+
+&lt;font color=#B85A28&gt;【前置学习】
+形容返照、五感返照、神智返照、气运返照。&lt;/font&gt;</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：普通倍率加成+3000%
+食物消耗加成：普通倍率加成+400%
+饮气效率：直接加值+1点/秒
+潜力加值：直接加值+2&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_6">
       <DisplayName>凝血神盾</DisplayName>
       <Desc>上古时期的修行者从无尽的战斗中总结出的技巧，可以短时间将精血融入护体罡气中，提升其强度。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得秘术：凝血神盾[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]习得秘术：凝血神盾[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_7">
       <DisplayName>换日</DisplayName>
       <Desc>偷天而后换日，降低寿元流逝速度。</Desc>
-      <EffectDesc>[size=10][color=#D06508]寿元流逝速度倍数-0.25[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;寿元流逝速度：普通倍率加成-25%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong5_LvUpEsoterica_8">
       <DisplayName>秘宝：偷天七绝针</DisplayName>
       <Desc>记录秘宝：偷天七绝针的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n偷天七绝针 使用者越接近寿命极限法宝威力越大，最高达到350%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+偷天七绝针：使用者越接近寿命极限法宝威力越大，最高达到350%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_1">
       <DisplayName>新体诀</DisplayName>
       <Desc>将残余的药力完整炼化，肉体如焕然一新，可提高灵气最大值，并提高饮气效率。</Desc>
-      <EffectDesc>[size=10][color=#D06508]灵气最大值倍数+0.7
-饮气效率+0.3[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气最大值：普通倍率加成+70%
+饮气效率：直接加值+0.3点/秒&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_2">
       <DisplayName>无漏之身</DisplayName>
       <Desc>太上门下对人身皮囊研究之精粹，修习可提高自然恢复力，降低寿命流逝速度。</Desc>
-      <EffectDesc>[size=10][color=#D06508]寿元流逝速度倍数-0.25
-自然恢复力倍数+2[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;寿元流逝速度：普通倍率加成-25%
+自然恢复力：普通倍率加成+200%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_3">
       <DisplayName>道心</DisplayName>
       <Desc>道教至高心法，修持道德之念，得清净之心。修成之后可保心境清明。</Desc>
-      <EffectDesc>[size=10][color=#D06508]心境的基础值+40[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;心境的基础值：直接加值+40&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_4">
       <DisplayName>炼身法-速</DisplayName>
       <Desc>太上门下秘法，以身为丹，以速炼之法淬之，以激发潜力。不过以身为丹炼化十分凶险，会透支生命，加速寿元流逝。</Desc>
-      <EffectDesc>[size=10][color=#D06508]寿元流逝速度倍数+1
-潜力加值+2[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;寿元流逝速度：普通倍率加成+100%
+潜力加值：直接加值+2&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_5">
       <DisplayName>炼身法-精</DisplayName>
       <Desc>太上门下秘法，以身为丹，以精炼之法淬之，以激发潜力。不过以身为丹炼化十分凶险，会透支生命，加速寿元流逝。</Desc>
-      <EffectDesc>[size=10][color=#D06508]寿元流逝速度倍数+1
-潜力加值+2[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;寿元流逝速度：普通倍率加成+100%
+潜力加值：直接加值+2&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_6">
       <DisplayName>炼身法-神</DisplayName>
       <Desc>太上门下秘法，以身为丹，以神炼之法淬之，以激发潜力。不过以身为丹炼化十分凶险，会透支生命，加速寿元流逝。</Desc>
-      <EffectDesc>[size=10][color=#D06508]寿元流逝速度倍数+1
-潜力加值+2[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;寿元流逝速度：普通倍率加成+100%
+潜力加值：直接加值+2&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_7">
       <DisplayName>秘宝：神农鼎</DisplayName>
       <Desc>记录秘宝：神农鼎的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n神农鼎 每服用过一种丹药，威力提高5%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+神农鼎：每服用过一种丹药，威力提高5%。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong6_LvUpEsoterica_8">
       <DisplayName>秘宝：离地焰光旗</DisplayName>
       <Desc>太上执掌天地五方旗之离地焰光旗。其道统传人以其特征摸索出仿制之法，记录于此。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n离地焰光旗 对金属性目标伤害加深100%。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+离地焰光旗。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong7_LvUpEsoterica_1">
       <DisplayName>心斋</DisplayName>
       <Desc>心斋之法以收束意念，此举可提高心情的基础值，增加修炼速度。</Desc>
-      <EffectDesc>结丹期才能进阶。
-[size=10][color=#D06508]心情的基础值+5
-修炼速度倍数+0.2[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;心情基础值：直接加值+5点
+修炼速度加成：普通倍率加成+20%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong7_LvUpEsoterica_2">
       <DisplayName>心斋</DisplayName>
       <Desc>心斋之法以收束意念，此举可提高心情的基础值，增加修炼速度。</Desc>
-      <EffectDesc>结丹期才能进阶。
-[size=10][color=#D06508]心情的基础值+10
-修炼速度倍数+0.4[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;心情基础值：直接加值+10点
+修炼速度加成：普通倍率加成+40%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong7_LvUpEsoterica_3">
       <DisplayName>如意幻境</DisplayName>
-      <EffectDesc>[size=10][color=#D06508]习得神通：如意幻境
-忤天之法，但不属于邪法。利用幻境迷惑一个无修为的人形异性，在幻境中夺取其寿命，增加自身修为，并同时获取参悟。目标魅力越高，效果越强。增加0.1天谴值/秒。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会神通】
+如意幻境
+
+【用法与限制】
+忤天之法，但不属于邪法。利用幻境迷惑一个无修为的人形异性，在幻境中夺取其寿命，增加自身修为，并同时获取参悟。目标魅力越高，效果越强。增加0.1天谴值/秒。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong7_LvUpEsoterica_4">
       <DisplayName>长生诀</DisplayName>
       <Desc>传自上古仙家的奇书，能开发身体奇穴之潜力，极大的延长寿命，提高潜力。</Desc>
-      <EffectDesc>[size=10][color=#D06508]潜力加值+3[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;潜力加值：直接加值+3&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong7_LvUpEsoterica_5">
       <DisplayName>太上忘情</DisplayName>
       <Desc>阅览万情，而后忘情。以忘情之心阅人间，万事具足。</Desc>
-      <EffectDesc>[size=10][color=#D06508]提高五维各1成
-寿元+99
-灵气最大值倍数+25
-法宝威力倍数+5
-法宝灵气恢复速度倍数+10
-法宝灵气最大值倍数+10
-护盾强度加成+0.15
-术法威力倍数+15
-术法灵气消耗倍数+15
-最低极限温度-20
-最高极限温度+100
-法宝炼制成功率加值+0.25
-丹药炼制成功率加值+0.15
-历练飞行速度倍数+2[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+1点
+根骨基础值+1点
+魅力基础值+1点
+悟性基础值+1点
+机缘基础值+1点
+寿元：直接加值+99年
+灵气最大值：普通倍率加成+2500%
+法宝威力加成：普通倍率加成+500%
+法宝灵气恢复速度加成：普通倍率加成+1000%
+法宝灵气最大值加成：普通倍率加成+1000%
+护盾强度加成：直接加值+15%
+术法威力加成：普通倍率加成+1500%
+术法灵气消耗加成：普通倍率加成+1500%
+最低极限温度：直接加值-20℃
+最高极限温度：直接加值+100℃
+法宝炼制成功率加值：直接加值+25%
+丹药炼制成功率加值：直接加值+15%
+历练飞行速度加成：直接加值+200%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong7_LvUpEsoterica_6">
       <DisplayName>斩念剑</DisplayName>
       <Desc>太上忘情道最高心法，慧剑斩道，得见真我。以此法凝练无物不可斩的无上剑意，可以自心灵之中斩杀最弱小的敌人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得秘术：斩念剑[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]习得秘术：斩念剑[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Gong7_LvUpEsoterica_7">
       <DisplayName>秘宝：清宁飞羽</DisplayName>
       <Desc>记载秘宝：清宁飞羽的炼制方法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 秘宝：\n清宁飞羽 每2次攻击会减少1秒技能CD。[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【解锁秘宝炼制】
+清宁飞羽。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong12_LvUpEsoterica_1">
       <DisplayName>神剑符</DisplayName>
       <Desc>能全面提升御剑能力的符咒，必须以太元五符云箓修出的真气才能画出。</Desc>
-      <EffectDesc>解锁 符图：
-神剑符
-灵剑符
-圣剑符</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会符咒】
+神剑符、灵剑符、圣剑符。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong12_LvUpEsoterica_2">
       <DisplayName>天甲符</DisplayName>
       <Desc>能全面提升护御能力的符咒，必须以太元五符云箓修出的真气才能画出。</Desc>
-      <EffectDesc>解锁 符图：
-天甲符
-金甲符
-木甲符
-水甲符
-火甲符
-土甲符</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会符咒】
+天甲符、金甲符、木甲符、水甲符、火甲符、土甲符。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong12_LvUpEsoterica_3">
       <DisplayName>神咒符</DisplayName>
       <Desc>能全面提升术法能力的符咒，必须以太元五符云箓修出的真气才能画出。</Desc>
-      <EffectDesc>解锁 符图：
-神咒符
-灵咒符
-圣咒符</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会符咒】
+神咒符、灵咒符、圣咒符。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong12_LvUpEsoterica_4">
       <DisplayName>遮天符</DisplayName>
       <Desc>此符有鬼神之妙，能一定程度上遮避天道。</Desc>
-      <EffectDesc>解锁 符图：
-遮天符
-真潜符</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学会符咒】
+遮天符、真潜符。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Gong12_LvUpEsoterica_5">
       <DisplayName>东木分神书</DisplayName>
       <Desc>东方木神宫所传分神秘法，修到极致可斩十道分神，玄妙无匹。</Desc>
-      <EffectDesc>[size=10][color=#D06508]增加两条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]增加两条元神分神[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Gong12_LvUpEsoterica_6">
       <DisplayName>东木分神书</DisplayName>
       <Desc>东方木神宫所传分神秘法，修到极致可斩十道分神，玄妙无匹。</Desc>
-      <EffectDesc>[size=10][color=#D06508]增加三条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]增加三条元神分神[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Gong12_LvUpEsoterica_7">
       <DisplayName>东木分神书</DisplayName>
       <Desc>东方木神宫所传分神秘法，修到极致可斩十道分神，玄妙无匹。</Desc>
-      <EffectDesc>[size=10][color=#D06508]增加四条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]增加四条元神分神[/color][/size]</EffectDesc>
     </Text>
   </List>
 </Texts>

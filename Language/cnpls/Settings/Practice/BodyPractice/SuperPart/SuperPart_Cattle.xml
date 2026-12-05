@@ -6,21 +6,24 @@
       <Suffix>腹</Suffix>
       <Desc>牛妖一族秘传之体，以金木水火四行之力淬炼胃部，使之消化力大增。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>吞噬物品的最高品阶+4
-吞噬后得到精华的几率提升比率+2
-吞噬后获得精华数量的提升比率+1
-食物消耗加成+1
-精元获得率+0.1
-饱食度最大值加值+200</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+吞噬物品的最高品阶：直接加值+4阶
+吞噬后得到精华的几率提升比率：直接加值+200%
+吞噬后获得精华数量的提升比率：直接加值+100%
+食物消耗加成：直接加值+100%
+精元获得率：直接加值+0.1
+饱食度最大值加值：直接加值+200&lt;/font&gt;</Levels.0.Desc>
     </Text>
     <Text Name="SuperPart_Cattle_2">
       <Prefix>贯星</Prefix>
       <Suffix>角</Suffix>
       <Desc>牛妖一族秘传之体，绝杀之秘体，修炼到极致可以引动星宿之力，无坚不摧。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体威力根本值+500</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体威力：根本加值+500&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体威力根本值+1500</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体威力：根本加值+1500&lt;/font&gt;</Levels.1.Desc>
     </Text>
   </List>
 </Texts>

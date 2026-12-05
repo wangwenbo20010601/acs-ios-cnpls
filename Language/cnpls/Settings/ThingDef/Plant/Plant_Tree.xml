@@ -3,27 +3,95 @@
   <List>
     <Text Name="TreePoplar" sParam="Plant">
       <ThingName>杨树</ThingName>
-      <Desc>生长迅速的树木，其木质细腻稳定，是优质的木材来源。产出4原木。温度：0℃~50℃，肥沃：0.6+。</Desc>
+      <Desc>生长迅速的树木，其木质细腻稳定，是优质的木材来源。
+
+&lt;font color=#B85A28&gt;产出4原木。
+
+【种植前检查】
+生长温度：-30～50℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：200
+所需最低灵气：0
+
+【收获物品】
+原木×4。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="TreePine" sParam="Plant">
       <ThingName>松树</ThingName>
-      <Desc>生长缓慢的树木，其外形挺拔，木质坚硬，不会凋谢。产出6原木。温度：0℃~50℃，肥沃：0.6+。</Desc>
+      <Desc>生长缓慢的树木，其外形挺拔，木质坚硬。
+
+&lt;font color=#B85A28&gt;不会凋谢。产出6原木。
+
+【种植前检查】
+生长温度：-30～50℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：200
+所需最低灵气：0
+
+【收获物品】
+原木×6。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="TreePine_Big" sParam="Plant">
       <ThingName>巨松树</ThingName>
-      <Desc>年份极高的松树。温度：0℃~50℃，肥沃：0.6+。</Desc>
+      <Desc>年份极高的松树。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：-30～50℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：200
+所需最低灵气：0
+
+【收获物品】
+原木×12。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="TreePear" sParam="Plant">
       <ThingName>梨树</ThingName>
-      <Desc>常见的果树，其木质细腻但不耐腐蚀，且木材产量很小。产出1原木。温度：0℃~50℃，肥沃：0.6+。</Desc>
+      <Desc>常见的果树，其木质细腻但不耐腐蚀，且木材产量很小。产出1原木。
+
+&lt;font color=#B85A28&gt;【种植前检查】
+生长温度：-30～50℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：200
+所需最低灵气：0
+
+【收获物品】
+原木×1。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="TreeGinkgo" sParam="Plant">
       <ThingName>银杏树</ThingName>
-      <Desc>一种生长缓慢的乔木，具有灵性，其果实可充饥，且具有不菲的药用价值。产出4原木。温度：0℃~50℃，肥沃：0.6+，灵气：3+。</Desc>
+      <Desc>一种生长缓慢的乔木，具有灵性，其果实可充饥，且具有不菲的药用价值。
+
+&lt;font color=#B85A28&gt;产出4原木。灵气：3+。
+
+【种植前检查】
+生长温度：-30～50℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：200
+所需最低灵气：3
+
+【收获物品】
+原木×4。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="TreeGinkgo_Big" sParam="Plant">
       <ThingName>巨银杏</ThingName>
-      <Desc>上了年份的老银杏，巨大而充满灵气。温度：0℃~50℃，肥沃：0.6+，灵气：3+。</Desc>
+      <Desc>上了年份的老银杏，巨大而充满灵气。
+
+&lt;font color=#B85A28&gt;灵气：3+。
+
+【种植前检查】
+生长温度：-30～50℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：200
+所需最低灵气：3
+
+【收获物品】
+原木×64。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="TreeGinkgo_Dead" sParam="Plant">
       <ThingName>枯梧桐</ThingName>

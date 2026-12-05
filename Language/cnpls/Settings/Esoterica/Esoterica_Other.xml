@@ -3,123 +3,172 @@
   <List>
     <Text Name="Esoterica_SYS_LOST">
       <DisplayName>模组丢失</DisplayName>
-      <Desc>失落之物，没有人认识这个。\n（模组丢失）</Desc>
+      <Desc>失落之物，没有人认识这个。
+（模组丢失）</Desc>
       <EffectDesc>无</EffectDesc>
     </Text>
     <Text Name="Esoterica_LunHui1">
       <DisplayName>野球拳</DisplayName>
       <Desc>来自现代的神秘秘籍，有改换体质的妙用。</Desc>
-      <EffectDesc>提高神识1成\n提高悟性1成\n提高机缘1成</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+1点
+悟性基础值+1点
+机缘基础值+1点&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LunHui2">
       <DisplayName>春回大地</DisplayName>
       <Desc>来自现代的神奇秘籍，可以将灵气汇聚头部，让人思维灵动，提高悟性。顺便……</Desc>
-      <EffectDesc>提高神识1成\n提高悟性1成</EffectDesc>
+      <EffectDesc>提高神识1成
+提高悟性1成</EffectDesc>
     </Text>
     <Text Name="Esoterica_LunHui3">
       <DisplayName>爆发之力</DisplayName>
       <Desc>独孤星独门绝技，可以突然爆发出强大的力量。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得神通：爆发之力\n独孤星独门绝技，可以突然爆发出强大的力量。[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]习得神通：爆发之力
+独孤星独门绝技，可以突然爆发出强大的力量。[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Esoterica_LunHui4">
       <DisplayName>昆仑仙法</DisplayName>
       <Desc>昆仑不知名仙人所传授的秘法，可以提高悟性与根骨</Desc>
-      <EffectDesc>提高悟性1成\n提高根骨1成</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;根骨基础值+1点
+悟性基础值+1点&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LunHui5">
       <DisplayName>申申符</DisplayName>
       <Desc>让人感到平安快乐的符咒。</Desc>
-      <EffectDesc>解锁 符图：\n申申符</EffectDesc>
+      <EffectDesc>解锁 符图：
+申申符</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_DanXia1">
       <DisplayName>松影千霞</DisplayName>
       <Desc>从丹霞山绝壁丹霞之景色中领悟出的奇术，可以提高法术伤害。</Desc>
-      <EffectDesc>术法威力倍数+10</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;术法威力加成：普通倍率加成+1000%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_DanXia2">
       <DisplayName>紫霞丹霄</DisplayName>
       <Desc>从丹霞山绝壁丹霞之景色中领悟出的心法，长期修持可以调节心境，稳固元气。</Desc>
-      <EffectDesc>寿元+360\n心境的基础值+5</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;寿元：直接加值+360年
+心境的基础值：直接加值+5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_DengXian1">
       <DisplayName>东华秘典-紫薇剑</DisplayName>
       <Desc>东华帝君所创之绝世剑法，以元神采紫薇帝星皇极之意融入剑气，摧枯拉朽无物不摧。此册还记录有东华帝君所创道门秘宝，太乙分光剑的炼制方法。</Desc>
-      <EffectDesc>法宝威力倍数+10\n习得 秘宝：\n太乙分光剑 每攻击7次，产生1道剑光分化，持续7秒。</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+法宝威力加成：倍率加成+1000%
+
+【解锁秘宝炼制】
+太乙分光剑：每攻击7次，产生1道剑光分化，持续7秒。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_JiuHua">
       <DisplayName>龙凤宝典</DisplayName>
       <Desc>上古大能解析龙凤体内气脉运行路径而领悟的秘法。学成此法可将凡人肉身转化成龙凤之体，全面提高身体素质。</Desc>
-      <EffectDesc>提高神识1成\n提高根骨1成\n提高魅力1成\n提高悟性1成\n寿元+60</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+1点
+根骨基础值+1点
+魅力基础值+1点
+悟性基础值+1点
+寿元：直接加值+60年&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_LongHu1">
       <DisplayName>奔流剑意</DisplayName>
       <Desc>观龙虎山飞流瀑白虹裂石之景领悟的剑意，融入剑法之中可使法宝冲击力大增。</Desc>
-      <EffectDesc>法宝击退距离加成+1</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝击退距离加成：直接加值+100%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_LongHu2">
       <DisplayName>飞流心法</DisplayName>
       <Desc>观龙虎山飞流瀑飞流绵延不绝而领悟的吐纳之术，可以提高灵气恢复速度。</Desc>
-      <EffectDesc>灵气吸收速度倍数+6</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;灵气吸收速度加成：普通倍率加成+600%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_ChiLianYuan">
       <DisplayName>坤离炼宝法</DisplayName>
-      <Desc>古仙南宫红炼器之术的秘传，以此术炼宝，可以极大的提高炼制成功率。\n[color=#D06508]以此感谢本游戏第一位渡劫成功的玩家：琼楼[/color]</Desc>
-      <EffectDesc>法宝炼制成功率加值+0.6</EffectDesc>
+      <Desc>古仙南宫红炼器之术的秘传，以此术炼宝，可以极大的提高炼制成功率。
+[color=#B85A28]以此感谢本游戏第一位渡劫成功的玩家：琼楼[/color]</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;法宝炼制成功率加值：直接加值+60%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_ChiLianYuan1">
       <DisplayName>秘传南宫渡厄宝录</DisplayName>
-      <Desc>古仙南宫红飞升之前总结出的一套秘法，修炼之后可以偷天换日，提高修行者之修行根基。\n[color=#D06508]以此感谢本游戏第一位渡劫成功的玩家：琼楼[/color]</Desc>
-      <EffectDesc>提高神识1成\n提高悟性1成</EffectDesc>
+      <Desc>古仙南宫红飞升之前总结出的一套秘法，修炼之后可以偷天换日，提高修行者之修行根基。
+[color=#B85A28]以此感谢本游戏第一位渡劫成功的玩家：琼楼[/color]</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+1点
+悟性基础值+1点&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_XuanKong">
       <DisplayName>天机化运法</DisplayName>
-      <Desc>古仙袁若雪于天劫中领悟出偷天转运的逆天秘法，可以巨量提高机缘。\n[color=#D06508]以此纪念本游戏第一位以最下品资质逆天改命，结丹一品最终飞升的玩家：其实不是我[/color]</Desc>
-      <EffectDesc>提高机缘2成</EffectDesc>
+      <Desc>古仙袁若雪于天劫中领悟出偷天转运的逆天秘法，可以巨量提高机缘。
+[color=#B85A28]以此纪念本游戏第一位以最下品资质逆天改命，结丹一品最终飞升的玩家：其实不是我[/color]</Desc>
+      <EffectDesc>&lt;font color=#B85A28&gt;机缘基础值+2点&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_ShanHeJue">
       <DisplayName>山河诀</DisplayName>
       <Desc>天极老祖从龙脉运转中领悟的秘法，其中记载有借助造化玉籽再造山河的种种妙法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得神通：\n  开湖术\n  造陆术\n  造化灵土\n  造化灵池\n  造化沃土\n习得丹方：\n  灵源种\n  造化玉砂\n解锁建筑：\n  造化玉池[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]习得神通：
+开湖术
+造陆术
+造化灵土
+造化灵池
+造化沃土
+习得丹方：
+灵源种
+造化玉砂
+解锁建筑：
+造化玉池[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_LongDan">
       <DisplayName>龙魂真灵法</DisplayName>
       <Desc>从蛟龙的记忆碎片中领悟出的秘法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 丹方：\n龙魂真灵丹\n法宝威力加成根本倍数+0.25[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+法宝威力加成：根本倍率加成+25%
+
+【解锁丹方】
+龙魂真灵丹&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_FengDan">
       <DisplayName>凤魂真灵法</DisplayName>
       <Desc>从凶凤的记忆碎片中领悟出的秘法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 丹方：\n凤魂真灵丹\n术法威力加成根本倍数+0.25[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+术法威力加成：根本倍率加成+25%
+
+【解锁丹方】
+凤魂真灵丹&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_ZhuLongDan">
       <DisplayName>阴阳真灵法</DisplayName>
       <Desc>从烛龙的记忆碎片中领悟出的秘法。</Desc>
-      <EffectDesc>[size=10][color=#D06508]习得 丹方：\n阴阳真灵丹\n习得 秘宝：\n龙心阴阳圭 护体技能提高10。\n护盾强度加值+0.3[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+护盾强度加值：直接加值+0.3点伤害/灵气
+
+【解锁丹方】
+阴阳真灵丹
+
+【解锁秘宝炼制】
+龙心阴阳圭：护体技能提高10。&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_FenShen1">
       <DisplayName>一气化三清</DisplayName>
       <Desc>上古道门炼神秘法，早已失传。修炼此术可使元神分化，产生三条分神。</Desc>
-      <EffectDesc>[size=10][color=#D06508]增加三条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]增加三条元神分神[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_FenShen2">
       <DisplayName>三尸分神法：善我之斩</DisplayName>
       <Desc>上古修士以斩三尸成道之法为蓝本而创出的分神秘术。修习此册可以自身善念为引，分出一条元神分神。</Desc>
-      <EffectDesc>[size=10][color=#D06508]增加一条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]增加一条元神分神[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_FenShen3">
       <DisplayName>三尸分神法：恶我之斩</DisplayName>
       <Desc>上古修士以斩三尸成道之法为蓝本而创出的分神秘术。修习此册可以自身恶念为引，分出一条元神分神。</Desc>
-      <EffectDesc>[size=10][color=#D06508]增加一条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]增加一条元神分神[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_FenShen4">
       <DisplayName>三尸分神法：本我之斩</DisplayName>
       <Desc>上古修士以斩三尸成道之法为蓝本而创出的分神秘术。修习此册可以本我之念为引，分出一条元神分神。</Desc>
-      <EffectDesc>[size=10][color=#D06508]增加一条元神分神[/color][/size]</EffectDesc>
+      <EffectDesc>[size=10][color=#B85A28]增加一条元神分神[/color][/size]</EffectDesc>
     </Text>
     <Text Name="Other_Esoterica_YanHuangTongShi">
       <DisplayName>炎黄通史</DisplayName>
       <Desc>炎黄国五千年通史，其中记载有庞杂而精深的内容，其中许多思想对修行亦大有启发。</Desc>
-      <EffectDesc>提高悟性2成\n气感+5</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;悟性基础值+2点
+气感技能等级+5&lt;/font&gt;</EffectDesc>
     </Text>
-  </List>
+  <Text Name="Other_Esoterica_QuQiJue"><DisplayName>五炁破霞</DisplayName><Desc>学会后，可用同名神通清空当前场景的丹气。
+
+&lt;font color=#B85A28&gt;需要清理炼丹积累的丹气时使用。基础灵气消耗3000；不会因此学会其他丹气利用方法。&lt;/font&gt;</Desc><EffectDesc>&lt;font color=#B85A28&gt;习得神通：五炁破霞
+作用：清空当前场景的丹气&lt;/font&gt;</EffectDesc></Text></List>
 </Texts>

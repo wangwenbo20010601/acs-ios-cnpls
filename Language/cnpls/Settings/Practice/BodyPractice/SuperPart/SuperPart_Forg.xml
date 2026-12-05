@@ -6,18 +6,22 @@
       <Suffix>射影</Suffix>
       <Desc>蛙妖的天赋秘体，一旦练成便十分擅长镇压法宝，极少有失手。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体法宝镇压几率+0.5</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体法宝镇压几率：直接加值+50%&lt;/font&gt;</Levels.0.Desc>
     </Text>
     <Text Name="SuperPart_Forg_2">
       <Prefix>妖雷</Prefix>
       <Suffix>啸</Suffix>
       <Desc>蛙妖的天赋秘体，练成后可以运转全身之力发出蕴含特殊真炁的音浪，十分擅长击破法宝其中的灵气，以镇压法宝。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体法宝镇压几率+0.05</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体法宝镇压几率：直接加值+5%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体法宝镇压几率+0.1</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体法宝镇压几率：直接加值+10%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体法宝镇压几率+0.2</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体法宝镇压几率：直接加值+20%&lt;/font&gt;</Levels.2.Desc>
     </Text>
   </List>
 </Texts>

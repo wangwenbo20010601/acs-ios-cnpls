@@ -2,9 +2,29 @@
 <Texts Type="Other">
   <List>
     <Text Name="SpecialZhen">
-      <Notes>关于阵法的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于阵法的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>阵法</Title>
       <Desc>汇集众人之力为一体，此乃阵法之道的奥义。</Desc>
     </Text>
+  <!-- 本地补漏：SpecialElixirGas（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="SpecialElixirGas">
+  	<Notes>关于丹气的评论面板</Notes>
+  	<Title>丹气</Title>
+  	<Desc>门派中的丹气</Desc>
+  </Text>
+  <!-- 本地补漏：SpecialSacrific（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="SpecialSacrific">
+  	<Notes>关于祭妖的评论面板</Notes>
+  	<Title>祭妖</Title>
+  	<Desc>祭妖面板</Desc>
+  </Text>
+  <!-- 本地补漏：SpecialMutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="SpecialMutation">
+  	<Notes>关于天道异动的评论面板</Notes>
+  	<Title>天道异动</Title>
+  	<Desc>此界天道演化进入末期，本就不稳的天道法则混乱加剧。</Desc>
+  </Text>
   </List>
 </Texts>

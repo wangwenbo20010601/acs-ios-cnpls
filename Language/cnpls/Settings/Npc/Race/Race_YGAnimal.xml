@@ -12,13 +12,13 @@
       <Desc>觉醒灵智而化形为妖：鸡妖</Desc>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>
-      <TalkBefore>叽，</TalkBefore>
+      <TalkBefore>叽。</TalkBefore>
       <TalkAfter>叽!</TalkAfter>
     </Text>
     <Text Name="YGWolf">
       <DisplayName>狼妖</DisplayName>
       <Desc>觉醒灵智而化形为妖：狼妖</Desc>
-      <TalkBefore>嗷，</TalkBefore>
+      <TalkBefore>嗷。</TalkBefore>
       <TalkAfter>呜!</TalkAfter>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>
@@ -26,7 +26,7 @@
     <Text Name="YGSnake">
       <DisplayName>蛇妖</DisplayName>
       <Desc>觉醒灵智而化形为妖：蛇妖</Desc>
-      <TalkBefore>嘶，</TalkBefore>
+      <TalkBefore>嘶。</TalkBefore>
       <TalkAfter>嘶</TalkAfter>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>
@@ -34,7 +34,7 @@
     <Text Name="YGBoar">
       <DisplayName>猪妖</DisplayName>
       <Desc>觉醒灵智而化形为妖：猪妖</Desc>
-      <TalkBefore>哼，</TalkBefore>
+      <TalkBefore>哼。</TalkBefore>
       <TalkAfter>哼</TalkAfter>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>
@@ -42,7 +42,7 @@
     <Text Name="YGBear">
       <DisplayName>熊妖</DisplayName>
       <Desc>觉醒灵智而化形为妖：熊妖</Desc>
-      <TalkBefore>嗷，</TalkBefore>
+      <TalkBefore>嗷。</TalkBefore>
       <TalkAfter>嗷</TalkAfter>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>
@@ -56,7 +56,7 @@
     <Text Name="YGFrog">
       <DisplayName>蛙妖</DisplayName>
       <Desc>觉醒灵智而化形为妖：蛙妖</Desc>
-      <TalkBefore>呱，</TalkBefore>
+      <TalkBefore>呱。</TalkBefore>
       <TalkAfter>呱</TalkAfter>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>
@@ -64,7 +64,7 @@
     <Text Name="YGCat">
       <DisplayName>猫妖</DisplayName>
       <Desc>觉醒灵智而化形为妖：猫妖</Desc>
-      <TalkBefore>喵，</TalkBefore>
+      <TalkBefore>喵。</TalkBefore>
       <TalkAfter>喵</TalkAfter>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>
@@ -72,7 +72,7 @@
     <Text Name="YGCattle">
       <DisplayName>牛妖</DisplayName>
       <Desc>觉醒灵智而化形为妖：牛妖</Desc>
-      <TalkBefore>哞，</TalkBefore>
+      <TalkBefore>哞。</TalkBefore>
       <TalkAfter>哞!</TalkAfter>
       <MaleName>男</MaleName>
       <FemaleName>女</FemaleName>

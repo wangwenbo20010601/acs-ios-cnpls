@@ -10,7 +10,7 @@
     <Text Name="Panda">
       <DisplayName>貊</DisplayName>
       <Desc>普通的动物：貊</Desc>
-      <TalkBefore>嘤嘤，</TalkBefore>
+      <TalkBefore>嘤嘤。</TalkBefore>
       <TalkAfter>，嘤!</TalkAfter>
       <MaleName>公</MaleName>
       <FemaleName>母</FemaleName>
@@ -24,13 +24,13 @@
     <Text Name="LsPandaXian">
       <DisplayName>天貊仙仙</DisplayName>
       <Desc>天貊仙仙乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
-      <TalkBefore>嘤嘤，</TalkBefore>
+      <TalkBefore>嘤嘤。</TalkBefore>
       <TalkAfter>，嘤!</TalkAfter>
     </Text>
     <Text Name="LsPandaXiu">
       <DisplayName>天貊修修</DisplayName>
       <Desc>天貊修修乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
-      <TalkBefore>嘤嘤，</TalkBefore>
+      <TalkBefore>嘤嘤。</TalkBefore>
       <TalkAfter>，嘤!</TalkAfter>
     </Text>
   </List>

@@ -3,7 +3,12 @@
   <List>
     <Text Name="NpcFight_SneakValue">
       <DisplayName>潜行值</DisplayName>
-      <Desc>潜行状态下隐匿程度，潜行值越高，越不容易被发现，最低1。与神识、根骨有关。</Desc>
+      <Desc>潜行状态下隐匿程度，潜行值越高，越不容易被发现。
+
+&lt;font color=#B85A28&gt;与神识、根骨有关。
+
+【属性范围】
+最低值：1&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="PotentialOfBasepracticeAddValue">
@@ -25,7 +30,12 @@
     </Text>
     <Text Name="DeepPracticeSpeedSpecialCoefficient">
       <DisplayName>修炼速度加成系数</DisplayName>
-      <Desc>金丹法修行者获得修为的速度，最低50%。与气感有关。</Desc>
+      <Desc>金丹法修行者获得修为的速度。
+
+&lt;font color=#B85A28&gt;与气感有关。
+
+【属性范围】
+最低值：50%&lt;/font&gt;</Desc>
       <FunctionKind>修炼属性</FunctionKind>
     </Text>
     <Text Name="MindStateBaseValue">
@@ -45,7 +55,9 @@
     </Text>
     <Text Name="InspirationCoefficient">
       <DisplayName>领悟悟性倍率</DisplayName>
-      <Desc>悟性越高的人越容易在生活中发生领悟。与悟性有关。</Desc>
+      <Desc>悟性越高的人越容易在生活中发生领悟。
+
+&lt;font color=#B85A28&gt;与悟性有关。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LingAbsorbSpeed">
       <DisplayName>灵气吸收速度加成</DisplayName>
@@ -57,12 +69,22 @@
     </Text>
     <Text Name="NpcLingMaxValue">
       <DisplayName>灵气最大值</DisplayName>
-      <Desc>角色的灵气最大值，最低99，最高99999999。与气感、神识、根骨、悟性有关。</Desc>
+      <Desc>角色的灵气最大值。
+
+&lt;font color=#B85A28&gt;与气感、神识、根骨、悟性有关。
+
+【属性范围】
+最低值：99
+最高值：99999999&lt;/font&gt;</Desc>
       <FunctionKind>修炼属性</FunctionKind>
     </Text>
     <Text Name="FabaoMake_SpeedAddV">
       <DisplayName>法宝炼制速度加值</DisplayName>
-      <Desc>炼制法宝时，炼制速度加值，最低-50%，最高99999900%。</Desc>
+      <Desc>炼制法宝时，炼制速度加值。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-50%
+最高值：99999900%&lt;/font&gt;</Desc>
       <FunctionKind>生产属性</FunctionKind>
     </Text>
     <Text Name="FabaoMake_SuccessRateAddV">
@@ -72,7 +94,9 @@
     </Text>
     <Text Name="FabaoMake_LingInheritRateAddV">
       <DisplayName>法宝炼制品阶加成</DisplayName>
-      <Desc>炼制法宝时，原材料灵气对法宝品阶加成的幅度。与巧匠有关。</Desc>
+      <Desc>炼制法宝时，原材料灵气对法宝品阶加成的幅度。
+
+&lt;font color=#B85A28&gt;与巧匠有关。&lt;/font&gt;</Desc>
       <FunctionKind>生产属性</FunctionKind>
     </Text>
     <Text Name="FabaoMake_QualityAddV">
@@ -87,7 +111,9 @@
     </Text>
     <Text Name="DanMake_Speed">
       <DisplayName>丹药炼制速度</DisplayName>
-      <Desc>炼制丹药时，炼丹技能带来的炼制速度。与炼丹有关。</Desc>
+      <Desc>炼制丹药时，炼丹技能带来的炼制速度。
+
+&lt;font color=#B85A28&gt;与炼丹有关。&lt;/font&gt;</Desc>
       <FunctionKind>生产属性</FunctionKind>
     </Text>
     <Text Name="DanMake_SpeedAddV">
@@ -97,7 +123,9 @@
     </Text>
     <Text Name="DanMake_SuccessRate">
       <DisplayName>炼丹技能炼制成功率</DisplayName>
-      <Desc>炼制丹药时，炼丹技能带来的成功率。与炼丹有关。</Desc>
+      <Desc>炼制丹药时，炼丹技能带来的成功率。
+
+&lt;font color=#B85A28&gt;与炼丹有关。&lt;/font&gt;</Desc>
       <FunctionKind>生产属性</FunctionKind>
     </Text>
     <Text Name="DanMake_SuccessRateAddV">
@@ -107,7 +135,9 @@
     </Text>
     <Text Name="DanMake_Yield">
       <DisplayName>炼丹技能炼制产量加成</DisplayName>
-      <Desc>炼制丹药时，炼丹技能带来的产量加成。与炼丹有关。</Desc>
+      <Desc>炼制丹药时，炼丹技能带来的产量加成。
+
+&lt;font color=#B85A28&gt;与炼丹有关。&lt;/font&gt;</Desc>
       <FunctionKind>生产属性</FunctionKind>
     </Text>
     <Text Name="DanMake_YieldAddP">
@@ -122,22 +152,37 @@
     <Text Name="WorldMapFlySpeed">
       <DisplayName>历练飞行速度</DisplayName>
       <DisplayValue>{0:N1}百里/息</DisplayValue>
-      <Desc>下山历练赶路时，御剑飞行的最大速度，最低1百里/息。与御器有关。</Desc>
+      <Desc>下山历练赶路时，御剑飞行的最大速度。
+
+&lt;font color=#B85A28&gt;百里/息。与御器有关。
+
+【属性范围】
+最低值：1百里/息&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="WorldMapFlySpeedAddP">
       <DisplayName>历练飞行速度加成系数</DisplayName>
-      <Desc>下山历练赶路时，御剑飞行的速度加成系数。</Desc>
+      <Desc>下山历练赶路时，御剑飞行的速度加成。
+
+&lt;font color=#B85A28&gt;系数。
+
+【属性范围】
+最低值：0%&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="ExperienceNeckTimeCostCoefficient">
       <DisplayName>历练型瓶颈时间放大系数</DisplayName>
-      <Desc>突破瓶颈下山历练时，所花的时间的放大系数。与处世、魅力、机缘有关。</Desc>
+      <Desc>突破瓶颈下山历练时，所花的时间的放大系数。
+
+&lt;font color=#B85A28&gt;与处世、魅力、机缘有关。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="NeckCountdownAddV">
       <DisplayName>瓶颈倒计时推迟时间</DisplayName>
       <DisplayValue>{0:N0}秒</DisplayValue>
-      <Desc>瓶颈倒计时推迟时间，最高99999999秒。</Desc>
+      <Desc>瓶颈倒计时推迟时间。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最高值：99999999秒&lt;/font&gt;</Desc>
     </Text>
     <Text Name="EsotericaNum">
       <DisplayName>秘籍数量限制</DisplayName>
@@ -150,7 +195,11 @@
     </Text>
     <Text Name="ExperiencePrestigeAddP">
       <DisplayName>历练声望放大系数</DisplayName>
-      <Desc>历练时，门派声望获取时加成倍率，最低-95%，最高150%。</Desc>
+      <Desc>历练时，门派声望获取时加成倍率。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-95%
+最高值：150%&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="ExperienceFindSpeedAddV">
@@ -160,7 +209,9 @@
     </Text>
     <Text Name="NutritionToJingYuanK">
       <DisplayName>精元获得率</DisplayName>
-      <Desc>每点饱食度转化的精元值。与根骨有关。</Desc>
+      <Desc>每点饱食度转化的精元值。
+
+&lt;font color=#B85A28&gt;与根骨有关。&lt;/font&gt;</Desc>
       <FunctionKind>修炼属性</FunctionKind>
     </Text>
     <Text Name="NutritionWaterAutoRecover">

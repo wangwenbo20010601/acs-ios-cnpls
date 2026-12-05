@@ -7,75 +7,103 @@
     <Text Name="Item_IronBlock" sParam="Item">
       <ThingName>铁锭</ThingName>
       <Desc>铁矿熔炼的金属锭，可以用来进行进一步的制作。
-易燃性：0%
-工具的工作速度系数：1.2
-武器的攻击速度系数：-0.1
-材料五行属性系数：2
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬2[/color]、[color=#007700]光滑1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：0%
+
+【材料基础参数】
+工具工作速度系数：1.2
+武器攻击速度修正：-0.1
+材料五行系数：2
+
+炼宝物理标签：沉重1、坚硬2、光滑1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>铁</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_CopperBlock" sParam="Item">
       <ThingName>火铜锭</ThingName>
       <Desc>火铜矿熔炼的金属锭，可以用来进行进一步的制作。
-中心热量15，范围3，房间热量30。
+
+&lt;font color=#B85A28&gt;中心热量15，范围3，房间热量30。
 易燃性：0%
-工具的工作速度系数：1.4
-武器的攻击速度系数：+0.15
-材料五行属性系数：5
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、[color=#007700]光滑1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1.4
+武器攻击速度修正：0.15
+材料五行系数：5
+
+炼宝物理标签：沉重1、坚硬1、光滑1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>火铜</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_SilverBlock" sParam="Item">
       <ThingName>寒晶锭</ThingName>
       <Desc>寒晶矿熔炼的金属锭，可以用来进行进一步的制作。
-中心热量-15，范围3，房间热量-30。
+
+&lt;font color=#B85A28&gt;中心热量-15，范围3，房间热量-30。
 易燃性：0%
-工具的工作速度系数：1.4
-武器的攻击速度系数：+0.3
-材料五行属性系数：5
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬2[/color]、[color=#007700]光滑1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1.4
+武器攻击速度修正：0.3
+材料五行系数：5
+
+炼宝物理标签：沉重1、坚硬2、光滑1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>寒晶</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_CopperBlock1" sParam="Item">
       <ThingName>火精锭</ThingName>
       <Desc>大量火铜矿以妖灵血熔炼成金属锭，每一块都需要消耗大量时间冶炼制作。
-中心热量30，范围3，房间热量60。
+
+&lt;font color=#B85A28&gt;中心热量30，范围3，房间热量60。
 易燃性：0%
-工具的工作速度系数：1.6
-武器的攻击速度系数：+0.15
-材料五行属性系数：9
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、[color=#007700]光滑1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1.6
+武器攻击速度修正：0.15
+材料五行系数：9
+
+炼宝物理标签：沉重1、坚硬1、光滑1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>火精</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_SilverBlock1" sParam="Item">
       <ThingName>寒精锭</ThingName>
       <Desc>大量寒晶矿以妖灵血熔炼成金属锭，每一块都需要消耗大量时间冶炼制作。
-中心热量-30，范围3，房间热量-60。
+
+&lt;font color=#B85A28&gt;中心热量-30，范围3，房间热量-60。
 易燃性：0%
-工具的工作速度系数：1.6
-武器的攻击速度系数：+0.3
-材料五行属性系数：9
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬2[/color]、[color=#007700]光滑1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1.6
+武器攻击速度修正：0.3
+材料五行系数：9
+
+炼宝物理标签：沉重1、坚硬2、光滑1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>寒精</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_DarksteelBlock" sParam="Item">
       <ThingName>玄铁锭</ThingName>
       <Desc>玄铁矿熔炼的金属锭，可以用来进行进一步的制作。
-易燃性：0%
-工具的工作速度系数：2
-武器的攻击速度系数：-0.15
-材料五行属性系数：8
-炼宝物理标签：[color=#000077]沉重2[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：0%
+
+【材料基础参数】
+工具工作速度系数：2
+武器攻击速度修正：-0.15
+材料五行系数：8
+
+炼宝物理标签：沉重2、坚硬2&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>玄铁</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_StarEssenceBlock" sParam="Item">
       <ThingName>星髓锭</ThingName>
       <Desc>星髓熔炼的金属锭，可以用来进行进一步的制作。
-易燃性：0%
-工具的工作速度系数：3	
-武器的攻击速度系数：+0
-材料五行属性系数：12
-炼宝物理标签：[color=#000077]沉重2[/color]、[color=#000077]坚硬2[/color]、[color=#000077]紧密2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：0%
+
+【材料基础参数】
+工具工作速度系数：3
+武器攻击速度修正：0
+材料五行系数：12
+
+炼宝物理标签：沉重2、坚硬2、紧密2&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>星髓</Item.BeMaterial.NamePrefix>
     </Text>
   </List>

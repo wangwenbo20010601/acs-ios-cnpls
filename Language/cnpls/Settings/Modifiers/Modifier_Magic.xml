@@ -6,28 +6,71 @@
     </Text>
     <Text Name="Gong_LifeBurning">
       <DisplayName>燃烧生命</DisplayName>
-      <Desc>短时间提高能力（五维各提高3成，法宝威力根本倍数+0.3，术法威力根本倍数+0.3），结束时会对身体产生伤害。</Desc>
+      <Desc>短时间提高能力。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝威力加成：根本倍率加成+30%
+术法威力加成：根本倍率加成+30%
+神识基础值+3点
+根骨基础值+3点
+魅力基础值+3点
+悟性基础值+3点
+机缘基础值+3点
+持续时间：100游戏秒。
+
+结束时：全身受到重伤。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Gong_DevilBlood">
       <DisplayName>魔化</DisplayName>
-      <Desc>沟通天魔，将身体完全魔化，身体素质大幅度上升（根骨提高4成，神识提高4成），修炼速度大幅度上升（修炼速度倍数+4），但从此天人共弃(魅力降低4成，机缘降低4成)。</Desc>
+      <Desc>沟通天魔，将身体完全魔化，身体素质大幅度上升，修炼速度大幅度上升，但从此天人共弃。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：倍率加成+400%
+学习速度：直接加值+400%
+神识基础值+4点
+根骨基础值+4点
+魅力基础值－4点
+机缘基础值－4点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Gong_DevilBlood_LianHun">
       <DisplayName>炼魂</DisplayName>
-      <Desc>被折磨，灵魂忍受巨大的痛苦，并且更难昏迷（疼痛极限倍数+0.2）。</Desc>
+      <Desc>被折磨，灵魂忍受巨大的痛苦。
+
+&lt;font color=#B85A28&gt;【每层效果】
+疼痛极限：倍率加成+20%
+最多叠加10层。
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Gong_HunTin_Self">
       <DisplayName>分魂</DisplayName>
-      <Desc>因分出一部分元神施展魂体寄生，角色的神智受损。悟性，修炼速度，参悟获取速度略微降低（悟性降低半成，修炼速度加成-0.2，
-学习速度-0.2）。</Desc>
+      <Desc>因分出一部分元神施展魂体寄生，角色的神智受损。悟性，修炼速度，参悟获取速度略微降低。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：直接加值－20%
+学习速度：直接加值－20%
+悟性基础值－0.5点
+最多叠加50层。
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Gong_TaHua_Self">
       <DisplayName>他化共情</DisplayName>
-      <Desc>施展他化大法，从众生心念中获取参悟和修为。但受此影响，会降低心情与心境的基础值（心情的基础值-5，心境的基础值-5）。</Desc>
+      <Desc>施展他化大法，从众生心念中获取参悟和修为。但受此影响，会降低心情与心境的基础值。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心情基础值：直接加值－5点
+心境的基础值：直接加值－5
+最多叠加50层。
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Gong_TaHua_Self1">
       <DisplayName>他化共情</DisplayName>
-      <Desc>施展他化大法，从众生心念中获取参悟和修为。但受此影响，会降低心情与心境的基础值（心情的基础值-5，心境的基础值-1）。</Desc>
+      <Desc>施展他化大法，从众生心念中获取参悟和修为。但受此影响，会降低心情与心境的基础值。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心情基础值：直接加值－5点
+心境的基础值：直接加值－1
+最多叠加50层。
+持续时间：598游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Gong_TianMoWu">
       <DisplayName>天魔迷神</DisplayName>

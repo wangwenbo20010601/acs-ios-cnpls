@@ -6,10 +6,12 @@
       <Suffix>甲</Suffix>
       <Desc>上古龟族妖圣所传之秘体，以道化之力淬炼甲壳，一旦练成，几乎是万法难侵。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体坚韧根本值+1500
-秘体防御成功率+0.2</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体坚韧：根本加值+1500
+秘体防御成功率：直接加值+20%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体坚韧根本值+2500</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体坚韧：根本加值+2500&lt;/font&gt;</Levels.1.Desc>
     </Text>
   </List>
 </Texts>

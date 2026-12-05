@@ -2,10 +2,20 @@
 <Texts Type="Other">
   <List>
     <Text Name="Place_BigBamboo">
-      <DisplayName>大竹林-竹竿竹笋</DisplayName>
+      <DisplayName>大竹林</DisplayName>
       <Desc>这里气候宜人，有山有水，适合竹子生长，很多貊栖息于此。
-[color=#D06508]场景中可以拾取竹竿、竹笋，有结丹期貊妖2只。[/color]
-[color=#007700]秘闻“天貊玉佩”：第65天出现秘闻后，历练大竹林，得到天貊玉佩，可用于召唤天貊灵宠[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【怎么去】
+通常无需先探索周边即可前往。
+
+【历练能带回什么】
+普通物资：竹竿×20、竹笋×20。
+
+【场景拾取与机关】
+进入场景后可找竹竿、竹笋，有结丹期貊妖2只。
+
+【特殊事件】
+秘闻“天貊玉佩”：第65天出现秘闻后，历练大竹林，得到天貊玉佩，可用于召唤天貊灵宠&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

@@ -3,19 +3,55 @@
   <List>
     <Text Name="Wheat" sParam="Plant">
       <ThingName>小麦</ThingName>
-      <Desc>主要的食物来源，虽然生长周期较长，但其适应性强，在[temperature]0[/temperature]-[temperature]40[/temperature]的范围内都可以生长。且产量较大。肥沃：0.6+。</Desc>
+      <Desc>主要的食物来源，虽然生长周期较长，但其适应性强，在[temperature]0[/temperature]-[temperature]40[/temperature]的范围内都可以生长。且产量较大。
+
+&lt;font color=#B85A28&gt;肥沃：0.6+。
+
+【种植前检查】
+生长温度：0～40℃
+土壤肥沃度至少0.6
+最低光照：40
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Healroot" sParam="Plant">
       <ThingName>药草</ThingName>
-      <Desc>最常用的基础药物，可以加工炼制成其他各类药品。只能在[temperature]10[/temperature]-[temperature]40[/temperature]的范围内生长。肥沃：0.6+。</Desc>
+      <Desc>最常用的基础药物，可以加工炼制成其他各类药品。只能在[temperature]10[/temperature]-[temperature]40[/temperature]的范围内生长。
+
+&lt;font color=#B85A28&gt;肥沃：0.6+。
+
+【种植前检查】
+生长温度：10～40℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Cotton" sParam="Plant">
       <ThingName>棉花</ThingName>
-      <Desc>生产布料的主要来源，适宜温度在[temperature]5[/temperature]-[temperature]35[/temperature]。也可通过历练前往小凉山获取。肥沃：0.6+。</Desc>
+      <Desc>生产布料的主要来源，适宜温度在[temperature]5[/temperature]-[temperature]35[/temperature]。也可通过历练前往小凉山获取。
+
+&lt;font color=#B85A28&gt;肥沃：0.6+。
+
+【种植前检查】
+生长温度：5～35℃
+土壤肥沃度至少0.6
+最低光照：20
+最高光照：140
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Mushroom" sParam="Plant">
       <ThingName>香菇</ThingName>
-      <Desc>常见的菌类食物，通常生长在[temperature]18[/temperature]-[temperature]23[/temperature]的环境中，只能在阴暗的环境中生长。肥沃：1+。</Desc>
+      <Desc>常见的菌类食物，通常生长在[temperature]18[/temperature]-[temperature]23[/temperature]的环境中，只能在阴暗的环境中生长。
+
+&lt;font color=#B85A28&gt;肥沃：1+。
+
+【种植前检查】
+生长温度：18～23℃
+土壤肥沃度至少1
+最低光照：0
+最高光照：40
+所需最低灵气：0&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

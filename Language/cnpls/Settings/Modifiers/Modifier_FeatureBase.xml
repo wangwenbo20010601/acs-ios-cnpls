@@ -13,7 +13,11 @@
     </Text>
     <Text Name="FeatureModifier_DongShiZhang2">
       <DisplayName>董事长的激励</DisplayName>
-      <Desc>在董事长的注视下，干活更有劲儿了！</Desc>
+      <Desc>在董事长的注视下，干活更有劲儿了！
+
+&lt;font color=#B85A28&gt;【每层效果】
+全局工作速度：倍率加成+20%
+移动速度：倍率加成+20%&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

@@ -1,14 +1,17 @@
-<Languages><List>
+<?xml version='1.0' encoding='utf-8'?>
+<Languages>
+  <List>
 	<Language Name="cnpls">
-		<DisplayName>文本细化中文</DisplayName>
+		<DisplayName>简体中文（文本细化修复版）</DisplayName>
 		<Icon>cnflag</Icon>
 		<!--0:CNMODE 1:ENMODE-->
 		<UIMode>0</UIMode>
-		<Desc>文本更详细的中文</Desc>
+		<Desc>地图分步介绍、数据核对、清楚的条件与数值说明</Desc>
 		<!--Word Connect with space-->
 		<SpaceConnect>false</SpaceConnect>
 		<!--FamilyName Postposition-->
 		<FamilyPostposition>false</FamilyPostposition>
 		 <!--change the labelword in StoryTxt -->
 	</Language>
-</List></Languages>
+</List>
+</Languages>

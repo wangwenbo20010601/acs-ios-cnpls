@@ -6,18 +6,27 @@
       <Suffix>腑</Suffix>
       <Desc>上古熊妖血脉中流传下的秘体，以天劫之力淬炼心肺，一旦练成便可源源不绝的产生真炁。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体真炁恢复速度+30	</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体真炁恢复速度：直接加值+30&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体真炁恢复速度+60</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体真炁恢复速度：直接加值+60&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体真炁恢复速度+120</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体真炁恢复速度：直接加值+120&lt;/font&gt;</Levels.2.Desc>
     </Text>
     <Text Name="SuperPart_Bear_2">
       <Prefix>擎天碎灭</Prefix>
       <Suffix>爪</Suffix>
       <Desc>上古熊妖血脉中流传下的秘体，以天劫中的破灭之力淬炼双爪，有碎灭万象的威力。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体威力根本值+2500</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体威力：根本加值+2500
+全局工作速度：倍率加成+20%
+移动速度：倍率加成+30%
+自然恢复力：倍率加成+20%
+最低极限温度：直接加值－4℃
+最高极限温度：直接加值+4℃&lt;/font&gt;</Levels.0.Desc>
     </Text>
   </List>
 </Texts>

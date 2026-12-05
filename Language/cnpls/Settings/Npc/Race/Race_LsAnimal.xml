@@ -4,25 +4,25 @@
     <Text Name="LsDog">
       <DisplayName>神犬花卷</DisplayName>
       <Desc>神犬花卷乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
-      <TalkBefore>汪汪，</TalkBefore>
+      <TalkBefore>汪汪。</TalkBefore>
       <TalkAfter>，汪!</TalkAfter>
     </Text>
     <Text Name="LsFox">
       <DisplayName>灵狐秦暮雪</DisplayName>
       <Desc>灵狐秦暮雪乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
-      <TalkBefore>呜呜，</TalkBefore>
+      <TalkBefore>呜呜。</TalkBefore>
       <TalkAfter>，呜!</TalkAfter>
     </Text>
     <Text Name="LsDragon">
       <DisplayName>浮龙长海</DisplayName>
       <Desc>浮龙长海乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
-      <TalkBefore>吼吼，</TalkBefore>
+      <TalkBefore>吼吼。</TalkBefore>
       <TalkAfter>，吼!</TalkAfter>
     </Text>
     <Text Name="LsPhoenix">
       <DisplayName>玄凤亦鸣</DisplayName>
       <Desc>玄凤亦鸣乃天地间自然蕴生的奇异物种，是某种规则的具象。</Desc>
-      <TalkBefore>叽叽，</TalkBefore>
+      <TalkBefore>叽叽。</TalkBefore>
       <TalkAfter>，叽!</TalkAfter>
     </Text>
   </List>

@@ -4,7 +4,12 @@
     <Text Name="Item_Grass" sParam="Item">
       <ThingName>草</ThingName>
       <Desc>一捆干草。
-炼宝物理标签：[color=#000077]柔软2[/color]、[color=#000077]轻盈2[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：柔软2、轻盈2、松散1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>绳,索,草</Item.FabaoSuffix>
       <Item.BeMaterial.NamePrefix>草</Item.BeMaterial.NamePrefix>
     </Text>

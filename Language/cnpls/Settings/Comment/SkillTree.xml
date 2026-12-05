@@ -65,5 +65,10 @@
       <Title>参悟 - 《凡俗之法》</Title>
       <Desc>此页面呈现出江湖中流传的某本《凡俗之法》中所包含的秘籍。</Desc>
     </Text>
+  <!-- 本地补漏：PenetrateGong_13_None（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="PenetrateGong_13_None">
+  	<Title>参悟 - 《玄天真武两仪妙道》</Title>
+  	<Desc>此页面呈现出《玄天真武两仪妙道》中所包含的秘籍。</Desc>
+  </Text>
   </List>
 </Texts>

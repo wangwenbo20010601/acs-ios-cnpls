@@ -3,13 +3,17 @@
   <List>
     <Text Name="NoHeavyWork">
       <DisplayName>娇生惯养</DisplayName>
-      <Desc>优越的生活让[IT]无法从事繁重的体力工作。
-禁用工作：清洁 铁匠 采矿 建筑</Desc>
+      <Desc>优越的生活让[IT]无法从事繁重的体力工作
+
+&lt;font color=#B85A28&gt;【实际影响】
+无法从事：清洁、铁匠、采矿、建造&lt;/font&gt;</Desc>
     </Text>
     <Text Name="NoMeticulousWork">
       <DisplayName>笨手笨脚</DisplayName>
       <Desc>这个人笨手笨脚，没法做细致的工作。
-禁用工作:建筑 烹饪 照顾 缝纫 铁匠 手工</Desc>
+
+&lt;font color=#B85A28&gt;【实际影响】
+无法从事：建造、烹饪、照顾、缝纫、铁匠、手工&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

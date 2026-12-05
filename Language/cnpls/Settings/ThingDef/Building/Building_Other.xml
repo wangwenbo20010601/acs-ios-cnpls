@@ -14,27 +14,40 @@
     </Text>
     <Text Name="Building_Xiongfeng_dan" sParam="Building">
       <ThingName>凶凤之卵</ThingName>
-      <Desc>极热且发着耀眼的光芒，它正在吸收灵气并尝试复活。将其拆除可以得到凶凤身上的素材。\n中心热量300，范围7，房间热量1200。</Desc>
+      <Desc>极热且发着耀眼的光芒，它正在吸收灵气并尝试复活。
+
+&lt;font color=#B85A28&gt;将其拆除可以得到凶凤身上的素材。
+中心热量300，范围7，房间热量1200。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Xiongfeng_danbroken" sParam="Building">
       <ThingName>凶凤之卵</ThingName>
-      <Desc>灵气干涸而中断涅槃的凶凤之卵。将其拆除可以得到凶凤身上的素材。</Desc>
+      <Desc>灵气干涸而中断涅槃的凶凤之卵。
+
+&lt;font color=#B85A28&gt;将其拆除可以得到凶凤身上的素材。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Zhulong_yingdan" sParam="Building">
       <ThingName>阴之卵</ThingName>
-      <Desc>有什么东西正试图孵化出来，需要用大吉风水镇压。将其拆除可以得到烛龙身上的素材。</Desc>
+      <Desc>有什么东西正试图孵化出来，需要用大吉风水镇压。
+
+&lt;font color=#B85A28&gt;将其拆除可以得到烛龙身上的素材。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Zhulong_yangdan" sParam="Building">
       <ThingName>阳之卵</ThingName>
-      <Desc>有什么东西正试图孵化出来，需要用大凶风水镇压。将其拆除可以得到烛龙身上的素材。</Desc>
+      <Desc>有什么东西正试图孵化出来，需要用大凶风水镇压。
+
+&lt;font color=#B85A28&gt;将其拆除可以得到烛龙身上的素材。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Zhulong_yingdan_broken" sParam="Building">
       <ThingName>阴之卵(死亡)</ThingName>
-      <Desc>已死亡。将其拆除可以得到烛龙身上的素材。</Desc>
+      <Desc>已死亡。
+
+&lt;font color=#B85A28&gt;将其拆除可以得到烛龙身上的素材。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Zhulong_yangdan_broken" sParam="Building">
       <ThingName>阳之卵(死亡)</ThingName>
-      <Desc>已死亡。将其拆除可以得到烛龙身上的素材。</Desc>
+      <Desc>已死亡。
+
+&lt;font color=#B85A28&gt;将其拆除可以得到烛龙身上的素材。&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

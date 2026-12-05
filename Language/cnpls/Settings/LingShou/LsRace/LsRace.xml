@@ -5,9 +5,11 @@
       <PossibleMagic.0.DisplayName>浇灌术</PossibleMagic.0.DisplayName>
       <PossibleMagic.0.Desc>浇灌植物使其飞速生长至成熟。无法手动使用，只能通过灵宠行为释放。</PossibleMagic.0.Desc>
       <PossibleMagic.1.DisplayName>造化沃土</PossibleMagic.1.DisplayName>
-      <PossibleMagic.1.Desc>以自身的成长和营养作为代价，将一片区域化为沃土。\n[color=#FF0000]需要达到成年期。[/color]</PossibleMagic.1.Desc>
+      <PossibleMagic.1.Desc>以自身的成长和营养作为代价，将一片区域化为沃土。
+[color=#FF0000]需要达到成年期。[/color]</PossibleMagic.1.Desc>
       <PossibleMagic.2.DisplayName>撒娇</PossibleMagic.2.DisplayName>
-      <PossibleMagic.2.Desc>向一名角色撒娇，用自己的热情和魅力打动对方，突破其心防。\n[color=#FF0000]需要灵智达到100。[/color]</PossibleMagic.2.Desc>
+      <PossibleMagic.2.Desc>向一名角色撒娇，用自己的热情和魅力打动对方，突破其心防。
+[color=#FF0000]需要灵智达到100。[/color]</PossibleMagic.2.Desc>
       <PossibleSkill.0.Desc>[color=#FF0000]需要护体达到50。[/color]</PossibleSkill.0.Desc>
       <PossibleSkill.1.Desc>[color=#FF0000]需要护体达到100。[/color]</PossibleSkill.1.Desc>
       <PossibleSkill.2.Desc>[color=#FF0000]需要术法达到50。[/color]</PossibleSkill.2.Desc>
@@ -17,9 +19,11 @@
       <PossibleMagic.0.DisplayName>化伤术</PossibleMagic.0.DisplayName>
       <PossibleMagic.0.Desc>治疗一名弟子的内门伤害。无法手动使用，只能通过灵宠行为释放。</PossibleMagic.0.Desc>
       <PossibleMagic.1.DisplayName>造化灵土</PossibleMagic.1.DisplayName>
-      <PossibleMagic.1.Desc>以自身的成长和营养作为代价，将一片区域化为灵土。\n[color=#FF0000]需要达到成年期。[/color]</PossibleMagic.1.Desc>
+      <PossibleMagic.1.Desc>以自身的成长和营养作为代价，将一片区域化为灵土。
+[color=#FF0000]需要达到成年期。[/color]</PossibleMagic.1.Desc>
       <PossibleMagic.2.DisplayName>撒娇</PossibleMagic.2.DisplayName>
-      <PossibleMagic.2.Desc>向行商撒娇，以博得对方的好感。\n[color=#FF0000]需要灵智达到100。[/color]</PossibleMagic.2.Desc>
+      <PossibleMagic.2.Desc>向行商撒娇，以博得对方的好感。
+[color=#FF0000]需要灵智达到100。[/color]</PossibleMagic.2.Desc>
       <PossibleSkill.0.Desc>[color=#FF0000]需要御丹达到50。[/color]</PossibleSkill.0.Desc>
       <PossibleSkill.1.Desc>[color=#FF0000]需要术法达到50。[/color]</PossibleSkill.1.Desc>
       <PossibleSkill.2.Desc>[color=#FF0000]需要灵气达到50。[/color]</PossibleSkill.2.Desc>
@@ -29,9 +33,11 @@
       <PossibleMagic.0.DisplayName>凉风术</PossibleMagic.0.DisplayName>
       <PossibleMagic.0.Desc>治疗一名弟子的中暑。无法手动使用，只能通过灵宠行为释放。</PossibleMagic.0.Desc>
       <PossibleMagic.1.DisplayName>寒狱吸除</PossibleMagic.1.DisplayName>
-      <PossibleMagic.1.Desc>作为蛟龙的同类，可吸收蛟龙留下的寒狱。\n[color=#FF0000]需要达到成年期。[/color]</PossibleMagic.1.Desc>
+      <PossibleMagic.1.Desc>作为蛟龙的同类，可吸收蛟龙留下的寒狱。
+[color=#FF0000]需要达到成年期。[/color]</PossibleMagic.1.Desc>
       <PossibleMagic.2.DisplayName>冷冽气息</PossibleMagic.2.DisplayName>
-      <PossibleMagic.2.Desc>使用体内的蛟龙真气，清除酷暑。\n[color=#FF0000]需要达到成长期。[/color]</PossibleMagic.2.Desc>
+      <PossibleMagic.2.Desc>使用体内的蛟龙真气，清除酷暑。
+[color=#FF0000]需要达到成长期。[/color]</PossibleMagic.2.Desc>
       <PossibleMagic.3.DisplayName>威震四方</PossibleMagic.3.DisplayName>
       <PossibleMagic.3.Desc>向一个代理点展示神威，提高稳定度。[color=#FF0000]需要灵智达到100解锁。[/color]</PossibleMagic.3.Desc>
       <PossibleSkill.0.Desc>水雷术。</PossibleSkill.0.Desc>
@@ -42,11 +48,14 @@
       <PossibleMagic.0.DisplayName>炉温术</PossibleMagic.0.DisplayName>
       <PossibleMagic.0.Desc>治疗一名弟子的冻伤。无法手动使用，只能通过灵宠行为释放。</PossibleMagic.0.Desc>
       <PossibleMagic.1.DisplayName>灼热气息</PossibleMagic.1.DisplayName>
-      <PossibleMagic.1.Desc>使用体内的凤凰真气，清除凛冬。\n[color=#FF0000]需要达到成长期。[/color]</PossibleMagic.1.Desc>
+      <PossibleMagic.1.Desc>使用体内的凤凰真气，清除凛冬。
+[color=#FF0000]需要达到成长期。[/color]</PossibleMagic.1.Desc>
       <PossibleMagic.2.DisplayName>火眼金睛</PossibleMagic.2.DisplayName>
-      <PossibleMagic.2.Desc>赐予一名内门弟子火眼金睛的能力，令其在拍卖中看破一些物品的真面目。\n[color=#FF0000]需要灵智达到50解锁。[/color]</PossibleMagic.2.Desc>
+      <PossibleMagic.2.Desc>赐予一名内门弟子火眼金睛的能力，令其在拍卖中看破一些物品的真面目。
+[color=#FF0000]需要灵智达到50解锁。[/color]</PossibleMagic.2.Desc>
       <PossibleMagic.3.DisplayName>祥云瑞兽</PossibleMagic.3.DisplayName>
-      <PossibleMagic.3.Desc>向一个代理点展示神威，提高我方吸引力，\n[color=#FF0000]需要灵智达到100解锁。[/color]</PossibleMagic.3.Desc>
+      <PossibleMagic.3.Desc>向一个代理点展示神威，提高我方吸引力，
+[color=#FF0000]需要灵智达到100解锁。[/color]</PossibleMagic.3.Desc>
       <PossibleSkill.0.Desc>[color=#FF0000]需要御丹达到50。[/color]</PossibleSkill.0.Desc>
       <PossibleSkill.1.Desc>[color=#FF0000]需要术法达到50。[/color]</PossibleSkill.1.Desc>
       <PossibleSkill.2.Desc>[color=#FF0000]需要术法达到100。[/color]</PossibleSkill.2.Desc>

@@ -3,11 +3,21 @@
   <List>
     <Text Name="Zhen_XianTianMuLing">
       <DisplayName>先天木灵界</DisplayName>
-      <Desc>激活身体之潜力，提高自身对肉体伤势的恢复力（自然恢复力+5，内门伤自然恢复力+1）。</Desc>
+      <Desc>激活身体之潜力，提高自身对肉体伤势的恢复力。
+
+&lt;font color=#B85A28&gt;【每层效果】
+自然恢复力：直接加值+5％/秒
+内门伤自然恢复力：直接加值+1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Zhen_ZTLYQLSJ">
       <DisplayName>诸天六御清灵胜境</DisplayName>
-      <Desc>提高心情、心境、修炼速度（灵气最大值+999，心情的基础值+50，心境的基础值+20，修炼速度倍数+1）。</Desc>
+      <Desc>提高心情、心境、修炼速度。
+
+&lt;font color=#B85A28&gt;【每层效果】
+灵气最大值：直接加值+999
+心情基础值：直接加值+50点
+心境的基础值：直接加值+20
+修炼速度加成：倍率加成+100%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Zhen_ZhenEnginePower1">
       <DisplayName>少量阵法负荷能力</DisplayName>

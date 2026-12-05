@@ -813,7 +813,9 @@
     <Text Name="RemoveFloor">
       <Type>地板</Type>
       <Display>拆除地板</Display>
-      <Desc>[color=#0000FF]拆除地板[/color]([keycode]RemoveFloor[/keycode])\n拆除人造地板。\n工作类型:筑工</Desc>
+      <Desc>[color=#0000FF]拆除地板[/color]([keycode]RemoveFloor[/keycode])
+拆除人造地板。
+工作类型:筑工</Desc>
     </Text>
     <Text Name="Carpet1">
       <Type>地板</Type>
@@ -962,17 +964,22 @@
     <Text Name="AreaStorage">
       <Type>区域</Type>
       <Display>仓库</Display>
-      <Desc>拖拽以划分一个仓库，角色会将物品搬运到区域中存放。选中仓库区后可以通过“仓库筛选”按钮设置其功用。\n工作类型:苦工</Desc>
+      <Desc>拖拽以划分一个仓库，角色会将物品搬运到区域中存放。选中仓库区后可以通过“仓库筛选”按钮设置其功用。
+
+&lt;font color=#B85A28&gt;工作类型：苦工&lt;/font&gt;</Desc>
     </Text>
     <Text Name="AreaPlant">
       <Type>区域</Type>
       <Display>农田</Display>
-      <Desc>拖拽以划分一个农田，角色会在此种植对应的作物。\n工作类型:农人</Desc>
+      <Desc>拖拽以划分一个农田，角色会在此种植对应的作物。
+工作类型:农人</Desc>
     </Text>
     <Text Name="DiscipleAreaPlant">
       <Type>区域</Type>
       <Display>药田</Display>
-      <Desc>拖拽以划分一个药田，角色会在此种植对应的仙草灵药，很多药物都需要在肥沃甚至灵气充足之地生长。\n工作类型:农人</Desc>
+      <Desc>拖拽以划分一个药田，角色会在此种植对应的仙草灵药，很多药物都需要在肥沃甚至灵气充足之地生长。
+
+&lt;font color=#B85A28&gt;工作类型：农人&lt;/font&gt;</Desc>
     </Text>
     <Text Name="AreaBreeding">
       <Type>区域</Type>
@@ -982,7 +989,9 @@
     <Text Name="AreaTrade">
       <Type>区域</Type>
       <Display>交易区</Display>
-      <Desc>拖拽以划分一个交易区，落入其中的物品会自动禁用。</Desc>
+      <Desc>拖拽以划分一个交易区。
+
+&lt;font color=#B85A28&gt;落入其中的物品会自动禁用。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="RemoveStorageArea">
       <Type>区域</Type>
@@ -1042,67 +1051,92 @@
     </Text>
     <Text Name="Harvest">
       <Display>收获</Display>
-      <Desc>[color=#0000FF]收获植物[/color]([keycode]Harvest[/keycode])\n收获植物，以获得其果实产物，不会破坏植物本身。\n工作类型:农人</Desc>
+      <Desc>收获植物([keycode]Harvest[/keycode])
+收获植物，以获得其果实产物，不会破坏植物本身。
+工作类型：农人</Desc>
     </Text>
     <Text Name="Log">
       <Display>砍伐</Display>
-      <Desc>[color=#0000FF]砍伐树木[/color]([keycode]Log[/keycode])\n砍伐树木，以获得原木。\n工作类型:木客</Desc>
+      <Desc>[color=#0000FF]砍伐树木[/color]([keycode]Log[/keycode])
+砍伐树木，以获得原木。
+工作类型:木客</Desc>
     </Text>
     <Text Name="Mine">
       <Display>开采</Display>
-      <Desc>[color=#0000FF]开采矿藏[/color]([keycode]Mine[/keycode])\n开采山体矿脉，以获得石头或金属。\n工作类型:石工</Desc>
+      <Desc>[color=#0000FF]开采矿藏[/color]([keycode]Mine[/keycode])
+开采山体矿脉，以获得石头或金属。
+工作类型:石工</Desc>
     </Text>
     <Text Name="Cutoff">
       <Display>清除</Display>
-      <Desc>[color=#0000FF]清除区域[/color]([keycode]Cutoff[/keycode])\n清除区域内的所有植被、石块等物。\n工作类型:木客</Desc>
+      <Desc>清除区域([keycode]Cutoff[/keycode])
+清除区域内的所有植被、石块等物。
+工作类型：木客</Desc>
     </Text>
     <Text Name="Dismantle">
       <Display>拆除</Display>
-      <Desc>[color=#0000FF]拆除建筑[/color]([keycode]Dismantle[/keycode])\n拆除区域内的所有建筑。\n工作类型:筑工</Desc>
+      <Desc>[color=#0000FF]拆除建筑[/color]([keycode]Dismantle[/keycode])
+拆除区域内的所有建筑。
+工作类型:筑工</Desc>
     </Text>
     <Text Name="Explore">
       <Display>探索</Display>
-      <Desc>[color=#0000FF]探索区域[/color]([keycode]Explore[/keycode])\n探索一个被迷雾覆盖的区域。角色在探索过程中会消耗更多精力。\n工作类型:猎户</Desc>
+      <Desc>[color=#0000FF]探索区域[/color]([keycode]Explore[/keycode])
+探索一个被迷雾覆盖的区域。角色在探索过程中会消耗更多精力。
+工作类型:猎户</Desc>
     </Text>
     <Text Name="Hunting">
       <Display>狩猎</Display>
-      <Desc>[color=#0000FF]狩猎动物[/color]([keycode]Hunting[/keycode])\n击杀并屠宰野生动物。\n工作类型:猎户</Desc>
+      <Desc>[color=#0000FF]狩猎动物[/color]([keycode]Hunting[/keycode])
+击杀并屠宰野生动物。
+工作类型:猎户</Desc>
     </Text>
     <Text Name="Melting">
       <Display>熔炼</Display>
-      <Desc>[color=#0000FF]熔炼物品[/color]([keycode]Melting[/keycode])\n内门弟子将会尝试将物品熔毁，炼为灵石。\n每5000灵气可以熔炼为一个灵石。 如果是法宝，则法宝的品阶越高，熔炼出的灵石越多。</Desc>
+      <Desc>熔炼物品([keycode]Melting[/keycode])
+内门弟子将会尝试将物品熔毁，炼为灵石。
+每5000灵气可以熔炼为一个灵石。 如果是法宝，则法宝的品阶越高，熔炼出的灵石越多。</Desc>
     </Text>
     <Text Name="CancelCMD">
       <Display>取消</Display>
-      <Desc>[color=#0000FF]取消命令[/color]([keycode]CancelCMD[/keycode])\n取消掉范围内的已经发布的命令。</Desc>
+      <Desc>[color=#0000FF]取消命令[/color]([keycode]CancelCMD[/keycode])
+取消掉范围内的已经发布的命令。</Desc>
     </Text>
     <Text Name="ClearPlant">
       <Display>植物</Display>
-      <Desc>[color=#0000FF]清除植物[/color]\n清除区域内的所有植物。</Desc>
+      <Desc>[color=#0000FF]清除植物[/color]
+清除区域内的所有植物。</Desc>
     </Text>
     <Text Name="ClearMine ">
       <Display>矿石</Display>
-      <Desc>[color=#0000FF]清除矿石[/color]\n清除区域内的所有矿石。</Desc>
+      <Desc>[color=#0000FF]清除矿石[/color]
+清除区域内的所有矿石。</Desc>
     </Text>
     <Text Name="ClearBuilding">
       <Display>建筑</Display>
-      <Desc>[color=#0000FF]清除建筑[/color]\n清除区域内的所有建筑。</Desc>
+      <Desc>[color=#0000FF]清除建筑[/color]
+清除区域内的所有建筑。</Desc>
     </Text>
     <Text Name="ClearFloor">
       <Display>地板</Display>
-      <Desc>[color=#0000FF]清除地板[/color]\n清除区域内的人造地板。</Desc>
+      <Desc>[color=#0000FF]清除地板[/color]
+清除区域内的人造地板。</Desc>
     </Text>
     <Text Name="ClearItem">
       <Display>物品</Display>
-      <Desc>[color=#0000FF]清除物品[/color]\n清除区域内的所有物品。</Desc>
+      <Desc>[color=#0000FF]清除物品[/color]
+清除区域内的所有物品。</Desc>
     </Text>
     <Text Name="Dismantle2">
       <Display>重建</Display>
-      <Desc>[color=#0000FF]重建建筑[/color]([keycode]Dismantle[/keycode])\n重建区域内的所有废墟。\n工作类型:筑工</Desc>
+      <Desc>[color=#0000FF]重建建筑[/color]([keycode]Dismantle[/keycode])
+重建区域内的所有废墟。
+工作类型:筑工</Desc>
     </Text>
     <Text Name="CancelCMD2">
       <Display>禁用</Display>
-      <Desc>[color=#0000FF]物品禁用[/color]([keycode]CancelCMD[/keycode])\n取消/激活物品的禁用状态，以框选的起点物品状态为准。</Desc>
+      <Desc>[color=#0000FF]物品禁用[/color]([keycode]CancelCMD[/keycode])
+取消/激活物品的禁用状态，以框选的起点物品状态为准。</Desc>
     </Text>
   </List>
 </Texts>

@@ -3,135 +3,221 @@
   <List>
     <Text Name="Item_Dice" sParam="Item">
       <ThingName>骰子</ThingName>
-      <Desc>一对骰子，带在身上可以没事的时候用来解解闷，提高心情，但是会影响工作效率（全局工作速度倍数-0.1，心情的基础值+15）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>一对骰子，带在身上可以没事的时候用来解解闷，提高心情，但是会影响工作效率。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+全局工作速度：倍率加成－10%
+心情基础值：直接加值+15点
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>骰</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_SmallBell" sParam="Item">
       <ThingName>铃铛</ThingName>
-      <Desc>一只铃铛，带着身上可以让心情变好，也能吸引旁人的注意，使他们乐于与你交流（社交倾向+0.2，心情的基础值+6）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>一只铃铛，带着身上可以让心情变好，也能吸引旁人的注意，使他们乐于与你交流。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+社交倾向：直接加值+20%
+心情基础值：直接加值+6点
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>铃</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Bracelet" sParam="Item">
       <ThingName>手镯</ThingName>
-      <Desc>一对手镯，带在身上让你变得更有魅力（提高魅力0.3成）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>一对手镯，带在身上让你变得更有魅力。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+魅力基础值+0.3点
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>镯,琢</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Handkerchief" sParam="Item">
       <ThingName>手帕</ThingName>
-      <Desc>一张手帕，随身携带可以让你在别人眼中成为很讲究的人（社交档位加值+1）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>一张手帕，随身携带可以让你在别人眼中成为很讲究的人。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+社交档位加值：直接加值+1
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>帕,绢,帛</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_PerfumeBag" sParam="Item">
       <ThingName>香囊</ThingName>
-      <Desc>一个香囊，内门弟子佩戴可以提高心境（心境的基础值+5）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>一个香囊，内门弟子佩戴可以提高心境。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+心境的基础值：直接加值+5
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>囊</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_WhiteHair" sParam="Item">
       <ThingName>悲伤诗集</ThingName>
-      <Desc>一本诗集，寄托了浓厚的悲伤气息，佩戴者会被愁思所染而一头白发，散发出忧郁的气息，让人觉得很有魅力（提高魅力0.3成）。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+      <Desc>一本诗集，寄托了浓厚的悲伤气息，佩戴者会被愁思所染而一头白发，散发出忧郁的气息，让人觉得很有魅力。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+魅力基础值+0.3点
+
+炼宝物理标签：轻盈1、柔软1、圣物-攻&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>册,书,简,卷</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_LunHui_PerfectWorld" sParam="Item">
       <ThingName>美好世界</ThingName>
       <Desc>一个来自异世界的盒子，以神念沉浸其中可以游玩一个有趣而感人的游戏。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>匣</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_LunHui_QiYuanZhiXin" sParam="Item">
       <ThingName>祈愿之心</ThingName>
       <Desc>完全凡人对喜乐之祈愿凝聚而成的宝物。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>心</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_LunHui_DongFangHeShenZhen" sParam="Item">
       <ThingName>东方赫神针</ThingName>
       <Desc>此物原本是一位剑仙的本命法宝，虽然在随其主人轮回的过程中神威尽失，但依然保留其非凡的本质。
-炼宝物理标签：[color=#007700]锐器[/color]、[color=#000077]轻盈2[/color]、[color=#007700]光滑2[/color]、[color=#AA00AA]东方赫神针[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：锐器、轻盈2、光滑2、极小物件、东方赫神针特性&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>针</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_MuBai_BaiYuShi" sParam="Item">
       <ThingName>白玉石</ThingName>
-      <Desc>木白仙人留下的白玉石，看上去平平无奇，但却能极大的提高佩戴者的自然恢复力（自然恢复力倍数+1）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>木白仙人留下的白玉石，看上去平平无奇，但却能极大的提高佩戴者的自然恢复力。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+自然恢复力：倍率加成+100%
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>石</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_QingLianShan_SiXiang" sParam="Item">
       <ThingName>四象遮天图</ThingName>
-      <Desc>青莲仙人以大法力留下的神秘阵图，佩戴者可以借助本地气脉，加以大千世界四季流转之力，遮蔽自身天机九年，不受天劫困扰（瓶颈倒计时推迟时间+604800）。如在此过程中如果卸下图卷，则天劫会瞬间降临。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>青莲仙人以大法力留下的神秘阵图，佩戴者可以借助本地气脉，加以大千世界四季流转之力，遮蔽自身天机九年，不受天劫困扰。如在此过程中如果卸下图卷，则天劫会瞬间降临。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+瓶颈倒计时推迟时间：直接加值+604800秒
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>图</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Other_PuppetTest" sParam="Item">
       <ThingName>傀儡</ThingName>
       <Desc>一具傀儡。传闻《太和十六洞天》中记载有赋予傀儡灵性的秘法。
-炼宝物理标签：[color=#000077]沉重2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：沉重2&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>傀儡</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Yao_RabbitLuck" sParam="Item">
       <ThingName>兔妖的脚</ThingName>
-      <Desc>传说可以带来好运（提高机缘1成）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>传说可以带来好运。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+机缘基础值+1点
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_WolfAtk" sParam="Item">
       <ThingName>妖狼的尖牙</ThingName>
-      <Desc>完整的妖狼尖牙，煞气十足，佩戴可以从根本上提高角色的法宝伤害（法宝威力加成根本倍数+0.1）。
-炼宝物理标签：[color=#000077]极小[/color]、[color=#007700]锐器[/color]</Desc>
+      <Desc>完整的妖狼尖牙，煞气十足，佩戴可以从根本上提高角色的法宝伤害。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+法宝威力加成：根本倍率加成+10%
+
+炼宝物理标签：极小物件、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_SnakeHanLin" sParam="Item">
       <ThingName>妖蛇的寒鳞</ThingName>
-      <Desc>妖蛇身上凝聚全部阴气的鳞片，可以让人不惧高温，心境清明（心境的基础值+5，最高舒适温度+300，最高极限温度+300）。
-炼宝物理标签：[color=#000077]极小[/color]、[color=#007700]光滑2[/color]</Desc>
+      <Desc>妖蛇身上凝聚全部阴气的鳞片，可以让人不惧高温，心境清明。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+心境的基础值：直接加值+5
+最高舒适温度：直接加值+300℃
+最高极限温度：直接加值+300℃
+
+炼宝物理标签：极小物件、光滑2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_BearPiMao" sParam="Item">
       <ThingName>熊妖的脖颈毛</ThingName>
-      <Desc>熊妖脖颈处最精华的毛发，蕴含磅礴的阳刚之气。佩戴可以让人不惧低温，提高修炼速度（修炼速度倍数+1，最低舒适温度-180，最低极限温度-180）。
-炼宝物理标签：[color=#000077]柔软2[/color]</Desc>
+      <Desc>熊妖脖颈处最精华的毛发，蕴含磅礴的阳刚之气。佩戴可以让人不惧低温，提高修炼速度。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+修炼速度加成：倍率加成+100%
+最低舒适温度：直接加值－180℃
+最低极限温度：直接加值－180℃
+
+炼宝物理标签：柔软2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_TurtleKe" sParam="Item">
       <ThingName>巨龟的坚甲</ThingName>
-      <Desc>巨龟的坚硬甲壳，佩戴可以极大的提高对灵气伤害的抵抗（护盾强度加值+0.3）。
-炼宝物理标签：[color=#000077]坚硬2[/color]</Desc>
+      <Desc>巨龟的坚硬甲壳，佩戴可以极大的提高对灵气伤害的抵抗。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+护盾强度加值：直接加值+0.3点伤害/灵气
+
+炼宝物理标签：坚硬2&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_TigerZhui" sParam="Item">
       <ThingName>虎王骨</ThingName>
-      <Desc>虎妖充满威严气息的骨片，佩戴可以增加魅力与道行（提高魅力2成，道行加值+45）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>虎妖充满威严气息的骨片，佩戴可以增加魅力与道行。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+道行加值：直接加值+45
+魅力基础值+2点
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_CattleJiao" sParam="Item">
       <ThingName>妖牛角</ThingName>
-      <Desc>妖牛百炼之坚角，佩戴可以提高一些根骨（提高根骨1成）。
-炼宝物理标签：[color=#000077]坚硬2[/color]、[color=#000077]沉重2[/color]、[color=#007700]锐器[/color]</Desc>
+      <Desc>妖牛百炼之坚角，佩戴可以提高一些根骨。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+根骨基础值+1点
+
+炼宝物理标签：坚硬2、沉重2、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_ChickenGuan" sParam="Item">
       <ThingName>金阳冠</ThingName>
-      <Desc>鸡精头顶凝聚太阳精华而成的宝冠，佩戴可以使人神识清明，悟性提高（提高悟性1成）。
-炼宝物理标签：[color=#000077]坚硬2[/color]、[color=#000077]沉重2[/color]、[color=#007700]锐器[/color]</Desc>
+      <Desc>鸡精头顶凝聚太阳精华而成的宝冠，佩戴可以使人神识清明。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+悟性基础值+1点
+
+炼宝物理标签：坚硬2、沉重2、锐器&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_StoneCutter" sParam="Item">
       <ThingName>糊泥刀</ThingName>
-      <Desc>非常钝，本来是用来采玉的，因为是钝器，用来建筑也很快（建筑速度倍数+3）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>非常钝，本来是用来采玉的，因为是钝器，用来建筑也很快。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+建筑速度：倍率加成+300%
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SewingDefender" sParam="Item">
       <ThingName>缝纫护腕</ThingName>
-      <Desc>看起来是个护腕，实则可借助肘部力量加快缝纫速度（缝纫速度倍数+3）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>看起来是个护腕，实则可借助肘部力量加快缝纫速度。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+缝纫速度：倍率加成+300%
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_MillVell" sParam="Item">
       <ThingName>磨面之遮</ThingName>
-      <Desc>遮住了脸，由于不会有人认出你来，可以肆无忌惮地磨面了，甚至其他手工工作也变快了，反正做得好坏别人也不知道是你做的（手工速度倍数+3）。
-炼宝物理标签：[color=#000077]极小[/color]</Desc>
+      <Desc>遮住了脸，由于不会有人认出你来，可以肆无忌惮地磨面了，甚至其他手工工作也变快了，反正做得好坏别人也不知道是你做的。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+手工速度：倍率加成+300%
+
+炼宝物理标签：极小物件&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Sys_RanSeYu" sParam="Item">
       <ThingName>染色玉</ThingName>
-      <Desc>一种奇特的玉石，以法术激发可以化为烟雾，附着在某人身上，完全无法被察觉。然而施术者却可以感受此物的行踪气息。
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、[color=#770000]粗糙2[/color]</Desc>
+      <Desc>一种奇特的玉石，以法术激发可以化为烟雾，附着在某人身上，完全无法被察觉。然而施术者却可以感受此物的行踪气息。</Desc>
       <Item.FabaoSuffix>玉</Item.FabaoSuffix>
     </Text>
   </List>

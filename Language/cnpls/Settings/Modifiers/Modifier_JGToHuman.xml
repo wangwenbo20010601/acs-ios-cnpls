@@ -3,7 +3,10 @@
   <List>
     <Text Name="FoodToHuman">
       <DisplayName>食物精怪</DisplayName>
-      <Desc>天生拥有高饮气能力。</Desc>
+      <Desc>天生拥有高的服气能力。
+
+&lt;font color=#B85A28&gt;【每层效果】
+饮气效率：直接加值+5点/秒&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LingStoneToHuman">
       <DisplayName>灵石精怪</DisplayName>
@@ -23,7 +26,8 @@
     </Text>
     <Text Name="BuildToHuman">
       <DisplayName>自我修复</DisplayName>
-      <Desc>当前修复度：{0}\n 当修复度满100后，就会修复所有失去的肢体，并使累积的修复度归零。</Desc>
+      <Desc>当前修复度：{0}
+当修复度满100后，就会修复所有失去的肢体，并使累积的修复度归零。</Desc>
     </Text>
   </List>
 </Texts>

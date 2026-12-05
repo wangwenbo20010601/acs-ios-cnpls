@@ -3,211 +3,273 @@
   <List>
     <Text Name="PolicyStory_TreeEXP">
       <DisplayName>收集天道</DisplayName>
-      <Desc>天道收集已满，可凝结成丹。
-[color=#00FF00]任意[/color]</Desc>
+      <Desc>天道收集已满，可凝结成丹。</Desc>
     </Text>
     <Text Name="PolicyStory_Give1">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，将食物分给路人。
-[color=#00FF00]魅力：吸引力 信众
-处世：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。
+选择魅力：小幅增加我方信众、提高我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give2">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。见路边有很多乞丐在乞讨。
-[color=#00FF00]食物：吸引力 信众
-处世：影响力 信众
-魅力：信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。
+选择魅力：小幅增加我方信众。
+选择食物：提高我方吸引力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give3">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见一座石桥已经倒塌，人们不再路过这里。
-[color=#00FF00]石头：吸引力 信众
-处世：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。
+选择石材：提高我方吸引力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give4">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见两个村民正在为一条狗而争执不休。
-[color=#00FF00]处世：影响力 信众
-战斗15：稳定度 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。
+选择战斗（战斗至少15）：小幅提高稳定度、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give5">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见两位公子哥居然为了争夺一个女人而大打出手。
-[color=#00FF00]处世：影响力 信众
-战斗：稳定度 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。
+选择战斗（战斗至少15）：小幅提高稳定度、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give6">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见两名大汉正在大打出手，问旁人说是一方种树，被另一方摘了吃了。
-[color=#00FF00]处世：影响力 信众
-战斗15：稳定度 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。
+选择战斗（战斗至少15）：小幅提高稳定度、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give7">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]正准备去布施，突然有一名身着华丽的女子哭着走到了代理人的住处，说她孩子丢了。
-[color=#00FF00]悟性：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择悟性：增加影响力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give8">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]正准备去布施，突然有一名男子冲到了殿内，求代理人救救她快要病死的妻子。
-[color=#00FF00]灵石100：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择灵石（灵石至少100）：消耗灵石×100、增加影响力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give9">
       <DisplayName>特殊事件</DisplayName>
       <Desc>代理人[NAME]走到了稍微偏僻的地方，开始布施。此时有一群匪徒路过。
-[color=#00FF00]战斗15：稳定度 信众
-木头(战斗15)：稳定度 信众
-石头(战斗15)：稳定度 信众
-灵石100：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗（战斗至少15）：小幅提高稳定度、小幅增加我方信众。
+选择灵石：增加影响力、小幅增加我方信众。
+选择木材（战斗至少15）：小幅提高稳定度、小幅增加我方信众。
+选择石材（战斗至少15）：小幅提高稳定度、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give10">
       <DisplayName>特殊事件</DisplayName>
       <Desc>代理人[NAME]办事的时候路过{0}的势力，发现他们在进行布施。
-[color=#00FF00]灵石100：减少对方信众
-悟性8：减少对方吸引力、信众 但减少此地稳定度[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择悟性（悟性至少8）：小幅降低稳定度、降低对方吸引力、小幅减少对方信众。
+选择灵石（灵石至少100）：消耗灵石×100、小幅减少对方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give11">
       <DisplayName>特殊事件</DisplayName>
       <Desc>代理人[NAME]办事的时候路过{0}的势力，发现他们在进行传道。
-[color=#00FF00]魅力15：收纳对方信众
-悟性8：减少对方吸引力、信众
-灵石100：减少对方信众
-战斗15：减少对方吸引力 但减少此地稳定度[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗（战斗至少15）：降低对方吸引力、小幅降低稳定度。
+选择魅力（魅力至少8）：小幅夺取对方信众。
+选择悟性（悟性至少8）：小幅减少对方信众、小幅降低对方吸引力。
+选择灵石（灵石至少100）：消耗灵石×100、小幅减少对方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give12">
       <DisplayName>特殊事件</DisplayName>
       <Desc>代理人[NAME]办事的时候路过{0}的势力，发现他们在进行食戒。
-[color=#00FF00]食物：减少对方吸引力、信众
-悟性8：减少对方吸引力、信众
-灵石100：减少对方信众
-魅力：稳定度 但增加对方影响力</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择不作特别安排：提高稳定度。
+选择战斗：提高稳定度、小幅降低我方吸引力。
+选择魅力：提高稳定度。
+选择悟性（悟性至少8）：小幅降低对方吸引力、小幅减少对方信众。
+选择食物：小幅降低对方吸引力、减少对方信众。
+选择灵石（灵石至少100）：消耗灵石×100、小幅减少对方信众。
+选择木材：小幅提高稳定度、小幅降低我方吸引力。
+选择石材：小幅提高稳定度、小幅降低我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give13">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。路过一座破损的木房子，其主人身有残疾，无法修补。
-[color=#00FF00]木头：吸引力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择木材：提高我方吸引力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give14">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。看见一名身着异族服饰的人在装神弄鬼。
-[color=#00FF00]战斗15：稳定度 吸引力
-悟性：战斗不够时选择，无负面影响[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗（战斗至少15）：小幅提高稳定度、小幅提高我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give15">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。路过了两家对门的酒馆，两家伙计正在因为生意而争执。
-[color=#00FF00]处世：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give16">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。遇到了一群逃难前来的难民。
-[color=#00FF00]食物：大量人口 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择不作特别安排：小幅增加各门派信众。
+选择处世：增加各门派信众。
+选择魅力：小幅增加各门派信众、小幅增加我方信众。
+选择悟性：小幅增加各门派信众、小幅降低稳定度。
+选择食物：增加各门派信众、增加我方信众。
+选择灵石：小幅增加各门派信众。
+选择木材：小幅增加各门派信众。
+选择石材：小幅增加各门派信众。
+选择人才：小幅增加各门派信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give17">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。在路边看见了一位身患重病的将死之人，他渴求代理人让他解脱。
-[color=#00FF00]灵石100：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择灵石（灵石至少100）：消耗灵石×100、增加影响力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Give18">
       <DisplayName>布施事件</DisplayName>
       <Desc>代理人[NAME]带领众弟子走上街头，开始布施。人群中不小心碰到了一位老大爷，他居然当场就瘫倒在地上，大喊：“哎哟！我的腿断了！就是这个人！”。
-[color=#00FF00]处世：影响力 信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择处世：增加影响力、小幅增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Product1">
       <DisplayName>劳作事件</DisplayName>
-      <Desc>这天天气不错，代理人[NAME]决定去监督劳作。
-[color=#00FF00]任意[/color]</Desc>
+      <Desc>这天天气不错，代理人[NAME]决定去监督劳作。</Desc>
     </Text>
     <Text Name="PolicyStory_TreasureHunt">
       <DisplayName>寻珍事件</DisplayName>
-      <Desc>代理人[NAME]掐指一算，他决定带弟子去寻觅珍宝。
-[color=#00FF00]岭南 弟子 金石：铁矿石×50~108
-     战斗(悟性7) 金石：石髓×50~108
-     灵石(悟性7) 金石：赤参×20~43
-中原 木头(悟性7) 金石：朱砂×50~108
-     灵石(悟性11) 金石：天柱石×1~3
-江岸沃野 弟子 金石：寒晶矿石×50~108
-         灵石(悟性7) 金石 农耕：紫芝×10~22
-	     石头(悟性7) 金石：玉髓×50~108
-大漠 弟子 金石：火铜矿石×50~108
-     战斗 弟子数：妖灵血×10~29
-	 灵石(悟性11) 金石：邪脉血泉×1~3
-大雪原 弟子 金石：寒晶矿石×50~108
-       灵石(悟性7) 金石：赤参×20~43
-南荒 弟子 弟子数：灵木×50~143
-     灵石(悟性7) 农耕：紫芝×10~22[/color]</Desc>
+      <Desc>代理人[NAME]掐指一算，他决定带弟子去寻觅珍宝。</Desc>
     </Text>
     <Text Name="PolicyStory_Sermon1">
       <DisplayName>传道</DisplayName>
       <Desc>这天，代理人[NAME]站在门口的大街上，准备进行一次传道。
-[color=#00FF00]魅力：信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择魅力：增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Sermon2">
       <DisplayName>传道</DisplayName>
       <Desc>这天，代理人[NAME]正在讲经传道。突然有个人走上前来，大声说：“一派胡言！”
-[color=#00FF00]魅力：信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择魅力：增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Sermon3">
       <DisplayName>传道</DisplayName>
       <Desc>这天，代理人[NAME]正在讲经传道。突然有个人书生走上前来，说代理人讲的不对，总之就是有问题。
-[color=#00FF00]战斗：信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗：增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Sermon4">
       <DisplayName>传道</DisplayName>
       <Desc>今天天气晴朗，代理人[NAME]正在讲经传道。人群中有个大妈一直在拍手叫好，令人厌烦，但是她并不是信徒。
-[color=#00FF00]悟性：信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择悟性：增加我方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Secret1">
       <DisplayName>密谋</DisplayName>
       <Desc>今天天气晴朗，代理人[NAME]走上密阁，准备进行一次密谋。
-[color=#00FF00]悟性：减少别派吸引力
-魅力：减少别派信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择悟性：降低对方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Secret2">
       <DisplayName>密谋</DisplayName>
       <Desc>代理人[NAME]发现{0}在进行布施，决定进行干扰。
-[color=#00FF00]灵石100：减少对方信众
-悟性8：减少对方吸引力、信众 但减少此地稳定度[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择悟性（悟性至少8）：小幅降低稳定度、降低对方吸引力、小幅减少对方信众。
+选择灵石（灵石至少100）：消耗灵石×100、小幅减少对方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Secret3">
       <DisplayName>密谋</DisplayName>
       <Desc>代理人[NAME]发现{0}在进行传道，眉头一皱，计上心来。
-[color=#00FF00]悟性8：减少对方吸引力、信众
-魅力15：收纳对方信众
-灵石100：减少对方信众
-战斗15：减少对方吸引力 但减少此地稳定度[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗（战斗至少15）：降低对方吸引力、小幅降低稳定度。
+选择魅力（魅力至少8）：小幅夺取对方信众。
+选择悟性（悟性至少8）：小幅减少对方信众、小幅降低对方吸引力。
+选择灵石（灵石至少100）：消耗灵石×100、小幅减少对方信众。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Secret4">
       <DisplayName>密谋</DisplayName>
       <Desc>代理人[NAME]发现{0}在进行食戒。代理人决定去干扰他们。
-[color=#00FF00]食物：减少对方吸引力、信众[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择不作特别安排：提高稳定度。
+选择战斗：提高稳定度、小幅降低我方吸引力。
+选择魅力：提高稳定度。
+选择悟性（悟性至少8）：小幅降低对方吸引力、小幅减少对方信众。
+选择食物：小幅降低对方吸引力、减少对方信众。
+选择灵石：消耗灵石×100、小幅减少对方信众。
+选择木材：小幅提高稳定度、小幅降低我方吸引力。
+选择石材：小幅提高稳定度、小幅降低我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Disp1">
       <DisplayName>受戒</DisplayName>
       <Desc>今天天气晴朗，代理人[NAME]在戒律院，准备进行一次受戒。
-[color=#00FF00]战斗：稳定度[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗：提高稳定度。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Disp2">
       <DisplayName>受戒</DisplayName>
       <Desc>代理人[NAME]见世人夜夜笙歌，乐此不疲，决定举行受戒仪式。
-[color=#00FF00]魅力15：稳定度 吸引力[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择魅力（魅力至少8）：提高稳定度、小幅提高我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Disp3">
       <DisplayName>受戒</DisplayName>
       <Desc>代理人[NAME]见世间朱门酒肉臭，路有冻死骨，决定举行受戒仪式。
-[color=#00FF00]食物(悟性15)：稳定度 影响力[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择食物（悟性至少8）：提高稳定度、小幅提高我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Disp4">
       <DisplayName>受戒</DisplayName>
       <Desc>代理人[NAME]见世间绿林横行，满城戾气，决定举行受戒仪式。
-[color=#00FF00]战斗(悟性15)：稳定度 影响力[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗（战斗至少15）：提高稳定度、小幅提高我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Disp5">
       <DisplayName>受戒</DisplayName>
       <Desc>代理人[NAME]见世间奸盗横行，暗生乱象，决定举行受戒仪式。
-[color=#00FF00]悟性15：稳定度 吸引力
-战斗：稳定度[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择战斗：提高稳定度。
+选择悟性（悟性至少8）：提高稳定度、小幅提高我方吸引力。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_OtherDisp1">
       <DisplayName>受戒</DisplayName>
@@ -216,27 +278,47 @@
     <Text Name="PolicyStory_Drought">
       <DisplayName>赈灾</DisplayName>
       <Desc>代理人[NAME]决定处理一下旱灾。
-[color=#00FF00]食物[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择不作特别安排：小幅增加我方赈灾进度。
+选择魅力：增加我方信众、增加我方赈灾进度。
+选择食物：大幅增加我方赈灾进度。
+选择人才：大幅增加我方赈灾进度。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Flood">
       <DisplayName>赈灾</DisplayName>
       <Desc>代理人[NAME]决定处理一下洪灾。
-[color=#00FF00]石头[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择不作特别安排：小幅增加我方赈灾进度。
+选择魅力：增加我方赈灾进度、增加我方信众。
+选择石材：大幅增加我方赈灾进度。
+选择人才：大幅增加我方赈灾进度。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_Siberia">
       <DisplayName>赈灾</DisplayName>
       <Desc>代理人[NAME]决定处理一下寒潮。
-[color=#00FF00]木头[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择不作特别安排：小幅增加我方赈灾进度。
+选择战斗：小幅增加我方赈灾进度。
+选择魅力：增加我方赈灾进度、增加我方信众。
+选择木材：大幅增加我方赈灾进度。
+选择人才：大幅增加我方赈灾进度。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_EarthQuake">
       <DisplayName>赈灾</DisplayName>
       <Desc>代理人[NAME]决定处理一下地震。
-[color=#00FF00]石头[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【办事方式与结果】
+选择不作特别安排：小幅增加我方赈灾进度。
+选择魅力：增加我方赈灾进度、增加我方信众。
+选择石材：大幅增加我方赈灾进度。
+选择人才：大幅增加我方赈灾进度。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="PolicyStory_God1">
       <DisplayName>展现神迹</DisplayName>
-      <Desc>代理人[NAME]决定让神修弟子展现一下神迹。
-[color=#00FF00]弟子：增加神修弟子信徒[/color]</Desc>
+      <Desc>代理人[NAME]决定让神修弟子展现一下神迹。</Desc>
     </Text>
   </List>
 </Texts>

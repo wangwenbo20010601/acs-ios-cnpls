@@ -7,103 +7,140 @@
     <Text Name="Item_BrownRock" sParam="Item">
       <ThingName>棕石</ThingName>
       <Desc>棕色的岩石，十分常见。
-易燃性：10%
+
+&lt;font color=#B85A28&gt;易燃性：10%
 工具的工作速度系数：1
 武器的攻击速度系数：+0.2
-材料五行属性系数：1
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、[color=#770000]粗糙2[/color]</Desc>
+材料五行属性系数：1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>棕石</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_GrayRock" sParam="Item">
       <ThingName>灰石</ThingName>
       <Desc>灰色的岩石，十分常见。
-易燃性：10%
+
+&lt;font color=#B85A28&gt;易燃性：10%
 工具的工作速度系数：1
 武器的攻击速度系数：+0.2
-材料五行属性系数：1
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、[color=#770000]粗糙2[/color]</Desc>
+材料五行属性系数：1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>灰石</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_Marble" sParam="Item">
       <ThingName>大理石</ThingName>
       <Desc>大理石，常见的石材，纹理比较美观。
-易燃性：10%
+
+&lt;font color=#B85A28&gt;易燃性：10%
 工具的工作速度系数：1
 武器的攻击速度系数：+0.2
-材料五行属性系数：1
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]、[color=#770000]粗糙2[/color]</Desc>
+材料五行属性系数：1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>大理石</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_Jade" sParam="Item">
       <ThingName>玉石</ThingName>
       <Desc>质细而坚硬的石头，有光泽，略透明，十分美观而富有灵性。
-易燃性：10%
-工具的工作速度系数：1.2
+
+&lt;font color=#B85A28&gt;易燃性：10%
 武器的攻击速度系数：+0.2
 材料消耗量倍数：2
-材料五行属性系数：3
-炼宝物理标签：[color=#007700]光滑1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1.2
+材料五行系数：3
+
+炼宝物理标签：光滑1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>玉</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_JadeEssence" sParam="Item">
       <ThingName>玉髓</ThingName>
       <Desc>玉石的精华，质轻而光滑，非常美丽，常用来做高端装饰品，也可入药。
-易燃性：10%
-工具的工作速度系数：2
+
+&lt;font color=#B85A28&gt;易燃性：10%
 武器的攻击速度系数：+0.2
 材料消耗量倍数：2
-材料五行属性系数：5
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#007700]光滑1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：2
+材料五行系数：5
+
+炼宝物理标签：轻盈1、光滑1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>玉髓</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_StoneEssence" sParam="Item">
       <ThingName>石髓</ThingName>
       <Desc>石头的精华，轻盈而坚硬，可用来入药。
-易燃性：10%
-工具的工作速度系数：1.5
+
+&lt;font color=#B85A28&gt;易燃性：10%
 武器的攻击速度系数：+0.2
-材料五行属性系数：3
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]坚硬1[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1.5
+材料五行系数：3
+
+炼宝物理标签：轻盈1、坚硬1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>石髓</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_SkyStone" sParam="Item">
       <ThingName>天柱石</ThingName>
       <Desc>罕见的岩石，传说是天柱之上挖掘出的石块，蕴含磅礴的土属性灵气。
-易燃性：10%
-工具的工作速度系数：1.8
+
+&lt;font color=#B85A28&gt;易燃性：10%
 武器的攻击速度系数：+0.2
-材料五行属性系数：11
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：1.8
+材料五行系数：11
+
+炼宝物理标签：沉重1、圣物-灵&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>天柱石</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_ExtremeJade" sParam="Item">
       <ThingName>千棱神玉</ThingName>
       <Desc>修行界趋之若鹜的珍宝，天然呈现柱状结晶，有超群的灵气适应性。
-易燃性：10%
-工具的工作速度系数：3
+
+&lt;font color=#B85A28&gt;易燃性：10%
 武器的攻击速度系数：+0.2
-材料五行属性系数：12
-炼宝物理标签：[color=#007700]光滑2[/color]、[color=#000077]沉重1[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+
+【材料基础参数】
+工具工作速度系数：3
+材料五行系数：12
+
+炼宝物理标签：光滑2、沉重1、圣物-灵&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>千棱玉</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_LingStone" sParam="Item">
       <ThingName>灵石</ThingName>
-      <Desc>灵气高度凝聚而成的固体，可以服用恢复500点灵气，并在一段时间增强对灵气的亲和（修炼速度加成根本值+0.1，灵气吸收速度倍数+5）。
-易燃性：10%
-工具的工作速度系数：1.4
+      <Desc>灵气高度凝聚而成的固体，可以服用恢复500点灵气，并在一段时间增强对灵气的亲和。
+
+&lt;font color=#B85A28&gt;易燃性：10%
 武器的攻击速度系数：+0.2
-材料五行属性系数：0
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]</Desc>
+
+【服用后的状态】
+修炼速度加成：根本加值+10%
+灵气吸收速度加成：倍率加成+500%
+持续时间：1800游戏秒
+
+【材料基础参数】
+工具工作速度系数：1.4
+材料五行系数：0
+
+炼宝物理标签：沉重1、坚硬1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>灵石</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_LingCrystal" sParam="Item">
       <ThingName>灵晶</ThingName>
-      <Desc>灵气高度凝聚而成的结晶体，如果服用者修为太低，可能导致气海爆裂而死亡。服用可以恢复20000点灵气，并在一段时间大幅增强对灵气的亲和（修炼速度加成根本值+0.2，灵气吸收速度倍数+15）。
+      <Desc>灵气高度凝聚而成的结晶体，如果服用者修为太低，可能导致气海爆裂而死亡。服用可以恢复20000点灵气，并在一段时间大幅增强对灵气的亲和。
 易燃性：10%
-工具的工作速度系数：1.8
 武器的攻击速度系数：+0.2
-材料五行属性系数：0
-炼宝物理标签：[color=#000077]沉重1[/color]、[color=#000077]坚硬2[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【服用后的状态】
+修炼速度加成：根本加值+20%
+灵气吸收速度加成：倍率加成+1500%
+持续时间：9000游戏秒
+
+【材料基础参数】
+工具工作速度系数：1.8
+材料五行系数：0
+
+炼宝物理标签：沉重1、坚硬2、圣物-灵&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>灵晶</Item.BeMaterial.NamePrefix>
     </Text>
   </List>

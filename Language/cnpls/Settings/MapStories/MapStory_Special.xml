@@ -4,345 +4,415 @@
     <Text Name="Secrets_BadFight1">
       <DisplayName>邪派行踪</DisplayName>
       <Desc>[NAME]在[PLACE]附近发现邪派低级弟子的行踪。
-[size=12][color=#007700]帮忙：
-我派不为正派才能帮忙，对方门派好感+5，门派恶名+100，门派声望下限+100，得到修为；如果我方因为某种怪异原因不足炼气期，被偷袭受伤，对方门派好感-50，门派恶名+30，门派声望下限+30
-阻止：
-我派不为邪派才能阻止，对方门派好感-50，门派善名+100，门派声望下限+100，得到法宝，如果我方不足结丹期，受伤；如果我方因为某种怪异原因不足炼气期，失败受伤，对方门派好感-50，门派恶名+30，门派声望下限+30，门派召来敌人
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【帮忙】
+我派不为正派才能帮忙，对方门派好感+5，门派恶名+100，门派声望下限+100，得到修为；如果我方因为某种怪异原因未达到炼气期，被偷袭受伤，对方门派好感-50，门派恶名+30，门派声望下限+30
+
+【阻止】
+我派不为邪派才能阻止，对方门派好感-50，门派善名+100，门派声望下限+100，得到法宝，如果我方不足结丹期，受伤；如果我方因为某种怪异原因未达到炼气期，失败受伤，对方门派好感-50，门派恶名+30，门派声望下限+30，门派召来敌人
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
-      <Selections.0.Tip>练气期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>阻止</Selections.1.Display>
-      <Selections.1.Tip>练气期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>无视</Selections.2.Display>
     </Text>
     <Text Name="Secrets_BadFight2">
       <DisplayName>邪派行踪</DisplayName>
       <Desc>[NAME]在[PLACE]附近发现邪派高级弟子的行踪。
-[size=12][color=#007700]帮忙：
-我派不为正派才能帮忙。如果我方满足结丹期，对方门派好感+5，门派恶名+100，门派声望下限+100，得到修为；如果我方不足结丹期，被偷袭受伤，对方门派好感-50，门派恶名+30，门派声望下限+30
-阻止：
-我派不为邪派才能阻止。如果我方满足结丹期，对方门派好感-100，门派善名+150，门派声望下限+150，得到法宝或秘籍，如果我方不足金丹期，受伤；如果我方不足结丹期，失败受伤，对方门派好感-100，门派召来敌人
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【帮忙】
+我派不为正派才能帮忙。如果我方达到结丹期，对方门派好感+5，门派恶名+100，门派声望下限+100，得到修为；如果我方不足结丹期，被偷袭受伤，对方门派好感-50，门派恶名+30，门派声望下限+30
+
+【阻止】
+我派不为邪派才能阻止。如果我方达到结丹期，对方门派好感-100，门派善名+150，门派声望下限+150，得到法宝或秘籍，如果我方不足金丹期，受伤；如果我方不足结丹期，失败受伤，对方门派好感-100，门派召来敌人
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
-      <Selections.0.Tip>结丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>阻止</Selections.1.Display>
-      <Selections.1.Tip>结丹期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>无视</Selections.2.Display>
     </Text>
     <Text Name="Secrets_BadFight3">
       <DisplayName>邪派行踪</DisplayName>
       <Desc>[NAME]在[PLACE]附近发现邪派长老的行踪。
-[size=12][color=#007700]帮忙：
-我派不为正派才能帮忙。如果我方满足金丹期，对方门派好感+5，门派恶名+150，门派声望下限+150，得到修为；如果我方不足金丹期，被偷袭受伤，对方门派好感-100，门派恶名+50，门派声望下限+50
-阻止：
-我派不为邪派才能阻止。如果我方满足金丹期，对方门派好感-150，门派善名+200，门派声望下限+200，得到法宝、秘籍或神通，如果我方不足元神期，受伤；如果我方不足金丹期，失败受伤，对方门派好感-150，门派召来敌人
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【帮忙】
+我派不为正派才能帮忙。如果我方达到金丹期，对方门派好感+5，门派恶名+150，门派声望下限+150，得到修为；如果我方不足金丹期，被偷袭受伤，对方门派好感-100，门派恶名+50，门派声望下限+50
+
+【阻止】
+我派不为邪派才能阻止。如果我方达到金丹期，对方门派好感-150，门派善名+200，门派声望下限+200，得到法宝、秘籍或神通，如果我方不足元神期，受伤；如果我方不足金丹期，失败受伤，对方门派好感-150，门派召来敌人
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
-      <Selections.0.Tip>金丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>阻止</Selections.1.Display>
-      <Selections.1.Tip>金丹期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>无视</Selections.2.Display>
     </Text>
     <Text Name="Secrets_GoodFight1">
       <DisplayName>正派行踪</DisplayName>
       <Desc>[NAME]在[PLACE]附近发现几名正派低级弟子的行踪。
-[size=12][color=#007700]帮忙：
+
+&lt;font color=#B85A28&gt;【帮忙】
 我派不为邪派才能帮忙，对方门派好感+5，门派善名+50，门派声望下限+50，得到修为
-袭击：
-我派不为正派才能袭击，对方门派好感-100，门派恶名+100，门派声望下限+100，得到法宝，如果我方不足结丹期，受伤；如果我方因为某种怪异原因不足炼气期，失败受伤，对方门派好感-100，门派召来敌人
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【袭击】
+我派不为正派才能袭击，对方门派好感-100，门派恶名+100，门派声望下限+100，得到法宝，如果我方不足结丹期，受伤；如果我方因为某种怪异原因未达到炼气期，失败受伤，对方门派好感-100，门派召来敌人
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
       <Selections.1.Display>袭击</Selections.1.Display>
-      <Selections.1.Tip>练气期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>无视</Selections.2.Display>
     </Text>
     <Text Name="Secrets_GoodFight2">
       <DisplayName>正派行踪</DisplayName>
       <Desc>[NAME]在[PLACE]附近发现几名正派高级弟子的行踪。
-[size=12][color=#007700]帮忙：
+
+&lt;font color=#B85A28&gt;【帮忙】
 我派不为邪派才能帮忙，对方门派好感+5，门派善名+50，门派声望下限+50，得到修为
-袭击：
-我派不为正派才能袭击。如果我方满足结丹期，对方门派好感-150，门派恶名+100，门派声望下限+100，得到法宝或秘籍，如果我方不足金丹期，受伤；如果我方因为某种怪异原因不足结丹期，失败受伤，对方门派好感-150，门派召来敌人
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【袭击】
+我派不为正派才能袭击。如果我方达到结丹期，对方门派好感-150，门派恶名+100，门派声望下限+100，得到法宝或秘籍，如果我方不足金丹期，受伤；如果我方因为某种怪异原因不足结丹期，失败受伤，对方门派好感-150，门派召来敌人
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
       <Selections.1.Display>袭击</Selections.1.Display>
-      <Selections.1.Tip>结丹期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>无视</Selections.2.Display>
     </Text>
     <Text Name="Secrets_GoodFight3">
       <DisplayName>正派行踪</DisplayName>
       <Desc>[NAME]在[PLACE]附近发现几名正派长老的行踪。
-[size=12][color=#007700]帮忙：
+
+&lt;font color=#B85A28&gt;【帮忙】
 我派不为邪派才能帮忙，对方门派好感+5，门派善名+50，门派声望下限+50，得到修为
-袭击：
-我派不为正派才能袭击。如果我方满足金丹期，对方门派好感-200，门派恶名+100，门派声望下限+100，得到法宝、秘籍或神通，如果我方不足元神期，受伤；如果我方因为某种怪异原因不足金丹期，失败受伤，对方门派好感-200，门派召来敌人
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【袭击】
+我派不为正派才能袭击。如果我方达到金丹期，对方门派好感-200，门派恶名+100，门派声望下限+100，得到法宝、秘籍或神通，如果我方不足元神期，受伤；如果我方因为某种怪异原因不足金丹期，失败受伤，对方门派好感-200，门派召来敌人
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>帮忙</Selections.0.Display>
       <Selections.1.Display>袭击</Selections.1.Display>
-      <Selections.1.Tip>金丹期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>无视</Selections.2.Display>
     </Text>
     <Text Name="Secrets_FabaoAppear1">
       <DisplayName>宝物出土</DisplayName>
       <Desc>[NAME]在[PLACE]发现宝物即将出土。
-[size=12][color=#007700]争夺：
-某个门派的好感-15，门派声望+50，得到随机法宝，如果我方不足结丹期，受伤；如果我方因为某种怪异原因不足炼气期，失败受伤，某个门派的好感-15，门派声望-50
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【争夺】
+某个门派的好感-15，门派声望+50，得到随机法宝，如果我方不足结丹期，受伤；如果我方因为某种怪异原因未达到炼气期，失败受伤，某个门派的好感-15，门派声望-50
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>争夺</Selections.0.Display>
-      <Selections.0.Tip>练气期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Secrets_FabaoAppear2">
       <DisplayName>宝物出土</DisplayName>
       <Desc>[NAME]在[PLACE]发现宝物即将出土。
-[size=12][color=#007700]争夺：
-如果我方满足结丹期，某个门派的好感-20，门派声望+100，得到随机法宝，如果我方不足金丹期，受伤；如果我方不足结丹期，失败受伤，某个门派的好感-20，门派声望-100
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【争夺】
+如果我方达到结丹期，某个门派的好感-20，门派声望+100，得到随机法宝，如果我方不足金丹期，受伤；如果我方不足结丹期，失败受伤，某个门派的好感-20，门派声望-100
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>争夺</Selections.0.Display>
-      <Selections.0.Tip>结丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Secrets_FabaoAppear3">
       <DisplayName>宝物出土</DisplayName>
       <Desc>[NAME]在[PLACE]发现前古至宝即将出土。
-[size=12][color=#007700]争夺：
-如果我方满足金丹期，某个门派的好感-25，门派声望+150，得到随机法宝，或者有百分之五的可能得到秘宝灵胎，如果我方不足元神期，受伤；如果我方不足金丹期，失败受伤，某个门派的好感-25，门派声望-150
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【争夺】
+如果我方达到金丹期，某个门派的好感-25，门派声望+150，得到随机法宝，或者有百分之五的可能得到秘宝灵胎，如果我方不足元神期，受伤；如果我方不足金丹期，失败受伤，某个门派的好感-25，门派声望-150
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>争夺</Selections.0.Display>
-      <Selections.0.Tip>金丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无视</Selections.1.Display>
     </Text>
     <Text Name="Secrets_FabaoAppear3_Cold">
       <DisplayName>宝物出土</DisplayName>
       <Desc>[NAME]在[PLACE]发现前古至宝即将出土，受法宝封印破裂的影响，四周陷入冰天雪地的极寒之中，修为稍差根本无法靠近。
-[size=12][color=#007700]如果角色最低极限温度高于-150℃，只能无奈离开
-争夺：
-如果角色满足金丹期，某个门派的好感-25，门派声望+150，得到随机法宝，或者有百分之五的可能得到秘宝灵胎，如果角色不足元神期，受伤；如果角色不足金丹期，失败受伤，某个门派的好感-25，门派声望-150
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+如果角色最低极限温度大于-150℃，只能无奈离开
+
+&lt;font color=#B85A28&gt;【争夺】
+如果角色达到金丹期，某个门派的好感-25，门派声望+150，得到随机法宝，或者有百分之五的可能得到秘宝灵胎，如果角色不足元神期，受伤；如果角色不足金丹期，失败受伤，某个门派的好感-25，门派声望-150
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>争夺</Selections.0.Display>
-      <Selections.0.Tip>金丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无奈离开</Selections.1.Display>
       <Selections.2.Display>离开</Selections.2.Display>
     </Text>
     <Text Name="Secrets_FabaoAppear3_Hot">
       <DisplayName>宝物出土</DisplayName>
       <Desc>[NAME]在[PLACE]发现前古至宝即将出土，受法宝封印破裂的影响，四周化为炽热炎狱绝地，修为稍差根本无法靠近。
-[size=12][color=#007700]如果角色最高极限温度低于500℃，只能无奈离开
-争夺：
-如果角色满足金丹期，某个门派的好感-25，门派声望+150，得到随机法宝，或者有百分之五的可能得到秘宝灵胎，如果角色不足元神期，受伤；如果角色不足金丹期，失败受伤，某个门派的好感-25，门派声望-150
-无视：
-直接离开，什么也不会发生[/color][/size]</Desc>
+如果角色最高极限温度低于500℃，只能无奈离开
+
+&lt;font color=#B85A28&gt;【争夺】
+如果角色达到金丹期，某个门派的好感-25，门派声望+150，得到随机法宝，或者有百分之五的可能得到秘宝灵胎，如果角色不足元神期，受伤；如果角色不足金丹期，失败受伤，某个门派的好感-25，门派声望-150
+
+【无视】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>争夺</Selections.0.Display>
-      <Selections.0.Tip>金丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无奈离开</Selections.1.Display>
       <Selections.2.Display>离开</Selections.2.Display>
     </Text>
     <Text Name="Secrets_DongFuAppear">
       <DisplayName>仙家洞府</DisplayName>
       <Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。
-[size=12][color=#007700]入内寻宝：
+
+&lt;font color=#B85A28&gt;【入内寻宝】
 如果机缘低于7，则有可能触发禁法受伤，一无所获；如果机缘低于4，则必定触发禁法受伤，一无所获；如果成功寻宝，则得到法宝、秘籍、神通、丹药或珍贵材料
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>入内寻宝</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_DongFuAppear_Cold">
       <DisplayName>仙家洞府</DisplayName>
       <Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。只是洞府有禁法守护，其内严寒笼罩，无力抵抗者入内必死。
-[size=12][color=#007700]如果角色最低极限温度高于-150℃，只能无奈离开
-入内寻宝：
+
+&lt;font color=#B85A28&gt;如果角色最低极限温度大于-150℃，只能无奈离开
+
+【入内寻宝】
 如果机缘低于7，则有可能触发禁法受伤，一无所获；如果机缘低于4，则必定触发禁法受伤，一无所获；如果成功寻宝，则得到法宝、秘籍、神通、丹药或珍贵材料
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>入内寻宝</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无奈离开</Selections.1.Display>
       <Selections.2.Display>离开</Selections.2.Display>
     </Text>
     <Text Name="Secrets_DongFuAppear_Hot">
       <DisplayName>仙家洞府</DisplayName>
       <Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。只是洞府有禁法守护，其内真火遍布，无力抵抗者入内必死。
-[size=12][color=#007700]如果角色最高极限温度低于500℃，只能无奈离开
-入内寻宝：
+
+&lt;font color=#B85A28&gt;如果角色最高极限温度低于500℃，只能无奈离开
+
+【入内寻宝】
 如果机缘低于7，则有可能触发禁法受伤，一无所获；如果机缘低于4，则必定触发禁法受伤，一无所获；如果成功寻宝，则得到法宝、秘籍、神通、丹药或珍贵材料
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>入内寻宝</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无奈离开</Selections.1.Display>
       <Selections.2.Display>离开</Selections.2.Display>
     </Text>
     <Text Name="Secrets_DongFuAppear_Manual">
       <DisplayName>仙家洞府</DisplayName>
       <Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。洞府主人为炼器宗师，其中利用炼器之术设立无数机关禁法，如果不精炼器之道，寸步难行。
-[size=12][color=#007700]入内寻宝：
-如果炼器技能等级低于10，则必定重伤，一无所获；如果炼器技能等级高于10，但低于15，可能受伤，一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼器技能等级高于15，可能一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼器技能等级高于26，必定成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【入内寻宝】
+如果炼器技能等级低于10，则必定重伤，一无所获；如果炼器技能等级大于10，但低于15，可能受伤，一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼器技能等级大于15，可能一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼器技能等级大于26，必定成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>入内寻宝</Selections.0.Display>
-      <Selections.0.Tip>炼器</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_DongFuAppear_Medicine">
       <DisplayName>仙家洞府</DisplayName>
       <Desc>[NAME]在[PLACE]发现一座上古仙人的洞府重新现世，其中收藏有不少珍贵的宝物。洞府主人为炼丹宗师，其中利用炼丹之术设立无数机关禁法，如果不精炼丹之道，寸步难行。
-[size=12][color=#007700]入内寻宝：
-如果炼丹技能等级低于10，则必定重伤，一无所获；如果炼丹技能等级高于10，但低于15，可能受伤，一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼丹技能等级高于15，可能一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼丹技能等级高于26，必定成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【入内寻宝】
+如果炼丹技能等级低于10，则必定重伤，一无所获；如果炼丹技能等级大于10，但低于15，可能受伤，一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼丹技能等级大于15，可能一无所获，可能成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料；如果炼丹技能等级大于26，必定成功寻宝，得到法宝、秘籍、神通、丹药或珍贵材料
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>入内寻宝</Selections.0.Display>
-      <Selections.0.Tip>炼丹</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Esoterica1">
       <DisplayName>古书踪迹</DisplayName>
       <Desc>[NAME]来到[PLACE]，发现已经有很多修行者来此寻觅古书踪迹。
-[size=12][color=#007700]演算天机：
-角色已经习得神通周天神算或者大衍神算才能演算天机。如果角色机缘高于4，则必定得到古书；如果角色机缘高于1，但低于4，则可能得到古书；如果角色机缘低于1，则不可能得到古书
-四面搜索：
-不如演算天机。如果角色机缘高于9，则必定得到古书；如果角色机缘高于5，但低于9，则可能得到古书；如果角色机缘低于5，则不可能得到古书
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【演算天机】
+角色已经习得神通周天神算或者大衍神算才能演算天机。如果角色机缘大于4，则必定得到古书；如果角色机缘大于1，但低于4，则可能得到古书；如果角色机缘低于1，则不可能得到古书
+
+【四面搜索】
+不如演算天机。如果角色机缘大于9，则必定得到古书；如果角色机缘大于5，但低于9，则可能得到古书；如果角色机缘低于5，则不可能得到古书
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>演算天机</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>四面搜索</Selections.1.Display>
-      <Selections.1.Tip>机缘</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>离开</Selections.2.Display>
     </Text>
     <Text Name="Secrets_Esoterica2">
       <DisplayName>秘籍出土</DisplayName>
       <Desc>[NAME]来到[PLACE]，发现众人已经为了争夺秘籍而大打出手。
-[size=12][color=#007700]力压群雄：
-如果角色满足金丹期，得到秘籍，如果角色不足元神期，受伤；如果角色不足金丹期，失败，受伤
-伺机夺取：
-如果角色机缘高于8，必定得到秘籍；如果角色机缘高于3，但低于8，可能得到秘籍，可能被围攻受伤一无所获；如果角色机缘低于3，必定被围攻受伤，一无所获
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【力压群雄】
+如果角色达到金丹期，得到秘籍，如果角色不足元神期，受伤；如果角色不足金丹期，失败，受伤
+
+【伺机夺取】
+如果角色机缘大于8，必定得到秘籍；如果角色机缘大于3，但低于8，可能得到秘籍，可能被围攻受伤一无所获；如果角色机缘低于3，必定被围攻受伤，一无所获
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>力压群雄</Selections.0.Display>
-      <Selections.0.Tip>金丹期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>伺机夺取</Selections.1.Display>
-      <Selections.1.Tip>机缘</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>离开</Selections.2.Display>
     </Text>
     <Text Name="Secrets_Magic">
       <DisplayName>神通现世</DisplayName>
       <Desc>[NAME]来到[PLACE]，发现刚刚出土的龙崖石刻附近已经聚集了不少修行者。
-[size=12][color=#007700]静坐参悟：
-如果角色悟性高于9，则必定得到秘籍；如果角色悟性高于5，但低于9，则可能得到秘籍；如果角色悟性低于5，则必定一无所获
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;静坐
+
+【参悟】
+如果角色悟性大于9，则必定得到秘籍；如果角色悟性大于5，但低于9，则可能得到秘籍；如果角色悟性低于5，则必定一无所获
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>静坐参悟</Selections.0.Display>
-      <Selections.0.Tip>悟性</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Magic_Cold">
       <DisplayName>神通现世</DisplayName>
       <Desc>[NAME]来到[PLACE]，发现刚刚出土的龙崖石刻附近已经聚集了不少修行者。只是受天地气机干涉，石刻附近陷入天寒地冻的环境中。
-[size=12][color=#007700]如果角色最低极限温度高于-150℃，只能无奈离开
-静坐参悟：
-如果角色悟性高于9，则必定得到秘籍；如果角色悟性高于5，但低于9，则可能得到秘籍；如果角色悟性低于5，则必定一无所获
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色最低极限温度大于-150℃，只能无奈离开
+静坐
+
+【参悟】
+如果角色悟性大于9，则必定得到秘籍；如果角色悟性大于5，但低于9，则可能得到秘籍；如果角色悟性低于5，则必定一无所获
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>静坐参悟</Selections.0.Display>
-      <Selections.0.Tip>悟性</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无奈离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Magic_Hot">
       <DisplayName>神通现世</DisplayName>
       <Desc>[NAME]来到[PLACE]，发现刚刚出土的龙崖石刻附近已经聚集了不少修行者。只是受天地气机干涉，石刻附近被真火包围，炽热难耐。
-[size=12][color=#007700]如果角色最高极限温度低于500℃，只能无奈离开
-静坐参悟：
-如果角色悟性高于9，则必定得到秘籍；如果角色悟性高于5，但低于9，则可能得到秘籍；如果角色悟性低于5，则必定一无所获
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色最高极限温度低于500℃，只能无奈离开
+静坐
+
+【参悟】
+如果角色悟性大于9，则必定得到秘籍；如果角色悟性大于5，但低于9，则可能得到秘籍；如果角色悟性低于5，则必定一无所获
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>静坐参悟</Selections.0.Display>
-      <Selections.0.Tip>悟性</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>无奈离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Baozang_EX1">
       <DisplayName>虫谷秘闻</DisplayName>
       <Desc>《御风子游记：卷六》中有记载，当年混元祖师自创北斗洞心劫，名震天下。其晚年于南荒虫谷受魔道六派围攻而失踪，其随身至宝也因此失落于虫谷之中。[NAME]按图索骥，来到虫谷，希望能有所收获。
-[size=12][color=#007700]如果角色功法为《北斗洞心劫法》，得到法宝-洞心，否则一无所获[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色功法为《北斗洞心劫法》，得到法宝-洞心，否则一无所获&lt;/font&gt;</Desc>
       <Selections.0.Display>搜索</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Baozang_EX2">
       <DisplayName>毒龙秘宝</DisplayName>
       <Desc>从《拾遗录：下册》中得知一项无人知道的太古秘闻：合欢岛乃是太古祖龙飞升后遗蜕所化，毒龙潭正是祖龙紫府所化。如若传闻是真，潭中说不定会有什么珍奇之物，值得一探。
-[size=12][color=#007700]如果角色为龙血者，则觉醒龙之血脉（根骨提高2成，神识提高2成，灵气最大值根本倍数+0.25），得到法宝-龙珠，否则一无所获。整个门派只有一名龙血者有机会觉醒，觉醒后其他龙血者来此不再能觉醒[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色为龙血者，则觉醒龙之血脉（根骨提高2成，神识提高2成，灵气最大值根本倍数+0.25），得到法宝-龙珠，否则一无所获。整个门派只有一名龙血者有机会觉醒，觉醒后其他龙血者来此不再能觉醒&lt;/font&gt;</Desc>
       <Selections.0.Display>搜索</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Baozang_EX3">
       <DisplayName>医仙内府</DisplayName>
       <Desc>[NAME]想起之前从《御风子游记：卷一》中获得的消息，说炼丹峰医仙洞府遗迹之下还有一方神秘内府，不知真假。于是决定探索一番。
-[size=12][color=#007700]如果角色炼丹技能等级不低于20，得到丹方《造化灵感方》，得到造化神丹×3，再造金丹×3，乾元避劫丹×3，否则一无所获[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色炼丹技能等级至少20，得到丹方《造化灵感方》，得到造化神丹×3，再造金丹×3，乾元避劫丹×3，否则一无所获&lt;/font&gt;</Desc>
       <Selections.0.Display>探索</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Baozang_EX4">
       <DisplayName>火穴探宝</DisplayName>
       <Desc>[NAME]想起之前从《云笈秘录：大漠篇》中获得的消息，说大漠乃是由于太古时代，一枚陨星坠落大地而生成。昔日陨星坠落之地，后世称之为火穴。若传闻是真，火穴深处应当有一些珍贵的材料才是，值得探索一番。
-[size=12][color=#007700]如果角色最高极限温度高于900℃，得到星髓×12，朱果×7，否则一无所获[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色最高极限温度大于900℃，得到星髓×12，朱果×7，否则一无所获&lt;/font&gt;</Desc>
       <Selections.0.Display>探索</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Baozang_EX5">
       <DisplayName>天池藏宝</DisplayName>
       <Desc>依照《拾遗录：上册》所言，五莲山天池之下有一座昔日神农帝的闭关修行的洞府。[NAME]决定去探索一番。
-[size=12][color=#007700]如果角色机缘与悟性均高于6，得到琅琊果×3，木枯藤×3，五色金莲×3，朱果×3，赭黄精×3，否则一无所获。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色机缘与悟性均大于6，得到琅琊果×3，木枯藤×3，五色金莲×3，朱果×3，赭黄精×3，否则一无所获。&lt;/font&gt;</Desc>
       <Selections.0.Display>探索</Selections.0.Display>
-      <Selections.0.Tip>机缘/悟性</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_Baozang_EX6">
       <DisplayName>天魔遗骸</DisplayName>
       <Desc>依照《御风子游记：卷二》所言，黑山之下千棘林中曾经封印有一头天魔。只要按照秘法就可以沟通天魔，获取一门魔道神通。
-[size=12][color=#007700]习得邪法天魔化身术[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;习得邪法天魔化身术&lt;/font&gt;</Desc>
       <Selections.0.Display>沟通天魔</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_DongFuAppearEX">
       <DisplayName>太一遗迹</DisplayName>
       <Desc>[NAME]观察许久，发现确实没有敌人的踪迹，这才小心翼翼的潜入太一门。
-[size=12][color=#007700]藏经阁：
+
+&lt;font color=#B85A28&gt;【藏经阁】
 得到功法《北斗洞心劫法》《长生六道轮回经》《太和十六洞天》《三阳三昧丙丁炼火诀》《葵花炼神大法》，得到丹方《避劫仙方》
-四处搜寻：
-开启主线剧情[/color][/size]</Desc>
+
+【四处搜寻】
+开启主线剧情&lt;/font&gt;</Desc>
       <Selections.0.Display>藏经阁</Selections.0.Display>
       <Selections.1.Display>四处搜寻</Selections.1.Display>
       <Selections.2.Display>神秘来客</Selections.2.Display>
     </Text>
     <Text Name="Secrets_DongFuAppearEX_FIX">
       <DisplayName>重回太一剧情回放及说明</DisplayName>
-      <Desc>    由于本次更新新增剧情系统，此处对错过的剧情进行回放说明。\n    在灭门之夜发生后数月，你在重回太一查看时获得了太一门五峰传承。然而就在进一步调查时，一道神秘的身影从天而降。一看之下，竟然好像是栖霞洞天的长老月清愁！她此时出现在此处绝非寻常，应当知道些什么。\n    另外，由于剧情系统不可避免的涉及时限性，超过700天的老档将错过重要线索，因此无法获得完整的剧情体验。对此感到抱歉。</Desc>
+      <Desc>由于本次更新新增剧情系统，此处对错过的剧情进行回放说明。
+在灭门之夜发生后数月，你在重回太一查看时获得了太一门五峰传承。然而就在进一步调查时，一道神秘的身影从天而降。一看之下，竟然好像是栖霞洞天的长老月清愁！她此时出现在此处绝非寻常，应当知道些什么。
+另外，由于剧情系统不可避免的涉及时限性，超过700天的老档将错过重要线索，因此无法获得完整的剧情体验。对此感到抱歉。</Desc>
       <Selections.0.Display>知道了</Selections.0.Display>
     </Text>
     <Text Name="Secrets_NanPing1">
       <DisplayName>石匣再现</DisplayName>
       <Desc>[NAME]来到南屏村，向村人打探了猎户张二娃的住处。
-[size=12][color=#007700]索要石匣：
-如果角色魅力大于5，得到石匣，门派声望+80；如果角色魅力低于5，只得到石匣[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【索要石匣】
+如果角色魅力大于5，得到石匣，门派声望+80；如果角色魅力低于5，只得到石匣&lt;/font&gt;</Desc>
       <Selections.0.Display>索要石匣</Selections.0.Display>
-      <Selections.0.Tip>魅力</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
     </Text>
     <Text Name="Secrets_XianJianLing1">
       <DisplayName>仙剑令</DisplayName>
       <Desc>[NAME]为仙剑令之事来到蜀山。
-[size=12][color=#007700]询问细节：
-获知秘闻魔教行踪[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【询问细节】
+获知秘闻魔教行踪&lt;/font&gt;</Desc>
       <Selections.0.Display>询问细节</Selections.0.Display>
       <Selections.1.Display>回报蜀山</Selections.1.Display>
       <Selections.2.Display>隐瞒实情</Selections.2.Display>
@@ -352,27 +422,35 @@
     <Text Name="Secrets_XianJianLing2">
       <DisplayName>魔教行踪</DisplayName>
       <Desc>[NAME]一路追踪，顺利在边境追到了那名千魂教弟子。千里逃亡，此人早已油尽灯枯无力抵抗。 只是向[NAME]恳求，愿以千魂教秘法换取一条生路。
-[size=12][color=#007700]放他离去：
+
+&lt;font color=#B85A28&gt;【放他离去】
 得到秘籍《搜魂大法》，对弥留中的角色使用，有一定的概率得到他的功法秘籍或者其他知识，代价是增加1天谴值，增加20门派恶名，增加20门派声望下限。
-除恶务尽：
-杀死对方，之后可以返回青莲剑宗，回报蜀山，青莲剑宗好感+150，门派善名+300，门派声望下限+300，得到法宝-指玄剑，青莲剑宗人情+2[/color][/size]</Desc>
+
+【除恶务尽】
+杀死对方，之后可以返回青莲剑宗，回报蜀山，青莲剑宗好感+150，门派善名+300，门派声望下限+300，得到法宝-指玄剑，青莲剑宗人情+2&lt;/font&gt;</Desc>
       <Selections.0.Display>放他离去</Selections.0.Display>
       <Selections.1.Display>除恶务尽</Selections.1.Display>
     </Text>
     <Text Name="Secrets_KunLunFaHui">
       <DisplayName>昆仑法会</DisplayName>
       <Desc>[NAME]赶到昆仑山，发现法会已经开启。只见群仙汇集，气象万千。法会只有金丹期以上的修为才有资格参与，共分五场，优胜者可挑选玉虚宫中仙家传承一道。[NAME]心中犹豫，要参加哪一场呢？
-[size=12][color=#007700]角色满足金丹期才能参加，否则只能观摩，得到修为，有可能得到随机秘籍，机缘越高越容易得到秘籍
-主峰论道：
+
+&lt;font color=#B85A28&gt;角色达到金丹期才能参加，否则只能观摩，得到修为，有可能得到随机秘籍，机缘越高越容易得到秘籍
+
+【主峰论道】
 悟性、机缘、境界越高，越可能获胜。悟性与机缘之和为14且初进金丹时，概率为5%；每点额外的悟性或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《玉清仙法》
-龙穴炼宝：
+
+【龙穴炼宝】
 炼器技能等级、机缘、境界越高，越可能获胜。炼器技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的炼器技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《己寅九冲多宝真解》
-瑶池丹会：
+
+【瑶池丹会】
 炼丹技能等级、机缘、境界越高，越可能获胜。炼丹技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的炼丹技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《九转金丹直指》
-赤楼斗剑：
+
+【赤楼斗剑】
 御器技能等级、机缘、境界越高，越可能获胜。御器技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的御器技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《七杀剑诀》
-幽墟斗法：
-术法技能等级、机缘、境界越高，越可能获胜。术法技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的术法技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《太上忘情道》[/color][/size]</Desc>
+
+【幽墟斗法】
+术法技能等级、机缘、境界越高，越可能获胜。术法技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的术法技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《太上忘情道》&lt;/font&gt;</Desc>
       <Selections.0.Display>主峰论道</Selections.0.Display>
       <Selections.1.Display>龙穴炼宝</Selections.1.Display>
       <Selections.2.Display>瑶池丹会</Selections.2.Display>
@@ -383,166 +461,201 @@
     <Text Name="Secrets_KunLunFaHui1">
       <DisplayName>主峰论道</DisplayName>
       <Desc>[NAME]来到昆仑主峰，此地乃是昆仑法会的主场，众多高人将在此登台论道。依照每年惯例，论道获胜者将获取《玉清仙法》的真卷传承。
-[size=12][color=#007700]悟性、机缘、境界越高，越可能获胜。悟性与机缘之和为14且初进金丹时，概率为5%；每点额外的悟性或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《玉清仙法》
+
+&lt;font color=#B85A28&gt;悟性、机缘、境界越高，越可能获胜。悟性与机缘之和为14且初进金丹时，概率为5%；每点额外的悟性或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《玉清仙法》
 如果奖品中的功法已经拥有，则换成一枚天道神丹
-金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值[/color][/size]</Desc>
+金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值&lt;/font&gt;</Desc>
       <Selections.0.Display>参与论道</Selections.0.Display>
-      <Selections.0.Tip>悟性/机缘/境界</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>参与论道</Selections.1.Display>
-      <Selections.1.Tip>悟性/机缘/境界</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>观摩学习</Selections.2.Display>
-      <Selections.2.Tip>悟性/机缘</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>返回入口</Selections.3.Display>
     </Text>
     <Text Name="Secrets_KunLunFaHui2">
       <DisplayName>龙穴炼宝</DisplayName>
       <Desc>[NAME]来到龙穴，众多高人将在此各展绝技，炼宝斗技。依照每年惯例，获胜者将获取《己寅九冲多宝真解》的真卷传承。
-[size=12][color=#007700]炼器技能等级、机缘、境界越高，越可能获胜。炼器技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的炼器技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《己寅九冲多宝真解》
+
+&lt;font color=#B85A28&gt;炼器技能等级、机缘、境界越高，越可能获胜。炼器技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的炼器技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《己寅九冲多宝真解》
 如果奖品中的功法已经拥有，则换成一枚天道神丹
-金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值[/color][/color][/size]</Desc>
+金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值&lt;/font&gt;</Desc>
       <Selections.0.Display>参与炼宝</Selections.0.Display>
-      <Selections.0.Tip>炼器/机缘/境界</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>参与炼宝</Selections.1.Display>
-      <Selections.1.Tip>炼器/机缘/境界</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>观摩学习</Selections.2.Display>
-      <Selections.2.Tip>悟性/机缘</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>离开论道之所</Selections.3.Display>
     </Text>
     <Text Name="Secrets_KunLunFaHui3">
       <DisplayName>瑶池丹会</DisplayName>
       <Desc>[NAME]来到瑶池，众多高人将在此各展妙术，采药炼丹。依照每年惯例，获胜者将获取《九转金丹直指》的真卷传承。
-[size=12][color=#007700]炼丹技能等级、机缘、境界越高，越可能获胜。炼丹技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的炼丹技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《九转金丹直指》
+
+&lt;font color=#B85A28&gt;炼丹技能等级、机缘、境界越高，越可能获胜。炼丹技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的炼丹技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《九转金丹直指》
 如果奖品中的功法已经拥有，则换成一枚天道神丹
-金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值[/color][/color][/size]</Desc>
+金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值&lt;/font&gt;</Desc>
       <Selections.0.Display>参与丹会</Selections.0.Display>
-      <Selections.0.Tip>炼丹/机缘/境界</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>参与丹会</Selections.1.Display>
-      <Selections.1.Tip>炼丹/机缘/境界</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>观摩学习</Selections.2.Display>
-      <Selections.2.Tip>悟性/机缘</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>返回入口</Selections.3.Display>
     </Text>
     <Text Name="Secrets_KunLunFaHui4">
       <DisplayName>赤楼斗剑</DisplayName>
       <Desc>[NAME]来到赤楼之巅，众多高人将在此各展剑术格杀争锋。依照每年惯例，获胜者将获取《七杀剑诀》的真卷传承。
-[size=12][color=#007700]御器技能等级、机缘、境界越高，越可能获胜。御器技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的御器技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《七杀剑诀》
+
+&lt;font color=#B85A28&gt;御器技能等级、机缘、境界越高，越可能获胜。御器技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的御器技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《七杀剑诀》
 如果奖品中的功法已经拥有，则换成一枚天道神丹
-金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值[/color][/color][/size]</Desc>
+金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值&lt;/font&gt;</Desc>
       <Selections.0.Display>参与斗剑</Selections.0.Display>
-      <Selections.0.Tip>御器/机缘/境界</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>参与斗剑</Selections.1.Display>
-      <Selections.1.Tip>御器/机缘/境界</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>观摩学习</Selections.2.Display>
-      <Selections.2.Tip>悟性/机缘</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>返回入口</Selections.3.Display>
     </Text>
     <Text Name="Secrets_KunLunFaHui5">
       <DisplayName>幽墟斗法</DisplayName>
       <Desc>[NAME]来到幽墟之下，众多高人将在此各展秘法争雄。依照每年惯例，获胜者将获取《太上忘情道》的真卷传承。
-[size=12][color=#007700]术法技能等级、机缘、境界越高，越可能获胜。术法技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的术法技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《太上忘情道》
+
+&lt;font color=#B85A28&gt;术法技能等级、机缘、境界越高，越可能获胜。术法技能等级与机缘之和为23且初进金丹时，概率为5%；每点额外的术法技能等级或机缘增加5%概率，境界加成影响也很大，元神期至少增加30%概率。奖品为披风和《太上忘情道》
 如果奖品中的功法已经拥有，则换成一枚天道神丹
-金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值[/color][/color][/size]</Desc>
+金丹期角色取胜，门派声望+2000；元神期角色取胜，门派声望+500；未能取胜，门派声望+100，得到参悟值&lt;/font&gt;</Desc>
       <Selections.0.Display>参与斗法</Selections.0.Display>
-      <Selections.0.Tip>术法/机缘/境界</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>参与斗法</Selections.1.Display>
-      <Selections.1.Tip>术法/机缘/境界</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>观摩学习</Selections.2.Display>
-      <Selections.2.Tip>悟性/机缘</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>返回入口</Selections.3.Display>
     </Text>
     <Text Name="Secrets_GuangShouMenTu">
       <DisplayName>仙缘大会</DisplayName>
       <Desc>修行界一年一度的仙缘会开启，各大派齐聚[PLACE]，招收有资质的弟子。一时间天下有志求仙问道之英才汇聚于此。[NAME]奉门派之命来次招收仙缘。
-[size=12][color=#007700]门派声望越高，招揽来的凡人越多[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;门派声望越高，招揽来的凡人越多&lt;/font&gt;</Desc>
       <Selections.0.Display>招收弟子</Selections.0.Display>
-      <Selections.0.Tip>门派声望/修为/魅力/处世</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开仙缘大会</Selections.1.Display>
     </Text>
     <Text Name="Secrets_XieDiLing">
       <DisplayName>邪帝陵</DisplayName>
       <Desc>邪帝陵寝开启。此处已有诸多修行者汇聚于此。
-[size=12][color=#007700]无论机缘如何，习得诡术他化自在大法
-如果角色机缘高于3，得到珍贵材料；如果角色机缘高于5，得到珍贵材料和丹药；如果角色机缘高于7，得到珍贵材料、丹药和法宝[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;无论机缘如何，习得诡术他化自在大法
+如果角色机缘大于3，得到珍贵材料；如果角色机缘大于5，得到珍贵材料和丹药；如果角色机缘大于7，得到珍贵材料、丹药和法宝&lt;/font&gt;</Desc>
       <Selections.0.Display>入内寻宝</Selections.0.Display>
-      <Selections.0.Tip>机缘</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开邪帝陵</Selections.1.Display>
     </Text>
     <Text Name="Secrets_YuJingTan">
       <DisplayName>金匣开启</DisplayName>
-      <Desc>[NAME]赶到玉晶潭时，玉晶潭之中水如煮沸，金光四溢。未过半日，只听一声震响，潭水如玉龙四散，其中涌出无数流光四散飞射远去。其中有几道光芒异常显眼。
-[size=12][color=#007700]错过机会或未能成功取得宝物，则永远再无第二次机会
-要求历练飞行速度高于24百里/息，或者角色达到元神期（但会受伤），否则有可能失败
+      <Desc>[NAME]赶到玉晶潭，准备追逐金匣中飞出的宝物。
+
+&lt;font color=#B85A28&gt;【先看抢宝条件】
+历练飞行速度达到24百里／息：普通奖励分支直接抢到。
+速度达到12、但不足24：先看机缘能否通过4～11的随机检查；没通过时，境界层级达到10可强取，但会受伤；境界不足则失败并重伤。
+速度低于12：普通分支追不上，单靠元神修为也不能补救。
+
+【一次只选一项】
+选择后本次秘闻结束。先挑好奖励再出发，关注秘闻剩余时间。
+
+【按奖励选择】
 追逐一方符文环绕的书匣：符书《三洞玉函》（洞神符、洞玄符、洞真符）《五炁神符经》（分影遁空符、五方灵宝符、万化承丹符、天心符、宁心符）《与帝符文书》（太阳符、太阴符、文昌符、武昌符、神勤符、天工符、丰饶符、药王符），丹方《五帝药典》（庚金万化丹、碧春丹、天一承气散、火真丹、定坤丹、五极灵丹、碧血丹青）《夺天书》（通天丸、纳地丸、逸仙丸、明通丸、神佑丸、五毒五蕴五炁神丹）
 追逐五柄螺旋交缠的飞剑：法宝-金鳌剑，法宝-碧蜈剑，法宝-黑螭剑，法宝-火凰剑，法宝-土麟剑
 追逐一个黑白轮转的圆环：法宝-混沌琢
 追逐六颗紫光流转的丹药：造化神丹×6
-追逐一朵冤魂四溢的黑云：幽珀×81[/color][/size]</Desc>
+追逐一朵冤魂四溢的黑云：幽珀×81&lt;/font&gt;</Desc>
       <Selections.0.Display>追逐一方符文环绕的书匣</Selections.0.Display>
-      <Selections.0.Tip>飞行速度\机缘\元神期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>追逐五柄螺旋交缠的飞剑</Selections.1.Display>
-      <Selections.1.Tip>飞行速度\机缘\元神期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>追逐一个黑白轮转的圆环</Selections.2.Display>
-      <Selections.2.Tip>飞行速度\机缘\元神期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>追逐六颗紫光流转的丹药</Selections.3.Display>
-      <Selections.3.Tip>飞行速度\机缘\元神期</Selections.3.Tip>
+      <Selections.3.Tip><![CDATA[]]></Selections.3.Tip>
       <Selections.4.Display>追逐一朵冤魂四溢的黑云</Selections.4.Display>
-      <Selections.4.Tip>飞行速度\机缘\元神期</Selections.4.Tip>
+      <Selections.4.Tip><![CDATA[]]></Selections.4.Tip>
       <Selections.5.Display>离开此地</Selections.5.Display>
     </Text>
     <Text Name="Secrets_YuJingTan1">
       <DisplayName>金匣开启</DisplayName>
-      <Desc>[NAME]赶到玉晶潭时，玉晶潭之中水如煮沸，金光四溢。未过半日，只听一声震响，潭水如玉龙四散，其中涌出无数流光四散飞射远去。其中有几道光芒异常显眼。
-[size=12][color=#007700]错过机会或未能成功取得宝物，则永远再无第二次机会
-要求历练飞行速度高于24百里/息，或者角色达到元神期（但会受伤），否则有可能失败
+      <Desc>[NAME]赶到玉晶潭，准备追逐金匣中飞出的宝物。
+
+&lt;font color=#B85A28&gt;【先看抢宝条件】
+历练飞行速度达到24百里／息：普通奖励分支直接抢到。
+速度达到12、但不足24：先看机缘能否通过4～11的随机检查；没通过时，境界层级达到10可强取，但会受伤；境界不足则失败并重伤。
+速度低于12：普通分支追不上，单靠元神修为也不能补救。
+
+【一次只选一项】
+选择后本次秘闻结束。先挑好奖励再出发，关注秘闻剩余时间。
+
+【按奖励选择】
 追逐一个铭刻八卦的玉匣：阵图《河洛先天神阵：总纲》《河洛先天神阵魔帝真解》
 追逐一瓶元神气息浓烈的丹药：盘古元神丹×4，裂神丹×13，造化同心丹×6
-追逐几本邪气冲天的秘籍：秘宝图纸《百毒真经残卷》（五毒诛仙剑、代身珠、十二煞神魔灵砂）《修罗血河宝录残卷》（天狼钉、天魔化血神刀、饮魂珠）《星河遗录》（吸星神梭、吞灵神剪）[/color][/size]</Desc>
+追逐几本邪气冲天的秘籍：秘宝图纸《百毒真经残卷》（五毒诛仙剑、代身珠、十二煞神魔灵砂）《修罗血河宝录残卷》（天狼钉、天魔化血神刀、饮魂珠）《星河遗录》（吸星神梭、吞灵神剪）&lt;/font&gt;</Desc>
       <Selections.0.Display>追逐一个铭刻八卦的玉匣</Selections.0.Display>
-      <Selections.0.Tip>飞行速度\机缘\元神期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>追逐一瓶元神气息浓烈的丹药</Selections.1.Display>
-      <Selections.1.Tip>飞行速度\机缘\元神期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>追逐几本邪气冲天的秘籍</Selections.2.Display>
-      <Selections.2.Tip>飞行速度\机缘\元神期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>离开此地</Selections.3.Display>
     </Text>
     <Text Name="Secrets_YuJingTan2">
       <DisplayName>金匣开启</DisplayName>
-      <Desc>[NAME]赶到玉晶潭时，玉晶潭之中水如煮沸，金光四溢。未过半日，只听一声震响，潭水如玉龙四散，其中涌出无数流光四散飞射远去。其中有几道光芒异常显眼。
-[size=12][color=#007700]错过机会或未能成功取得宝物，则永远再无第二次机会
-要求历练飞行速度高于24百里/息，或者角色达到元神期（但会受伤），否则有可能失败
+      <Desc>[NAME]赶到玉晶潭，准备追逐金匣中飞出的宝物。
+
+&lt;font color=#B85A28&gt;【先看抢宝条件】
+历练飞行速度达到24百里／息：普通奖励分支直接抢到。
+速度达到12、但不足24：先看机缘能否通过4～11的随机检查；没通过时，境界层级达到10可强取，但会受伤；境界不足则失败并重伤。
+速度低于12：普通分支追不上，单靠元神修为也不能补救。
+
+【一次只选一项】
+选择后本次秘闻结束。先挑好奖励再出发，关注秘闻剩余时间。
+“金匣残卷”是例外：需要已完成相应主线前置，且飞行速度必须大于12。
+
+【按奖励选择】
 追逐一本神光萦绕的书册：神道修行功法《九天应元雷声普化玉书》《诸天八部成就法》《幽冥十方太乙救苦经》
 追逐三块凶煞逼人的金属：神道修行护法栖身物贪狼星髓、破军星髓、七杀星髓
 追逐一捆气息古朴的卷轴：神道修行神国建筑图纸《神迹残卷：圣宝阁》×9
-如果已经完成主线剧情的隐秘一、隐秘二，可以追逐一张奇特法印环绕的残卷：主线剧情必需物品《金匣残卷》。此选项要求不同，要求历练飞行速度高于12百里/息，否则即使满足元神期也会必定失败[/color][/size]</Desc>
+如果已经完成主线剧情的隐秘一、隐秘二，可以追逐一张奇特法印环绕的残卷：主线剧情必需物品《金匣残卷》。&lt;/font&gt;</Desc>
       <Selections.0.Display>追逐一本神光萦绕的书册</Selections.0.Display>
-      <Selections.0.Tip>飞行速度\机缘\元神期</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>追逐三块凶煞逼人的金属</Selections.1.Display>
-      <Selections.1.Tip>飞行速度\机缘\元神期</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>追逐一捆气息古朴的卷轴</Selections.2.Display>
-      <Selections.2.Tip>飞行速度\机缘\元神期</Selections.2.Tip>
+      <Selections.2.Tip><![CDATA[]]></Selections.2.Tip>
       <Selections.3.Display>追逐一张奇特法印环绕的残卷</Selections.3.Display>
-      <Selections.3.Tip>飞行速度</Selections.3.Tip>
+      <Selections.3.Tip><![CDATA[]]></Selections.3.Tip>
       <Selections.4.Display>离开此地</Selections.4.Display>
     </Text>
     <Text Name="Secrets_WuHeYouZhiXiang">
       <DisplayName>异界奇闻</DisplayName>
       <Desc>[NAME]来到异界裂缝，意图验证传说中通向凶险之地的神秘通道。
-[size=12][color=#007700]道行高于500才能深入探索，可以进入幻境，试炼挑战越来越强大的敌人，不会在真实世界受伤，但也没有奖励[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;道行大于500才能深入探索，可以进入幻境，试炼挑战越来越强大的敌人，不会在真实世界受伤，但也没有奖励&lt;/font&gt;</Desc>
       <Selections.0.Display>深入探索</Selections.0.Display>
-      <Selections.0.Tip>道行</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_YingTianTai">
       <DisplayName>异界来客</DisplayName>
       <Desc>[NAME]来到异界裂缝，意图寻找传说中的异界来客。
-[size=12][color=#007700]解锁建筑：应天台[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;解锁建筑：应天台&lt;/font&gt;</Desc>
       <Selections.0.Display>探访</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_YiJieChuanWen">
       <DisplayName>异界传闻</DisplayName>
       <Desc>近日观海城有传言流出，北方深海中出现了一片云雾缭绕的海域，有进无出，异常凶险。[NAME]为一探究竟，来到观海城打探消息。
-[size=12][color=#007700]解锁地点：异界裂缝[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;解锁地点：异界裂缝&lt;/font&gt;</Desc>
       <Selections.0.Display>打探消息</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
@@ -569,21 +682,24 @@
     <Text Name="Secrets_DuGuiXingZong">
       <DisplayName>赌鬼行踪</DisplayName>
       <Desc>[NAME]来到此地寻觅，一番打听下，果然在一个赌场中找到叶玄的踪迹。
-[size=12][color=#007700]需要携带骰子[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;需要携带骰子&lt;/font&gt;</Desc>
       <Selections.0.Display>邀约</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_DuGuiXingZong1">
       <DisplayName>赌命之局</DisplayName>
       <Desc>叶玄答应了[NAME]的邀约。赌局的规则很简单，五根算筹，从一到五，双方轮流各抽两支。而后根据自身算筹大小猜测与对方算筹比较之差。与真实值接近之人为胜。[NAME]胜则获取一件宝物，败则付出五十年寿元。
-[size=12][color=#007700]寿元减去年龄必须高于50，最多赢对方三次[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;寿元减去年龄必须大于50，最多赢对方三次&lt;/font&gt;</Desc>
       <Selections.0.Display>赌</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_DuGuiXingZong2">
       <DisplayName>赌命之局</DisplayName>
       <Desc>叶玄答应了[NAME]的邀约。赌局的规则很简单，五根算筹，从一到五，双方轮流各抽两支。而后根据自身算筹大小猜测与对方算筹比较之差。与真实值接近之人为胜。[NAME]胜则获取一件宝物，败则付出五十年寿元。
-[size=12][color=#007700]如果我方抽得一、二，猜五必然不会输
+
+&lt;font color=#B85A28&gt;如果我方抽得一、二，猜五必然不会输
 如果我方抽得一、三，猜三胜率最大
 如果我方抽得一、四，猜二胜率最大
 如果我方抽得一、五，猜一胜率最大
@@ -592,7 +708,7 @@
 如果我方抽得二、五，猜二胜率最大
 如果我方抽得三、四，猜一胜率最大
 如果我方抽得三、五，猜三胜率最大
-如果我方抽得四、五，猜五必然不会输[/color][/size]</Desc>
+如果我方抽得四、五，猜五必然不会输&lt;/font&gt;</Desc>
       <Selections.0.Display>零</Selections.0.Display>
       <Selections.1.Display>一</Selections.1.Display>
       <Selections.2.Display>二</Selections.2.Display>
@@ -604,31 +720,36 @@
     <Text Name="Secrets_TianJi">
       <DisplayName>古天极符</DisplayName>
       <Desc>[NAME]惊讶的发现，此处洞口的奇特纹理居然和《群仙录》中记载的天极老祖所用的个人身份标识十分吻合，只是有不少缺失之处。难道此处竟然和最终下落不明的天极老祖有关？
-[size=12][color=#007700]角色功法为《太上忘情道》才能破解[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;角色功法为《太上忘情道》才能破解&lt;/font&gt;</Desc>
       <Selections.0.Display>尝试破解</Selections.0.Display>
       <Selections.1.Display>离开</Selections.1.Display>
     </Text>
     <Text Name="Secrets_TianJi1">
       <DisplayName>龙脉密洞</DisplayName>
       <Desc>迷雾散去，展现在[NAME]眼前的是一个洞壁布满巨大奇异符号的石洞，洞中央盘坐一人，白须白发，面容锐利，仿佛刀削斧刻。此人面前有一座天然是生成的石台，石台之上凝结有一颗玉石结晶，不知道是什么来历。[NAME]上前查看，发现此人早已生机消散，竟然是一具仙人遗蜕！遗蜕手中握有一册书册，上书《山河诀》三字。
-[size=12][color=#007700]调查石壁：
-角色雅艺技能等级高于15，悟性高于8，满足元神期，才能成功参悟，得到参悟值
-调查遗蜕：
-得到秘籍《山河诀》，得到造化玉籽×1
-[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【调查石壁】
+角色雅艺技能等级大于15，悟性大于8，达到元神期，才能成功参悟，得到参悟值
+
+【调查遗蜕】
+得到秘籍《山河诀》，得到造化玉籽×1&lt;/font&gt;</Desc>
       <Selections.0.Display>调查石壁</Selections.0.Display>
-      <Selections.0.Tip>境界/雅艺/悟性</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>调查遗蜕</Selections.1.Display>
     </Text>
     <Text Name="Secrets_TianJi2">
       <DisplayName>天极老祖</DisplayName>
       <Desc>此番仙缘可谓收获巨大，不过天极老祖的遗蜕该如何处理呢？
-[size=12][color=#007700]自己收走：
+
+&lt;font color=#B85A28&gt;【自己收走】
 仙人遗骨×1，但从此没有角色能够通过调查石壁获得参悟值
-送还极天宫：
+
+【送还极天宫】
 前往极天宫送还后得到造化玉籽×2，极天宫好感+300，但从此没有角色能在奇特空洞通过调查石壁获得参悟值
-留在此地：
-一无所获，但每名角色都有一次机会通过调查石壁获得参悟值[/color][/size]</Desc>
+
+【留在此地】
+一无所获，但每名角色都有一次机会通过调查石壁获得参悟值&lt;/font&gt;</Desc>
       <Selections.0.Display>自己收走</Selections.0.Display>
       <Selections.1.Display>送还极天宫</Selections.1.Display>
       <Selections.2.Display>留在此地</Selections.2.Display>
@@ -641,94 +762,107 @@
     <Text Name="Secrets_SuoYingTuJuan">
       <DisplayName>万象缩影之卷</DisplayName>
       <Desc>[NAME]来到平顶山，发现此处早已人山人海，众人皆为先天灵宝而来。
-[size=12][color=#007700]缩影之卷，可以召唤凶兽之影[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;缩影之卷，可以召唤凶兽之影&lt;/font&gt;</Desc>
       <Selections.0.Display>灵宝入手</Selections.0.Display>
     </Text>
     <Text Name="Secrets_BanBenKaiQi3">
       <DisplayName>大能出世</DisplayName>
-      <Desc>自灵气狂潮席卷修行界已过数日，修行界各大门派也从门派典籍中渐渐确定，此次异变应当是三千年一次轮回的灵气潮汐再度来临。受此千年灵潮影响，一些因各种原因沉睡的上古修行者也陆续苏醒。\n上古之时，修行界尚无如今秩序，只是奉行弱肉强食的理念。这些奉行上古之道的修行者以强横的修为，在短短数天，已在修行界掀起了波澜……</Desc>
+      <Desc>自灵气狂潮席卷修行界已过数日，修行界各大门派也从门派典籍中渐渐确定，此次异变应当是三千年一次轮回的灵气潮汐再度来临。受此千年灵潮影响，一些因各种原因沉睡的上古修行者也陆续苏醒。
+上古之时，修行界尚无如今秩序，只是奉行弱肉强食的理念。这些奉行上古之道的修行者以强横的修为，在短短数天，已在修行界掀起了波澜……</Desc>
       <Selections.0.Display>大能出世</Selections.0.Display>
     </Text>
     <Text Name="Secrets_BossLong">
       <DisplayName>蛟龙踪迹</DisplayName>
       <Desc>[NAME]来到[PLACE],果然发现此处地下有蛟龙的气息。
-[size=12][color=#007700]历练飞行速度大于24百里/息才能引诱蛟龙，否则会被追上，重伤。
-成功引诱后，蛟龙降临，攻击门派。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;历练飞行速度大于24百里/息才能引诱蛟龙，否则会被追上，重伤。
+成功引诱后，蛟龙降临，攻击门派。&lt;/font&gt;</Desc>
       <Selections.0.Display>引诱蛟龙</Selections.0.Display>
-      <Selections.0.Tip>历练飞行速度</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Secrets_BossFeng">
       <DisplayName>凶凤踪迹</DisplayName>
       <Desc>[NAME]来到[PLACE],果然发现此处有凶凤的气息。
-[size=12][color=#007700]历练飞行速度大于24百里/息才能引诱凶凤，否则会被追上，重伤。
-成功引诱后，凶凤降临，攻击门派。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;历练飞行速度大于24百里/息才能引诱凶凤，否则会被追上，重伤。
+成功引诱后，凶凤降临，攻击门派。&lt;/font&gt;</Desc>
       <Selections.0.Display>引诱凶凤</Selections.0.Display>
-      <Selections.0.Tip>历练飞行速度</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Secrets_BossZhuLong">
       <DisplayName>阴阳之息</DisplayName>
       <Desc>[NAME]来到[PLACE],果然发现此处有阴阳之道混乱的气息。
-[size=12][color=#007700]历练飞行速度大于24百里/息才能引导阴阳之息，否则会被追上，重伤。
-成功引诱后，烛龙降临，攻击门派。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;历练飞行速度大于24百里/息才能引导阴阳之息，否则会被追上，重伤。
+成功引诱后，烛龙降临，攻击门派。&lt;/font&gt;</Desc>
       <Selections.0.Display>引导阴阳之息</Selections.0.Display>
-      <Selections.0.Tip>历练飞行速度</Selections.0.Tip>
+      <Selections.0.Tip><![CDATA[]]></Selections.0.Tip>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Secrets_danengtest">
       <DisplayName>大能出世</DisplayName>
       <Desc>随着千年灵潮的开启，各地纷纷有上古修行者出世的消息传出。收集各方信息，已有数名大能出世了。
-[size=12][color=#007700]从现在开始，每隔一段时间都会出现秘闻“古修踪迹”[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;从现在开始，每隔一段时间都会出现秘闻“古修踪迹”&lt;/font&gt;</Desc>
       <Selections.0.Display>大能出世</Selections.0.Display>
     </Text>
     <Text Name="Secrets_DaNengChuShi">
       <DisplayName>古修踪迹</DisplayName>
-      <Desc>[NAME]来到[PLACE]，试图打听古修的消息。
-[size=12][color=#007700][/color][/size]</Desc>
+      <Desc>[NAME]来到[PLACE]，试图打听古修的消息。</Desc>
       <Selections.0.Display>探访古修</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Secrets_DaNengChuShi1">
       <DisplayName>古修踪迹</DisplayName>
       <Desc>[NAME]一番打听，找到了这名古代修行者。
-[size=12][color=#007700]观察：
+
+&lt;font color=#B85A28&gt;【观察】
 获知古修的特点，获知该古修是否为宿怨世仇
-交涉：
-如果该古修为宿怨世仇，则相当于挑衅；如果该古修不为宿怨世仇，我方满足元神期且魅力足够（魅力低于6必定不够，魅力高于11必定足够），则成功交涉，可能得到宝物，可能得到上古秘法，可能得到参悟值，如果机缘足够，可能得到《上古秘闻：卷一》或《上古秘闻：卷二》，解锁地点龙台或仙魔战场，与凶凤、烛龙有关
-神秘洞穴：
+
+【交涉】
+如果该古修为宿怨世仇，则相当于挑衅；如果该古修不为宿怨世仇，我方达到元神期且魅力足够（魅力低于6必定不够，魅力大于11必定足够），则成功交涉，可能得到宝物，可能得到上古秘法，可能得到参悟值，如果机缘足够，可能得到《上古秘闻：卷一》或《上古秘闻：卷二》，解锁地点龙台或仙魔战场，与凶凤、烛龙有关
+
+【神秘洞穴】
 如果该古修为宿怨世仇，则相当于挑衅；如果该古修不为宿怨世仇，得到镇物道德印，解锁异闻中的古兽图鉴
-挑衅：
+
+【挑衅】
 如果我方历练飞行速度大于30百里/息，将敌对的古修引来门派；如果我方历练飞行速度不足，重伤，并将敌对的古修引来门派
-离开：
-直接离开，什么也不会发生[/color][/size]</Desc>
+
+【离开】
+直接离开，什么也不会发生&lt;/font&gt;</Desc>
       <Selections.0.Display>观察</Selections.0.Display>
       <Selections.1.Display>交涉</Selections.1.Display>
-      <Selections.1.Tip>魅力/境界</Selections.1.Tip>
+      <Selections.1.Tip><![CDATA[]]></Selections.1.Tip>
       <Selections.2.Display>神秘洞穴</Selections.2.Display>
       <Selections.3.Display>挑衅</Selections.3.Display>
-      <Selections.3.Tip>历练飞行速度</Selections.3.Tip>
+      <Selections.3.Tip><![CDATA[]]></Selections.3.Tip>
       <Selections.4.Display>离开</Selections.4.Display>
     </Text>
     <Text Name="Story_Building_SwordTower">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在塔下坐下，尝试使用神识与塔交流。
-[size=12][color=#007700]如果角色御器技能等级高于15，得到法宝-龙翼[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色御器技能等级大于15，得到法宝-龙翼&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_HenZhiBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]如果角色近期丧偶，得到五毒五炁元神丹[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色近期丧偶，得到五毒五炁元神丹&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_LongZhiBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]如果角色近期食用了粪便，可以接触，进入潜龙渊的藏宝洞穴
-事实上，也可以通过引诱妖兽破坏石碑左上方向山石的方法，直接破坏山体，进入藏宝洞穴[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果角色近期食用了粪便，可以接触，进入潜龙渊的藏宝洞穴
+事实上，也可以通过引诱妖兽破坏石碑左上方向山石的方法，直接破坏山体，进入藏宝洞穴&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
@@ -740,112 +874,128 @@
     <Text Name="Story_Building_ShouZhiBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]如果已经杀死该场景中所有妖兽，得到阵图《万兽归灵型阵图册》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果已经杀死该场景中所有妖兽，得到阵图《万兽归灵型阵图册》&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_ShouZhiBeiQian">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]抚摸尸体残骸，尝试使用神识与残留的阴魂交流。
-[size=12][color=#007700]解锁地点：百兽窟[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;解锁地点：百兽窟&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_WinterSummer">
       <DisplayName>采摘</DisplayName>
       <Desc>[NAME]轻轻地摘取冬虫夏草。
-[size=12][color=#007700]夏天可得到夏草，冬天可得到冬虫[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;夏天可得到夏草，冬天可得到冬虫&lt;/font&gt;</Desc>
       <Selections.0.Display>采摘</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_JiZhiBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]如果近期食用了冬虫和夏草且药效未褪，得到阵图《中元山纯极阵图》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果近期食用了冬虫和夏草且药效未褪，得到阵图《中元山纯极阵图》&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_HuanZhiBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]如果食用奇怪的蘑菇，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触石碑，得到阵图《法天效地归元阵法秘录》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;如果食用奇怪的蘑菇，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触石碑，得到阵图《法天效地归元阵法秘录》&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_LingZhi_Jin">
       <DisplayName>细察</DisplayName>
       <Desc>[NAME]坐下，尝试使用神识仔细观察。
-[size=12][color=#007700]食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》&lt;/font&gt;</Desc>
       <Selections.0.Display>细察</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_LingZhi_Mu">
       <DisplayName>细察</DisplayName>
       <Desc>[NAME]坐下，尝试使用神识仔细观察。
-[size=12][color=#007700]食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》&lt;/font&gt;</Desc>
       <Selections.0.Display>细察</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_LingZhi_Shui">
       <DisplayName>细察</DisplayName>
       <Desc>[NAME]坐下，尝试使用神识仔细观察。
-[size=12][color=#007700]食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到《法天效地归元阵法秘录》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到《法天效地归元阵法秘录》&lt;/font&gt;</Desc>
       <Selections.0.Display>细察</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_LingZhi_Huo">
       <DisplayName>细察</DisplayName>
       <Desc>[NAME]坐下，尝试使用神识仔细观察。
-[size=12][color=#007700]食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》&lt;/font&gt;</Desc>
       <Selections.0.Display>细察</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_LingZhi_Tu">
       <DisplayName>细察</DisplayName>
       <Desc>[NAME]坐下，尝试使用神识仔细观察。
-[size=12][color=#007700]食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;食用奇怪的蘑菇后，在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的幻之碑，得到阵图《法天效地归元阵法秘录》&lt;/font&gt;</Desc>
       <Selections.0.Display>细察</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Plant_ShiXiong">
       <DisplayName>搜索</DisplayName>
       <Desc>恐怕这就是七师兄了，他看起来很痛苦，双手扭曲地抱着肚子，似乎死的时候腹部剧痛。[NAME]做了个揖，用力翻开他的手，开始搜索尸体。
-[size=12][color=#007700]翻出阵图《太一阵法纪要》《太一四御阵法图录》，务必要从地上捡拾[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;翻出阵图《太一阵法纪要》《太一四御阵法图录》，务必要从地上捡拾&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_ZhongBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_XingBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_LingBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_MuBei">
       <DisplayName>接触</DisplayName>
       <Desc>[NAME]在碑前坐下，尝试使用神识与碑交流。
-[size=12][color=#007700]接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;接触本场景内的木碑、灵碑、星碑后，最后接触终碑，进行传送，可以拾取仙人遗蜕。&lt;/font&gt;</Desc>
       <Selections.0.Display>接触</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_Building_TaiYi">
       <DisplayName>拜门</DisplayName>
       <Desc>[NAME]在太一山门前跪下，望着远处的太一门，种种往事浮上心头。
-[size=12][color=#007700]解锁地点：太一遗迹[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;解锁地点：太一遗迹&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Story_Building_NoLight">
       <DisplayName>查看</DisplayName>
@@ -865,22 +1015,26 @@
     </Text>
     <Text Name="Story_Item_OpenAuction">
       <DisplayName>查看</DisplayName>
-      <Desc>[NAME]打开邀请函，上面写着：\n各位仙家你们好。本人有幸获得了世界各处的各种宝物，诚邀各位前来购买。规则很简单，出灵石最多者即可获得该物品，当然前提是你要有那么多灵石。\n署名：叶玄。</Desc>
+      <Desc>[NAME]打开邀请函，上面写着：
+各位仙家你们好。本人有幸获得了世界各处的各种宝物，诚邀各位前来购买。规则很简单，出灵石最多者即可获得该物品，当然前提是你要有那么多灵石。
+署名：叶玄。</Desc>
     </Text>
     <Text Name="Story_Building_TaiYiTower">
       <DisplayName>祭奠</DisplayName>
       <Desc>[NAME]在塔下静静的祭奠师门，却突然感受到塔下似乎有什么东西在和自己身上的太一之法应和，这一丝呼应非常微弱，几乎难以察觉。
-[size=12][color=#007700]掉落太一遗物，务必要从地上捡拾，一旦错过永远无法复得[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;掉落太一遗物，务必要从地上捡拾，一旦错过永远无法复得&lt;/font&gt;</Desc>
       <Selections.0.Display>查探</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
     <Text Name="Story_UnlockTiXiu">
       <DisplayName>龙崖石刻</DisplayName>
       <Desc>[NAME]赶来此地，发现大漠深处耸立起一座通天彻地的石山，此山通体赤红，一侧如刀削斧劈般险峻，其上无数杂乱的文字游走变化，正是传说中的上古妖族圣地龙崖石刻。
-[size=12][color=#007700]解锁地点：万妖殿
-解锁炼体修行功法《太古形意六合真体》[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;解锁地点：万妖殿
+解锁炼体修行功法《太古形意六合真体》&lt;/font&gt;</Desc>
       <Selections.0.Display>参悟石刻</Selections.0.Display>
       <Selections.1.Display>放弃</Selections.1.Display>
     </Text>
-  </List>
+  <Text Name="Story_Esoterica_QuQiJue"><Selections.0.Tip><![CDATA[]]></Selections.0.Tip><Selections.0.Display>仔细搜索</Selections.0.Display><Selections.1.Display>离开</Selections.1.Display></Text></List>
 </Texts>

@@ -6,26 +6,43 @@
     </Text>
     <Text Name="Item_Cake" sParam="Item">
       <ThingName>面饼</ThingName>
-      <Desc>简单的干粮，可以充饥。使用后三百秒内不易饥饿（食物消耗倍数-0.35）。
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Desc>简单的干粮，可以充饥。
+
+&lt;font color=#B85A28&gt;使用后三百秒内不易饥饿（食物消耗倍数-0.35）。
+
+炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>饼</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Jerky" sParam="Item">
       <ThingName>肉干</ThingName>
-      <Desc>简单的干粮，可以充饥。使用后三百秒内不易饥饿（食物消耗倍数-0.35）。
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Desc>简单的干粮，可以充饥。
+
+&lt;font color=#B85A28&gt;使用后三百秒内不易饥饿（食物消耗倍数-0.35）。
+
+炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>干</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_PreservedFruit" sParam="Item">
       <ThingName>李氏龙涎果脯</ThingName>
-      <Desc>[color=#FFA500]故有果兮，其味如蜜。\n晾之檐上，以待佳期。\n今有人兮，美目如蜜。\n何故盼兮，佳期已逝？\n[/color]龙涎果难以储存，唯有金陵李氏独门秘方可以将其制成果脯而药性不失。服用后可以半天之内不会饥饿，不感到疲劳（食物消耗倍数-1，精力消耗倍数-1）
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Desc>故有果兮，其味如蜜。
+晾之檐上，以待佳期。
+今有人兮，美目如蜜。
+何故盼兮，佳期已逝？
+龙涎果难以储存，唯有金陵李氏独门秘方可以将其制成果脯而药性不失。服用后可以半天之内不会饥饿，不感到疲劳
+
+&lt;font color=#B85A28&gt;【服用后的状态】
+食物消耗加成：倍率加成－100%
+精力消耗加成：倍率加成－100%
+持续时间：300游戏秒
+
+炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>果</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Yao_BoarMeat" sParam="Item">
       <ThingName>猪妖的精肉</ThingName>
       <Desc>猪妖的精华肉，无法用凡火烹制。直接服用可以大补精元。
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>干</Item.FabaoSuffix>
     </Text>
   </List>

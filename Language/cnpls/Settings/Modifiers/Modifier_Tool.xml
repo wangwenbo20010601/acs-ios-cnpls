@@ -49,11 +49,17 @@
     </Text>
     <Text Name="SysTool_SP_BaiYuShi">
       <DisplayName>白玉石</DisplayName>
-      <Desc>受白玉石影响，自身恢复力提高1倍。</Desc>
+      <Desc>受白玉石影响。
+
+&lt;font color=#B85A28&gt;【每层效果】
+自然恢复力：倍率加成+100%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="SysTool_QingLianShan_SiXiang">
       <DisplayName>遮天</DisplayName>
-      <Desc>遮蔽天机，可九年之内不受天劫困扰（瓶颈倒计时推迟时间+604800）。</Desc>
+      <Desc>遮蔽天机，可九年之内不受天劫困扰。
+
+&lt;font color=#B85A28&gt;【每层效果】
+瓶颈倒计时推迟时间：直接加值+604800秒&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Item_Yao_WolfAtk">
       <DisplayName>妖狼的尖牙</DisplayName>

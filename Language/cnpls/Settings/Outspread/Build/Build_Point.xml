@@ -3,27 +3,59 @@
   <List>
     <Text Name="Farm">
       <DisplayName>农田</DisplayName>
-      <Desc>凡间的农田，产出小麦。</Desc>
+      <Desc>凡间的农田，产出小麦。
+
+&lt;font color=#B85A28&gt;【建造前检查】
+建设时间：1天
+影响力消耗：0
+材料：原木×50&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Mine">
       <DisplayName>矿场</DisplayName>
-      <Desc>凡间的矿场，产出棕石。</Desc>
+      <Desc>凡间的矿场，产出棕石。
+
+&lt;font color=#B85A28&gt;【建造前检查】
+建设时间：1天
+影响力消耗：0
+材料：原木×50&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lumber">
       <DisplayName>伐木场</DisplayName>
-      <Desc>凡间的伐木场，产出原木。</Desc>
+      <Desc>凡间的伐木场，产出原木。
+
+&lt;font color=#B85A28&gt;【建造前检查】
+建设时间：1天
+影响力消耗：0
+材料：原木×50&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LingMine">
       <DisplayName>灵石矿场</DisplayName>
-      <Desc>凡间开采灵石的矿场，产出灵石。</Desc>
+      <Desc>凡间开采灵石的矿场，产出灵石。
+
+&lt;font color=#B85A28&gt;【建造前检查】
+建设时间：1天
+影响力消耗：0
+材料：原木×50&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Statue">
       <DisplayName>雕像</DisplayName>
-      <Desc>某位神明的雕像，建设之后，如果神修弟子在神国中修建了演妙堂，则可以指定该弟子在此附身。</Desc>
+      <Desc>某位神明的雕像，建设之后，如果神修弟子在神国中修建了演妙堂，则可以指定该弟子在此附身。
+
+&lt;font color=#B85A28&gt;【建造前检查】
+建设时间：1天
+影响力消耗：0
+材料：棕石×10&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Arena">
       <DisplayName>演武场</DisplayName>
-      <Desc>演武场，建设之后，可以让驻扎在此地的弟子们进入其中，相互切磋，不会伤亡。</Desc>
+      <Desc>演武场，建设之后，可以让驻扎在此地的弟子们进入其中，相互切磋。
+
+&lt;font color=#B85A28&gt;不会伤亡。
+
+【建造前检查】
+建设时间：1天
+影响力消耗：0
+材料：原木×50&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

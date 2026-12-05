@@ -2,29 +2,49 @@
 <Texts Type="Other">
   <List>
     <Text Name="AreaRoom">
-      <Notes>关于房间的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于房间的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>房间</Title>
-      <Desc>由墙壁和岩石围成的密闭空间，最小3格，最大400格。</Desc>
+      <Desc>由墙壁和岩石围成的密闭空间。
+
+&lt;font color=#B85A28&gt;最小3格，最大400格。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="AreaWarehouse">
-      <Notes>关于仓库的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于仓库的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>仓库</Title>
-      <Desc>一个用来存放物品的区域，可以通过“仓库筛选”按钮设置其功用。</Desc>
+      <Desc>一个用来存放物品的区域。
+
+&lt;font color=#B85A28&gt;可以通过“仓库筛选”按钮设置其功用。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="AreaFarmland">
-      <Notes>关于农田的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于农田的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>农田</Title>
-      <Desc>一个用来种植作物的区域，在肥沃度更高的土地上种植能让作物长得更快。尸体腐烂会暂时提升周围土地的肥沃度。</Desc>
+      <Desc>一个用来种植作物的区域。
+
+&lt;font color=#B85A28&gt;在肥沃度更高的土地上种植能让作物长得更快。尸体腐烂会暂时提升周围土地的肥沃度。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="AreaHerbsField">
-      <Notes>关于药田的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于药田的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>药田</Title>
-      <Desc>一个用来种植药物的区域，很多药物都需要在肥沃甚至灵气充足之地生长。尸体腐烂会暂时提升周围土地的肥沃度。</Desc>
+      <Desc>一个用来种植药物的区域。
+
+&lt;font color=#B85A28&gt;很多药物都需要在肥沃甚至灵气充足之地生长。尸体腐烂会暂时提升周围土地的肥沃度。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="AreaTransaction">
-      <Notes>关于交易区的评论面板。按下热键（默认为Ctrl+Z）切换为中文服务器，但是部分细化文本会失效；再次按下热键切回英文服务器，全部细化文本生效</Notes>
+      <Notes>关于交易区的评论面板。
+
+&lt;font color=#B85A28&gt;中文评论：按 Ctrl＋Z 临时切换评论语言，再按一次恢复细化文本。切到官方中文期间，部分细化说明会显示原文。快捷键可在游戏设置中改动。&lt;/font&gt;</Notes>
       <Title>交易区</Title>
-      <Desc>一个用来进行交易的区域，落入其中的物品会自动禁用。在“仓库筛选”中勾选了“可出售”的仓库区也能起到交易区的作用，但不会自动禁用其中的物品。</Desc>
+      <Desc>一个用来进行交易的区域。
+
+&lt;font color=#B85A28&gt;落入其中的物品会自动禁用。在“仓库筛选”中勾选了“可出售”的仓库区也能起到交易区的作用，但不会自动禁用其中的物品。&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

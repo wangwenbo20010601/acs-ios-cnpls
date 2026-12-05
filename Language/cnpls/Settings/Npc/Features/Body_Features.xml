@@ -7,19 +7,31 @@
     </Text>
     <Text Name="UglyFace1">
       <DisplayName>面相丑陋</DisplayName>
-      <Desc>此人长的很丑，让人厌恶。降低魅力1成。</Desc>
+      <Desc>此人长得很丑，让人厌恶。
+
+&lt;font color=#B85A28&gt;【实际影响】
+魅力基础值－1点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="UglyFace2">
       <DisplayName>丑陋至极</DisplayName>
-      <Desc>此人长的不成人形，让人望而生畏。降低魅力2成。</Desc>
+      <Desc>此人长得不成人形，让人望而生畏。
+
+&lt;font color=#B85A28&gt;【实际影响】
+魅力基础值－2点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="BeautifulFace1">
       <DisplayName>容貌俊美</DisplayName>
-      <Desc>此人的面孔异常俊美。提高魅力1成。</Desc>
+      <Desc>此人的面孔异常俊美。
+
+&lt;font color=#B85A28&gt;【实际影响】
+魅力基础值+1点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="BeautifulFace2">
       <DisplayName>惊世美貌</DisplayName>
-      <Desc>此人的面孔异常俊美。提高魅力2成。</Desc>
+      <Desc>此人的面孔异常俊美。
+
+&lt;font color=#B85A28&gt;【实际影响】
+魅力基础值+2点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="OldViscusInjury">
       <DisplayName>脏腑旧损</DisplayName>
@@ -75,27 +87,55 @@
     </Text>
     <Text Name="HealthOverdraft1">
       <DisplayName>身体透支</DisplayName>
-      <Desc>此人透支了身体，比一般人短命，寿元-15。</Desc>
+      <Desc>此人透支了身体，比一般人短命。
+
+&lt;font color=#B85A28&gt;【实际影响】
+寿元：直接加值－15年
+寿元：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="HealthOverdraft2">
       <DisplayName>身体衰竭</DisplayName>
-      <Desc>此人严重透支了身体，比一般人短命很多，寿元-25。</Desc>
+      <Desc>此人严重透支了身体，比一般人短命很多。
+
+&lt;font color=#B85A28&gt;【实际影响】
+寿元：直接加值－25年
+寿元：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="HealthMaintain1">
       <DisplayName>保养良好</DisplayName>
-      <Desc>此人很懂保养，比一般人长寿，寿元+15。</Desc>
+      <Desc>此人很懂保养，比一般人长寿。
+
+&lt;font color=#B85A28&gt;【实际影响】
+寿元：直接加值+15年
+寿元：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="HealthMaintain2">
       <DisplayName>养尊处优</DisplayName>
-      <Desc>此人很懂保养，比一般人长寿很多，寿元+25。</Desc>
+      <Desc>此人很懂保养，比一般人长寿很多。
+
+&lt;font color=#B85A28&gt;【实际影响】
+寿元：直接加值+25年
+寿元：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="ColdPatience">
       <DisplayName>耐寒</DisplayName>
-      <Desc>此人常年生活在寒冷地区，能很好的适应寒冷，最低舒适温度-10，最低极限温度-15。</Desc>
+      <Desc>此人常年生活在寒冷地区，能很好的适应寒冷。
+
+&lt;font color=#B85A28&gt;【实际影响】
+最低舒适温度：直接加值－10℃
+最低舒适温度：倍率加成+0%
+最低极限温度：直接加值－15℃
+最低极限温度：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="HotPatience">
       <DisplayName>耐热</DisplayName>
-      <Desc>此人常年生活在炎热地区，能很好的适应炎热，最高舒适温度+8，最高极限温度+12。</Desc>
+      <Desc>此人常年生活在炎热地区，能很好的适应炎热。
+
+&lt;font color=#B85A28&gt;【实际影响】
+最高舒适温度：直接加值+8℃
+最高舒适温度：倍率加成+0%
+最高极限温度：直接加值+12℃
+最高极限温度：倍率加成+0%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="DarkPatience">
       <DisplayName>喜欢黑暗</DisplayName>
@@ -103,15 +143,27 @@
     </Text>
     <Text Name="HighMan">
       <DisplayName>高大</DisplayName>
-      <Desc>此人身形比一般人高大很多，强壮的身体让他习惯用暴力解决问题。根骨提高1成，悟性降低1成。</Desc>
+      <Desc>此人身形比一般人高大很多，强壮的身体让他习惯用暴力解决问题。
+
+&lt;font color=#B85A28&gt;【实际影响】
+根骨基础值+1点
+悟性基础值－1点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LowMan">
       <DisplayName>矮小</DisplayName>
-      <Desc>此人身形矮小，像个孩童，身体的弱小让他更习惯思考和观察去解决问题。神识提高1成，根骨降低2成，悟性提高1成。</Desc>
+      <Desc>此人身形矮小，像个孩童，身体的弱小让他更习惯思考和观察去解决问题。
+
+&lt;font color=#B85A28&gt;【实际影响】
+神识基础值+1点
+根骨基础值－2点
+悟性基础值+1点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="NoHair">
       <DisplayName>光头</DisplayName>
-      <Desc>此人没有头发。心境波动程度倍数-0.3。</Desc>
+      <Desc>此人没有头发。
+
+&lt;font color=#B85A28&gt;【实际影响】
+心境稳定程度：倍率加成－30%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="LeftHanded">
       <DisplayName>左撇子</DisplayName>
@@ -126,23 +178,39 @@
     </Text>
     <Text Name="RunFast">
       <DisplayName>步履如飞</DisplayName>
-      <Desc>此人腿脚轻便，步履如飞。移动速度倍数+0.4。</Desc>
+      <Desc>此人腿脚轻便，步履如飞。
+
+&lt;font color=#B85A28&gt;【实际影响】
+移动速度：倍率加成+40%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Indigestion">
       <DisplayName>消化不良</DisplayName>
-      <Desc>此人肠胃不好，对食物吸收差。精元获得率倍数-0.3。</Desc>
+      <Desc>此人肠胃不好，对食物吸收差。
+
+&lt;font color=#B85A28&gt;【实际影响】
+精元获得率：倍率加成－30%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="IronStomach">
       <DisplayName>铁胃</DisplayName>
-      <Desc>此人天生体质异常，对食物的吸收特别好。精元获得率倍数+0.3。</Desc>
+      <Desc>此人天生体质异常，对食物的吸收特别好。
+
+&lt;font color=#B85A28&gt;【实际影响】
+精元获得率：倍率加成+30%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="GoodEyesight">
       <DisplayName>视力好</DisplayName>
-      <Desc>此人眼神很好，能看的很远。感知范围倍数+1。</Desc>
+      <Desc>此人眼神很好，能看的很远。
+
+&lt;font color=#B85A28&gt;【实际影响】
+感知范围：倍率加成+100%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="ShallowSleep">
       <DisplayName>浅睡眠</DisplayName>
-      <Desc>此人睡不踏实。精力补充倍数-0.4。</Desc>
+      <Desc>此人睡不踏实。
+
+&lt;font color=#B85A28&gt;【实际影响】
+精力补充加成：直接加值+0
+精力补充加成：倍率加成－40%&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

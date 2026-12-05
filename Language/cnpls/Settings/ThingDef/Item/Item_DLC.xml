@@ -4,19 +4,24 @@
     <Text Name="Item_BambooShoot" sParam="Item">
       <ThingName>竹笋</ThingName>
       <Desc>几根竹笋，是竹子的根部，可以用来做菜，清脆爽口。
-炼宝物理标签：[color=#000077]轻盈2[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈2、柔软1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>索,丝</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Bamboo" sParam="Item">
       <ThingName>竹竿</ThingName>
       <Desc>一捆竹子，可以用来制作鱼竿和一些建筑。只有貊可以食用。
-炼宝物理标签：[color=#000077]轻盈2[/color]、[color=#007700]光滑1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈2、光滑1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>竿</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_FishStick" sParam="Item">
       <ThingName>鱼竿</ThingName>
-      <Desc>一根鱼竿。稀有鱼类更容易被高品阶鱼竿吸引。有些鱼类只会被特定五行的鱼竿吸引，同时也只在特定季节和时间出没。通灵的鱼竿可以在一般情况下自动提竿。
-炼宝物理标签：[color=#000077]轻盈1[/color]</Desc>
+      <Desc>一根鱼竿。稀有鱼类更容易被高品阶鱼竿吸引。有些鱼类只会被特定五行的鱼竿吸引，同时也只在特定季节和时间出没。
+
+&lt;font color=#B85A28&gt;通灵的鱼竿可以在一般情况下自动提竿。
+
+炼宝物理标签：轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>竿,丝,索</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_PandaJade" sParam="Item">

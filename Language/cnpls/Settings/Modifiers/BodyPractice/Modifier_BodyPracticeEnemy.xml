@@ -9,27 +9,49 @@
     </Text>
     <Text Name="Modifier_BodyPractice_Boss_Atk">
       <DisplayName>威</DisplayName>
-      <Desc>此人秘体摧山填海，威力无比（秘体威力全局倍数+10，秘体威力全局加值+50000）。</Desc>
+      <Desc>此人秘体摧山填海，威力无比。
+
+&lt;font color=#B85A28&gt;【每层效果】
+秘体威力全局加成：倍率加成+1000%
+秘体威力全局加值：直接加值+50000&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_BodyPractice_Boss_Def">
       <DisplayName>韧</DisplayName>
-      <Desc>此人秘体无物可破，坚韧无比（秘体坚韧全局倍数+10，秘体坚韧全局加值+50000）。</Desc>
+      <Desc>此人秘体无物可破，坚韧无比。
+
+&lt;font color=#B85A28&gt;【每层效果】
+秘体坚韧全局加成：倍率加成+1000%
+秘体坚韧全局加值：直接加值+50000&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_BodyPractice_Boss_Dodge">
       <DisplayName>避</DisplayName>
-      <Desc>此人行动敏捷，灵动无影（战斗闪避+0.1）。</Desc>
+      <Desc>此人行动敏捷，灵动无影。
+
+&lt;font color=#B85A28&gt;【每层效果】
+战斗闪避：直接加值+10%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_BodyPractice_Boss_CatchFabao">
       <DisplayName>夺</DisplayName>
-      <Desc>此人手法精妙，非常擅长镇压法宝（秘体法宝镇压概率全局加值+0.15，法宝镇压真炁消耗率-1）。</Desc>
+      <Desc>此人手法精妙，非常擅长镇压法宝。
+
+&lt;font color=#B85A28&gt;【每层效果】
+秘体法宝镇压概率全局加值：直接加值+15%
+法宝镇压真炁消耗率：直接加值－100%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_BodyPractice_Boss_ArmorPenetration">
       <DisplayName>穿</DisplayName>
-      <Desc>此人运劲巧妙，非常擅长穿透灵气护盾造成伤害（秘体灵气护盾穿透全局加值+0.15）。</Desc>
+      <Desc>此人运劲巧妙，非常擅长穿透灵气护盾造成伤害。
+
+&lt;font color=#B85A28&gt;【每层效果】
+秘体灵气护盾穿透全局加值：直接加值+15%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_BodyPractice_Boss_Strong">
       <DisplayName>壮</DisplayName>
-      <Desc>此人肉体无比强壮，精深也异常强韧，不惧疼痛（疼痛极限+3，身体强大系数+3）。</Desc>
+      <Desc>此人肉体无比强壮，精深也异常强韧，不惧疼痛。
+
+&lt;font color=#B85A28&gt;【每层效果】
+疼痛极限：直接加值+300%
+身体强大系数：直接加值+3&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

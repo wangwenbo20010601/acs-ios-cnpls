@@ -4,52 +4,75 @@
     <Text Name="Esoterica_LingZhi_MiFa_Ling_Jin">
       <DisplayName>本源真法-琅琊典</DisplayName>
       <Desc>以天地灵根之灵性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-20\n御器等级及其上限+5[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+道行加值：直接加值－20
+御器技能等级及其上限+5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Ling_Mu">
       <DisplayName>本源真法-枯荣经</DisplayName>
       <Desc>以天地灵根之灵性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-20\n寿元流逝速度倍数-0.5[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;道行加值：直接加值-20
+寿元流逝速度：普通倍率加成-50%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Ling_Shui">
       <DisplayName>本源真法-青莲书</DisplayName>
       <Desc>以天地灵根之灵性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-20\n精元获得率+0.025[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;道行加值：直接加值-20
+精元获得率：直接加值+0.025&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Ling_Huo">
       <DisplayName>本源真法-明夷录</DisplayName>
       <Desc>以天地灵根之灵性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-20\n术法等级及其上限+5[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+道行加值：直接加值－20
+术法技能等级及其上限+5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Ling_Tu">
       <DisplayName>本源真法-蕴龙诀</DisplayName>
       <Desc>以天地灵根之灵性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]道行加值-20\n饮气效率+3[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;道行加值：直接加值-20
+饮气效率：直接加值+3点/秒&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Sha_Jin">
       <DisplayName>逆源真法-无妄心魔咒</DisplayName>
       <Desc>以天地灵根之煞性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]天谴加值+200\n潜力加值+4\n神识提高10成[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;神识基础值+10点
+天谴加值：直接加值+200
+潜力加值：直接加值+4&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Sha_Mu">
       <DisplayName>逆源真法-大过经</DisplayName>
       <Desc>以天地灵根之煞性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]天谴加值+200\n炼器等级及其上限+5\n根骨提高10成[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+天谴加值：直接加值+200
+根骨基础值+10点
+炼器技能等级及其上限+5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Sha_Shui">
       <DisplayName>逆源真法-未济七绝体</DisplayName>
       <Desc>以天地灵根之煞性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]天谴加值+200\n食物消耗倍数+8\n魅力提高10成[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;魅力基础值+10点
+天谴加值：直接加值+200
+食物消耗加成：普通倍率加成+800%&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Sha_Huo">
       <DisplayName>逆源真法-革天录</DisplayName>
       <Desc>以天地灵根之煞性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]天谴加值+200\n炼丹等级及其上限+5\n悟性提高10成[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+天谴加值：直接加值+200
+悟性基础值+10点
+医术技能等级及其上限+5
+
+【用法与限制】
+炼丹等级及其上限+5&lt;/font&gt;</EffectDesc>
     </Text>
     <Text Name="Esoterica_LingZhi_MiFa_Sha_Tu">
       <DisplayName>逆源真法-否极无咎书</DisplayName>
       <Desc>以天地灵根之煞性为媒介，窥视五行大道而领悟的秘典。所谓道可道，非常道，此乃修行者本尊直面大道而产生的感悟，故很难传授他人。</Desc>
-      <EffectDesc>[size=10][color=#D06508]天谴加值+200\n护体等级及其上限+5\n机缘提高10成[/color][/size]</EffectDesc>
+      <EffectDesc>&lt;font color=#B85A28&gt;【学习后的属性效果】
+天谴加值：直接加值+200
+机缘基础值+10点
+护体技能等级及其上限+5&lt;/font&gt;</EffectDesc>
     </Text>
   </List>
 </Texts>

@@ -5,21 +5,31 @@
       <DisplayName>葵花炼神大法</DisplayName>
       <Desc>太一门镇派五行真诀之一，只有女性才能修炼。借厚土至阴之力成就纯阴元神以脱离凡胎飞升成仙。如果男性强行修炼，性别会在某种意义上发生逆转。初进金丹需要渡劫，金丹之中需要历练，将入元神需要历练。突破需要消耗玄牝珠。
 独门秘籍主要有御器之法、分御多宝之法、容纳灵气之法、护御之法，也有历练之法。有独门神通九幽炼神（邪法修炼）。有独门秘术太虚神盾（强化护盾）。有独门秘宝一剑。
-五维匹配度参数：神识6，根骨-1，魅力6，悟性6，机缘-1
+
 飞升成仙后，可以通过祭祀，请修习此功法的祖师赐器奖赏门派随机法宝丹药等道具，下凡一天为门派除魔御敌，或者清除所有天气并庇护门派九天以增益结丹之天气加成。
-适合担任战斗堂堂主。</Desc>
+适合担任战斗堂堂主。
+
+&lt;font color=#B85A28&gt;【五维匹配参数】
+神识 6；魅力 6；悟性 6。
+
+【修行顺序】
+少阴之体（事件判断层级3）→中阴成丹（事件判断层级6）→太阴元神（事件判断层级9）→破碎虚空（事件判断层级12）&lt;/font&gt;</Desc>
       <SelectDesc>此功法适合女性修炼，如果男性强行修炼，性别会发生逆转。此功法擅长御器之术，只是在成丹时会承受初劫洗礼。是否要选择修习此功法？</SelectDesc>
       <Stages.0.DisplayName>少阴之体</Stages.0.DisplayName>
       <Stages.0.Necks.0.DisplayName>婴宁</Stages.0.Necks.0.DisplayName>
-      <Stages.0.Necks.0.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.0.Necks.0.Desc>
+      <Stages.0.Necks.0.Desc>[color=#B85A28]
+此瓶颈神识越低，越难突破。[/color]</Stages.0.Necks.0.Desc>
       <Stages.0.Necks.1.DisplayName>交感</Stages.0.Necks.1.DisplayName>
-      <Stages.0.Necks.1.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.0.Necks.1.Desc>
+      <Stages.0.Necks.1.Desc>[color=#B85A28]
+此瓶颈神识越低，越难突破。[/color]</Stages.0.Necks.1.Desc>
       <Stages.0.Necks.2.DisplayName>入体</Stages.0.Necks.2.DisplayName>
       <Stages.1.DisplayName>中阴成丹</Stages.1.DisplayName>
       <Stages.1.Necks.0.DisplayName>通衢</Stages.1.Necks.0.DisplayName>
-      <Stages.1.Necks.0.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.1.Necks.0.Desc>
+      <Stages.1.Necks.0.Desc>[color=#B85A28]
+此瓶颈神识越低，越难突破。[/color]</Stages.1.Necks.0.Desc>
       <Stages.1.Necks.1.DisplayName>百汇</Stages.1.Necks.1.DisplayName>
-      <Stages.1.Necks.1.Desc>[color=#D06508]\n此瓶颈神识越低，越难突破。[/color]</Stages.1.Necks.1.Desc>
+      <Stages.1.Necks.1.Desc>[color=#B85A28]
+此瓶颈神识越低，越难突破。[/color]</Stages.1.Necks.1.Desc>
       <Stages.1.Necks.2.DisplayName>成丹</Stages.1.Necks.2.DisplayName>
       <Stages.2.DisplayName>太阴元神</Stages.2.DisplayName>
       <Stages.2.Necks.0.DisplayName>忘我</Stages.2.Necks.0.DisplayName>
@@ -29,7 +39,8 @@
       <Stages.3.Necks.0.DisplayName>具足</Stages.3.Necks.0.DisplayName>
       <Stages.3.Necks.0.Desc>以妖兽成年的玄牝珠合入太阴元神，借助其中太阴之气完满具足。</Stages.3.Necks.0.Desc>
       <Stages.3.Necks.1.DisplayName>化神</Stages.3.Necks.1.DisplayName>
-      <Stages.3.Necks.1.Desc>以具足之元神分化万千，各悟生死，以窥天道。[color=#D06508]\n此瓶颈很难突破，且无经验加成。[/color]</Stages.3.Necks.1.Desc>
+      <Stages.3.Necks.1.Desc>以具足之元神分化万千，各悟生死，以窥天道。[color=#B85A28]
+此瓶颈很难突破，且无经验加成。[/color]</Stages.3.Necks.1.Desc>
       <Stages.3.Necks.2.DisplayName>合道</Stages.3.Necks.2.DisplayName>
     </Text>
   </List>

@@ -43,22 +43,40 @@
     </Text>
     <Text Name="Boss_Zhulong_Shennian">
       <DisplayName>神念震荡</DisplayName>
-      <Desc>每层降低2点心境，烛龙切换阶段时会被清除。</Desc>
+      <Desc>烛龙切换阶段时被清除。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心境的基础值：直接加值－2
+最多叠加9999层。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Boss_Zhulong_Zuinie">
       <DisplayName>罪孽缠身</DisplayName>
-      <Desc>每层提高2点天谴，烛龙切换阶段时会被清除。</Desc>
+      <Desc>烛龙切换阶段时被清除。
+
+&lt;font color=#B85A28&gt;【每层效果】
+天谴加值：直接加值+2
+最多叠加9999层。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Boss_Zhulong_yehuocanshen">
       <DisplayName>业火缠身</DisplayName>
-      <Desc>天谴提高1000点，结束时永远降低200点。</Desc>
+      <Desc>&lt;font color=#B85A28&gt;【每层效果】
+天谴加值：直接加值+1000
+持续时间：112游戏日（1年）。
+
+【结束效果（永久）】
+天谴加值：直接加值－200&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Boss_Zhulong_yehuocanshen_end">
       <DisplayName>业火缠身</DisplayName>
     </Text>
     <Text Name="Boss_Zhulong_xinlingzezao">
       <DisplayName>心灵遮罩</DisplayName>
-      <Desc>心境降低100点，结束时永远提高20点。</Desc>
+      <Desc>&lt;font color=#B85A28&gt;【每层效果】
+心境的基础值：直接加值－100
+持续时间：112游戏日（1年）。
+
+【结束效果（永久）】
+心境的基础值：直接加值+20&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Boss_Zhulong_xinlingzezao_end">
       <DisplayName>心灵遮罩</DisplayName>

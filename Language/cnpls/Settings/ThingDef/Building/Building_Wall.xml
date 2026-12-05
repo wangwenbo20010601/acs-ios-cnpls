@@ -15,19 +15,26 @@
     </Text>
     <Text Name="Door" sParam="Building">
       <ThingName>门</ThingName>
-      <Desc>基本的结构建筑，可供人进出房间。\n(同方向且连在一起的门视为一个门)</Desc>
+      <Desc>基本的结构建筑，可供人进出房间。
+(同方向且连在一起的门视为一个门)</Desc>
     </Text>
     <Text Name="Door_SpringFestival" sParam="Building">
       <ThingName>福门</ThingName>
-      <Desc>基本的结构建筑，可供人进出房间。张贴了福字，增添了喜庆气息。与普通的门只有外观上的区别。\n(同方向且连在一起的门视为一个门)</Desc>
+      <Desc>基本的结构建筑，可供人进出房间。张贴了福字，增添了喜庆气息。与普通的门只有外观上的区别。
+
+&lt;font color=#B85A28&gt;(同方向且连在一起的门视为一个门)&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Door_WanYao" sParam="Building">
       <ThingName>兽首门</ThingName>
-      <Desc>基本的结构建筑，可供人进出房间。雕刻有异兽头颅，增添了凶煞之气，但不会导致风水变差。与普通的门只有外观上的区别。\n(同方向且连在一起的门视为一个门)</Desc>
+      <Desc>基本的结构建筑，可供人进出房间。雕刻有异兽头颅，增添了凶煞之气，但不会导致风水变差。与普通的门只有外观上的区别。
+
+&lt;font color=#B85A28&gt;(同方向且连在一起的门视为一个门)&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Firecracker" sParam="Building">
       <ThingName>烟花-龙歌</ThingName>
-      <Desc>充满喜庆的烟花，点燃后会引燃周围3×3范围内的烟花。当同时有9个烟花在夜空下燃放时，庆祝春节，提高全门派的心情，并提高该场景的灵气浓度。\n中心热量5，范围3，房间热量5。</Desc>
+      <Desc>充满喜庆的烟花，点燃后会引燃周围3×3范围内的烟花。当同时有9个烟花在夜空下燃放时，庆祝春节，提高全门派的心情，并提高该场景的灵气浓度。
+
+&lt;font color=#B85A28&gt;中心热量5，范围3，房间热量5。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="HideDoor" sParam="Building">
       <ThingName>入口</ThingName>

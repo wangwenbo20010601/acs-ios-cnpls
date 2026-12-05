@@ -3,7 +3,9 @@
   <List>
     <Text Name="Bed" sParam="Building">
       <ThingName>床</ThingName>
-      <Desc>一张可以供单人使用的床，可以让你睡个好觉。可以用各种材料制作，但比起竹床少了沁人心脾的功效。</Desc>
+      <Desc>一张可以供单人使用的床，可以让你睡个好觉。
+
+&lt;font color=#B85A28&gt;可以用各种材料制作，但比起竹床少了沁人心脾的功效。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="DoubleBed" sParam="Building">
       <ThingName>双人床</ThingName>
@@ -27,77 +29,117 @@
     </Text>
     <Text Name="StreetLight" sParam="Building">
       <ThingName>灯柱</ThingName>
-      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。中心点光强：110。</Desc>
+      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="StreetLight1" sParam="Building">
       <ThingName>灯柱</ThingName>
-      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。中心点光强：110。</Desc>
+      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="StreetLight2" sParam="Building">
       <ThingName>灯柱</ThingName>
-      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。中心点光强：110。</Desc>
+      <Desc>精美的照明建筑，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：110。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lantern" sParam="Building">
       <ThingName>灯笼</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lantern1" sParam="Building">
       <ThingName>灯笼</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lantern3" sParam="Building">
       <ThingName>灯笼</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lantern4" sParam="Building">
       <ThingName>灯笼</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lantern5" sParam="Building">
       <ThingName>灯笼-万化安</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lantern6" sParam="Building">
       <ThingName>灯笼-四海同</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：75。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：75。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Lantern_S1" sParam="Building">
       <ThingName>神鹤灯</ThingName>
-      <Desc>照明设施，会在夜晚点亮，照亮周围。中心点光强：85。</Desc>
+      <Desc>照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：85。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Candlestick" sParam="Building">
       <ThingName>油灯</ThingName>
-      <Desc>室内常用的照明设施，会在夜晚点亮，照亮周围。中心点光强：60。</Desc>
+      <Desc>室内常用的照明设施，会在夜晚点亮，照亮周围。
+
+&lt;font color=#B85A28&gt;中心点光强：60。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="TicTacToe" sParam="Building">
       <ThingName>井字棋</ThingName>
-      <Desc>不需要什么制作材料，只是在地上划出一块空地，在上面下井字棋。能够缓慢提升雅艺经验。
+      <Desc>不需要什么制作材料，只是在地上划出一块空地，在上面下井字棋。
+
+&lt;font color=#B85A28&gt;能够缓慢提升雅艺经验。
 在聚灵物所在位置摆放井字棋，或者搬运聚灵物，会刷新聚灵物周围的聚灵效果，使灵气四散开来；读取地图或者等待五天则会使整张地图内的聚灵效果重新达到最高。
-在植被所在位置摆放井字棋会直接使植被消失。</Desc>
+在植被所在位置摆放井字棋会直接使植被消失。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="GoTable" sParam="Building">
       <ThingName>围棋桌</ThingName>
-      <Desc>一张下棋用的矮桌，桌面刻有十九路棋盘，可供两人对弈，产出名局。能够缓慢提升雅艺经验。</Desc>
+      <Desc>一张下棋用的矮桌，桌面刻有十九路棋盘，可供两人对弈，产出名局。
+
+&lt;font color=#B85A28&gt;能够缓慢提升雅艺经验。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="GuzhengTable" sParam="Building">
       <ThingName>琴台</ThingName>
-      <Desc>摆放古筝的台子，可以供一个人抚琴，谱写琴曲。能够缓慢提升雅艺经验。</Desc>
+      <Desc>摆放古筝的台子，可以供一个人抚琴，谱写琴曲。
+
+&lt;font color=#B85A28&gt;能够缓慢提升雅艺经验。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="CalligraphyTable" sParam="Building">
       <ThingName>画符桌</ThingName>
-      <Desc>一张放置笔墨纸砚的桌几案，可以在上面制作符咒。除此之外，也可以闲暇之时供人娱乐。能够缓慢提升雅艺经验。</Desc>
+      <Desc>一张放置笔墨纸砚的桌几案，可以在上面制作符咒。除此之外，也可以闲暇之时供人娱乐。
+
+&lt;font color=#B85A28&gt;能够缓慢提升雅艺经验。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="CageShelf" sParam="Building">
       <ThingName>虫鸟架</ThingName>
-      <Desc>一个供人养鸟逗虫的娱乐设施，构造精巧而美观。能够缓慢提升处世经验。</Desc>
+      <Desc>一个供人养鸟逗虫的娱乐设施，构造精巧而美观。
+
+&lt;font color=#B85A28&gt;能够缓慢提升处世经验。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_Tomb" sParam="Building">
       <ThingName>坟墓</ThingName>
-      <Desc>用来埋葬死者的简陋墓穴。安葬外来者会增加20门派善名和20门派声望。风水太差可能会导致死者变为僵尸。</Desc>
+      <Desc>用来埋葬死者的简陋墓穴。
+
+&lt;font color=#B85A28&gt;安葬非本门智慧生灵，通常增加20点门派善名，门派声望总分随之增加20；不另加基础声望。随机善恶名玩法下按其规则结算。风水太差可能会导致死者变为僵尸。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_BigTomb" sParam="Building">
       <ThingName>陵墓</ThingName>
-      <Desc>用来埋葬死者的精致墓穴。安葬外来者会增加20门派善名和20门派声望。风水太差可能会导致死者变为僵尸。</Desc>
+      <Desc>用来埋葬死者的精致墓穴。
+
+&lt;font color=#B85A28&gt;安葬非本门智慧生灵，通常增加20点门派善名，门派声望总分随之增加20；不另加基础声望。随机善恶名玩法下按其规则结算。风水太差可能会导致死者变为僵尸。&lt;/font&gt;</Desc>
     </Text>
+  <!-- 本地补漏：Lantern2（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Lantern2" sParam="Building">
+  	<ThingName>灯笼-照影</ThingName>
+  </Text>
   </List>
 </Texts>

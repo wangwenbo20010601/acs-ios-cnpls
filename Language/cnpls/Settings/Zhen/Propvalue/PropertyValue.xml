@@ -7,28 +7,32 @@
     </Text>
     <Text Name="FabaoAtkPower">
       <Descript>御器能力{1}{0:N1}</Descript>
-      <ToolTips>布成阵法后，阵枢驾驭法宝时会得到增强。\n御器能力影响布阵后阵枢驾驭法宝时的加强程度。</ToolTips>
+      <ToolTips>布成阵法后，阵枢驾驭法宝时会得到增强。
+御器能力影响布阵后阵枢驾驭法宝时的加强程度。</ToolTips>
       <LuaToolTips>string.format("布成阵法后，阵枢驾驭法宝时会得到增强。\
 御器能力影响布阵后阵枢驾驭法宝时的加强程度。\
 当前可提高御器能力：%.0f%%", (z.FabaoPowerK_Normal-1)*100)</LuaToolTips>
     </Text>
     <Text Name="MagicPower">
       <Descript>术法能力{1}{0:N1}</Descript>
-      <ToolTips>布成阵法后，阵枢施展术法时会得到增强。\n术法能力影响布阵后阵枢施展术法时的加强程度。</ToolTips>
+      <ToolTips>布成阵法后，阵枢施展术法时会得到增强。
+术法能力影响布阵后阵枢施展术法时的加强程度。</ToolTips>
       <LuaToolTips>string.format("布成阵法后，阵枢施展术法时会得到增强。\
 术法能力影响布阵后阵枢施展术法时的加强程度。\
 当前可提高术法能力：%.0f%%", (z.MagicPowerK_Normal-1)*100)</LuaToolTips>
     </Text>
     <Text Name="Sheild">
       <Descript>护御能力{1}{0:N1}</Descript>
-      <ToolTips>阵法遭受攻击后，攻击的伤害会被阵法减免一部分，然后由阵法中所有成员均摊。\n护御能力影响阵法遭受攻击时的减免比率。</ToolTips>
+      <ToolTips>阵法遭受攻击后，攻击的伤害会被阵法减免一部分，然后由阵法中所有成员均摊。
+护御能力影响阵法遭受攻击时的减免比率。</ToolTips>
       <LuaToolTips>string.format("阵法遭受攻击后，攻击的伤害会被阵法减免一部分，然后由阵法中所有成员均摊。\
 护御能力影响阵法遭受攻击时的减免比率。\
 当前可提供减伤比率：%.0f%%", (1-z.EffectDamageP) * 100)</LuaToolTips>
     </Text>
     <Text Name="SkillCooldown">
       <Descript>运转能力{1}{0:N1}</Descript>
-      <ToolTips>随着阵法运转，阵法会逐渐积累灵机，阵法灵机可以用来释放一些特殊的阵法能力。除此之外，阵法角色的灵气也会随着阵法运转而等比例均衡。\n运转能力影响阵法积累灵机的速度和灵气均衡的周期。</ToolTips>
+      <ToolTips>随着阵法运转，阵法会逐渐积累灵机，阵法灵机可以用来释放一些特殊的阵法能力。除此之外，阵法角色的灵气也会随着阵法运转而等比例均衡。
+运转能力影响阵法积累灵机的速度和灵气均衡的周期。</ToolTips>
       <LuaToolTips>string.format("随着阵法运转，阵法会逐渐积累灵机，阵法灵机可以用来释放一些特殊的阵法能力。除此之外，阵法角色的灵气也会随着阵法运转而等比例均衡。\
 运转能力影响阵法积累灵机的速度和灵气均衡的周期。\
 当前减少运转周期比率：%.0f%%\
@@ -37,20 +41,27 @@
     </Text>
     <Text Name="ReduceCost">
       <Descript>阵法效率{1}{0:N1}</Descript>
-      <ToolTips>结成阵法后，维持阵法，施展阵法技能都会消耗阵法中每个角色的灵气。维持阵法消耗的灵气与阵枢角色灵气上限有关。阵法技能消耗的灵气与技能强弱有关。\n阵法效率影响阵法行为消耗灵气的多少。</ToolTips>
-      <LuaToolTips>string.format("结成阵法后，维持阵法，施展阵法技能都会消耗阵法中每个角色的灵气。维持阵法消耗的灵气与阵枢角色灵气上限有关。阵法技能消耗的灵气与技能强弱有关。\n阵法效率影响阵法行为消耗灵气的多少。\n当前可减少消耗：%.0f%%", (1 - z.EffectCostP)*100)</LuaToolTips>
+      <ToolTips>结成阵法后，维持阵法，施展阵法技能都会消耗阵法中每个角色的灵气。维持阵法消耗的灵气与阵枢角色灵气上限有关。阵法技能消耗的灵气与技能强弱有关。
+阵法效率影响阵法行为消耗灵气的多少。</ToolTips>
+      <LuaToolTips>string.format("结成阵法后，维持阵法，施展阵法技能都会消耗阵法中每个角色的灵气。维持阵法消耗的灵气与阵枢角色灵气上限有关。阵法技能消耗的灵气与技能强弱有关。
+阵法效率影响阵法行为消耗灵气的多少。
+当前可减少消耗：%.0f%%", (1 - z.EffectCostP)*100)</LuaToolTips>
     </Text>
     <Text Name="NpcNodeCountNumPowerup">
       <Descript>阵法规模{1}{0:N1}</Descript>
       <ToolTips>阵法规模指的是阵法中节点的数量，阵法中节点数量越多，阵法规模就越大。
 阵枢角色在阵法上的造诣高低，决定了阵法规模的上限。如果其主持的阵法规模超过其能力，阵法稳定性会大幅度降低。反之则会提高。</ToolTips>
-      <LuaToolTips>string.format("阵法规模指的是阵法中节点的数量，阵法中节点数量越多，阵法规模就越大。\n阵枢角色在阵法上的造诣高低，决定了阵法规模的上限。如果其主持的阵法规模超过其能力，阵法稳定性会大幅度降低。反之则会提高。\n当前阵法稳定度调整值：%.0f", z.fStabilityCoreNpcAddv)</LuaToolTips>
+      <LuaToolTips>string.format("阵法规模指的是阵法中节点的数量，阵法中节点数量越多，阵法规模就越大。
+阵枢角色在阵法上的造诣高低，决定了阵法规模的上限。如果其主持的阵法规模超过其能力，阵法稳定性会大幅度降低。反之则会提高。
+当前阵法稳定度调整值：%.0f", z.fStabilityCoreNpcAddv)</LuaToolTips>
     </Text>
     <Text Name="NpcZhenPressurePowerup">
       <Descript>阵法负荷{1}{0:N1}</Descript>
       <ToolTips>阵法负荷指的是阵法结构的复杂程度，阵眼的复杂程度越高，阵眼与阵枢的距离越远，阵法负荷越大。
 阵枢角色在阵法上的造诣高低，决定了阵法负荷的上限。如果其主持的阵法负荷超过其能力，阵法消耗会大幅度提高。反之则会降低。</ToolTips>
-      <LuaToolTips>string.format("阵法负荷指的是阵法结构的复杂程度，阵眼的复杂程度越高，阵眼与阵枢的距离越远，阵法负荷越大。\n阵枢角色在阵法上的造诣高低，决定了阵法负荷的上限。如果其主持的阵法负荷超过其能力，阵法消耗会大幅度提高。反之则会降低。\n当前每秒消耗灵气：%.0f", z.CostLingPerSec)</LuaToolTips>
+      <LuaToolTips>string.format("阵法负荷指的是阵法结构的复杂程度，阵眼的复杂程度越高，阵眼与阵枢的距离越远，阵法负荷越大。
+阵枢角色在阵法上的造诣高低，决定了阵法负荷的上限。如果其主持的阵法负荷超过其能力，阵法消耗会大幅度提高。反之则会降低。
+当前每秒消耗灵气：%.0f", z.CostLingPerSec)</LuaToolTips>
     </Text>
     <Text Name="NpcZhenPoint">
       <Descript>阵法灵机{1}{0:N0}</Descript>

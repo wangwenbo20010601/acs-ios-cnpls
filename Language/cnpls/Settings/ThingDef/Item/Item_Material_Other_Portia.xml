@@ -3,149 +3,185 @@
   <List>
     <Text Name="Item_Other_Portia_1" sParam="Item">
       <ThingName>异界之物：其一</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_other05[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_other05[/img]</Desc>
       <StoryBnts.0.Name>查看</StoryBnts.0.Name>
       <StoryBnts.0.Desc>试着查看这件奇特的物体</StoryBnts.0.Desc>
     </Text>
     <Text Name="Item_Other_Portia_2" sParam="Item">
       <ThingName>异界之物：其二</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_QQBed[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_QQBed[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_3" sParam="Item">
       <ThingName>异界之物：其三</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_functionalFurnishing_DreamLamp[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_functionalFurnishing_DreamLamp[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_4" sParam="Item">
       <ThingName>异界之物：其四</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_objects_carpet_003_2[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_objects_carpet_003_2[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_5" sParam="Item">
       <ThingName>异界之物：其五</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_Fan[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_Fan[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_6" sParam="Item">
       <ThingName>异界之物：其六</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_gift_KMLamp_2[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_gift_KMLamp_2[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_7" sParam="Item">
       <ThingName>异界之物：其七</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_Station02[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_Station02[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_8" sParam="Item">
       <ThingName>异界之物：其八</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_safe[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_safe[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_9" sParam="Item">
       <ThingName>异界之物：其九</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_WinterSolstice_xueren03[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_WinterSolstice_xueren03[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_10" sParam="Item">
       <ThingName>异界之物：十</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_hoe_steel[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_hoe_steel[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_11" sParam="Item">
       <ThingName>异界之物：十一</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_Marco_Weapon_001[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_Marco_Weapon_001[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_12" sParam="Item">
       <ThingName>异界之物：十二</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_weapon_001[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_weapon_001[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_13" sParam="Item">
       <ThingName>异界之物：十三</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_weapon_003[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_weapon_003[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_14" sParam="Item">
       <ThingName>异界之物：十四</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_weapon_ironAxe[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_weapon_ironAxe[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_15" sParam="Item">
       <ThingName>异界之物：十五</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_weapon_ironPickaxe[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_weapon_ironPickaxe[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_16" sParam="Item">
       <ThingName>异界之物：十六</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_gift_Aadit[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_gift_Aadit[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_17" sParam="Item">
       <ThingName>异界之物：十七</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_researchcd[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_researchcd[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_18" sParam="Item">
       <ThingName>异界之物：十八</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_bus002[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_bus002[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_19" sParam="Item">
       <ThingName>异界之物：十九</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_AlpacaSmall[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_AlpacaSmall[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_20" sParam="Item">
       <ThingName>异界之物：廿</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_food_HaiTaiFengWeiJuanBing[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_food_HaiTaiFengWeiJuanBing[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_21" sParam="Item">
       <ThingName>异界之物：廿壹</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_food_04[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_food_04[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_22" sParam="Item">
       <ThingName>异界之物：廿二</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_small_NaiYouGuiYuTang[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_small_NaiYouGuiYuTang[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_23" sParam="Item">
       <ThingName>异界之物：廿三</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_food_ShuCaiWanZiTang[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_food_ShuCaiWanZiTang[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_24" sParam="Item">
       <ThingName>异界之物：廿四</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_small_JingDianRouJiangMian[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_small_JingDianRouJiangMian[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_25" sParam="Item">
       <ThingName>异界之物：廿五</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_yamtato_puree[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_yamtato_puree[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_26" sParam="Item">
       <ThingName>异界之物：廿六</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_food_ZhiShiXiaJuFan[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_food_ZhiShiXiaJuFan[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_27" sParam="Item">
       <ThingName>异界之物：廿七</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_yingyuecaozhi[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_yingyuecaozhi[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_28" sParam="Item">
       <ThingName>异界之物：廿八</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_fish[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_fish[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_29" sParam="Item">
       <ThingName>异界之物：廿九</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_wheat_seeds[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_wheat_seeds[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_30" sParam="Item">
       <ThingName>异界之物：卅</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_small_TongTianYangNai[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_small_TongTianYangNai[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_31" sParam="Item">
       <ThingName>异界之物：卅壹</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_food_03[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_food_03[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_32" sParam="Item">
       <ThingName>异界之物：卅二</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_treasure_AircraftModel[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_treasure_AircraftModel[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_33" sParam="Item">
       <ThingName>异界之物：卅三</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_treasure_RocketModel[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_treasure_RocketModel[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_34" sParam="Item">
       <ThingName>异界之物：卅四</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_treasure_SailboatModel[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_treasure_SailboatModel[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_35" sParam="Item">
       <ThingName>异界之物：卅五</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_treasure_FoldingFanOrnaments[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_treasure_FoldingFanOrnaments[/img]</Desc>
     </Text>
     <Text Name="Item_Other_Portia_36" sParam="Item">
       <ThingName>异界之物：卅六</ThingName>
-      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。\n            [img]res\Sprs\object_portia\Item_treasure_Objects11[/img]</Desc>
+      <Desc>一个来自异界的封印物，此封印以特殊手法混合异界气息而成，使用暴力开启会导致此物彻底湮灭。运用神识查看，可以看到其中似乎藏有一个奇怪的物件。
+[img]res\Sprs\object_portia\Item_treasure_Objects11[/img]</Desc>
     </Text>
   </List>
 </Texts>

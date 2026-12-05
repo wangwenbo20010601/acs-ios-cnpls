@@ -18,7 +18,10 @@
     </Text>
     <Text Name="SysNewYear2">
       <DisplayName>春节快乐</DisplayName>
-      <Desc>这是一只会带来一整年好运的怪物。</Desc>
+      <Desc>这是一只会带来一整年好运的怪物。
+
+&lt;font color=#B85A28&gt;【每层效果】
+移动速度：直接加值+0.5米/秒&lt;/font&gt;</Desc>
     </Text>
     <Text Name="SysExploreModifier">
       <DisplayName>探索中..</DisplayName>
@@ -40,7 +43,21 @@
     </Text>
     <Text Name="SysTeacherModifier">
       <DisplayName>神秘修行者</DisplayName>
-      <Desc>暂时停留，一会便会离开。种种因素作用下，此人寿元+400，心境的基础值+100，法宝威力根本倍数-0.99，法宝灵气恢复速度根本倍数-0.99，法宝灵气最大值根本倍数-0.99，疼痛极限倍数+100，法宝飞行速度加成+2，法宝转向速度加成+2，心情的基础值+200，精元消耗加成-10，修炼速度加成-100。</Desc>
+      <Desc>暂时停留，一会便会离开。
+
+&lt;font color=#B85A28&gt;【每层效果】
+寿元：直接加值+400年
+心境的基础值：直接加值+100
+法宝威力加成：根本倍率加成－99%
+法宝灵气恢复速度加成：根本倍率加成－99%
+法宝灵气最大值加成：根本倍率加成－99%
+疼痛极限：倍率加成+10000%
+法宝飞行速度加成：直接加值+200%
+法宝转向速度加成：直接加值+200%
+心情基础值：直接加值+200点
+精元消耗加成：直接加值－10
+修炼速度加成：直接加值－10000%
+持续时间：7200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="SysVistorModifier">
       <DisplayName>访客</DisplayName>
@@ -71,28 +88,63 @@
     </Text>
     <Text Name="SysEndureHunger">
       <DisplayName>耐饿</DisplayName>
-      <Desc>吃了干粮，更加耐饿（食物消耗倍数-0.35）。</Desc>
+      <Desc>吃了干粮，更加耐饿。
+
+&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成－35%
+持续时间：300游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Illusion1">
       <DisplayName>工作幻觉</DisplayName>
-      <Desc>吃了奇怪的蘑菇，产生了幻觉。非常热爱工作（娱乐消耗加成-10，精力消耗加成-10，疼痛极限+999，全局工作速度倍数-5）。</Desc>
+      <Desc>吃了奇怪的蘑菇，产生了幻觉。非常热爱工作。
+
+&lt;font color=#B85A28&gt;【每层效果】
+娱乐消耗加成：直接加值－10
+精力消耗加成：直接加值－10
+疼痛极限：直接加值+99900%
+全局工作速度：倍率加成－500%
+持续时间：3000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Illusion2">
       <DisplayName>狂奔幻觉</DisplayName>
-      <Desc>吃了奇怪的蘑菇，产生了幻觉。非常喜爱奔跑，需要大量娱乐（精力消耗加成-10，疼痛极限+999，全局工作速度倍数-5，移动速度倍数+4）。</Desc>
+      <Desc>吃了奇怪的蘑菇，产生了幻觉。非常喜爱奔跑，需要大量娱乐。
+
+&lt;font color=#B85A28&gt;【每层效果】
+精力消耗加成：直接加值－10
+疼痛极限：直接加值+99900%
+全局工作速度：倍率加成－500%
+移动速度：倍率加成+400%
+持续时间：3000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Illusion3">
       <DisplayName>睡梦幻觉</DisplayName>
-      <Desc>吃了奇怪的蘑菇，产生了幻觉。非常喜欢睡觉（娱乐消耗加成+20，精力消耗加成+20，美梦发生几率+1，噩梦发生几率+1，疼痛极限+999，全局工作速度倍数-5，移动速度倍数-0.5）。</Desc>
+      <Desc>吃了奇怪的蘑菇，产生了幻觉。非常喜欢睡觉。
+
+&lt;font color=#B85A28&gt;【每层效果】
+娱乐消耗加成：直接加值+20
+精力消耗加成：直接加值+20
+美梦发生几率：直接加值+100%
+噩梦发生几率：直接加值+100%
+疼痛极限：直接加值+99900%
+全局工作速度：倍率加成－500%
+移动速度：倍率加成－50%
+持续时间：3000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Illusion4">
       <DisplayName>幻觉</DisplayName>
       <Desc>吃了奇怪的蘑菇，产生了幻觉。眼前所见似同非同，好似入了幻境。
-可以在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的石碑，得到阵图《法天效地归元阵法秘录》</Desc>
+
+&lt;font color=#B85A28&gt;可以在药效未褪时进入琅琊果、木枯藤、五色金莲、朱果、赭黄精生长之地细察五行灵根各一次，然后接触木白雨林的石碑，得到阵图《法天效地归元阵法秘录》&lt;/font&gt;</Desc>
     </Text>
     <Text Name="NegativeTime">
       <DisplayName>怠工</DisplayName>
-      <Desc>这种生活真是一团糟，无心干活。[color=#D06508]（情绪45以上消失）[/color]</Desc>
+      <Desc>这种生活真是一团糟，无心干活。（情绪45以上消失）
+
+&lt;font color=#B85A28&gt;【每层效果】
+无法从事：烹饪、狩猎、建造、种植、采矿、砍树、铁匠、缝纫、手工、Carry、清洁
+持续时间：600游戏秒。
+
+结束后1游戏日内不会再次怠工。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="NegativeTime_Hearten">
       <DisplayName>振奋心情</DisplayName>
@@ -110,7 +162,9 @@
     </Text>
     <Text Name="Sys_JieNanShenyu">
       <DisplayName>身欲劫</DisplayName>
-      <Desc>基础消耗加五倍（食物消耗倍数+5）。</Desc>
+      <Desc>&lt;font color=#B85A28&gt;【每层效果】
+食物消耗加成：倍率加成+500%
+持续时间：20游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sys_JieNanZhenkong">
       <DisplayName>真空劫</DisplayName>
@@ -126,7 +180,11 @@
     </Text>
     <Text Name="Sys_MasterHelp">
       <DisplayName>护法</DisplayName>
-      <Desc>师父为你提供了护法，你的心境得到提高并保持稳定（心境的基础值+5，心情波动程度倍数-1）。</Desc>
+      <Desc>师父为你提供了护法，你的心境得到提高并保持稳定。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心境的基础值：直接加值+5
+心境稳定程度：倍率加成－100%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sys_DrugTime">
       <DisplayName>药物BUFF</DisplayName>
@@ -142,7 +200,12 @@
 	  </Text>
     <Text Name="SeeGod">
       <DisplayName>天道洗练</DisplayName>
-      <Desc>亲眼见证飞升之事，身心为天道洗练。在这段时间内，修行会事半功倍（修炼速度倍数+1，瓶颈突破概率加成系数倍数+0.3）。</Desc>
+      <Desc>亲眼见证飞升之事，身心为天道洗练。在这段时间内，修行会事半功倍。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：倍率加成+100%
+瓶颈突破概率加成系数：倍率加成+30%
+持续时间：16800游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="BasePracticeAchievements1">
       <DisplayName>筑基小成</DisplayName>
@@ -183,46 +246,109 @@
     </Text>
     <Text Name="Sys_AbsorbGong_5">
       <DisplayName>他化自在大法</DisplayName>
-      <Desc>该对象被施展了他化自在大法，更容易受情绪影响（处世-2，情绪放大系数倍数+0.5）。当处在极端情绪时（160以上或40以下），会持续向施法者提供修为与参悟。</Desc>
+      <Desc>该对象被施展了他化自在大法，更容易受情绪影响。当处在极端情绪时（160以上或40以下），会持续向施法者提供修为与参悟。
+
+&lt;font color=#B85A28&gt;【每层效果】
+社交档位加值：直接加值－2
+情绪放大系数：倍率加成+50%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sys_AbsorbGong_6">
       <DisplayName>寄生</DisplayName>
-      <Desc>该对象被施展了魂体寄生，每天0点所有筑基值会被转化为对方的修为。同时角色因此虚弱，五维降低，全局工作效率降低（五维各降低2成，全局工作速度倍数-0.5）。</Desc>
+      <Desc>该对象被施展了魂体寄生，每天0点所有筑基值会被转化为对方的修为。角色因寄生而虚弱。
+
+&lt;font color=#B85A28&gt;【每层效果】
+全局工作速度：倍率加成－50%
+神识基础值－2点
+根骨基础值－2点
+魅力基础值－2点
+悟性基础值－2点
+机缘基础值－2点&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sys_ShenXiu_Magic_JingXin">
       <DisplayName>静心</DisplayName>
-      <Desc>此人心情平静了许多（情绪放大系数倍数-0.25）。</Desc>
+      <Desc>此人心情平静了许多。
+
+&lt;font color=#B85A28&gt;【每层效果】
+情绪放大系数：倍率加成－25%
+持续时间：4200游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sys_DaoLv">
       <DisplayName>道侣同参</DisplayName>
-      <Desc>我与道侣在一起，感觉心有灵犀，连修炼都变得十分有效（修炼速度倍数+0.5，学习速度倍数+0.5）。</Desc>
+      <Desc>我与道侣在一起，感觉心有灵犀，连修炼都变得十分有效。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：倍率加成+50%
+学习速度：倍率加成+50%
+持续时间：6游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sys_Zombie">
       <DisplayName>僵尸</DisplayName>
     </Text>
     <Text Name="Sys_Jianglingfenshen">
       <DisplayName>降临分身</DisplayName>
-      <Desc>一位祖师的分身，该分身只能战斗，一会便会离开（疼痛极限倍数+100）。</Desc>
+      <Desc>一位祖师的分身，该分身只能战斗，一会便会离开。
+
+&lt;font color=#B85A28&gt;【每层效果】
+疼痛极限：倍率加成+10000%
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Sys_Jianglingjiangdao">
       <DisplayName>降临分身</DisplayName>
-      <Desc>一位祖师的分身，该分身正在讲道，一会便会离开（疼痛极限倍数+100）。</Desc>
+      <Desc>一位祖师的分身，该分身正在讲道，一会便会离开。
+
+&lt;font color=#B85A28&gt;【每层效果】
+疼痛极限：倍率加成+10000%
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_ZangMenDebuff">
       <DisplayName>杂念（掌门）</DisplayName>
-      <Desc>掌门因管理门派而产生的负担，降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性，每一层使得历练声望放大系数+0.1，心境的基础值-2，修炼速度倍数-0.1，瓶颈突破概率加成系数倍数-0.02，学习速度倍数-0.02。最高99层。门派分堂开设越多，负担越大。会根据掌门的掌管能力而减免。</Desc>
+      <Desc>掌门因管理门派而产生的负担，降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性。门派分堂开设越多，负担越大。会根据掌门的掌管能力而减免。
+
+&lt;font color=#B85A28&gt;【每层效果】
+历练声望放大系数：直接加值+10%
+心境的基础值：直接加值－2
+修炼速度加成：倍率加成－10%
+瓶颈突破概率加成系数：倍率加成－2%
+学习速度：倍率加成－2%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_TangZhuDebuff">
       <DisplayName>杂念（堂主）</DisplayName>
-      <Desc>堂主因管理分堂弟子而产生的负担，降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性，每一层使得历练声望放大系数+0.05，心境的基础值-1，修炼速度倍数-0.05，瓶颈突破概率加成系数倍数-0.01，学习速度倍数-0.01。最高99层。分堂下属弟子越多，负担越大。会根据掌门的掌管能力而减免。</Desc>
+      <Desc>堂主因管理分堂弟子而产生的负担，降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性。分堂下属弟子越多，负担越大。会根据掌门的掌管能力而减免。
+
+&lt;font color=#B85A28&gt;【每层效果】
+历练声望放大系数：直接加值+5%
+心境的基础值：直接加值－1
+修炼速度加成：倍率加成－5%
+瓶颈突破概率加成系数：倍率加成－1%
+学习速度：倍率加成－1%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_ZangMenDebuff_Old">
       <DisplayName>疲惫</DisplayName>
-      <Desc>虽然卸任掌门，但管理门派期间的沉重压力让你短时间无法解脱。降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性。每一层使得心境的基础值-2，修炼速度倍数-0.1，瓶颈突破概率加成系数倍数-0.02，学习速度倍数-0.02。最高99层。</Desc>
+      <Desc>虽然卸任掌门，但管理门派期间的沉重压力让你短时间无法解脱。降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心境的基础值：直接加值－2
+修炼速度加成：倍率加成－10%
+瓶颈突破概率加成系数：倍率加成－2%
+学习速度：倍率加成－2%
+最多叠加99层。
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_TangZhuDebuff_Old">
       <DisplayName>疲惫</DisplayName>
-      <Desc>虽然卸任堂主，但管理分堂期间的沉重压力让你短时间无法解脱。降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性。每一层使得心境的基础值-1，修炼速度倍数-0.05，瓶颈突破概率加成系数倍数-0.01，学习速度倍数-0.01。最高99层。</Desc>
+      <Desc>虽然卸任堂主，但管理分堂期间的沉重压力让你短时间无法解脱。降低心境，修炼速度，参悟获取速度，突破几率等修炼相关的属性。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心境的基础值：直接加值－1
+修炼速度加成：倍率加成－5%
+瓶颈突破概率加成系数：倍率加成－1%
+学习速度：倍率加成－1%
+最多叠加99层。
+持续时间：600游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_NoAreaBuff">
       <DisplayName>无区域加成</DisplayName>
@@ -234,63 +360,172 @@
     </Text>
     <Text Name="Modifier_Sys_Nei_Dan">
       <DisplayName>炼丹专精（内门）</DisplayName>
-      <Desc>内门弟子在本堂范围内可提高炼丹速度，成功率，产量。堂主能力越强，加成越高。每一层使得丹药炼制速度加值+0.01，丹药炼制成功率加值+0.01，丹药炼制产量倍数+0.02。最高99层。</Desc>
+      <Desc>内门弟子在本堂范围内可提高炼丹速度，成功率，产量。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+丹药炼制速度加值：直接加值+1%
+丹药炼制成功率加值：直接加值+1%
+丹药炼制产量加值：直接加值+2%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Wai_Dan">
       <DisplayName>炼丹专精（外门）</DisplayName>
-      <Desc>外门弟子在本堂范围内可获得制药，治疗能力的加强。堂主能力越强，加成越高。每一层使得制药速度倍数+0.01，治疗速度倍数+0.01，治疗预期效果倍数+0.01。最高99层。</Desc>
+      <Desc>外门弟子在本堂范围内可获得制药，治疗能力的加强。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+制药速度：倍率加成+1%
+治疗速度：倍率加成+1%
+治疗预期效果：倍率加成+1%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_All_Dan">
       <DisplayName>炼丹专精（常驻）</DisplayName>
-      <Desc>提高岐黄/炼丹技能等级以及神识属性。堂主能力越强，加成越高。每一层使得神识提高1成，岐黄+2。最高99层。（常驻专精刷新周期为1天）</Desc>
+      <Desc>提高岐黄/炼丹技能等级以及神识属性。堂主能力越强，加成越高。（常驻专精刷新周期为1天）
+
+&lt;font color=#B85A28&gt;【每层效果】
+神识基础值+1点
+医术技能等级+2
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Nei_Qi">
       <DisplayName>炼器专精（内门）</DisplayName>
-      <Desc>内门弟子在本堂范围内可提高炼器速度，成功率，品阶，品质。堂主能力越强，加成越高。每一层使得法宝炼制速度加值+0.01，法宝炼制成功率加值+0.01，法宝炼制品阶加成+0.05，法宝炼制品质加值+0.005。最高99层。</Desc>
+      <Desc>内门弟子在本堂范围内可提高炼器速度，成功率，品阶，品质。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝炼制速度加值：直接加值+1%
+法宝炼制成功率加值：直接加值+1%
+法宝炼制品阶加成：直接加值+5%
+法宝炼制品质加值：直接加值+0.5%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Wai_Qi">
       <DisplayName>炼器专精（外门）</DisplayName>
-      <Desc>外门弟子在本堂范围内可获得制作能力的加强。堂主能力越强，加成越高。每一层使得锻造速度倍数+0.02，手工速度倍数+0.02，缝纫速度倍数+0.02，产物预期品质倍数+0.01。最高99层。</Desc>
+      <Desc>外门弟子在本堂范围内可获得制作能力的加强。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+锻造速度：倍率加成+2%
+手工速度：倍率加成+2%
+缝纫速度：倍率加成+2%
+产物预期品质：倍率加成+1%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_All_Qi">
       <DisplayName>炼器专精（常驻）</DisplayName>
-      <Desc>提高巧匠/炼器技能等级以及根骨属性。堂主能力越强，加成越高。每一层使得根骨提高1成，巧匠/炼器+2。最高99层。（常驻专精刷新周期为1天）</Desc>
+      <Desc>提高巧匠/炼器技能等级以及根骨属性。堂主能力越强，加成越高。（常驻专精刷新周期为1天）
+
+&lt;font color=#B85A28&gt;【每层效果】
+根骨基础值+1点
+炼器技能等级+2
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Nei_Zhan">
       <DisplayName>战斗专精（内门）</DisplayName>
-      <Desc>内门弟子在本堂范围内可获得恢复力，疼痛忍耐的加强。堂主能力越强，加成越高。每一层使得自然恢复力倍数+0.01，疼痛极限倍数+0.01。最高99层。</Desc>
+      <Desc>内门弟子在本堂范围内可获得恢复力，疼痛忍耐的加强。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+自然恢复力：倍率加成+1%
+疼痛极限：倍率加成+1%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Wai_Zhan">
       <DisplayName>战斗专精（外门）</DisplayName>
-      <Desc>外门弟子在本堂范围内可获得恢复力，疼痛忍耐的加强。堂主能力越强，加成越高。每一层使得自然恢复力倍数+0.01，疼痛极限倍数+0.01。最高99层。</Desc>
+      <Desc>外门弟子在本堂范围内可获得恢复力，疼痛忍耐的加强。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+自然恢复力：倍率加成+1%
+疼痛极限：倍率加成+1%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_All_Zhan">
       <DisplayName>战斗专精（常驻）</DisplayName>
-      <Desc>提高战斗相关能力，战斗技能等级以及神识，根骨属性。堂主能力越强，加成越高。每一层使得神识提高1成，根骨提高1成，战斗+1，御器+1，术法+1，护体+1，法宝威力根本倍数+0.1，术法威力根本倍数+0.1，护盾强度加成+0.1，战斗命中倍数+0.1，战斗闪避倍数+0.1。最高99层。（常驻专精刷新周期为1天）</Desc>
+      <Desc>提高战斗相关能力，战斗技能等级以及神识，根骨属性。堂主能力越强，加成越高。（常驻专精刷新周期为1天）
+
+&lt;font color=#B85A28&gt;【每层效果】
+法宝威力加成：根本倍率加成+10%
+术法威力加成：根本倍率加成+10%
+护盾强度加成：直接加值+10%
+战斗命中：倍率加成+10%
+战斗闪避：倍率加成+10%
+神识基础值+1点
+根骨基础值+1点
+战斗技能等级+1
+御器技能等级+1
+术法技能等级+1
+护体技能等级+1
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Nei_XiuLian">
       <DisplayName>修行专精（内门）</DisplayName>
-      <Desc>内门弟子在本堂范围内可提高心境，修炼速度，参悟获取，突破概率。堂主能力越强，加成越高。每一层使得心境的基础值+1，修炼速度倍数+0.05，学习速度倍数+0.02，瓶颈突破概率加成系数倍数+0.01，领悟悟性倍率倍数+0.01。最高99层。</Desc>
+      <Desc>内门弟子在本堂范围内可提高心境，修炼速度，参悟获取，突破概率。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+心境的基础值：直接加值+1
+修炼速度加成：倍率加成+5%
+学习速度：倍率加成+2%
+瓶颈突破概率加成系数：倍率加成+1%
+领悟悟性倍率：倍率加成+1%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Wai_XiuLian">
       <DisplayName>修行专精（外门）</DisplayName>
-      <Desc>外门弟子在本堂范围内可提高筑基速度。堂主能力越强，加成越高。每一层使得筑基速度倍数+0.02。最高99层。</Desc>
+      <Desc>外门弟子在本堂范围内可提高筑基速度。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+筑基速度加成：倍率加成+2%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_All_XiuLian">
       <DisplayName>修行专精（常驻）</DisplayName>
-      <Desc>提高气感技能等级以及悟性属性。堂主能力越强，加成越高。每一层使得悟性提高1成，气感+2。最高99层。（常驻专精刷新周期为1天）</Desc>
+      <Desc>提高气感技能等级以及悟性属性。堂主能力越强，加成越高。（常驻专精刷新周期为1天）
+
+&lt;font color=#B85A28&gt;【每层效果】
+悟性基础值+1点
+气感技能等级+2
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Nei_WaiShi">
       <DisplayName>外事专精（内门）</DisplayName>
-      <Desc>内门弟子在本堂范围内可获得全局效率的加成。堂主能力越强，加成越高。每一层使得全局工作速度倍数+0.015。最高99层。</Desc>
+      <Desc>内门弟子在本堂范围内可获得全局效率的加成。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+全局工作速度：倍率加成+1.5%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Wai_WaiShi">
       <DisplayName>外事专精（外门）</DisplayName>
-      <Desc>外门弟子在本堂范围内可获得全局效率的加成。堂主能力越强，加成越高。每一层使得全局工作速度倍数+0.015。最高99层。</Desc>
+      <Desc>外门弟子在本堂范围内可获得全局效率的加成。堂主能力越强，加成越高。
+
+&lt;font color=#B85A28&gt;【每层效果】
+全局工作速度：倍率加成+1.5%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_All_WaiShi">
       <DisplayName>外事专精（常驻）</DisplayName>
-      <Desc>提高历练速度，声望获取加成，历练瓶颈突破速度等属性，处世技能等级以及魅力，机缘属性。堂主能力越强，加成越高。每一层使得魅力提高1成，机缘提高1成，处世+2，历练声望放大系数+0.02，历练飞行速度加成+0.1，历练型瓶颈时间放大系数倍数-0.015。最高99层。（常驻专精刷新周期为1天）</Desc>
+      <Desc>提高历练速度，声望获取加成，历练瓶颈突破速度等属性，处世技能等级以及魅力，机缘属性。堂主能力越强，加成越高。（常驻专精刷新周期为1天）
+
+&lt;font color=#B85A28&gt;【每层效果】
+历练声望放大系数：直接加值+2%
+历练飞行速度加成：直接加值+10%
+历练型瓶颈时间放大系数：倍率加成－1.5%
+魅力基础值+1点
+机缘基础值+1点
+处世技能等级+2
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_Magic_Prophesy">
       <DisplayName>周天神算</DisplayName>
@@ -298,7 +533,9 @@
     </Text>
     <Text Name="Modifier_Sys_CanNotExperience">
       <DisplayName>静修</DisplayName>
-      <Desc>该弟子刚刚从长时间的历练中回山，需要一段时间静修稳固修为，不能外出历练。</Desc>
+      <Desc>该弟子刚刚从长时间的历练中回山，需要一段时间静修稳固修为。
+
+&lt;font color=#B85A28&gt;不能外出历练。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_CanNotExperienceHide">
       <DisplayName>不能历练</DisplayName>
@@ -323,19 +560,35 @@
     </Text>
     <Text Name="SysConcealmentModifier">
       <DisplayName>隐匿</DisplayName>
-      <Desc>隐匿气息，降低被发现的概率，但行动变慢（移动速度倍数-0.1）。\n离开隐匿需要五秒。</Desc>
+      <Desc>隐匿气息，降低被发现的概率，但行动变慢。
+离开隐匿需要五秒。
+
+&lt;font color=#B85A28&gt;【每层效果】
+移动速度：倍率加成－10%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="SysConcealmentRobModifier">
       <DisplayName>盗窃</DisplayName>
-      <Desc>被发现的概率提高了（潜行值-2）。</Desc>
+      <Desc>被发现的概率提高了
+
+&lt;font color=#B85A28&gt;【每层效果】
+潜行值：直接加值－2
+最多叠加99层。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_WinterWarm">
       <DisplayName>冬虫</DisplayName>
-      <Desc>吃了冬虫，耐寒能力提高了（最低极限温度-20）。</Desc>
+      <Desc>吃了冬虫，耐寒能力提高了。
+
+&lt;font color=#B85A28&gt;【每层效果】
+最低极限温度：直接加值－20℃
+持续时间：3000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_SummerHerb">
       <DisplayName>夏草</DisplayName>
-      <Desc>吃了夏草，耐热能力提高了（最高极限温度+20）。</Desc>
+      <Desc>吃了夏草，耐热能力提高了。
+
+&lt;font color=#B85A28&gt;【每层效果】
+最高极限温度：直接加值+20℃
+持续时间：3000游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_SuppressGodCall">
       <DisplayName>压制</DisplayName>
@@ -343,7 +596,13 @@
     </Text>
     <Text Name="Modifier_Sys_CangJingGe">
       <DisplayName>修行底蕴</DisplayName>
-      <Desc>得益于派中藏书量，本派弟子修炼，参悟的速度更快（修炼速度倍数+0.01，学习速度倍数+0.01）。</Desc>
+      <Desc>得益于派中藏书量，本派弟子修炼，参悟的速度更快。
+
+&lt;font color=#B85A28&gt;【每层效果】
+修炼速度加成：倍率加成+1%
+学习速度：倍率加成+1%
+最多叠加99层。
+持续时间：605游戏秒。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Modifier_Sys_EnianHeart_ShaLu">
       <DisplayName>杀戮之心</DisplayName>
@@ -386,5 +645,9 @@
     <Text Name="System_CGModifier">
       <DisplayName>特殊变身</DisplayName>
     </Text>
+  <!-- 本地补漏：SysWuDiYa（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="SysWuDiYa">
+  	<DisplayName>无敌鸭</DisplayName>
+  </Text>
   </List>
 </Texts>

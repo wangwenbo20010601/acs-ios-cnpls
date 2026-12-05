@@ -7,41 +7,56 @@
     <Text Name="Item_RoughWoodBlock" sParam="Item">
       <ThingName>木料</ThingName>
       <Desc>原木制成的木料，可以更有效地用于制作。
-易燃性：80%
-工具的工作速度系数：0.8
-武器的攻击速度系数：+0.45
-材料五行属性系数：1
-炼宝物理标签：[color=#770000]粗糙2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：80%
+
+【材料基础参数】
+工具工作速度系数：0.8
+武器攻击速度修正：0.45
+材料五行系数：1
+
+炼宝物理标签：粗糙2&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>木</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_HardWoodBlock" sParam="Item">
       <ThingName>金丝木料</ThingName>
       <Desc>金丝坚木制成的木料，可以更有效地用于制作。
 易燃性：40%
-工具的工作速度系数：1.8
-武器的攻击速度系数：+0.45
-材料五行属性系数：3
-炼宝物理标签：[color=#770000]粗糙1[/color]、[color=#000077]沉重1[/color]、[color=#000077]坚硬1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+工具工作速度系数：1.8
+武器攻击速度修正：0.45
+材料五行系数：3
+
+炼宝物理标签：粗糙1、沉重1、坚硬1&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>金丝木</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_ParasolWoodBlock" sParam="Item">
       <ThingName>梧桐木料</ThingName>
       <Desc>梧桐木制成的木料，可以更有效地用于制作。
-易燃性：0%
-工具的工作速度系数：3
-武器的攻击速度系数：+0.45
-材料五行属性系数：8
-炼宝物理标签：[color=#007700]光滑2[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：0%
+
+【材料基础参数】
+工具工作速度系数：3
+武器攻击速度修正：0.45
+材料五行系数：8
+
+炼宝物理标签：光滑2、坚硬2&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>梧桐木</Item.BeMaterial.NamePrefix>
     </Text>
     <Text Name="Item_LingWoodBlock" sParam="Item">
       <ThingName>灵木料</ThingName>
       <Desc>灵木制成的木料，可以更有效地用于制作。
-易燃性：0%
-工具的工作速度系数：2
-武器的攻击速度系数：+0.45
-材料五行属性系数：6
-炼宝物理标签：[color=#007700]光滑2[/color]、[color=#000077]坚硬2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;易燃性：0%
+
+【材料基础参数】
+工具工作速度系数：2
+武器攻击速度修正：0.45
+材料五行系数：6
+
+炼宝物理标签：光滑2、坚硬2&lt;/font&gt;</Desc>
       <Item.BeMaterial.NamePrefix>灵木</Item.BeMaterial.NamePrefix>
     </Text>
   </List>

@@ -433,12 +433,16 @@
     </Text>
     <Text Name="Mood_BasePracticeAchievements1">
       <DisplayName>筑基小成</DisplayName>
-      <Desc>每日锻炼似乎有效果……我觉得身体比过去健康了些！（全局工作速度倍数+0.2，移动速度倍数+0.3，自然恢复力倍数+0.2，最低极限温度-4，最高极限温度+4）</Desc>
+      <Desc>每日锻炼似乎有效果……我觉得身体比过去健康了些！
+
+&lt;font color=#B85A28&gt;（全局工作速度倍数+0.2，移动速度倍数+0.3，自然恢复力倍数+0.2，最低极限温度-4，最高极限温度+4）&lt;/font&gt;</Desc>
       <StoryDesc>正因为筑基小成而兴奋</StoryDesc>
     </Text>
     <Text Name="Mood_BasePracticeAchievements2">
       <DisplayName>筑基有成</DisplayName>
-      <Desc>每日锻炼是有效果的，我觉得身体比过去健康了很多，做事也更轻松了。（全局工作速度倍数+0.4，移动速度倍数+0.5，自然恢复力倍数+0.35，最低舒适温度-3，最高舒适温度+3，最低极限温度-6，最高极限温度+6）</Desc>
+      <Desc>每日锻炼是有效果的，我觉得身体比过去健康了很多，做事也更轻松了。
+
+&lt;font color=#B85A28&gt;（全局工作速度倍数+0.4，移动速度倍数+0.5，自然恢复力倍数+0.35，最低舒适温度-3，最高舒适温度+3，最低极限温度-6，最高极限温度+6）&lt;/font&gt;</Desc>
       <StoryDesc>正因为筑基有成而振奋</StoryDesc>
     </Text>
     <Text Name="BecomeDisciple">

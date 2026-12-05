@@ -127,7 +127,10 @@
       <DisplayName>精元炼化速度加成</DisplayName>
     </Text>
     <Text Name="FSZhenWu_40">
-      <Desc>精元补充倍数</Desc>
+      <Desc>精元补充倍数
+
+&lt;font color=#B85A28&gt;【每层效果】
+精元补充加成：倍率加成+10%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="FSZhenWu_41">
       <DisplayName>潜力加值</DisplayName>

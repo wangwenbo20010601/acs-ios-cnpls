@@ -169,5 +169,9 @@
     <Text Name="Tu_BrainClose">
       <DisplayName>锁神症</DisplayName>
     </Text>
+  <!-- 本地补漏：NeiQiWenLuan（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="NeiQiWenLuan">
+  	<DisplayName>内息紊乱</DisplayName>
+  </Text>
   </List>
 </Texts>

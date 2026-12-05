@@ -3,7 +3,12 @@
   <List>
     <Text Name="Magic_MakeHorse">
       <DisplayName>封灵术</DisplayName>
-      <Desc>对低于自己境界的昏迷或倒地的妖兽使用，将其封印为灵契。妖兽境界越高，灵契效果越好。</Desc>
+      <Desc>对低于自己境界的昏迷或倒地的妖兽使用，将其封印为灵契。
+
+&lt;font color=#B85A28&gt;【基础灵气消耗】
+1000
+
+妖兽境界越高，灵契效果越好。&lt;/font&gt;</Desc>
       <TargetDesc>请选择一个昏迷的妖兽</TargetDesc>
     </Text>
   </List>

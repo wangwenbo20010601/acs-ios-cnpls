@@ -6,32 +6,45 @@
     </Text>
     <Text Name="Item_SoulCrystalYou" sParam="Item">
       <ThingName>幽珀</ThingName>
-      <Desc>幽暗的魂魄结晶，其中蕴含有一些残留痛苦记忆。可以被淬炼之法利用，以提升其他物品的品阶。也可以作为丹药药引。
+      <Desc>幽暗的魂魄结晶，其中蕴含有一些残留痛苦记忆。
+
+&lt;font color=#B85A28&gt;可以被淬炼之法利用，以提升其他物品的品阶。也可以作为丹药药引。
 在风水为大凶的房间内死亡或者结束弥留的角色必定会掉落幽珀。
 情绪极其恶劣的角色在死亡或者结束弥留时可能会产生幽珀，对其使用邪法凝珀诀则必定会产生。
-炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#000077]轻盈2[/color]、[color=#000077]柔软1[/color]</Desc>
+
+炼宝物理标签：圣物-攻、轻盈2、柔软1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SoulCrystalNing" sParam="Item">
       <ThingName>宁珀</ThingName>
-      <Desc>平静的魂魄结晶，其中蕴含有一些残留的记忆。可以用于制符，也可以作为丹药药引。
+      <Desc>平静的魂魄结晶，其中蕴含有一些残留的记忆。
+
+&lt;font color=#B85A28&gt;可以用于制符，也可以作为丹药药引。
 情绪一般的角色在死亡或者结束弥留时可能会产生宁珀，对其使用邪法凝珀诀则必定会产生。
-炼宝物理标签：[color=#D06508]圣物-冲击[/color]、[color=#000077]轻盈2[/color]、[color=#000077]柔软1[/color]</Desc>
+
+炼宝物理标签：圣物-冲击、轻盈2、柔软1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SoulCrystalLing" sParam="Item">
       <ThingName>灵珀</ThingName>
-      <Desc>剔透的魂魄结晶，其中蕴含有一些残留的幸福记忆。可以被淬炼之法利用，以提升其他物品的灵气容量。也可以作为丹药药引。
+      <Desc>剔透的魂魄结晶，其中蕴含有一些残留的幸福记忆。
+
+&lt;font color=#B85A28&gt;可以被淬炼之法利用，以提升其他物品的灵气容量。也可以作为丹药药引。
 情绪极其兴奋的角色在死亡或者结束弥留时可能会产生宁珀，对其使用邪法凝珀诀则必定会产生。
-炼宝物理标签：[color=#D06508]圣物-灵[/color]、[color=#000077]轻盈2[/color]、[color=#000077]柔软1[/color]</Desc>
+
+炼宝物理标签：圣物-灵、轻盈2、柔软1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_SoulCrystalYuanLing" sParam="Item">
       <ThingName>元灵之珀</ThingName>
-      <Desc>精怪产生意识乃天道之漏，元灵之珀便是自精怪中凝练出的天道遗漏的一丝玄妙。可以被造命筑灵之法利用，使其他物品通灵；也可被补天之法利用，使秘宝觉醒。
-炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#000077]轻盈2[/color]、[color=#000077]柔软1[/color]</Desc>
+      <Desc>精怪产生意识乃天道之漏，元灵之珀便是自精怪中凝练出的天道遗漏的一丝玄妙。
+
+&lt;font color=#B85A28&gt;可以被造命筑灵之法利用，使其他物品通灵；也可被补天之法利用，使秘宝觉醒。
+
+炼宝物理标签：圣物-攻、轻盈2、柔软1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Yao_CatSoul" sParam="Item">
       <ThingName>猫妖之珀</ThingName>
       <Desc>猫妖魂魄残片，无法通过凝珀获得，也许与猫有九命的传言有关，其中蕴含有一些玄妙的力量，服用可以增加一条分神。此物一生只可服用一次，只有元神期的修行者服用才有效。
-炼宝物理标签：[color=#D06508]圣物-攻[/color]、[color=#000077]轻盈2[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：圣物-攻、轻盈2、柔软1&lt;/font&gt;</Desc>
     </Text>
   </List>
 </Texts>

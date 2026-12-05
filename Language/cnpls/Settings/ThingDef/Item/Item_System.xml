@@ -3,132 +3,179 @@
   <List>
     <Text Name="SYS_LOASITEM" sParam="Item">
       <ThingName>失落之物</ThingName>
-      <Desc>失落之物，没有人认识这个。\n（模组丢失）</Desc>
+      <Desc>失落之物，没有人认识这个。
+（模组丢失）</Desc>
     </Text>
     <Text Name="Item_HorribleMeal" sParam="Item">
       <ThingName>搞砸的饭菜</ThingName>
       <Desc>一道烹饪失败的料理，味道十分勉强，仅仅可以填肚子。
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_HomeFood" sParam="Item">
       <ThingName>家常菜</ThingName>
       <Desc>一道简单的家常菜，味道朴素但是很实在。
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_DeliciousFood" sParam="Item">
       <ThingName>佳肴</ThingName>
       <Desc>一道佳肴，无论用料与手法都很考究。味道相当不错。
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_DelicacyFood" sParam="Item">
       <ThingName>珍馐美食</ThingName>
       <Desc>一道珍馐，必须要高超的厨艺和精致的食材才能完成，美味绝伦。
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
 	</Text>
 	<Text Name="Item_WuHuangDan" sParam="Item">
       <ThingName>无黄蛋</ThingName>
-      <Desc>来历成迷的美食，非常美味，据说在某些地方是送亲友的好礼。服用可以直接筑基（筑基值+25000），且永久提高二成根骨，该效果只有第一次服用有效。
-炼宝物理标签：[color=#007700]光滑1[/color]、[color=#000077]坚硬1[/color]、[color=#000077]轻盈1[/color]</Desc>
+      <Desc>来历成谜的美食，非常美味，也可用于送礼。服用效果仅首次有效。
+
+&lt;font color=#B85A28&gt;【服用后的状态】
+根骨基础值+2.3点
+
+外门筑基：基础进度+25000。
+
+炼宝物理标签：光滑1、坚硬1、轻盈1&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_GuanyinMud" sParam="Item">
       <ThingName>观音土</ThingName>
       <Desc>实在没有东西吃了，只好吃土。
-炼宝物理标签：[color=#000077]砂砾[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：砂砾状&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Item_Water" sParam="Item">
       <ThingName>水</ThingName>
       <Desc>一份净水。
-炼宝物理标签：[color=#000077]液状[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：液状&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>水</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_DirtyWater" sParam="Item">
       <ThingName>野外的水</ThingName>
       <Desc>不干净的水，里面有什么东西在游动。
-炼宝物理标签：[color=#000077]液状[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：液状&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>水</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Garbage" sParam="Item">
       <ThingName>垃圾</ThingName>
       <Desc>毫无用处的垃圾，但某些人可能会喜欢。物品腐败后会产生，并且很快就会降解。
-炼宝物理标签：[color=#770000]粗糙2[/color]、[color=#000077]松散2[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：粗糙2、松散2&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>散,毒,渣</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Shit" sParam="Item">
       <ThingName>粪便</ThingName>
-      <Desc>生物的粪便，可以用于改造沃土。
-炼宝物理标签：[color=#770000]粗糙2[/color]、[color=#000077]松散2[/color]、[color=#AA00AA]恶臭[/color]</Desc>
-      <Item.FabaoSuffix>遗,砂,肥</Item.FabaoSuffix>
+      <Desc>生物的粪便。
+
+&lt;font color=#B85A28&gt;可以用于改造沃土。
+
+炼宝物理标签：粗糙2、松散2&lt;/font&gt;</Desc>
+      <Item.FabaoSuffix>遗，砂，肥</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_DragonShit" sParam="Item">
       <ThingName>天龙砂</ThingName>
       <Desc>龙的粪便，有很强的聚灵效果。
-炼宝物理标签：[color=#770000]粗糙2[/color]、[color=#000077]松散2[/color]、[color=#D06508]圣物-灵[/color]、[color=#AA00AA]恶臭[/color]</Desc>
-      <Item.FabaoSuffix>遗,砂,坷</Item.FabaoSuffix>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：粗糙2、松散2、圣物-灵&lt;/font&gt;</Desc>
+      <Item.FabaoSuffix>遗，砂，坷</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_FunPainting" sParam="Item">
       <ThingName>画</ThingName>
       <Desc>一张画。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>卷,图</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_FunPoem" sParam="Item">
       <ThingName>书</ThingName>
       <Desc>一本文字著作。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-攻[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软1、圣物-攻&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>册,书,简,卷</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_FunMusic" sParam="Item">
       <ThingName>琴谱</ThingName>
       <Desc>一首琴曲的谱子。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-灵敏[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软1、圣物-灵敏&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>谱,卷</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_FunChess" sParam="Item">
       <ThingName>棋局</ThingName>
       <Desc>一张围棋棋谱，记录了一场对决。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-灵[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软1、圣物-灵&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>谱,卷,局</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_SysAxe" sParam="Item">
       <ThingName>伐木斧</ThingName>
-      <Desc>一柄斧头，能极大的增加砍伐效率（割除速度倍数+2）。当然也能当作武器使用。
-武器基础伤害：20
+      <Desc>一柄斧头，能极大的增加砍伐效率。当然也能当作武器使用。
+
+&lt;font color=#B85A28&gt;武器基础伤害：20
 基础攻击速度：0.8
 基础长度：2
-炼宝物理标签：[color=#007700]锐器[/color]</Desc>
+
+【携带并装备后的效果】
+割除速度：倍率加成+200%
+
+炼宝物理标签：锐器&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>斧</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_SysPickaxe" sParam="Item">
       <ThingName>矿镐</ThingName>
-      <Desc>一把镐，能极大的增加采掘速度（采掘速度倍数+2）。当然也能当作武器使用。
-武器基础伤害：20
+      <Desc>一把镐，能极大的增加采掘速度。当然也能当作武器使用。
+
+&lt;font color=#B85A28&gt;武器基础伤害：20
 基础攻击速度：0.8
 基础长度：2
-炼宝物理标签：[color=#000077]钝器[/color]</Desc>
+
+【携带并装备后的效果】
+采掘速度：倍率加成+200%
+
+炼宝物理标签：钝器&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>镐</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_SysSickle" sParam="Item">
       <ThingName>农具</ThingName>
-      <Desc>一套农具，能极大的增加种植速度和收获速度（种植速度倍数+2，收获速度倍数+1）。
-炼宝物理标签：[color=#000077]钝器[/color]</Desc>
+      <Desc>一套农具，能极大的增加种植速度和收获速度。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+种植速度：倍率加成+200%
+收获速度：倍率加成+100%
+
+炼宝物理标签：钝器&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>锄</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_SysAcupuncture" sParam="Item">
       <ThingName>针灸</ThingName>
-      <Desc>一套针灸，能提高医疗的质量和成功率（治疗成功率倍数+1，治疗预期效果倍数+1，治疗效果质量下限倍数+1，治疗效果质量上限倍数+1）。
-炼宝物理标签：[color=#007700]锐器[/color]、[color=#000077]轻盈2[/color]、[color=#007700]光滑2[/color]、[color=#000077]极小[/color]</Desc>
+      <Desc>一套针灸，能提高医疗的质量和成功率。
+
+&lt;font color=#B85A28&gt;【携带并装备后的效果】
+治疗成功率：倍率加成+100%
+治疗预期效果：倍率加成+100%
+治疗效果MIN：倍率加成+100%
+治疗效果MAX：倍率加成+100%
+
+炼宝物理标签：锐器、轻盈2、光滑2、极小物件&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>针,刺</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Umbrella" sParam="Item">
       <ThingName>伞</ThingName>
       <Desc>一把雨伞，能够防止身上被淋湿。
-炼宝物理标签：[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>伞</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Esoterica" sParam="Item">
       <ThingName>秘籍</ThingName>
       <Desc>一本秘籍。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>书,册,卷</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_StoneBox" sParam="Item">
@@ -250,7 +297,9 @@
     </Text>
     <Text Name="Item_StrangeMush" sParam="Item">
       <ThingName>奇怪的蘑菇</ThingName>
-      <Desc>奇怪的蘑菇，吃了可能出现幻觉。但据说服下后，进入野外的五行灵根所生之地，接触灵根植株，然后触碰木白雨林的石碑，可以得到一本阵图。</Desc>
+      <Desc>奇怪的蘑菇，吃了可能出现幻觉。
+
+&lt;font color=#B85A28&gt;但据说服下后，进入野外的五行灵根所生之地，接触灵根植株，然后触碰木白雨林的石碑，可以得到一本阵图。&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>篮,菇</Item.FabaoSuffix>
       <StoryBnts.0.Name>尝试食用</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试食用此物。</StoryBnts.0.Desc>
@@ -258,7 +307,8 @@
     <Text Name="Item_AuctionPaper" sParam="Item">
       <ThingName>拍卖会邀请函</ThingName>
       <Desc>叶玄在黑沙滩举办的拍卖会的邀请函，需要查看才能触发。每次拍卖会结束后的第十天将举行下次拍卖会。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]、[color=#D06508]圣物-灵敏[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软1、圣物-灵敏&lt;/font&gt;</Desc>
       <StoryBnts.0.Name>查看</StoryBnts.0.Name>
       <StoryBnts.0.Desc>查看此物。</StoryBnts.0.Desc>
     </Text>
@@ -301,7 +351,7 @@
     </Text>
     <Text Name="Item_GodPractice_MiJuan_5" sParam="Item">
       <ThingName>太一遗物</ThingName>
-      <Desc>一枚奇特的圆球，竟是以天劫之力封印而成。内有一本太一秘典和一颗乾坤灵晶，均为世上独一无二之物，丢失则无法再寻得。满足金丹期可以解开封印。</Desc>
+      <Desc>一枚奇特的圆球，竟是以天劫之力封印而成。内有一本太一秘典和一颗乾坤灵晶，均为世上独一无二之物，丢失则无法再寻得。达到金丹期可以解开封印。</Desc>
       <Item.FabaoSuffix>卷</Item.FabaoSuffix>
       <StoryBnts.0.Name>解开封印</StoryBnts.0.Name>
       <StoryBnts.0.Desc>尝试解开封印</StoryBnts.0.Desc>
@@ -352,12 +402,15 @@
     <Text Name="Item_Sys_Gong" sParam="Item">
       <ThingName>功法</ThingName>
       <Desc>一套功法。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]柔软1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：轻盈1、柔软1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>书,册,卷</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Firecracker" sParam="Item">
       <ThingName>炮仗</ThingName>
-      <Desc>来自异界的奇特玩具，选择一个地点燃放，很容易就引周围的人围观。此物对一些胆小的家伙来说十分有威力，比方说带着礼盒的春节小妖。</Desc>
+      <Desc>来自异界的奇特玩具，选择一个地点燃放，很容易就引周围的人围观。此物对一些胆小的家伙来说十分有威力。
+
+&lt;font color=#B85A28&gt;比方说带着礼盒的春节小妖。&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>炮</Item.FabaoSuffix>
       <StoryBnts.0.Name>点燃</StoryBnts.0.Name>
       <StoryBnts.0.Desc>点燃此物</StoryBnts.0.Desc>
@@ -372,7 +425,8 @@
     <Text Name="Item_Jiaozi" sParam="Item">
       <ThingName>饺子</ThingName>
       <Desc>来自异界的食物，洋溢着美好的心愿和喜庆的气息。吃它偶尔有惊喜！
-炼宝物理标签：[color=#000077]松散2[/color]、[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;炼宝物理标签：松散2、轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>饺</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Yingbi1" sParam="Item">
@@ -428,8 +482,14 @@
 	<Text Name="Item_ChunYangWuJiGong" sParam="Item">
       <ThingName>纯阳无极功</ThingName>
       <Desc>武当派不传之秘，乃是其最高内功心法，此秘籍有两种炼法：正练可从根本上提升灵气上限，使灵气最大值根本值+64；逆练可降低道行，使道行加值-15，但会对丹田造成内息紊乱的伤势。修行者可择一而习。
-不能直接录入藏经阁，需要让不同角色通过此书参悟两种秘籍后，通过藏经阁录入自身所学。</Desc>
+
+&lt;font color=#B85A28&gt;不能直接录入藏经阁，需要让不同角色通过此书参悟两种秘籍后，通过藏经阁录入自身所学。&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>册</Item.FabaoSuffix>
     </Text>
+  <!-- 本地补漏：Item_SupplyBox（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Item_SupplyBox" sParam="Item">
+  	<ThingName>补给匣</ThingName>
+  	<Desc>来自天道的馈赠！</Desc>
+  </Text>
   </List>
 </Texts>

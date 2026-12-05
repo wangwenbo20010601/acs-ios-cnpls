@@ -3,7 +3,10 @@
   <List>
     <Text Name="TradeAuction">
       <DisplayName>拍卖会</DisplayName>
-      <Desc>[NAME]来到了[PLACE]，发现此地有个拍卖行。你可以在这里参与物品拍卖，与其他买主竞价，出价最高者得宝物。\n据小道消息，有些无聊之人喜欢顶着不中听的姓名来拍卖会捣乱，手上没什么钱，只是一味抬价，应当小心这些人。</Desc>
+      <Desc>[NAME]来到[PLACE]的拍卖行。
+
+&lt;font color=#B85A28&gt;参与拍卖：与其他买主竞价，出价最高者获得拍品。
+离去：离开拍卖行。&lt;/font&gt;</Desc>
       <Selections.0.Display>参与拍卖</Selections.0.Display>
       <Selections.1.Display>离去</Selections.1.Display>
     </Text>

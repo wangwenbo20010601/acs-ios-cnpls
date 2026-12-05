@@ -7,70 +7,128 @@
     <Text Name="BaseWorkSpeed">
       <DisplayName>基础工作速度</DisplayName>
       <DisplayValue>{0}点/秒</DisplayValue>
-      <Desc>角色的基础工作速度，每秒完成多少工作量的工作，最低-999点/秒，最高999点/秒。</Desc>
+      <Desc>角色的基础工作速度，每秒完成多少工作量的工作。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-999点/秒
+最高值：999点/秒&lt;/font&gt;</Desc>
       <FunctionKind>生产属性</FunctionKind>
     </Text>
     <Text Name="BaseEmotionAddV">
       <DisplayName>心情的基础值</DisplayName>
       <DisplayValue>{0}点</DisplayValue>
-      <Desc>角色心情的基础值，最低-999点/秒，最高999点/秒。</Desc>
+      <Desc>角色心情的基础值。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-999点
+最高值：999点&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="MaxAge">
       <DisplayName>寿元</DisplayName>
       <DisplayValue>{0}年</DisplayValue>
-      <Desc>角色的可以活到的最高年龄，最高9999年。</Desc>
+      <Desc>角色的可以活到的最高年龄。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-999年
+最高值：9999年&lt;/font&gt;</Desc>
     </Text>
     <Text Name="AgeCostSpeed">
       <DisplayName>寿元流逝速度</DisplayName>
-      <Desc>角色寿命自然流逝时的速度，最低10%，最高1000000%。</Desc>
+      <Desc>角色寿命自然流逝时的速度。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：10%
+最高值：1000000%&lt;/font&gt;</Desc>
     </Text>
     <Text Name="VisionRadius">
       <DisplayName>感知范围</DisplayName>
       <DisplayValue>{0:N2}米</DisplayValue>
-      <Desc>角色的感知周围环境的范围，最低1米，最高40米。</Desc>
+      <Desc>角色的感知周围环境的范围。
+
+&lt;font color=#B85A28&gt;米，米。
+
+【属性范围】
+最低值：1米
+最高值：40米&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="MoveSpeed">
       <DisplayName>移动速度</DisplayName>
       <DisplayValue>{0:N2}米/秒</DisplayValue>
-      <Desc>角色的移动速度，最高100米/秒。</Desc>
+      <Desc>角色的移动速度，米/秒。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：0米/秒
+最高值：100米/秒&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="ComfyTMin">
       <DisplayName>最低舒适温度</DisplayName>
-      <Desc>角色感到舒适的最低温度，最低-273℃，最高9999℃。</Desc>
+      <Desc>角色感到舒适的最低温度。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-273
+最高值：9999&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="ComfyTMax">
       <DisplayName>最高舒适温度</DisplayName>
-      <Desc>角色感到舒适的最高温度，最低-273℃，最高9999℃。</Desc>
+      <Desc>角色感到舒适的最高温度。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-273
+最高值：9999&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="ToleranceTMin">
       <DisplayName>最低极限温度</DisplayName>
-      <Desc>不影响角色健康的最低温度，最低-273℃，最高9999℃。</Desc>
+      <Desc>不影响角色健康的最低温度。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-273
+最高值：9999&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="ToleranceTMax">
       <DisplayName>最高极限温度</DisplayName>
-      <Desc>不影响角色健康的最高温度，最低-273℃，最高9999℃。</Desc>
+      <Desc>不影响角色健康的最高温度。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-273
+最高值：9999&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="RecoveryPower">
       <DisplayName>自然恢复力</DisplayName>
       <DisplayValue>{0}％/秒</DisplayValue>
-      <Desc>角色自然恢复伤病的速度，最高999%/秒。</Desc>
+      <Desc>角色自然恢复伤病的速度。
+
+&lt;font color=#B85A28&gt;【属性范围】
+最低值：-999％/秒
+最高值：999％/秒&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="PainTolerance">
       <DisplayName>疼痛极限</DisplayName>
-      <Desc>角色对疼痛的忍耐程度，最低-999，最高999。与悟性、根骨有关。</Desc>
+      <Desc>角色对疼痛的忍耐程度。
+
+&lt;font color=#B85A28&gt;与悟性、根骨有关。
+
+【属性范围】
+最低值：-99900%
+最高值：99900%&lt;/font&gt;</Desc>
       <FunctionKind>基础属性</FunctionKind>
     </Text>
     <Text Name="IntelligenceSkillEXPConstant">
       <DisplayName>学习速度</DisplayName>
-      <Desc>角色从实践中获取经验的速度，也影响金丹法修行者获取参悟的速度，最低50%，最高99900%。与悟性有关。</Desc>
+      <Desc>角色从实践中获取经验的速度，也影响金丹法修行者获取参悟的速度。
+
+&lt;font color=#B85A28&gt;与悟性有关。
+
+【属性范围】
+最低值：50%
+最高值：99900%&lt;/font&gt;</Desc>
       <FunctionKind>修炼属性</FunctionKind>
     </Text>
     <Text Name="EmotionAmplificationFactor">
@@ -125,7 +183,12 @@
     </Text>
     <Text Name="PracticeFoodRecoveryConstant">
       <DisplayName>精元补充加成</DisplayName>
-      <Desc>角色精元补充的倍率。与根骨有关。</Desc>
+      <Desc>角色精元补充的倍率。
+
+&lt;font color=#B85A28&gt;与根骨有关。
+
+【属性范围】
+最低值：0&lt;/font&gt;</Desc>
     </Text>
     <Text Name="MagicDamageRecoveryPowerAddV">
       <DisplayName>内门伤自然恢复力</DisplayName>

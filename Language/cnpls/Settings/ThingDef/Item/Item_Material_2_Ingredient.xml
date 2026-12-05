@@ -4,31 +4,56 @@
     <Text Name="Item_Flour" sParam="Item">
       <ThingName>面粉</ThingName>
       <Desc>一袋面粉，烹饪材料。
-炼宝物理标签：[color=#000077]砂砾[/color]、[color=#000077]轻盈1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：砂砾状、轻盈1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>粉,散,袋</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Pear" sParam="Item">
       <ThingName>梨</ThingName>
       <Desc>一筐梨。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：轻盈1、松散1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>果,珠,丸,球,罩</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Wheat" sParam="Item">
       <ThingName>小麦</ThingName>
       <Desc>一捆小麦。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：轻盈1、松散1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>索,丝</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Mushroom" sParam="Item">
       <ThingName>香菇</ThingName>
       <Desc>一篮香菇。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：轻盈1、松散1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>篮,菇</Item.FabaoSuffix>
     </Text>
     <Text Name="Item_Lotusroot" sParam="Item">
       <ThingName>莲藕</ThingName>
       <Desc>一截莲藕。
-炼宝物理标签：[color=#000077]轻盈1[/color]、[color=#000077]松散1[/color]</Desc>
+
+&lt;font color=#B85A28&gt;【材料基础参数】
+武器攻击速度修正：0
+材料五行系数：1
+
+炼宝物理标签：轻盈1、松散1&lt;/font&gt;</Desc>
       <Item.FabaoSuffix>藕</Item.FabaoSuffix>
     </Text>
   </List>

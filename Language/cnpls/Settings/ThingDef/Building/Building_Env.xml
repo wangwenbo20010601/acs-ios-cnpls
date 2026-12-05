@@ -3,11 +3,15 @@
   <List>
     <Text Name="Building_Geothermy" sParam="Building">
       <ThingName>地肺之口</ThingName>
-      <Desc>一道直通地肺的裂隙，有炽热的气息散发出来。\n中心热量350，范围5，房间热量1000。</Desc>
+      <Desc>一道直通地肺的裂隙，有炽热的气息散发出来。
+
+&lt;font color=#B85A28&gt;中心热量350，范围5，房间热量1000。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_ColdHole" sParam="Building">
       <ThingName>玄冰丹炉</ThingName>
-      <Desc>上古大能炼制逆天丹药，遭遇天劫而毁丹。丹火之力逆转化为寒冰，千万年不朽。\n中心热量-200，范围5，房间热量-800。</Desc>
+      <Desc>上古大能炼制逆天丹药，遭遇天劫而毁丹。丹火之力逆转化为寒冰，千万年不朽。
+
+&lt;font color=#B85A28&gt;中心热量-200，范围5，房间热量-800。&lt;/font&gt;</Desc>
     </Text>
     <Text Name="Building_OuterWorld" sParam="Building">
       <ThingName>异界裂缝</ThingName>

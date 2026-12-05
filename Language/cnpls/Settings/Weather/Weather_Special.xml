@@ -3,110 +3,323 @@
   <List>
     <Text Name="LingUpWave_Sp">
       <DisplayName>灵气狂潮</DisplayName>
-      <StoryDesc>灵气爆发中。情绪+16，火焰趋势+1，地块灵气+300。</StoryDesc>
+      <StoryDesc>灵气爆发中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成+0%
+温度变化+0℃
+天气情绪+16。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="FireRain">
       <DisplayName>中雨</DisplayName>
 	  </Text>
     <Text Name="Rainstorm_Teach">
       <DisplayName>暴雨</DisplayName>
-      <StoryDesc>暴雨如瀑中。情绪-8，温度-4℃，火焰趋势-0.5，光照倍数-0.3，地块肥沃度倍数-0.5，地块水属性+6，火属性瓶颈突破加成-0.08，水属性瓶颈突破加成+0.04，木属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>暴雨如瀑中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+光照倍率加成－60%
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Rainstorm_Teach2">
       <DisplayName>暴雨</DisplayName>
-      <StoryDesc>暴雨如瀑中。情绪-8，温度-4℃，火焰趋势-0.5，光照倍数-0.3，地块肥沃度倍数-0.5，地块水属性+6，火属性瓶颈突破加成-0.08，水属性瓶颈突破加成+0.04，木属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>暴雨如瀑中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+光照倍率加成－60%&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="LightningStorm_Hack">
       <DisplayName>天罚雷暴</DisplayName>
-      <StoryDesc>逆转因果，有干天和。情绪-8，火焰趋势+1，地块金属性+6，木属性瓶颈突破加成-0.08，金属性瓶颈突破加成+0.04，水属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>逆转因果，有干天和。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成+0%
+温度变化+0℃
+金属性瓶颈突破加成：系数+0.04
+木属性瓶颈突破加成：系数－0.08
+水属性瓶颈突破加成：系数+0.08
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Rainstorm_AllSeason">
       <DisplayName>暴雨</DisplayName>
-      <StoryDesc>暴雨如瀑中。情绪-8，温度-4℃，火焰趋势-0.5，光照倍数-0.3，地块肥沃度倍数-0.5，地块水属性+6，火属性瓶颈突破加成-0.08，水属性瓶颈突破加成+0.04，木属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>暴雨如瀑中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势－0.5
+光照倍率加成－30%
+温度变化－4℃
+地块水属性+6
+地块肥沃度倍率加成－50%
+木属性瓶颈突破加成：系数+0.08
+水属性瓶颈突破加成：系数+0.04
+火属性瓶颈突破加成：系数－0.08
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Fohn_AllSeason">
       <DisplayName>焚风</DisplayName>
-      <StoryDesc>焚风炽烈中。情绪-8，温度+8℃，火焰趋势+0.5，地块肥沃度倍数-0.3，地块火属性+6，金属性瓶颈突破加成-0.08，火属性瓶颈突破加成+0.04，土属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>焚风炽烈中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+0.5
+光照倍率加成+0%
+温度变化+8℃
+地块肥沃度倍率加成－30%
+金属性瓶颈突破加成：系数－0.08
+火属性瓶颈突破加成：系数+0.04
+土属性瓶颈突破加成：系数+0.08
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="DustStorm_AllSeason">
       <DisplayName>尘暴</DisplayName>
-      <StoryDesc>漫天黄沙中。情绪-8，温度+6℃，火焰趋势+1，光照倍数-0.5，地块肥沃度倍数-0.3，地块土属性+6，水属性瓶颈突破加成-0.08，土属性瓶颈突破加成+0.04，金属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>漫天黄沙中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成－50%
+温度变化+0℃
+地块肥沃度倍率加成－30%
+金属性瓶颈突破加成：系数+0.08
+水属性瓶颈突破加成：系数－0.08
+土属性瓶颈突破加成：系数+0.04
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Miasma_AllSeason">
       <DisplayName>瘴气</DisplayName>
-      <StoryDesc>瘴气弥漫中。情绪-15，火焰趋势+1，光照倍数-0.2，地块木属性+6，土属性瓶颈突破加成-0.08，木属性瓶颈突破加成+0.04，火属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>瘴气弥漫中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成－20%
+温度变化+0℃
+木属性瓶颈突破加成：系数+0.04
+火属性瓶颈突破加成：系数+0.08
+土属性瓶颈突破加成：系数－0.08
+天气情绪－15。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="LightningStorm_AllSeason">
       <DisplayName>雷暴</DisplayName>
-      <StoryDesc>雷暴轰鸣中,电蛇狂舞中。情绪-8，火焰趋势+1，地块金属性+6，木属性瓶颈突破加成-0.08，金属性瓶颈突破加成+0.04，水属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>雷暴轰鸣中，电蛇狂舞中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成+0%
+温度变化+0℃
+金属性瓶颈突破加成：系数+0.04
+木属性瓶颈突破加成：系数－0.08
+水属性瓶颈突破加成：系数+0.08
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="JinLingMiMan">
       <DisplayName>金灵弥漫</DisplayName>
-      <StoryDesc>金属性灵气弥漫中。地块金属性+6，木属性瓶颈突破加成-0.08，金属性瓶颈突破加成+0.04，水属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>金属性灵气弥漫中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+木属性瓶颈突破加成：系数－0.08
+水属性瓶颈突破加成：系数+0.08
+金属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="MuLingMiMan">
       <DisplayName>木灵弥漫</DisplayName>
-      <StoryDesc>木属性灵气弥漫中。地块木属性+6，土属性瓶颈突破加成-0.08，木属性瓶颈突破加成+0.04，火属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>木属性灵气弥漫中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+土属性瓶颈突破加成：系数－0.08
+火属性瓶颈突破加成：系数+0.08
+木属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="ShuiLingMiMan">
       <DisplayName>水灵弥漫</DisplayName>
-      <StoryDesc>水属性灵气弥漫中。地块水属性+6，火属性瓶颈突破加成-0.08，水属性瓶颈突破加成+0.04，木属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>水属性灵气弥漫中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+地块水属性+6
+火属性瓶颈突破加成：系数－0.08
+木属性瓶颈突破加成：系数+0.08
+水属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="HuoLingMiMan">
       <DisplayName>火灵弥漫</DisplayName>
-      <StoryDesc>火属性灵气弥漫中。地块火属性+6，金属性瓶颈突破加成-0.08，火属性瓶颈突破加成+0.04，土属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>火属性灵气弥漫中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+金属性瓶颈突破加成：系数－0.08
+土属性瓶颈突破加成：系数+0.08
+火属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="TuLingMiMan">
       <DisplayName>土灵弥漫</DisplayName>
-      <StoryDesc>土属性灵气弥漫中。地块土属性+6，水属性瓶颈突破加成-0.08，土属性瓶颈突破加成+0.04，金属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>土属性灵气弥漫中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+水属性瓶颈突破加成：系数－0.08
+金属性瓶颈突破加成：系数+0.08
+土属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="LingUpWave_Big">
       <DisplayName>灵气澎湃</DisplayName>
-      <StoryDesc>灵气澎湃中。情绪+16，地块灵气+400。</StoryDesc>
+      <StoryDesc>灵气澎湃中。
+
+&lt;font color=#B85A28&gt;情绪+16，地块灵气+400。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="LingRarefiedWave_Big">
       <DisplayName>灵气枯竭</DisplayName>
-      <StoryDesc>灵气枯竭中。情绪-4，地块灵气-800。</StoryDesc>
+      <StoryDesc>灵气枯竭中。
+
+&lt;font color=#B85A28&gt;情绪-4，地块灵气-800。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Weather_Boss_Drought">
       <DisplayName>异常的高温</DisplayName>
-      <StoryDesc>在异常的高温中。情绪-8，温度+15℃，地块火属性+4，金属性瓶颈突破加成-0.08，火属性瓶颈突破加成+0.04，土属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>在异常的高温中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+温度变化+15℃
+金属性瓶颈突破加成：系数－0.08
+火属性瓶颈突破加成：系数+0.04
+土属性瓶颈突破加成：系数+0.08
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Weather_Boss_HighTemp">
       <DisplayName>加剧的干旱</DisplayName>
-      <StoryDesc>似乎越来越严重的干旱中。情绪-8，每天累加5℃额外温度，火焰趋势+0.75，光照倍数+0.3，地块肥沃度倍数-1，地块火属性+5，金属性瓶颈突破加成-0.1，火属性瓶颈突破加成+0.05，土属性瓶颈突破加成+0.1。</StoryDesc>
+      <StoryDesc>似乎越来越严重的干旱中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+0.75
+光照倍率加成+30%
+地块肥沃度倍率加成－100%
+金属性瓶颈突破加成：系数－0.1
+火属性瓶颈突破加成：系数+0.05
+土属性瓶颈突破加成：系数+0.1
+天气情绪－8。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="DimCave">
       <DisplayName>洞穴</DisplayName>
-      <StoryDesc>昏暗的洞穴。火焰趋势+1，光照倍数-0.6。</StoryDesc>
+      <StoryDesc>昏暗的洞穴。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成－60%&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="ForestRain">
       <DisplayName>下雨</DisplayName>
-      <StoryDesc>雨林中正在下雨。火焰趋势+1，光照倍数-0.4。</StoryDesc>
+      <StoryDesc>雨林中正在下雨。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成－40%&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="SunSet">
       <DisplayName>晚霞</DisplayName>
-      <StoryDesc>晚霞。火焰趋势+1，光照倍数-0.4。</StoryDesc>
+      <StoryDesc>晚霞。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成－40%&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="DustPlace">
       <DisplayName>尘暴</DisplayName>
-      <StoryDesc>漫天黄沙中。情绪-8，温度+6℃，火焰趋势+1，光照倍数-0.5，地块肥沃度倍数-0.3，地块土属性+6，水属性瓶颈突破加成-0.08，土属性瓶颈突破加成+0.04，金属性瓶颈突破加成+0.08。</StoryDesc>
+      <StoryDesc>漫天黄沙中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势+1
+光照倍率加成－50%
+温度变化+0℃
+金属性瓶颈突破加成：系数+0.08
+水属性瓶颈突破加成：系数－0.08
+土属性瓶颈突破加成：系数+0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="EverSnow">
       <DisplayName>小雪</DisplayName>
-      <StoryDesc>小雪纷纷,银丝漫天,细雪飘扬。情绪+4，温度-3℃，火焰趋势-1.5，光照倍数-0.3，地块肥沃度倍数+0.3，地块水属性+2，火属性瓶颈突破加成-0.04，水属性瓶颈突破加成+0.02，木属性瓶颈突破加成+0.04。</StoryDesc>
+      <StoryDesc>小雪纷纷，银丝漫天，细雪飘扬。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+火焰趋势－1.5
+光照倍率加成－30%
+温度变化－3℃
+地块肥沃度倍率加成+30%
+地块水属性+2
+木属性瓶颈突破加成：系数+0.04
+水属性瓶颈突破加成：系数+0.02
+火属性瓶颈突破加成：系数－0.04&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Weather_Magic_ZhenShuiJieJie">
       <DisplayName>九阴真水界</DisplayName>
-      <StoryDesc>九阴真水界中。温度-100℃，地块水属性+6，火属性瓶颈突破加成-0.08，水属性瓶颈突破加成+0.04，木属性瓶颈突破加成+0.08，灵气吸收速度倍数+15，自然恢复力倍数+3。</StoryDesc>
+      <StoryDesc>九阴真水界中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+温度变化－100℃
+地块水属性+6
+木属性瓶颈突破加成：系数+0.08
+水属性瓶颈突破加成：系数+0.04
+火属性瓶颈突破加成：系数－0.08
+
+【角色状态加成】
+灵气吸收速度加成：倍率加成+1500%
+自然恢复力：倍率加成+300%&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Weather_Magic_BeiDouJianJie">
       <DisplayName>北斗剑界</DisplayName>
-      <StoryDesc>北斗剑界中。法宝威力倍数+15。</StoryDesc>
+      <StoryDesc>北斗剑界中。
+
+&lt;font color=#B85A28&gt;法宝威力倍数+15。&lt;/font&gt;</StoryDesc>
     </Text>
     <Text Name="Weather_Magic_ZhenHuoJieJie">
       <DisplayName>九阳神火界</DisplayName>
-      <StoryDesc>九阳神火界中。温度+100℃，地块火属性+6，金属性瓶颈突破加成-0.08，火属性瓶颈突破加成+0.04，土属性瓶颈突破加成+0.08，术法威力根本倍数+0.3。</StoryDesc>
+      <StoryDesc>九阳神火界中。
+
+&lt;font color=#B85A28&gt;【天气的直接影响】
+温度变化+100℃
+土属性瓶颈突破加成：系数+0.08
+火属性瓶颈突破加成：系数+0.04
+金属性瓶颈突破加成：系数－0.08
+
+【角色状态加成】
+术法威力加成：根本倍率加成+30%&lt;/font&gt;</StoryDesc>
     </Text>
+  <!-- 本地补漏：LightSnow_Fov（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="LightSnow_Fov">
+  	<DisplayName>小雪</DisplayName>
+  </Text>
+  <!-- 本地补漏：LingUpWave_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="LingUpWave_Mutation">
+  	<DisplayName>灵气爆发</DisplayName>
+  </Text>
+  <!-- 本地补漏：Yang_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Yang_Mutation">
+  	<DisplayName>阳极宝地</DisplayName>
+  </Text>
+  <!-- 本地补漏：Yin_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Yin_Mutation">
+  	<DisplayName>阴极宝地</DisplayName>
+  </Text>
+  <!-- 本地补漏：MouldRains_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="MouldRains_Mutation">
+  	<DisplayName>梅雨</DisplayName>
+  </Text>
+  <!-- 本地补漏：Drought_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Drought_Mutation">
+  	<DisplayName>干旱</DisplayName>
+  </Text>
+  <!-- 本地补漏：Rainstorm_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Rainstorm_Mutation">
+  	<DisplayName>暴雨</DisplayName>
+  </Text>
+  <!-- 本地补漏：DustStorm_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="DustStorm_Mutation">
+  	<DisplayName>尘暴</DisplayName>
+  </Text>
+  <!-- 本地补漏：Miasma_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="Miasma_Mutation">
+  	<DisplayName>瘴气</DisplayName>
+  </Text>
+  <!-- 本地补漏：LightningStormNoLong_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="LightningStormNoLong_Mutation">
+  	<DisplayName>雷暴</DisplayName>
+  </Text>
+  <!-- 本地补漏：FohnNoFeng_Mutation（原 mod 未覆盖，会回退显示英文） -->
+  <Text Name="FohnNoFeng_Mutation">
+  	<DisplayName>焚风</DisplayName>
+  </Text>
   </List>
 </Texts>

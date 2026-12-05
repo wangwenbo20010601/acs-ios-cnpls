@@ -3,7 +3,8 @@
   <List>
     <Text Name="GodGuard_SYSLOST">
       <DisplayName>模组丢失</DisplayName>
-      <Desc>失落之物，没有人认识这个。\n（模组丢失）。</Desc>
+      <Desc>失落之物，没有人认识这个。
+（模组丢失）。</Desc>
     </Text>
   </List>
 </Texts>

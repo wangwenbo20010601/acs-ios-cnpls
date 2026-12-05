@@ -4,10 +4,12 @@
     <Text Name="Disaster_Drought">
       <DisplayName>旱灾</DisplayName>
       <Desc>此地正在发生旱灾。
-[size=12][color=#007700]帮助赈灾 或 安抚民心：
-增加我方贡献的赈灾进度值
-加剧灾难：
-提高该地的赈灾需求值，金丹期400，元神期600[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【赈灾数值】
+帮助赈灾：增加我方赈灾进度；加剧灾难：提高当地赈灾需求。境界层级1～3为100，4～6为250，7～9为400，10～12为600，其他层级按100计算。
+
+【神修安抚民心】
+获得信徒5000～8000、信仰10000～20000；赈灾进度为上述数值的一半。选择后本次秘闻结束。&lt;/font&gt;</Desc>
       <Selections.0.Display>帮助赈灾</Selections.0.Display>
       <Selections.1.Display>加剧灾难</Selections.1.Display>
       <Selections.2.Display>安抚民心</Selections.2.Display>
@@ -15,10 +17,12 @@
     <Text Name="Disaster_Flood">
       <DisplayName>洪灾</DisplayName>
       <Desc>此地正在发生洪灾。
-[size=12][color=#007700]帮助赈灾 或 安抚民心：
-增加我方贡献的赈灾进度值，金丹期400，元神期600
-加剧灾难：
-提高该地的赈灾需求值[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【赈灾数值】
+帮助赈灾：增加我方赈灾进度；加剧灾难：提高当地赈灾需求。境界层级1～3为100，4～6为250，7～9为400，10～12为600，其他层级按100计算。
+
+【神修安抚民心】
+获得信徒5000～8000、信仰10000～20000；赈灾进度为上述数值的一半。选择后本次秘闻结束。&lt;/font&gt;</Desc>
       <Selections.0.Display>帮助赈灾</Selections.0.Display>
       <Selections.1.Display>加剧灾难</Selections.1.Display>
       <Selections.2.Display>安抚民心</Selections.2.Display>
@@ -26,10 +30,12 @@
     <Text Name="Disaster_Siberia">
       <DisplayName>寒潮</DisplayName>
       <Desc>此地正在发生寒潮。
-[size=12][color=#007700]帮助赈灾 或 安抚民心：
-增加我方贡献的赈灾进度值，金丹期400，元神期600
-加剧灾难：
-提高该地的赈灾需求值[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【赈灾数值】
+帮助赈灾：增加我方赈灾进度；加剧灾难：提高当地赈灾需求。境界层级1～3为100，4～6为250，7～9为400，10～12为600，其他层级按100计算。
+
+【神修安抚民心】
+获得信徒5000～8000、信仰10000～20000；赈灾进度为上述数值的一半。选择后本次秘闻结束。&lt;/font&gt;</Desc>
       <Selections.0.Display>帮助赈灾</Selections.0.Display>
       <Selections.1.Display>加剧灾难</Selections.1.Display>
       <Selections.2.Display>安抚民心</Selections.2.Display>
@@ -37,10 +43,12 @@
     <Text Name="Disaster_EarthQuake">
       <DisplayName>地震</DisplayName>
       <Desc>此地正在发生地震。
-[size=12][color=#007700]帮助赈灾 或 安抚民心：
-增加我方贡献的赈灾进度值，金丹期400，元神期600
-加剧灾难：
-提高该地的赈灾需求值[/color][/size]</Desc>
+
+&lt;font color=#B85A28&gt;【赈灾数值】
+帮助赈灾：增加我方赈灾进度；加剧灾难：提高当地赈灾需求。境界层级1～3为100，4～6为250，7～9为400，10～12为600，其他层级按100计算。
+
+【神修安抚民心】
+获得信徒5000～8000、信仰10000～20000；赈灾进度为上述数值的一半。选择后本次秘闻结束。&lt;/font&gt;</Desc>
       <Selections.0.Display>帮助赈灾</Selections.0.Display>
       <Selections.1.Display>加剧灾难</Selections.1.Display>
       <Selections.2.Display>安抚民心</Selections.2.Display>

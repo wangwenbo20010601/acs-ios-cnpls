@@ -6,178 +6,218 @@
       <Suffix>臂·左</Suffix>
       <Desc>炼体者中广为流传的入门秘体，很容易练成，各方面也比较平均，成长空间很大。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体威力根本值+150
-秘体坚韧根本值+100
-秘体攻击命中率+0.3
-秘体防御成功率+0.1
-秘体灵气护盾穿透率+0.01
-秘体法宝镇压几率+0.01</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体威力：根本加值+150
+秘体坚韧：根本加值+100
+秘体攻击命中率：直接加值+30%
+秘体防御成功率：直接加值+10%
+秘体灵气护盾穿透率：直接加值+1%
+秘体法宝镇压几率：直接加值+1%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体攻击命中率+0.1</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体攻击命中率：直接加值+10%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体威力根本值+200</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体威力：根本加值+200&lt;/font&gt;</Levels.2.Desc>
       <Levels.3.Title>第四重</Levels.3.Title>
-      <Levels.3.Desc>秘体法宝镇压几率+0.04</Levels.3.Desc>
+      <Levels.3.Desc>&lt;font color=#B85A28&gt;【第四重：本重新增效果】
+秘体法宝镇压几率：直接加值+4%&lt;/font&gt;</Levels.3.Desc>
       <Levels.4.Title>第五重</Levels.4.Title>
-      <Levels.4.Desc>秘体威力根本值+500</Levels.4.Desc>
+      <Levels.4.Desc>&lt;font color=#B85A28&gt;【第五重：本重新增效果】
+秘体威力：根本加值+500&lt;/font&gt;</Levels.4.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_1_1">
       <Prefix>混元</Prefix>
       <Suffix>臂·右</Suffix>
       <Desc>炼体者中广为流传的入门秘体，很容易练成，各方面也比较平均，成长空间很大</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体威力根本值+150
-秘体坚韧根本值+100
-秘体攻击命中率+0.3
-秘体防御成功率+0.1
-秘体灵气护盾穿透率+0.01
-秘体法宝镇压几率+0.01</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体威力：根本加值+150
+秘体坚韧：根本加值+100
+秘体攻击命中率：直接加值+30%
+秘体防御成功率：直接加值+10%
+秘体灵气护盾穿透率：直接加值+1%
+秘体法宝镇压几率：直接加值+1%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体攻击命中率+0.1</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体攻击命中率：直接加值+10%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体威力根本值+200</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体威力：根本加值+200&lt;/font&gt;</Levels.2.Desc>
       <Levels.3.Title>第四重</Levels.3.Title>
-      <Levels.3.Desc>秘体法宝镇压几率+0.04</Levels.3.Desc>
+      <Levels.3.Desc>&lt;font color=#B85A28&gt;【第四重：本重新增效果】
+秘体法宝镇压几率：直接加值+4%&lt;/font&gt;</Levels.3.Desc>
       <Levels.4.Title>第五重</Levels.4.Title>
-      <Levels.4.Desc>秘体威力根本值+500</Levels.4.Desc>
+      <Levels.4.Desc>&lt;font color=#B85A28&gt;【第五重：本重新增效果】
+秘体威力：根本加值+500&lt;/font&gt;</Levels.4.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_2">
       <Prefix>六合玄通</Prefix>
       <Suffix>尺</Suffix>
       <Desc>以双手小臂为核心，左臂金水月三阴相合，右臂木火日三阳相合，以腰为轴，玄通化一，十分擅长镇压敌人法宝。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体法宝镇压几率+0.2</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体法宝镇压几率：直接加值+20%&lt;/font&gt;</Levels.0.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_3">
       <Prefix>五行</Prefix>
       <Suffix>拳</Suffix>
-      <Desc>以五脏五行之力催动双拳，以劈崩钻炮横五法施展攻击，十分擅长进攻灵气护盾的薄弱之处，</Desc>
+      <Desc>以五脏五行之力催动双拳，以劈崩钻炮横五法施展攻击，十分擅长进攻灵气护盾的薄弱之处。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体灵气护盾穿透率+0.05</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体灵气护盾穿透率：直接加值+5%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体灵气护盾穿透率+0.1</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体灵气护盾穿透率：直接加值+10%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体灵气护盾穿透率+0.15</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体灵气护盾穿透率：直接加值+15%&lt;/font&gt;</Levels.2.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_4">
       <Prefix>鹰熊</Prefix>
       <Suffix>合形</Suffix>
       <Desc>太古形意六合真体所传最高秘法，将背肌淬炼到极致，如鹰之翅。将双肩淬炼到极致，如熊之身。起腰腹之力，运脊椎如龙，合肩一撞，挡者披靡。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体威力根本值+1000
-秘体攻击命中率+0.2
-秘体灵气护盾穿透率+0.2</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体威力：根本加值+1000
+秘体攻击命中率：直接加值+20%
+秘体灵气护盾穿透率：直接加值+20%&lt;/font&gt;</Levels.0.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_5">
       <Prefix>真阳玲珑</Prefix>
       <Suffix>心</Suffix>
       <Desc>以至阳之力淬炼心脏，大幅提高炼体者爆发力。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>淬体速度+0.2</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+淬体速度：直接加值+20%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>激狂之怒效果倍率+0.5</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+激狂之怒效果倍率：直接加值+50%&lt;/font&gt;</Levels.1.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_6">
       <Prefix>玄阴琉璃</Prefix>
       <Suffix>心</Suffix>
       <Desc>以至阴之力淬炼心脏，大幅提高炼体者灵性。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>战斗闪避+0.05</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+战斗闪避：直接加值+5%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>法宝镇压真炁消耗率-1</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+法宝镇压真炁消耗率：直接加值－100%&lt;/font&gt;</Levels.1.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_7">
       <Prefix>天龙</Prefix>
       <Suffix>脊</Suffix>
       <Desc>效法龙之身，以头颅，脊柱，骨盆为核心，将全身骨骸打通，脊柱一动便统辖全身，有效提高躯体的进攻能力。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体威力全局加成+0.05</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体威力全局加成：直接加值+5%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体威力全局加成+0.05</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体威力全局加成：直接加值+5%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体威力全局加成+0.05</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体威力全局加成：直接加值+5%&lt;/font&gt;</Levels.2.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_8">
       <Prefix>天地</Prefix>
       <Suffix>洪炉</Suffix>
       <Desc>效法金丹修行者龙虎交媾结丹之原理而创造的秘体修行法。以法引五脏心火之力与肾水之力汇聚于胃部，将胃化为熔炉，极大的提高食物消耗与精元产生，修至极限可领悟鲸息吐纳之法，自虚空中快速熔炼出精华。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>食物消耗加成+0.5
-精元补充加成+0.5
-饱食度最大值加值+25</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+食物消耗加成：直接加值+50%
+精元补充加成：直接加值+0.5
+饱食度最大值加值：直接加值+25&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>吞噬后得到精华的几率提升比率+0.5
-吞噬后获得精华数量的提升比率+0.25
-饱食度最大值加值+50</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+吞噬后得到精华的几率提升比率：直接加值+50%
+吞噬后获得精华数量的提升比率：直接加值+25%
+饱食度最大值加值：直接加值+50&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>食物消耗加成+1
-精元补充加成+1
-饱食度最大值加值+75</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+食物消耗加成：直接加值+100%
+精元补充加成：直接加值+1
+饱食度最大值加值：直接加值+75&lt;/font&gt;</Levels.2.Desc>
       <Levels.3.Title>第四重</Levels.3.Title>
-      <Levels.3.Desc>吞噬后得到精华的几率提升比率+1
-吞噬后获得精华数量的提升比率+0.5
-饱食度最大值加值+100</Levels.3.Desc>
+      <Levels.3.Desc>&lt;font color=#B85A28&gt;【第四重：本重新增效果】
+吞噬后得到精华的几率提升比率：直接加值+100%
+吞噬后获得精华数量的提升比率：直接加值+50%
+饱食度最大值加值：直接加值+100&lt;/font&gt;</Levels.3.Desc>
       <Levels.4.Title>第五重</Levels.4.Title>
       <Levels.4.Desc>解锁神通：鲸息吐纳法</Levels.4.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_9">
       <Prefix>玄木盘根</Prefix>
       <Suffix>腿</Suffix>
-      <Desc>炼体者入门秘体，很容易练成，以木灵之力淬炼双腿，借木克土之意扎根入地，施展此秘体如便如老树盘根，八风不动，</Desc>
+      <Desc>炼体者入门秘体，很容易练成，以木灵之力淬炼双腿，借木克土之意扎根入地，施展此秘体便如老树盘根，八风不动。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体威力根本值+100
-秘体坚韧根本值+150
-秘体攻击命中率+0.05
-秘体防御成功率+0.1
-秘体灵气护盾穿透率+0.01
-秘体法宝镇压几率+0.01</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体威力：根本加值+100
+秘体坚韧：根本加值+150
+秘体攻击命中率：直接加值+5%
+秘体防御成功率：直接加值+10%
+秘体灵气护盾穿透率：直接加值+1%
+秘体法宝镇压几率：直接加值+1%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体防御成功率+0.1</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体防御成功率：直接加值+10%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体坚韧根本值+200</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体坚韧：根本加值+200&lt;/font&gt;</Levels.2.Desc>
       <Levels.3.Title>第四重</Levels.3.Title>
-      <Levels.3.Desc>秘体法宝镇压几率+0.04</Levels.3.Desc>
+      <Levels.3.Desc>&lt;font color=#B85A28&gt;【第四重：本重新增效果】
+秘体法宝镇压几率：直接加值+4%&lt;/font&gt;</Levels.3.Desc>
       <Levels.4.Title>第五重</Levels.4.Title>
-      <Levels.4.Desc>秘体坚韧根本值+500</Levels.4.Desc>
+      <Levels.4.Desc>&lt;font color=#B85A28&gt;【第五重：本重新增效果】
+秘体坚韧：根本加值+500&lt;/font&gt;</Levels.4.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_10">
       <Prefix>玄龟</Prefix>
       <Suffix>甲</Suffix>
       <Desc>效法玄龟之背甲，以肋骨为核心，将腰部，背部，胸部，腹部肌肉淬炼为浑然一体，恍如玄龟之甲，可卸诸般外力。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体坚韧根本值+50</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体坚韧：根本加值+50&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体防御成功率+0.15</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体防御成功率：直接加值+15%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体坚韧根本值+100</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体坚韧：根本加值+100&lt;/font&gt;</Levels.2.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_11">
       <Prefix>六御摘雷</Prefix>
       <Suffix>手·左</Suffix>
       <Desc>以秘法将双手骨骼炼至中空，灌注真炁催动可敏捷无比，甚至能于虚空中摘雷逐电。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体攻击命中率+0.05
-秘体防御成功率+0.05</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体攻击命中率：直接加值+5%
+秘体防御成功率：直接加值+5%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体攻击命中率+0.05
-秘体防御成功率+0.05</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体攻击命中率：直接加值+5%
+秘体防御成功率：直接加值+5%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体攻击命中率+0.05
-秘体防御成功率+0.05</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体攻击命中率：直接加值+5%
+秘体防御成功率：直接加值+5%&lt;/font&gt;</Levels.2.Desc>
     </Text>
     <Text Name="SuperPart_Gong_1_11_1">
       <Prefix>六御摘雷</Prefix>
       <Suffix>手·右</Suffix>
       <Desc>以秘法将双手骨骼炼至中空，灌注真炁催动可敏捷无比，甚至能于虚空中摘雷逐电。</Desc>
       <Levels.0.Title>第一重</Levels.0.Title>
-      <Levels.0.Desc>秘体攻击命中率+0.05
-秘体防御成功率+0.05</Levels.0.Desc>
+      <Levels.0.Desc>&lt;font color=#B85A28&gt;【第一重：本重新增效果】
+秘体攻击命中率：直接加值+5%
+秘体防御成功率：直接加值+5%&lt;/font&gt;</Levels.0.Desc>
       <Levels.1.Title>第二重</Levels.1.Title>
-      <Levels.1.Desc>秘体攻击命中率+0.05
-秘体防御成功率+0.05</Levels.1.Desc>
+      <Levels.1.Desc>&lt;font color=#B85A28&gt;【第二重：本重新增效果】
+秘体攻击命中率：直接加值+5%
+秘体防御成功率：直接加值+5%&lt;/font&gt;</Levels.1.Desc>
       <Levels.2.Title>第三重</Levels.2.Title>
-      <Levels.2.Desc>秘体攻击命中率+0.05
-秘体防御成功率+0.05</Levels.2.Desc>
+      <Levels.2.Desc>&lt;font color=#B85A28&gt;【第三重：本重新增效果】
+秘体攻击命中率：直接加值+5%
+秘体防御成功率：直接加值+5%&lt;/font&gt;</Levels.2.Desc>
     </Text>
   </List>
 </Texts>
