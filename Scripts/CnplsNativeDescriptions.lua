@@ -10,16 +10,19 @@ local function language()
     if ok then return name end
 end
 
-local function matchesOriginal(text, entry)
+local function matchesOriginal(text, entry, locale)
     if type(text) ~= "string" then return false end
     local normalized = text:gsub("\r\n", "\n"):gsub("\r", "\n")
     normalized = normalized:gsub("^[ \t\n\r\f\v]+", ""):gsub("[ \t\n\r\f\v]+$", "")
-    if #normalized ~= entry.originalLength then return false end
+    local originalLength = #normalized == entry.originalLength
+    local localizedLength = locale == "cnpls" and #normalized == entry.localizedLength
+    if not originalLength and not localizedLength then return false end
     local checksum = 5381
     for index = 1, #normalized do
         checksum = (checksum * 33 + normalized:byte(index)) % 4294967296
     end
-    return checksum == entry.originalChecksum
+    return originalLength and checksum == entry.originalChecksum
+        or localizedLength and checksum == entry.localizedChecksum
 end
 
 local function restoreField(change)
@@ -35,9 +38,9 @@ local function restore()
     end
 end
 
-local function applyField(definition, field, entry)
+local function applyField(definition, field, entry, locale)
     local previous = definition[field]
-    if not matchesOriginal(previous, entry) then return end
+    if not matchesOriginal(previous, entry, locale) then return end
     definition[field] = entry.refined
     changed[#changed + 1] = {
         definition = definition,
@@ -57,24 +60,65 @@ local function nativeDefinition(engine, category, id)
     return engine.ThingMgr.Instance:GetDef(engine.g_emThingType[category], id, false)
 end
 
-function descriptions:OnEnter()
-    -- OnEnter follows construction of the native managers and runs again on a save load.
-    restore()
-    if language() ~= "cn" or not self.catalog then return end
-    local engine = CS.XiaWorld
-    for category, entries in pairs(self.catalog) do
-        for id, fields in pairs(entries) do
-            local ok, definition = pcall(nativeDefinition, engine, category, id)
-            if ok and definition then
-                local found, definitionId = pcall(function() return definition.Name end)
-                if found and definitionId == id then
-                    for field, entry in pairs(fields) do
-                        pcall(applyField, definition, field, entry)
-                    end
+local function isCharacterCategory(category)
+    return category == "Feature" or category == "Experience"
+end
+
+local function characterDefinitions(engine, category)
+    local npc = engine.NpcMgr.Instance
+    if category == "Feature" then return npc.FeatureMgr:GetMapFeatureDefs() end
+    return npc.ExperienceMgr.m_mapcExperienceDefs
+end
+
+local function byId(dictionary, id)
+    return dictionary[id]
+end
+
+local function applyCategory(engine, category, entries, locale)
+    local dictionary
+    if isCharacterCategory(category) then
+        local ok, definitions = pcall(characterDefinitions, engine, category)
+        if not ok or not definitions then return end
+        dictionary = definitions
+    end
+    for id, fields in pairs(entries) do
+        local ok, definition
+        if dictionary then
+            ok, definition = pcall(byId, dictionary, id)
+        else
+            ok, definition = pcall(nativeDefinition, engine, category, id)
+        end
+        if ok and definition then
+            local found, definitionId = pcall(function() return definition.Name end)
+            if found and definitionId == id then
+                for field, entry in pairs(fields) do
+                    pcall(applyField, definition, field, entry, locale)
                 end
             end
         end
     end
+end
+
+local function apply(characterOnly)
+    local locale = language()
+    if (locale ~= "cn" and locale ~= "cnpls") or not descriptions.catalog then return end
+    local engine = CS.XiaWorld
+    for category, entries in pairs(descriptions.catalog) do
+        if isCharacterCategory(category) or (not characterOnly and locale == "cn") then
+            applyCategory(engine, category, entries, locale)
+        end
+    end
+end
+
+function descriptions:OnInit()
+    -- Character definitions can already be available on the initial selection screen.
+    apply(true)
+end
+
+function descriptions:OnEnter()
+    -- Retry once the native managers are ready, including when changing saves.
+    restore()
+    apply(false)
 end
 
 function descriptions:OnLeave()

@@ -1,8 +1,8 @@
 {
   "Name": "ACSChineseDetailFormal",
   "DisplayName": "简体中文（文本细化修复版） · 移动语言包",
-  "Version": 1.2,
-  "Desc": "在游戏原生简体中文下，启用后重进门派即可查看细化的物品、建筑、秘籍和功法说明。保留原有语言选项和帮助内容。",
+  "Version": 1.3,
+  "Desc": "点人物的特质与经历标签可查看加成和数值。支持原生简体中文，保留细化的物品、建筑、秘籍和功法说明，以及原有语言选项与帮助。",
   "Author": "Army of Ruhu（原作）、地卒幼子（工坊上传）、矫情的易大师（C 系列改编）、齐云（修复版）／移动版整理",
   "UIPackage": null,
   "Dependencies": null
