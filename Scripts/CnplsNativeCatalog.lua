@@ -3504,441 +3504,441 @@ GameMain:GetMod("ACSCnplsNativeDescriptions").catalog = {
     },
     Feature = {
         ["Anatman"] = {
-            Desc = { originalLength = 48, originalChecksum = 3290106372, localizedLength = 132, localizedChecksum = 2136952432, refined = "此人的心境修为已经到达无我之境。\n\n【实际影响】\n心境基础值 +10" },
+            Desc = { originalLength = 48, originalChecksum = 3290106372, localizedLength = 132, localizedChecksum = 2136952432, label = "天人合一", refined = "此人的心境修为已经到达无我之境。\n\n【实际影响】\n心境基础值 +10" },
         },
         ["Artist"] = {
-            Desc = { originalLength = 85, originalChecksum = 1306309421, localizedLength = 327, localizedChecksum = 274278648, refined = "此人拥有丰富的情感和敏感的内心，[IT]天生拥有超人的想象力。\n\n【实际影响】\n制作品质加值 +10 个百分点\n全局工作速度（倍率） -20%\n心境稳定程度（倍率） +40%\n情绪放大系数（倍率） +20%\n好感度变化速度（倍率） +40%" },
+            Desc = { originalLength = 85, originalChecksum = 1306309421, localizedLength = 327, localizedChecksum = 274278648, label = "艺术家", refined = "此人拥有丰富的情感和敏感的内心，[IT]天生拥有超人的想象力。\n\n【实际影响】\n制作品质加值 +10 个百分点\n全局工作速度（倍率） -20%\n心境稳定程度（倍率） +40%\n情绪放大系数（倍率） +20%\n好感度变化速度（倍率） +40%" },
         },
         ["BadMentality"] = {
-            Desc = { originalLength = 46, originalChecksum = 2361019456, localizedLength = 169, localizedChecksum = 1884070508, refined = "[IT]总是心浮气躁，静不下心做事。\n\n【实际影响】\n情绪放大系数（倍率） +30%\n心境基础值 -5" },
+            Desc = { originalLength = 46, originalChecksum = 2361019456, localizedLength = 169, localizedChecksum = 1884070508, label = "心浮气躁", refined = "[IT]总是心浮气躁，静不下心做事。\n\n【实际影响】\n情绪放大系数（倍率） +30%\n心境基础值 -5" },
         },
         ["Bear_Fat"] = {
-            Desc = { originalLength = 72, originalChecksum = 1845102661, localizedLength = 366, localizedChecksum = 3033506264, refined = "天生脂肪很多，比较耐寒，同时对五行的抗性也较强。\n\n【实际影响】\n最低极限温度 -25 ℃\n水属性伤害减免 +10 个百分点\n木属性伤害减免 +10 个百分点\n金属性伤害减免 +10 个百分点\n火属性伤害减免 +10 个百分点\n土属性伤害减免 +10 个百分点" },
+            Desc = { originalLength = 72, originalChecksum = 1845102661, localizedLength = 366, localizedChecksum = 3033506264, label = "厚脂肪", refined = "天生脂肪很多，比较耐寒，同时对五行的抗性也较强。\n\n【实际影响】\n最低极限温度 -25 ℃\n水属性伤害减免 +10 个百分点\n木属性伤害减免 +10 个百分点\n金属性伤害减免 +10 个百分点\n火属性伤害减免 +10 个百分点\n土属性伤害减免 +10 个百分点" },
         },
         ["BeautifulFace1"] = {
-            Desc = { originalLength = 30, originalChecksum = 2826233764, localizedLength = 98, localizedChecksum = 342151949, refined = "此人的面孔异常俊美。\n\n【实际影响】\n魅力 +1 点" },
+            Desc = { originalLength = 30, originalChecksum = 2826233764, localizedLength = 98, localizedChecksum = 342151949, label = "容貌俊美", refined = "此人的面孔异常俊美。\n\n【实际影响】\n魅力 +1 点" },
         },
         ["BeautifulFace2"] = {
-            Desc = { originalLength = 30, originalChecksum = 2826233764, localizedLength = 98, localizedChecksum = 2579597390, refined = "此人的面孔异常俊美。\n\n【实际影响】\n魅力 +2 点" },
+            Desc = { originalLength = 30, originalChecksum = 2826233764, localizedLength = 98, localizedChecksum = 2579597390, label = "惊世美貌", refined = "此人的面孔异常俊美。\n\n【实际影响】\n魅力 +2 点" },
         },
         ["Boar"] = {
-            Desc = { originalLength = 66, originalChecksum = 845168093, localizedLength = 123, localizedChecksum = 2808409950, refined = "什么都吃，消化很好，更容易将食物转化为精元。\n\n【实际影响】\n精元获得率（倍率） +10%" },
+            Desc = { originalLength = 66, originalChecksum = 845168093, localizedLength = 123, localizedChecksum = 2808409950, label = "杂食", refined = "什么都吃，消化很好，更容易将食物转化为精元。\n\n【实际影响】\n精元获得率（倍率） +10%" },
         },
         ["Careful"] = {
-            Desc = { originalLength = 73, originalChecksum = 3914880849, localizedLength = 414, localizedChecksum = 1142865682, refined = "[IT]做事十分细心，而且很谨慎，做的慢，但是做得好。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
+            Desc = { originalLength = 73, originalChecksum = 3914880849, localizedLength = 414, localizedChecksum = 1142865682, label = "细心", refined = "[IT]做事十分细心，而且很谨慎，做的慢，但是做得好。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
         },
         ["Cat_Elegant"] = {
-            Desc = { originalLength = 36, originalChecksum = 2818143028, localizedLength = 104, localizedChecksum = 1972755422, refined = "很难抵挡此物天生的魅力。\n\n【实际影响】\n魅力 +2 点" },
+            Desc = { originalLength = 36, originalChecksum = 2818143028, localizedLength = 104, localizedChecksum = 1972755422, label = "优雅", refined = "很难抵挡此物天生的魅力。\n\n【实际影响】\n魅力 +2 点" },
         },
         ["Cat_Light"] = {
-            Desc = { originalLength = 54, originalChecksum = 1147910347, localizedLength = 97, localizedChecksum = 2084905123, refined = "走路几乎不会发出任何声音，擅长隐蔽。\n\n【实际影响】\n潜行值 +5" },
+            Desc = { originalLength = 54, originalChecksum = 1147910347, localizedLength = 97, localizedChecksum = 2084905123, label = "轻巧", refined = "走路几乎不会发出任何声音，擅长隐蔽。\n\n【实际影响】\n潜行值 +5" },
         },
         ["Cat_Pot"] = {
-            Desc = { originalLength = 75, originalChecksum = 1768153212, localizedLength = 155, localizedChecksum = 490087125, refined = "猫天生对未知充满好奇，这在修行中是相当重要的素质。\n\n【实际影响】\n潜力加值（倍率） +100%" },
+            Desc = { originalLength = 75, originalChecksum = 1768153212, localizedLength = 155, localizedChecksum = 490087125, label = "好奇", refined = "猫天生对未知充满好奇，这在修行中是相当重要的素质。\n\n【实际影响】\n潜力加值（倍率） +100%" },
         },
         ["Chicken_Sleep"] = {
-            Desc = { originalLength = 36, originalChecksum = 1080982131, localizedLength = 240, localizedChecksum = 1275717640, refined = "天生睡眠很小，十分勤奋。\n\n【实际影响】\n精力恢复倍率（倍率） -40%\n修炼速度加成（基础倍率） +10%" },
+            Desc = { originalLength = 36, originalChecksum = 1080982131, localizedLength = 240, localizedChecksum = 1275717640, label = "日思夜想", refined = "天生睡眠很小，十分勤奋。\n\n【实际影响】\n精力恢复倍率（倍率） -40%\n修炼速度加成（基础倍率） +10%" },
         },
         ["Cleanliness"] = {
-            Desc = { originalLength = 18, originalChecksum = 2552413941, localizedLength = 98, localizedChecksum = 3540764320, refined = "此人有洁癖。\n\n【实际影响】\n清洁速度（倍率） +100%" },
+            Desc = { originalLength = 18, originalChecksum = 2552413941, localizedLength = 98, localizedChecksum = 3540764320, label = "洁癖", refined = "此人有洁癖。\n\n【实际影响】\n清洁速度（倍率） +100%" },
         },
         ["ColdPatience"] = {
-            Desc = { originalLength = 63, originalChecksum = 2312316792, localizedLength = 268, localizedChecksum = 2217933122, refined = "此人常年生活在寒冷地区，能很好的适应寒冷。\n\n【实际影响】\n最低舒适温度 -10 ℃\n最低极限温度 -15 ℃" },
+            Desc = { originalLength = 63, originalChecksum = 2312316792, localizedLength = 268, localizedChecksum = 2217933122, label = "耐寒", refined = "此人常年生活在寒冷地区，能很好的适应寒冷。\n\n【实际影响】\n最低舒适温度 -10 ℃\n最低极限温度 -15 ℃" },
         },
         ["Cow_Big"] = {
-            Desc = { originalLength = 72, originalChecksum = 2870007147, localizedLength = 152, localizedChecksum = 2105081530, refined = "拥有独特的消化系统，使其对草药之性认知远超他人。\n\n【实际影响】\n岐黄额外等级 +5 级" },
+            Desc = { originalLength = 72, originalChecksum = 2870007147, localizedLength = 152, localizedChecksum = 2105081530, label = "药性精通", refined = "拥有独特的消化系统，使其对草药之性认知远超他人。\n\n【实际影响】\n岐黄额外等级 +5 级" },
         },
         ["Cow_Farmer"] = {
-            Desc = { originalLength = 36, originalChecksum = 207938231, localizedLength = 123, localizedChecksum = 1195528023, refined = "天生擅长农作，吃苦耐劳。\n\n【实际影响】\n情绪放大系数（倍率） -20%" },
+            Desc = { originalLength = 36, originalChecksum = 207938231, localizedLength = 123, localizedChecksum = 1195528023, label = "温顺和善", refined = "天生擅长农作，吃苦耐劳。\n\n【实际影响】\n情绪放大系数（倍率） -20%" },
         },
         ["Craftsman"] = {
-            Desc = { originalLength = 49, originalChecksum = 2792722627, localizedLength = 576, localizedChecksum = 1787169905, refined = "此人擅长动手，[IT]做东西又快又好。\n\n【实际影响】\n法宝炼制品质加值 +10 个百分点\n法宝炼制速度加值 +20 个百分点\n法宝炼制成功率加值 +20 个百分点\n丹药炼制速度加值（倍率） +20%\n丹药炼制成功率加值（倍率） +20%\n丹药炼制产量加值（倍率） +20%\n锻造速度（倍率） +20%\n手工速度（倍率） +20%\n缝纫速度（倍率） +20%\n锻造品质加值 +10 个百分点\n手工品质加值 +10 个百分点\n缝制品质加值 +10 个百分点" },
+            Desc = { originalLength = 49, originalChecksum = 2792722627, localizedLength = 576, localizedChecksum = 1787169905, label = "手艺人", refined = "此人擅长动手，[IT]做东西又快又好。\n\n【实际影响】\n法宝炼制品质加值 +10 个百分点\n法宝炼制速度加值 +20 个百分点\n法宝炼制成功率加值 +20 个百分点\n丹药炼制速度加值（倍率） +20%\n丹药炼制成功率加值（倍率） +20%\n丹药炼制产量加值（倍率） +20%\n锻造速度（倍率） +20%\n手工速度（倍率） +20%\n缝纫速度（倍率） +20%\n锻造品质加值 +10 个百分点\n手工品质加值 +10 个百分点\n缝制品质加值 +10 个百分点" },
         },
         ["CraftsmanEX"] = {
-            Desc = { originalLength = 82, originalChecksum = 180421380, localizedLength = 587, localizedChecksum = 2922419181, refined = "此人沉迷钢普拉，也因此获得一双巧手，[IT]做东西又快又好。\n\n【实际影响】\n法宝炼制品质加值 +10 个百分点\n法宝炼制速度加值 +20 个百分点\n法宝炼制成功率加值 +20 个百分点\n锻造速度（倍率） +20%\n手工速度（倍率） +20%\n缝纫速度（倍率） +20%\n锻造品质加值 +10 个百分点\n手工品质加值 +10 个百分点\n缝制品质加值 +10 个百分点\n处世等级 -5 级\n烹饪等级 -5 级\n岐黄等级 -8 级\n雅艺等级 +10 级\n巧匠等级 +10 级" },
+            Desc = { originalLength = 82, originalChecksum = 180421380, localizedLength = 587, localizedChecksum = 2922419181, label = "钢普拉爱好者", refined = "此人沉迷钢普拉，也因此获得一双巧手，[IT]做东西又快又好。\n\n【实际影响】\n法宝炼制品质加值 +10 个百分点\n法宝炼制速度加值 +20 个百分点\n法宝炼制成功率加值 +20 个百分点\n锻造速度（倍率） +20%\n手工速度（倍率） +20%\n缝纫速度（倍率） +20%\n锻造品质加值 +10 个百分点\n手工品质加值 +10 个百分点\n缝制品质加值 +10 个百分点\n处世等级 -5 级\n烹饪等级 -5 级\n岐黄等级 -8 级\n雅艺等级 +10 级\n巧匠等级 +10 级" },
         },
         ["DeepPotential"] = {
-            Desc = { originalLength = 48, originalChecksum = 3108985710, localizedLength = 163, localizedChecksum = 3935184467, refined = "此人天生慧根，比别人更容易修炼。\n\n【实际影响】\n潜力加值 +1\n修炼速度加成（倍率） +30%" },
+            Desc = { originalLength = 48, originalChecksum = 3108985710, localizedLength = 163, localizedChecksum = 3935184467, label = "慧根", refined = "此人天生慧根，比别人更容易修炼。\n\n【实际影响】\n潜力加值 +1\n修炼速度加成（倍率） +30%" },
         },
         ["DemonBlood"] = {
-            Desc = { originalLength = 107, originalChecksum = 1664697661, localizedLength = 214, localizedChecksum = 2887076694, refined = "此人身体中有稀薄的魔族血脉，这让[IT]对内气敏感。但也让[IT]的心境易受波动。\n\n【实际影响】\n心境稳定程度（倍率） +100%\n气感等级 +5 级" },
+            Desc = { originalLength = 107, originalChecksum = 1664697661, localizedLength = 214, localizedChecksum = 2887076694, label = "魔血者", refined = "此人身体中有稀薄的魔族血脉，这让[IT]对内气敏感。但也让[IT]的心境易受波动。\n\n【实际影响】\n心境稳定程度（倍率） +100%\n气感等级 +5 级" },
         },
         ["Distrust"] = {
-            Desc = { originalLength = 64, originalChecksum = 2419838342, localizedLength = 193, localizedChecksum = 3005169722, refined = "[IT]不相信人和人之间有真感情，对谁都不信任。\n\n【实际影响】\n好感度变化速度（倍率） -50%" },
+            Desc = { originalLength = 64, originalChecksum = 2419838342, localizedLength = 193, localizedChecksum = 3005169722, label = "冷漠", refined = "[IT]不相信人和人之间有真感情，对谁都不信任。\n\n【实际影响】\n好感度变化速度（倍率） -50%" },
         },
         ["DragonBlood"] = {
-            Desc = { originalLength = 149, originalChecksum = 210688035, localizedLength = 276, localizedChecksum = 3319109750, refined = "此人身体中有稀薄的龙之血脉，这让[IT]比他人敏锐且强壮。但这传承自先祖的野性也让[IT]更难控制自己的情绪。\n\n【实际影响】\n神识 +1 点\n根骨 +1 点\n情绪放大系数（倍率） +30%" },
+            Desc = { originalLength = 149, originalChecksum = 210688035, localizedLength = 276, localizedChecksum = 3319109750, label = "龙血者", refined = "此人身体中有稀薄的龙之血脉，这让[IT]比他人敏锐且强壮。但这传承自先祖的野性也让[IT]更难控制自己的情绪。\n\n【实际影响】\n神识 +1 点\n根骨 +1 点\n情绪放大系数（倍率） +30%" },
         },
         ["Enthusiasm"] = {
-            Desc = { originalLength = 31, originalChecksum = 2203529783, localizedLength = 158, localizedChecksum = 371881790, refined = "[IT]对所有人都很热情。\n\n【实际影响】\n好感度变化速度（倍率） +50%" },
+            Desc = { originalLength = 31, originalChecksum = 2203529783, localizedLength = 158, localizedChecksum = 371881790, label = "热情", refined = "[IT]对所有人都很热情。\n\n【实际影响】\n好感度变化速度（倍率） +50%" },
         },
         ["Features_JingGuai_0"] = {
-            Desc = { originalLength = 222, originalChecksum = 1052573886, localizedLength = 392, localizedChecksum = 1862957781, refined = "其本为天地间的死物，偶感玄妙诞生意识。其天性散漫，难以沉下心神参悟道法。不过也因为其心思单纯，很难受执念，杂念干扰，从这个角度讲，是一流的修行心性。\n\n【实际影响】\n心境基础值 +40\n修炼速度加成（基础倍率） -25%\n学习速度（基础倍率） -25%" },
+            Desc = { originalLength = 222, originalChecksum = 1052573886, localizedLength = 392, localizedChecksum = 1862957781, label = "精怪之魂", refined = "其本为天地间的死物，偶感玄妙诞生意识。其天性散漫，难以沉下心神参悟道法。不过也因为其心思单纯，很难受执念，杂念干扰，从这个角度讲，是一流的修行心性。\n\n【实际影响】\n心境基础值 +40\n修炼速度加成（基础倍率） -25%\n学习速度（基础倍率） -25%" },
         },
         ["Features_JingGuai_1"] = {
-            Desc = { originalLength = 63, originalChecksum = 2503821935, localizedLength = 151, localizedChecksum = 3754288615, refined = "其原身乃灵石成灵，天生根本灵气便高人一等。\n\n【实际影响】\n灵气最大值（基础倍率） +20%" },
+            Desc = { originalLength = 63, originalChecksum = 2503821935, localizedLength = 151, localizedChecksum = 3754288615, label = "灵铸之体", refined = "其原身乃灵石成灵，天生根本灵气便高人一等。\n\n【实际影响】\n灵气最大值（基础倍率） +20%" },
         },
         ["Features_JingGuai_2"] = {
-            Desc = { originalLength = 81, originalChecksum = 1023579071, localizedLength = 165, localizedChecksum = 1355756184, refined = "其原身乃餐食之物，天生便拥有极高的饮气能力，不会饥饿。\n\n【实际影响】\n饮气效率 +5 点/秒" },
+            Desc = { originalLength = 81, originalChecksum = 1023579071, localizedLength = 165, localizedChecksum = 1355756184, label = "饮气之体", refined = "其原身乃餐食之物，天生便拥有极高的饮气能力，不会饥饿。\n\n【实际影响】\n饮气效率 +5 点/秒" },
         },
         ["Features_JingGuai_3"] = {
-            Desc = { originalLength = 60, originalChecksum = 2266147491, localizedLength = 176, localizedChecksum = 1488371603, refined = "其原身乃法宝成灵，天生便更擅长驾驭法宝。\n\n【实际影响】\n法宝回灵倍率 +4\n御器额外等级 +5 级" },
+            Desc = { originalLength = 60, originalChecksum = 2266147491, localizedLength = 176, localizedChecksum = 1488371603, label = "御器之体", refined = "其原身乃法宝成灵，天生便更擅长驾驭法宝。\n\n【实际影响】\n法宝回灵倍率 +4\n御器额外等级 +5 级" },
         },
         ["Frog"] = {
-            Desc = { originalLength = 39, originalChecksum = 1676887722, localizedLength = 166, localizedChecksum = 3768193014, refined = "身体天生拥有较强的恢复力。\n\n【实际影响】\n自然恢复力（倍率） +100%\n内门伤自然恢复力 +0.3" },
+            Desc = { originalLength = 39, originalChecksum = 1676887722, localizedLength = 166, localizedChecksum = 3768193014, label = "恢复力", refined = "身体天生拥有较强的恢复力。\n\n【实际影响】\n自然恢复力（倍率） +100%\n内门伤自然恢复力 +0.3" },
         },
         ["Frog_Vision"] = {
-            Desc = { originalLength = 84, originalChecksum = 314772146, localizedLength = 164, localizedChecksum = 3670137885, refined = "自身的小尺寸使青蛙对万物的细节更有了解，制作更在意细节。\n\n【实际影响】\n丹器额外等级 +3 级" },
+            Desc = { originalLength = 84, originalChecksum = 314772146, localizedLength = 164, localizedChecksum = 3670137885, label = "微观", refined = "自身的小尺寸使青蛙对万物的细节更有了解，制作更在意细节。\n\n【实际影响】\n丹器额外等级 +3 级" },
         },
         ["GoodEyesight"] = {
-            Desc = { originalLength = 39, originalChecksum = 3976362388, localizedLength = 119, localizedChecksum = 107411315, refined = "此人眼神很好，能看的很远。\n\n【实际影响】\n感知范围（倍率） +100%" },
+            Desc = { originalLength = 39, originalChecksum = 3976362388, localizedLength = 119, localizedChecksum = 107411315, label = "视力好", refined = "此人眼神很好，能看的很远。\n\n【实际影响】\n感知范围（倍率） +100%" },
         },
         ["GoodMentality"] = {
-            Desc = { originalLength = 52, originalChecksum = 1750618823, localizedLength = 175, localizedChecksum = 2851330771, refined = "[IT]的心态十分好，不以物喜不以己悲。\n\n【实际影响】\n情绪放大系数（倍率） -30%\n心境基础值 +5" },
+            Desc = { originalLength = 52, originalChecksum = 1750618823, localizedLength = 175, localizedChecksum = 2851330771, label = "心如止水", refined = "[IT]的心态十分好，不以物喜不以己悲。\n\n【实际影响】\n情绪放大系数（倍率） -30%\n心境基础值 +5" },
         },
         ["HealthMaintain1"] = {
-            Desc = { originalLength = 42, originalChecksum = 3669226904, localizedLength = 142, localizedChecksum = 1474420392, refined = "此人很懂保养，比一般人长寿。\n\n【实际影响】\n寿元 +15 年" },
+            Desc = { originalLength = 42, originalChecksum = 3669226904, localizedLength = 142, localizedChecksum = 1474420392, label = "保养良好", refined = "此人很懂保养，比一般人长寿。\n\n【实际影响】\n寿元 +15 年" },
         },
         ["HealthMaintain2"] = {
-            Desc = { originalLength = 48, originalChecksum = 378599494, localizedLength = 148, localizedChecksum = 3150580951, refined = "此人很懂保养，比一般人长寿很多。\n\n【实际影响】\n寿元 +25 年" },
+            Desc = { originalLength = 48, originalChecksum = 378599494, localizedLength = 148, localizedChecksum = 3150580951, label = "养尊处优", refined = "此人很懂保养，比一般人长寿很多。\n\n【实际影响】\n寿元 +25 年" },
         },
         ["HealthOverdraft1"] = {
-            Desc = { originalLength = 45, originalChecksum = 1164365397, localizedLength = 147, localizedChecksum = 2363270482, refined = "此人透支了身体，比一般人短命。\n\n【实际影响】\n寿元 -15 年" },
+            Desc = { originalLength = 45, originalChecksum = 1164365397, localizedLength = 147, localizedChecksum = 2363270482, label = "身体透支", refined = "此人透支了身体，比一般人短命。\n\n【实际影响】\n寿元 -15 年" },
         },
         ["HealthOverdraft2"] = {
-            Desc = { originalLength = 57, originalChecksum = 1155501633, localizedLength = 159, localizedChecksum = 4066284223, refined = "此人严重透支了身体，比一般人短命很多。\n\n【实际影响】\n寿元 -25 年" },
+            Desc = { originalLength = 57, originalChecksum = 1155501633, localizedLength = 159, localizedChecksum = 4066284223, label = "身体衰竭", refined = "此人严重透支了身体，比一般人短命很多。\n\n【实际影响】\n寿元 -25 年" },
         },
         ["HeartKnot"] = {
-            Desc = { originalLength = 75, originalChecksum = 4121569481, localizedLength = 275, localizedChecksum = 2359653291, refined = "此人有很重的心结，终日郁郁，睡眠不好，被噩梦困扰。\n\n【实际影响】\n精力恢复倍率（倍率） -40%\n噩梦发生几率（倍率） +3000%" },
+            Desc = { originalLength = 75, originalChecksum = 4121569481, localizedLength = 275, localizedChecksum = 2359653291, label = "心结", refined = "此人有很重的心结，终日郁郁，睡眠不好，被噩梦困扰。\n\n【实际影响】\n精力恢复倍率（倍率） -40%\n噩梦发生几率（倍率） +3000%" },
         },
         ["HighMan"] = {
-            Desc = { originalLength = 90, originalChecksum = 3997495462, localizedLength = 181, localizedChecksum = 514176532, refined = "此人身形比一般人高大很多，强壮的身体让他习惯用暴力解决问题。\n\n【实际影响】\n根骨 +1 点\n悟性 -1 点" },
+            Desc = { originalLength = 90, originalChecksum = 3997495462, localizedLength = 181, localizedChecksum = 514176532, label = "高大", refined = "此人身形比一般人高大很多，强壮的身体让他习惯用暴力解决问题。\n\n【实际影响】\n根骨 +1 点\n悟性 -1 点" },
         },
         ["HotPatience"] = {
-            Desc = { originalLength = 63, originalChecksum = 308562692, localizedLength = 263, localizedChecksum = 733563132, refined = "此人常年生活在炎热地区，能很好的适应炎热。\n\n【实际影响】\n最高舒适温度 +8 ℃\n最高极限温度 +12 ℃" },
+            Desc = { originalLength = 63, originalChecksum = 308562692, localizedLength = 263, localizedChecksum = 733563132, label = "耐热", refined = "此人常年生活在炎热地区，能很好的适应炎热。\n\n【实际影响】\n最高舒适温度 +8 ℃\n最高极限温度 +12 ℃" },
         },
         ["Inborn_Huo_Add"] = {
-            Desc = { originalLength = 75, originalChecksum = 370292272, localizedLength = 213, localizedChecksum = 3559659765, refined = "修习火属性功法更为容易，且可更好的抵御金属性伤害。\n\n【实际影响】\n火属性功法匹配度加成 +0.5\n金属性伤害减免 +10 个百分点" },
+            Desc = { originalLength = 75, originalChecksum = 370292272, localizedLength = 213, localizedChecksum = 3559659765, label = "先天火德", refined = "修习火属性功法更为容易，且可更好的抵御金属性伤害。\n\n【实际影响】\n火属性功法匹配度加成 +0.5\n金属性伤害减免 +10 个百分点" },
         },
         ["Inborn_Huo_lost"] = {
-            Desc = { originalLength = 72, originalChecksum = 3618124420, localizedLength = 214, localizedChecksum = 3192692301, refined = "修习火属性功法更加艰难，且更容易受到水属性伤害。\n\n【实际影响】\n火属性功法匹配度加成 -0.5\n水属性伤害减免 -20 个百分点" },
+            Desc = { originalLength = 72, originalChecksum = 3618124420, localizedLength = 214, localizedChecksum = 3192692301, label = "先天火损", refined = "修习火属性功法更加艰难，且更容易受到水属性伤害。\n\n【实际影响】\n火属性功法匹配度加成 -0.5\n水属性伤害减免 -20 个百分点" },
         },
         ["Inborn_Jin_Add"] = {
-            Desc = { originalLength = 75, originalChecksum = 2578136519, localizedLength = 213, localizedChecksum = 1175778947, refined = "修习金属性功法更为容易，且可更好的抵御木属性伤害。\n\n【实际影响】\n金属性功法匹配度加成 +0.5\n木属性伤害减免 +10 个百分点" },
+            Desc = { originalLength = 75, originalChecksum = 2578136519, localizedLength = 213, localizedChecksum = 1175778947, label = "先天金德", refined = "修习金属性功法更为容易，且可更好的抵御木属性伤害。\n\n【实际影响】\n金属性功法匹配度加成 +0.5\n木属性伤害减免 +10 个百分点" },
         },
         ["Inborn_Jin_lost"] = {
-            Desc = { originalLength = 72, originalChecksum = 40930555, localizedLength = 214, localizedChecksum = 1966741403, refined = "修习金属性功法更加艰难，且更容易受到火属性伤害。\n\n【实际影响】\n金属性功法匹配度加成 -0.5\n火属性伤害减免 -20 个百分点" },
+            Desc = { originalLength = 72, originalChecksum = 40930555, localizedLength = 214, localizedChecksum = 1966741403, label = "先天金损", refined = "修习金属性功法更加艰难，且更容易受到火属性伤害。\n\n【实际影响】\n金属性功法匹配度加成 -0.5\n火属性伤害减免 -20 个百分点" },
         },
         ["Inborn_Mu_Add"] = {
-            Desc = { originalLength = 75, originalChecksum = 2966039302, localizedLength = 213, localizedChecksum = 1695534849, refined = "修习木属性功法更为容易，且可更好的抵御土属性伤害。\n\n【实际影响】\n木属性功法匹配度加成 +0.5\n土属性伤害减免 +10 个百分点" },
+            Desc = { originalLength = 75, originalChecksum = 2966039302, localizedLength = 213, localizedChecksum = 1695534849, label = "先天木德", refined = "修习木属性功法更为容易，且可更好的抵御土属性伤害。\n\n【实际影响】\n木属性功法匹配度加成 +0.5\n土属性伤害减免 +10 个百分点" },
         },
         ["Inborn_Mu_lost"] = {
-            Desc = { originalLength = 72, originalChecksum = 1149887826, localizedLength = 214, localizedChecksum = 2959945257, refined = "修习木属性功法更加艰难，且更容易受到金属性伤害。\n\n【实际影响】\n木属性功法匹配度加成 -0.5\n金属性伤害减免 -20 个百分点" },
+            Desc = { originalLength = 72, originalChecksum = 1149887826, localizedLength = 214, localizedChecksum = 2959945257, label = "先天木损", refined = "修习木属性功法更加艰难，且更容易受到金属性伤害。\n\n【实际影响】\n木属性功法匹配度加成 -0.5\n金属性伤害减免 -20 个百分点" },
         },
         ["Inborn_Shui_Add"] = {
-            Desc = { originalLength = 75, originalChecksum = 3062467161, localizedLength = 213, localizedChecksum = 1204552263, refined = "修习水属性功法更为容易，且可更好的抵御火属性伤害。\n\n【实际影响】\n水属性功法匹配度加成 +0.5\n火属性伤害减免 +10 个百分点" },
+            Desc = { originalLength = 75, originalChecksum = 3062467161, localizedLength = 213, localizedChecksum = 1204552263, label = "先天水德", refined = "修习水属性功法更为容易，且可更好的抵御火属性伤害。\n\n【实际影响】\n水属性功法匹配度加成 +0.5\n火属性伤害减免 +10 个百分点" },
         },
         ["Inborn_Shui_lost"] = {
-            Desc = { originalLength = 72, originalChecksum = 903358417, localizedLength = 214, localizedChecksum = 3997879687, refined = "修习水属性功法更加艰难，且更容易受到土属性伤害。\n\n【实际影响】\n水属性功法匹配度加成 -0.5\n土属性伤害减免 -20 个百分点" },
+            Desc = { originalLength = 72, originalChecksum = 903358417, localizedLength = 214, localizedChecksum = 3997879687, label = "先天水损", refined = "修习水属性功法更加艰难，且更容易受到土属性伤害。\n\n【实际影响】\n水属性功法匹配度加成 -0.5\n土属性伤害减免 -20 个百分点" },
         },
         ["Inborn_Tu_Add"] = {
-            Desc = { originalLength = 75, originalChecksum = 3768484326, localizedLength = 213, localizedChecksum = 1221376513, refined = "修习土属性功法更为容易，且可更好的抵御水属性伤害。\n\n【实际影响】\n土属性功法匹配度加成 +0.5\n水属性伤害减免 +10 个百分点" },
+            Desc = { originalLength = 75, originalChecksum = 3768484326, localizedLength = 213, localizedChecksum = 1221376513, label = "先天土德", refined = "修习土属性功法更为容易，且可更好的抵御水属性伤害。\n\n【实际影响】\n土属性功法匹配度加成 +0.5\n水属性伤害减免 +10 个百分点" },
         },
         ["Inborn_Tu_lost"] = {
-            Desc = { originalLength = 72, originalChecksum = 4291722545, localizedLength = 214, localizedChecksum = 471043911, refined = "修习土属性功法更加艰难，且更容易受到木属性伤害。\n\n【实际影响】\n土属性功法匹配度加成 -0.5\n木属性伤害减免 -20 个百分点" },
+            Desc = { originalLength = 72, originalChecksum = 4291722545, localizedLength = 214, localizedChecksum = 471043911, label = "先天土损", refined = "修习土属性功法更加艰难，且更容易受到木属性伤害。\n\n【实际影响】\n土属性功法匹配度加成 -0.5\n木属性伤害减免 -20 个百分点" },
         },
         ["Indigestion"] = {
-            Desc = { originalLength = 42, originalChecksum = 1923649232, localizedLength = 126, localizedChecksum = 2917267574, refined = "此人肠胃不好，对食物吸收差。\n\n【实际影响】\n精元获得率（倍率） -30%" },
+            Desc = { originalLength = 42, originalChecksum = 1923649232, localizedLength = 126, localizedChecksum = 2917267574, label = "消化不良", refined = "此人肠胃不好，对食物吸收差。\n\n【实际影响】\n精元获得率（倍率） -30%" },
         },
         ["Industrious"] = {
-            Desc = { originalLength = 37, originalChecksum = 2785825442, localizedLength = 122, localizedChecksum = 2462837990, refined = "[IT]很勤快，做事很有效率。\n\n【实际影响】\n全局工作速度（倍率） +20%" },
+            Desc = { originalLength = 37, originalChecksum = 2785825442, localizedLength = 122, localizedChecksum = 2462837990, label = "勤快", refined = "[IT]很勤快，做事很有效率。\n\n【实际影响】\n全局工作速度（倍率） +20%" },
         },
         ["IronStomach"] = {
-            Desc = { originalLength = 57, originalChecksum = 2195495847, localizedLength = 139, localizedChecksum = 969636352, refined = "此人天生体质异常，对食物的吸收特别好。\n\n【实际影响】\n精元获得率（倍率） +30%" },
+            Desc = { originalLength = 57, originalChecksum = 2195495847, localizedLength = 139, localizedChecksum = 969636352, label = "铁胃", refined = "此人天生体质异常，对食物的吸收特别好。\n\n【实际影响】\n精元获得率（倍率） +30%" },
         },
         ["Lazy"] = {
-            Desc = { originalLength = 28, originalChecksum = 2365294378, localizedLength = 115, localizedChecksum = 212290299, refined = "[IT]很懒，不想干活。\n\n【实际影响】\n全局工作速度（倍率） -20%" },
+            Desc = { originalLength = 28, originalChecksum = 2365294378, localizedLength = 115, localizedChecksum = 212290299, label = "懒惰", refined = "[IT]很懒，不想干活。\n\n【实际影响】\n全局工作速度（倍率） -20%" },
         },
         ["LowMan"] = {
-            Desc = { originalLength = 99, originalChecksum = 682637117, localizedLength = 211, localizedChecksum = 1744504706, refined = "此人身形矮小，像个孩童，身体的弱小让他更习惯思考和观察去解决问题。\n\n【实际影响】\n神识 +1 点\n根骨 -2 点\n悟性 +1 点" },
+            Desc = { originalLength = 99, originalChecksum = 682637117, localizedLength = 211, localizedChecksum = 1744504706, label = "矮小", refined = "此人身形矮小，像个孩童，身体的弱小让他更习惯思考和观察去解决问题。\n\n【实际影响】\n神识 +1 点\n根骨 -2 点\n悟性 +1 点" },
         },
         ["LunHui_1"] = {
-            Desc = { originalLength = 36, originalChecksum = 429986608, localizedLength = 104, localizedChecksum = 1745670011, refined = "此人眼明如电，明察秋毫。\n\n【实际影响】\n神识 +1 点" },
+            Desc = { originalLength = 36, originalChecksum = 429986608, localizedLength = 104, localizedChecksum = 1745670011, label = "明察秋毫", refined = "此人眼明如电，明察秋毫。\n\n【实际影响】\n神识 +1 点" },
         },
         ["LunHui_10"] = {
-            Desc = { originalLength = 128, originalChecksum = 2675857749, localizedLength = 320, localizedChecksum = 1081390513, refined = "来自现代的知识和思维让[IT]拥有超人的知识，但对封建迷信的强烈抵触使[IT]修行之路倍加艰难。\n\n【实际影响】\n修炼速度加成（倍率） -50%\n学习速度（倍率） -50%\n气感等级 -10 级\n斗法等级 -10 级\n丹器等级 -10 级" },
+            Desc = { originalLength = 128, originalChecksum = 2675857749, localizedLength = 320, localizedChecksum = 1081390513, label = "现代人", refined = "来自现代的知识和思维让[IT]拥有超人的知识，但对封建迷信的强烈抵触使[IT]修行之路倍加艰难。\n\n【实际影响】\n修炼速度加成（倍率） -50%\n学习速度（倍率） -50%\n气感等级 -10 级\n斗法等级 -10 级\n丹器等级 -10 级" },
         },
         ["LunHui_11"] = {
-            Desc = { originalLength = 258, originalChecksum = 1056589817, localizedLength = 443, localizedChecksum = 2351251130, refined = "现代的生活让他习惯隐藏自己的存在，存在感极低的[IT]甚至被此界天道忽略，天生道行较少。习惯现代生活的[IT]无法胜任很多古代的工作，[IT]一心想通过飞升回归自己的世界，不愿在此界留情。\n\n【实际影响】\n根骨 +2 点\n悟性 +1 点\n道行加值 -15\n雅艺等级 -5 级" },
+            Desc = { originalLength = 258, originalChecksum = 1056589817, localizedLength = 443, localizedChecksum = 2351251130, label = "现代人", refined = "现代的生活让他习惯隐藏自己的存在，存在感极低的[IT]甚至被此界天道忽略，天生道行较少。习惯现代生活的[IT]无法胜任很多古代的工作，[IT]一心想通过飞升回归自己的世界，不愿在此界留情。\n\n【实际影响】\n根骨 +2 点\n悟性 +1 点\n道行加值 -15\n雅艺等级 -5 级" },
         },
         ["LunHui_12"] = {
-            Desc = { originalLength = 156, originalChecksum = 1872104125, localizedLength = 575, localizedChecksum = 224642642, refined = "此人以四十年如一日的苦练弥补了天缺之体，为修行打下了坚实的基础。这些经历也让他比别人更能耐得住修行之苦。\n\n【实际影响】\n根骨 -3 点\n魅力 -2 点\n灵气最大值（基础值） +40\n心境基础值 +15\n修炼速度加成（倍率） +50%\n学习速度（倍率） +50%\n处世等级 -5 级\n岐黄等级 -5 级\n烹饪等级 -5 级\n版筑等级 -5 级\n农耕等级 -5 级\n金石等级 -5 级\n烹饪等级 -5 级\n雅艺等级 -5 级\n巧匠等级 -5 级" },
+            Desc = { originalLength = 156, originalChecksum = 1872104125, localizedLength = 575, localizedChecksum = 224642642, label = "人定胜天", refined = "此人以四十年如一日的苦练弥补了天缺之体，为修行打下了坚实的基础。这些经历也让他比别人更能耐得住修行之苦。\n\n【实际影响】\n根骨 -3 点\n魅力 -2 点\n灵气最大值（基础值） +40\n心境基础值 +15\n修炼速度加成（倍率） +50%\n学习速度（倍率） +50%\n处世等级 -5 级\n岐黄等级 -5 级\n烹饪等级 -5 级\n版筑等级 -5 级\n农耕等级 -5 级\n金石等级 -5 级\n烹饪等级 -5 级\n雅艺等级 -5 级\n巧匠等级 -5 级" },
         },
         ["LunHui_14"] = {
-            Desc = { originalLength = 111, originalChecksum = 1571154679, localizedLength = 221, localizedChecksum = 2649017744, refined = "常年的办公室生活让他不擅长劳作。然而丰富的想象力让他快速的融入了这个世界。\n\n【实际影响】\n悟性 +1 点\n机缘 +1 点\n雅艺等级 +5 级" },
+            Desc = { originalLength = 111, originalChecksum = 1571154679, localizedLength = 221, localizedChecksum = 2649017744, label = "策划", refined = "常年的办公室生活让他不擅长劳作。然而丰富的想象力让他快速的融入了这个世界。\n\n【实际影响】\n悟性 +1 点\n机缘 +1 点\n雅艺等级 +5 级" },
         },
         ["LunHui_15"] = {
-            Desc = { originalLength = 123, originalChecksum = 1395679346, localizedLength = 266, localizedChecksum = 1330046444, refined = "此人层因修炼邪门功法而获得奇特的体质，虽然筑基比他人更难，但是他的潜力却超过旁人。\n\n【实际影响】\n灵气最大值（基础值） +50\n筑基速度加成（倍率） -50%\n气感等级 +10 级" },
+            Desc = { originalLength = 123, originalChecksum = 1395679346, localizedLength = 266, localizedChecksum = 1330046444, label = "邪息入体", refined = "此人层因修炼邪门功法而获得奇特的体质，虽然筑基比他人更难，但是他的潜力却超过旁人。\n\n【实际影响】\n灵气最大值（基础值） +50\n筑基速度加成（倍率） -50%\n气感等级 +10 级" },
         },
         ["LunHui_16"] = {
-            Desc = { originalLength = 69, originalChecksum = 1086976469, localizedLength = 165, localizedChecksum = 2671178227, refined = "此人曾被仙人托梦，改换了体质，拥有悠长的寿命。\n\n【实际影响】\n寿元 +50 年\n气感等级 +4 级" },
+            Desc = { originalLength = 69, originalChecksum = 1086976469, localizedLength = 165, localizedChecksum = 2671178227, label = "神授", refined = "此人曾被仙人托梦，改换了体质，拥有悠长的寿命。\n\n【实际影响】\n寿元 +50 年\n气感等级 +4 级" },
         },
         ["LunHui_17"] = {
-            Desc = { originalLength = 69, originalChecksum = 3985522240, localizedLength = 137, localizedChecksum = 80023561, refined = "此人骨子里嗜剑如命，简直可以称得上是为剑而生。\n\n【实际影响】\n御器等级 +8 级" },
+            Desc = { originalLength = 69, originalChecksum = 3985522240, localizedLength = 137, localizedChecksum = 80023561, label = "剑痴", refined = "此人骨子里嗜剑如命，简直可以称得上是为剑而生。\n\n【实际影响】\n御器等级 +8 级" },
         },
         ["LunHui_18"] = {
-            Desc = { originalLength = 99, originalChecksum = 4158870895, localizedLength = 190, localizedChecksum = 2553019358, refined = "常年的现代生活让他体质孱弱，但他却拥有开阔的视野和先进的思维方式。\n\n【实际影响】\n根骨 -1 点\n悟性 +2 点" },
+            Desc = { originalLength = 99, originalChecksum = 4158870895, localizedLength = 190, localizedChecksum = 2553019358, label = "现代人", refined = "常年的现代生活让他体质孱弱，但他却拥有开阔的视野和先进的思维方式。\n\n【实际影响】\n根骨 -1 点\n悟性 +2 点" },
         },
         ["LunHui_19"] = {
-            Desc = { originalLength = 90, originalChecksum = 1906749250, localizedLength = 170, localizedChecksum = 2340975060, refined = "此人从飞貂身上领悟出踏雪无痕的步伐，这让他移动速度远超常人。\n\n【实际影响】\n移动速度（倍率） +150%" },
+            Desc = { originalLength = 90, originalChecksum = 1906749250, localizedLength = 170, localizedChecksum = 2340975060, label = "踏雪无痕", refined = "此人从飞貂身上领悟出踏雪无痕的步伐，这让他移动速度远超常人。\n\n【实际影响】\n移动速度（倍率） +150%" },
         },
         ["LunHui_2"] = {
-            Desc = { originalLength = 45, originalChecksum = 1419707241, localizedLength = 113, localizedChecksum = 1945645187, refined = "此人深具灵性，拥有过人的悟性。\n\n【实际影响】\n悟性 +3 点" },
+            Desc = { originalLength = 45, originalChecksum = 1419707241, localizedLength = 113, localizedChecksum = 1945645187, label = "灵性", refined = "此人深具灵性，拥有过人的悟性。\n\n【实际影响】\n悟性 +3 点" },
         },
         ["LunHui_21"] = {
-            Desc = { originalLength = 48, originalChecksum = 3938661792, localizedLength = 401, localizedChecksum = 1118188687, refined = "此人鲁莽，做事大大咧咧，易冲动。\n\n【实际影响】\n全局工作速度（倍率） +20%\n治疗预期效果（倍率） -30%\n治疗成功率（倍率） -30%\n烹饪成功率（倍率） -30%\n建筑成功率（倍率） -30%\n制作品质加值（倍率） -30%\n产物预期品质（倍率） -30%\n救灾成功率（倍率） -30%" },
+            Desc = { originalLength = 48, originalChecksum = 3938661792, localizedLength = 401, localizedChecksum = 1118188687, label = "鲁莽", refined = "此人鲁莽，做事大大咧咧，易冲动。\n\n【实际影响】\n全局工作速度（倍率） +20%\n治疗预期效果（倍率） -30%\n治疗成功率（倍率） -30%\n烹饪成功率（倍率） -30%\n建筑成功率（倍率） -30%\n制作品质加值（倍率） -30%\n产物预期品质（倍率） -30%\n救灾成功率（倍率） -30%" },
         },
         ["LunHui_22"] = {
-            Desc = { originalLength = 36, originalChecksum = 3021926701, localizedLength = 377, localizedChecksum = 2167372398, refined = "此人胆小，做事十分谨慎。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
+            Desc = { originalLength = 36, originalChecksum = 3021926701, localizedLength = 377, localizedChecksum = 2167372398, label = "胆小", refined = "此人胆小，做事十分谨慎。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
         },
         ["LunHui_23"] = {
-            Desc = { originalLength = 48, originalChecksum = 3281793064, localizedLength = 128, localizedChecksum = 1962826005, refined = "此人身法迅速，移动速度十分迅捷。\n\n【实际影响】\n移动速度（倍率） +100%" },
+            Desc = { originalLength = 48, originalChecksum = 3281793064, localizedLength = 128, localizedChecksum = 1962826005, label = "掠草惊风", refined = "此人身法迅速，移动速度十分迅捷。\n\n【实际影响】\n移动速度（倍率） +100%" },
         },
         ["LunHui_24"] = {
-            Desc = { originalLength = 45, originalChecksum = 1214518064, localizedLength = 130, localizedChecksum = 3810209473, refined = "此人很喜欢睡觉，动不动就犯困。\n\n【实际影响】\n精力消耗倍率 +0.4" },
+            Desc = { originalLength = 45, originalChecksum = 1214518064, localizedLength = 130, localizedChecksum = 3810209473, label = "嗜睡", refined = "此人很喜欢睡觉，动不动就犯困。\n\n【实际影响】\n精力消耗倍率 +0.4" },
         },
         ["LunHui_25"] = {
-            Desc = { originalLength = 60, originalChecksum = 2789925083, localizedLength = 149, localizedChecksum = 581092295, refined = "此人有魏晋风骨，学识渊博，有独特的魅力。\n\n【实际影响】\n魅力 +1 点\n悟性 +1 点" },
+            Desc = { originalLength = 60, originalChecksum = 2789925083, localizedLength = 149, localizedChecksum = 581092295, label = "魏晋之风", refined = "此人有魏晋风骨，学识渊博，有独特的魅力。\n\n【实际影响】\n魅力 +1 点\n悟性 +1 点" },
         },
         ["LunHui_29"] = {
-            Desc = { originalLength = 85, originalChecksum = 1306309421, localizedLength = 327, localizedChecksum = 274278648, refined = "此人拥有丰富的情感和敏感的内心，[IT]天生拥有超人的想象力。\n\n【实际影响】\n制作品质加值 +10 个百分点\n全局工作速度（倍率） -20%\n心境稳定程度（倍率） +40%\n情绪放大系数（倍率） +20%\n好感度变化速度（倍率） +40%" },
+            Desc = { originalLength = 85, originalChecksum = 1306309421, localizedLength = 327, localizedChecksum = 274278648, label = "文艺青年", refined = "此人拥有丰富的情感和敏感的内心，[IT]天生拥有超人的想象力。\n\n【实际影响】\n制作品质加值 +10 个百分点\n全局工作速度（倍率） -20%\n心境稳定程度（倍率） +40%\n情绪放大系数（倍率） +20%\n好感度变化速度（倍率） +40%" },
         },
         ["LunHui_32"] = {
-            Desc = { originalLength = 42, originalChecksum = 1250752019, localizedLength = 110, localizedChecksum = 2694332943, refined = "此人天生的幸运儿，让人羡慕。\n\n【实际影响】\n机缘 +2 点" },
+            Desc = { originalLength = 42, originalChecksum = 1250752019, localizedLength = 110, localizedChecksum = 2694332943, label = "幸运儿", refined = "此人天生的幸运儿，让人羡慕。\n\n【实际影响】\n机缘 +2 点" },
         },
         ["LunHui_34"] = {
-            Desc = { originalLength = 30, originalChecksum = 3401530199, localizedLength = 126, localizedChecksum = 652326048, refined = "此人天生的气运超群。\n\n【实际影响】\n机缘 +1 点\n寿元 +30 年" },
+            Desc = { originalLength = 30, originalChecksum = 3401530199, localizedLength = 126, localizedChecksum = 652326048, label = "气运超群", refined = "此人天生的气运超群。\n\n【实际影响】\n机缘 +1 点\n寿元 +30 年" },
         },
         ["LunHui_35"] = {
-            Desc = { originalLength = 48, originalChecksum = 3245532728, localizedLength = 116, localizedChecksum = 479618228, refined = "此人热爱动物，不能从事狩猎工作。\n\n【实际影响】\n机缘 +2 点" },
+            Desc = { originalLength = 48, originalChecksum = 3245532728, localizedLength = 116, localizedChecksum = 479618228, label = "动物之友", refined = "此人热爱动物，不能从事狩猎工作。\n\n【实际影响】\n机缘 +2 点" },
         },
         ["LunHui_36"] = {
-            Desc = { originalLength = 81, originalChecksum = 3850835821, localizedLength = 198, localizedChecksum = 1371352058, refined = "此人掌握着未来科技的奥义，工作效率更高，移动速度更快。\n\n【实际影响】\n全局工作速度（倍率） +20%\n移动速度（倍率） +20%" },
+            Desc = { originalLength = 81, originalChecksum = 3850835821, localizedLength = 198, localizedChecksum = 1371352058, label = "未来科技", refined = "此人掌握着未来科技的奥义，工作效率更高，移动速度更快。\n\n【实际影响】\n全局工作速度（倍率） +20%\n移动速度（倍率） +20%" },
         },
         ["LunHui_38"] = {
-            Desc = { originalLength = 51, originalChecksum = 265850799, localizedLength = 130, localizedChecksum = 2142924015, refined = "此人是个侠盗，心怀正义，身法迅捷。\n\n【实际影响】\n移动速度（倍率） +40%" },
+            Desc = { originalLength = 51, originalChecksum = 265850799, localizedLength = 130, localizedChecksum = 2142924015, label = "灵巧侠盗", refined = "此人是个侠盗，心怀正义，身法迅捷。\n\n【实际影响】\n移动速度（倍率） +40%" },
         },
         ["LunHui_39"] = {
-            Desc = { originalLength = 72, originalChecksum = 3538307229, localizedLength = 305, localizedChecksum = 4155628707, refined = "此人有过人的韧性，耐寒耐热，身手敏捷，寿元悠长。\n\n【实际影响】\n移动速度（倍率） +40%\n历练飞行速度加成 +40 个百分点\n寿元 +30 年\n最低极限温度 -15 ℃\n最高极限温度 +30 ℃" },
+            Desc = { originalLength = 72, originalChecksum = 3538307229, localizedLength = 305, localizedChecksum = 4155628707, label = "散人干不死", refined = "此人有过人的韧性，耐寒耐热，身手敏捷，寿元悠长。\n\n【实际影响】\n移动速度（倍率） +40%\n历练飞行速度加成 +40 个百分点\n寿元 +30 年\n最低极限温度 -15 ℃\n最高极限温度 +30 ℃" },
         },
         ["LunHui_4"] = {
-            Desc = { originalLength = 57, originalChecksum = 3166268895, localizedLength = 166, localizedChecksum = 3586263006, refined = "此人天赋异禀，精力充沛，熬夜不在话下。\n\n【实际影响】\n根骨 +1 点\n精力消耗倍率 -0.75\n精力消耗倍率的原始基值为 1，仅计此标签时为 0.25 倍。" },
+            Desc = { originalLength = 57, originalChecksum = 3166268895, localizedLength = 166, localizedChecksum = 3586263006, label = "不眠者", refined = "此人天赋异禀，精力充沛，熬夜不在话下。\n\n【实际影响】\n根骨 +1 点\n精力消耗倍率 -0.75\n精力消耗倍率的原始基值为 1，仅计此标签时为 0.25 倍。" },
         },
         ["LunHui_40"] = {
-            Desc = { originalLength = 63, originalChecksum = 3208915551, localizedLength = 404, localizedChecksum = 3683497696, refined = "此人有强迫症，做事儿很慢，但是做的比较好。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
+            Desc = { originalLength = 63, originalChecksum = 3208915551, localizedLength = 404, localizedChecksum = 3683497696, label = "强迫症", refined = "此人有强迫症，做事儿很慢，但是做的比较好。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
         },
         ["LunHui_42"] = {
-            Desc = { originalLength = 21, originalChecksum = 568033001, localizedLength = 89, localizedChecksum = 2649773664, refined = "此人厨艺盖世。\n\n【实际影响】\n烹饪等级 +5 级" },
+            Desc = { originalLength = 21, originalChecksum = 568033001, localizedLength = 89, localizedChecksum = 2649773664, label = "神厨", refined = "此人厨艺盖世。\n\n【实际影响】\n烹饪等级 +5 级" },
         },
         ["LunHui_43"] = {
-            Desc = { originalLength = 66, originalChecksum = 3070843740, localizedLength = 407, localizedChecksum = 1050324989, refined = "此人有完美主义，做事儿很慢，但是做的比较好。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
+            Desc = { originalLength = 66, originalChecksum = 3070843740, localizedLength = 407, localizedChecksum = 1050324989, label = "完美主义", refined = "此人有完美主义，做事儿很慢，但是做的比较好。\n\n【实际影响】\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） +30%\n治疗成功率（倍率） +30%\n烹饪成功率（倍率） +30%\n建筑成功率（倍率） +30%\n制作品质加值（倍率） +30%\n产物预期品质（倍率） +30%\n救灾成功率（倍率） +30%" },
         },
         ["LunHui_45"] = {
-            Desc = { originalLength = 36, originalChecksum = 2256879408, localizedLength = 262, localizedChecksum = 3184613397, refined = "此人行动敏捷，目光如电。\n\n【实际影响】\n移动速度（倍率） +40%\n历练飞行速度加成 +40 个百分点\n感知范围（倍率） +100%\n外门攻击命中（倍率） +30%\n全局工作速度（倍率） +30%" },
+            Desc = { originalLength = 36, originalChecksum = 2256879408, localizedLength = 262, localizedChecksum = 3184613397, label = "神行百变", refined = "此人行动敏捷，目光如电。\n\n【实际影响】\n移动速度（倍率） +40%\n历练飞行速度加成 +40 个百分点\n感知范围（倍率） +100%\n外门攻击命中（倍率） +30%\n全局工作速度（倍率） +30%" },
         },
         ["LunHui_47"] = {
-            Desc = { originalLength = 27, originalChecksum = 2508687181, localizedLength = 151, localizedChecksum = 3062497335, refined = "此人天生的江湖人。\n\n【实际影响】\n移动速度（倍率） +40%\n灵气吸收速度加成（倍率） +200%" },
+            Desc = { originalLength = 27, originalChecksum = 2508687181, localizedLength = 151, localizedChecksum = 3062497335, label = "人在江湖", refined = "此人天生的江湖人。\n\n【实际影响】\n移动速度（倍率） +40%\n灵气吸收速度加成（倍率） +200%" },
         },
         ["LunHui_5"] = {
-            Desc = { originalLength = 36, originalChecksum = 2210276697, localizedLength = 145, localizedChecksum = 2263576659, refined = "此人走的很慢，真的很慢。\n\n【实际影响】\n寿元 +10 年\n移动速度（倍率） -50%" },
+            Desc = { originalLength = 36, originalChecksum = 2210276697, localizedLength = 145, localizedChecksum = 2263576659, label = "龟速", refined = "此人走的很慢，真的很慢。\n\n【实际影响】\n寿元 +10 年\n移动速度（倍率） -50%" },
         },
         ["LunHui_50"] = {
-            Desc = { originalLength = 9, originalChecksum = 3513994441, localizedLength = 132, localizedChecksum = 3417533892, refined = "咕咕咕\n\n【实际影响】\n移动速度（倍率） +50%\n历练飞行速度加成 +50 个百分点" },
+            Desc = { originalLength = 9, originalChecksum = 3513994441, localizedLength = 132, localizedChecksum = 3417533892, label = "咕咕咕", refined = "咕咕咕\n\n【实际影响】\n移动速度（倍率） +50%\n历练飞行速度加成 +50 个百分点" },
         },
         ["LunHui_51"] = {
-            Desc = { originalLength = 63, originalChecksum = 2561478536, localizedLength = 262, localizedChecksum = 2171750191, refined = "此人天赋异禀，天生耐寒耐热，颇具修行资质。\n\n【实际影响】\n最低极限温度 -25 ℃\n最高极限温度 +25 ℃\n修炼速度加成（倍率） +40%\n学习速度（倍率） +40%" },
+            Desc = { originalLength = 63, originalChecksum = 2561478536, localizedLength = 262, localizedChecksum = 2171750191, label = "天赋异禀", refined = "此人天赋异禀，天生耐寒耐热，颇具修行资质。\n\n【实际影响】\n最低极限温度 -25 ℃\n最高极限温度 +25 ℃\n修炼速度加成（倍率） +40%\n学习速度（倍率） +40%" },
         },
         ["LunHui_55"] = {
-            Desc = { originalLength = 75, originalChecksum = 2722071952, localizedLength = 163, localizedChecksum = 842670854, refined = "此人常年夜观星象，练成了几乎不怎么睡觉的强大本领。\n\n【实际影响】\n精力消耗倍率 -0.75" },
+            Desc = { originalLength = 75, originalChecksum = 2722071952, localizedLength = 163, localizedChecksum = 842670854, label = "夜观星象", refined = "此人常年夜观星象，练成了几乎不怎么睡觉的强大本领。\n\n【实际影响】\n精力消耗倍率 -0.75" },
         },
         ["LunHui_57"] = {
-            Desc = { originalLength = 42, originalChecksum = 1224640152, localizedLength = 159, localizedChecksum = 605679931, refined = "此人天赋异禀，颇具修行资质。\n\n【实际影响】\n修炼速度加成（倍率） +40%\n学习速度（倍率） +40%" },
+            Desc = { originalLength = 42, originalChecksum = 1224640152, localizedLength = 159, localizedChecksum = 605679931, label = "修行之种", refined = "此人天赋异禀，颇具修行资质。\n\n【实际影响】\n修炼速度加成（倍率） +40%\n学习速度（倍率） +40%" },
         },
         ["LunHui_6"] = {
-            Desc = { originalLength = 81, originalChecksum = 3032503277, localizedLength = 238, localizedChecksum = 3601333398, refined = "穿越的过程让此人拥有了漫长的寿命和不惧寒暑的特殊体质。\n\n【实际影响】\n寿元 +50 年\n最低极限温度 -25 ℃\n最高极限温度 +25 ℃" },
+            Desc = { originalLength = 81, originalChecksum = 3032503277, localizedLength = 238, localizedChecksum = 3601333398, label = "穿越之人", refined = "穿越的过程让此人拥有了漫长的寿命和不惧寒暑的特殊体质。\n\n【实际影响】\n寿元 +50 年\n最低极限温度 -25 ℃\n最高极限温度 +25 ℃" },
         },
         ["LunHui_60"] = {
-            Desc = { originalLength = 54, originalChecksum = 3832084306, localizedLength = 133, localizedChecksum = 2126834854, refined = "此人天赋异禀，聪慧过人，学东西很快。\n\n【实际影响】\n学习速度（倍率） +30%" },
+            Desc = { originalLength = 54, originalChecksum = 3832084306, localizedLength = 133, localizedChecksum = 2126834854, label = "天赋异禀", refined = "此人天赋异禀，聪慧过人，学东西很快。\n\n【实际影响】\n学习速度（倍率） +30%" },
         },
         ["LunHui_61"] = {
-            Desc = { originalLength = 48, originalChecksum = 649221609, localizedLength = 116, localizedChecksum = 2546461890, refined = "此人医术高明，以救死扶伤为己任。\n\n【实际影响】\n岐黄等级 +5 级" },
+            Desc = { originalLength = 48, originalChecksum = 649221609, localizedLength = 116, localizedChecksum = 2546461890, label = "医者仁心", refined = "此人医术高明，以救死扶伤为己任。\n\n【实际影响】\n岐黄等级 +5 级" },
         },
         ["LunHui_63"] = {
-            Desc = { originalLength = 48, originalChecksum = 536299840, localizedLength = 133, localizedChecksum = 4149635839, refined = "此人天赋异禀，制作物品品质很高。\n\n【实际影响】\n制作品质加值（倍率） +30%" },
+            Desc = { originalLength = 48, originalChecksum = 536299840, localizedLength = 133, localizedChecksum = 4149635839, label = "神匠", refined = "此人天赋异禀，制作物品品质很高。\n\n【实际影响】\n制作品质加值（倍率） +30%" },
         },
         ["LunHui_66"] = {
-            Desc = { originalLength = 36, originalChecksum = 3393757214, localizedLength = 104, localizedChecksum = 1556069832, refined = "此人人美胸大，魅力惊人。\n\n【实际影响】\n魅力 +2 点" },
+            Desc = { originalLength = 36, originalChecksum = 3393757214, localizedLength = 104, localizedChecksum = 1556069832, label = "人美胸大", refined = "此人人美胸大，魅力惊人。\n\n【实际影响】\n魅力 +2 点" },
         },
         ["LunHui_67"] = {
-            Desc = { originalLength = 36, originalChecksum = 2452919927, localizedLength = 105, localizedChecksum = 776927356, refined = "此人医术惊人，妙手回春。\n\n【实际影响】\n岐黄等级 +10 级" },
+            Desc = { originalLength = 36, originalChecksum = 2452919927, localizedLength = 105, localizedChecksum = 776927356, label = "医疗兵", refined = "此人医术惊人，妙手回春。\n\n【实际影响】\n岐黄等级 +10 级" },
         },
         ["LunHui_7"] = {
-            Desc = { originalLength = 96, originalChecksum = 4205423018, localizedLength = 360, localizedChecksum = 1693270083, refined = "此人秉承凤凰血脉出生，只是在修炼之法早已断绝的现代社会没什么用。\n\n【实际影响】\n修炼速度加成（倍率） +50%\n学习速度（倍率） +50%\n炼体战斗闪避 +50 个百分点\n气感等级 +8 级\n丹器等级 -10 级\n战斗等级 -20 级\n巧匠等级 -8 级\n岐黄等级 -5 级" },
+            Desc = { originalLength = 96, originalChecksum = 4205423018, localizedLength = 360, localizedChecksum = 1693270083, label = "凤凰血脉", refined = "此人秉承凤凰血脉出生，只是在修炼之法早已断绝的现代社会没什么用。\n\n【实际影响】\n修炼速度加成（倍率） +50%\n学习速度（倍率） +50%\n炼体战斗闪避 +50 个百分点\n气感等级 +8 级\n丹器等级 -10 级\n战斗等级 -20 级\n巧匠等级 -8 级\n岐黄等级 -5 级" },
         },
         ["LunHui_9"] = {
-            Desc = { originalLength = 60, originalChecksum = 4170705164, localizedLength = 140, localizedChecksum = 2972340183, refined = "此人出生就带有大功德，上苍对其格外宽容。\n\n【实际影响】\n天谴加值 -20" },
+            Desc = { originalLength = 60, originalChecksum = 4170705164, localizedLength = 140, localizedChecksum = 2972340183, label = "天生功德", refined = "此人出生就带有大功德，上苍对其格外宽容。\n\n【实际影响】\n天谴加值 -20" },
         },
         ["LunHui_Kong_100"] = {
-            Desc = { originalLength = 54, originalChecksum = 1574544080, refined = "此人前世巧夺天机，此生天生寿元极长。\n\n【实际影响】\n寿元 +100 年" },
+            Desc = { originalLength = 54, originalChecksum = 1574544080, label = "巧夺天机", refined = "此人前世巧夺天机，此生天生寿元极长。\n\n【实际影响】\n寿元 +100 年" },
         },
         ["LunHui_Kong_101"] = {
-            Desc = { originalLength = 165, originalChecksum = 2861907659, refined = "此人出生就会说话，脑子里装着各种各样的知识，天文地理样样精通，学习速度也惊为天人；却也因此常被周围人疑为怪胎。\n\n【实际影响】\n神识 +1 点\n魅力 -3 点\n悟性 +2 点\n修炼速度加成（倍率） +60%\n学习速度（倍率） +60%\n金石额外等级 +1 级\n农耕额外等级 +1 级\n版筑额外等级 +1 级\n巧匠额外等级 +1 级" },
+            Desc = { originalLength = 165, originalChecksum = 2861907659, label = "生而知之", refined = "此人出生就会说话，脑子里装着各种各样的知识，天文地理样样精通，学习速度也惊为天人；却也因此常被周围人疑为怪胎。\n\n【实际影响】\n神识 +1 点\n魅力 -3 点\n悟性 +2 点\n修炼速度加成（倍率） +60%\n学习速度（倍率） +60%\n金石额外等级 +1 级\n农耕额外等级 +1 级\n版筑额外等级 +1 级\n巧匠额外等级 +1 级" },
         },
         ["LunHui_Kong_102"] = {
-            Desc = { originalLength = 69, originalChecksum = 265523076, refined = "此人常被几世记忆所扰，睡不踏实也很难平复心境。\n\n【实际影响】\n修炼速度加成（倍率） +40%\n学习速度（倍率） +40%\n精力恢复倍率（倍率） -30%\n心境基础值 -10" },
+            Desc = { originalLength = 69, originalChecksum = 265523076, label = "前尘未尽", refined = "此人常被几世记忆所扰，睡不踏实也很难平复心境。\n\n【实际影响】\n修炼速度加成（倍率） +40%\n学习速度（倍率） +40%\n精力恢复倍率（倍率） -30%\n心境基础值 -10" },
         },
         ["LunHui_Kong_103"] = {
-            Desc = { originalLength = 191, originalChecksum = 3459791269, refined = "经过几番穿越，来自万妖之世的丹道第一人。\\n此人虽然前世记忆模糊，但仍然拥有不俗的炼丹天赋。又因常年进补药物，身体看起来十分健壮。\n\n【实际影响】\n神识 -1 点\n根骨 +2 点\n天谴加值 -10\n丹器等级 +5 级" },
+            Desc = { originalLength = 191, originalChecksum = 3459791269, label = "丹道天赋", refined = "经过几番穿越，来自万妖之世的丹道第一人。\\n此人虽然前世记忆模糊，但仍然拥有不俗的炼丹天赋。又因常年进补药物，身体看起来十分健壮。\n\n【实际影响】\n神识 -1 点\n根骨 +2 点\n天谴加值 -10\n丹器等级 +5 级" },
         },
         ["LunHui_Kong_104"] = {
-            Desc = { originalLength = 269, originalChecksum = 779489135, refined = "经过几番穿越，来自万妖之世的人间无敌者。\\n此人前世记忆模糊，但也时常梦见自己屠龙弑凤、力抗九重天劫的无敌之姿，这让他坚信今世也能够成就一番伟业。而这样的自信也使得周围之人自愿追随。\n\n【实际影响】\n神识 -1 点\n魅力 +3 点\n机缘 +1 点\n天谴加值 -10\n处世等级 +5 级\n气感等级 +1 级\n斗法等级 +1 级\n丹器等级 +1 级\n雅艺等级 +1 级\n版筑等级 -1 级\n农耕等级 -1 级\n金石等级 -1 级\n巧匠等级 -1 级" },
+            Desc = { originalLength = 269, originalChecksum = 779489135, label = "无敌之姿", refined = "经过几番穿越，来自万妖之世的人间无敌者。\\n此人前世记忆模糊，但也时常梦见自己屠龙弑凤、力抗九重天劫的无敌之姿，这让他坚信今世也能够成就一番伟业。而这样的自信也使得周围之人自愿追随。\n\n【实际影响】\n神识 -1 点\n魅力 +3 点\n机缘 +1 点\n天谴加值 -10\n处世等级 +5 级\n气感等级 +1 级\n斗法等级 +1 级\n丹器等级 +1 级\n雅艺等级 +1 级\n版筑等级 -1 级\n农耕等级 -1 级\n金石等级 -1 级\n巧匠等级 -1 级" },
         },
         ["LunHui_Kong_105"] = {
-            Desc = { originalLength = 173, originalChecksum = 297604041, refined = "经过几番穿越，来自万妖之世的极速飞升第一人。\\n此人天生气感绝佳，对于修行之事也十分敏锐，常常能够举一反三，事半功倍。\n\n【实际影响】\n神识 -1 点\n根骨 +2 点\n天谴加值 -10\n气感等级 +5 级" },
+            Desc = { originalLength = 173, originalChecksum = 297604041, label = "修炼奇才", refined = "经过几番穿越，来自万妖之世的极速飞升第一人。\\n此人天生气感绝佳，对于修行之事也十分敏锐，常常能够举一反三，事半功倍。\n\n【实际影响】\n神识 -1 点\n根骨 +2 点\n天谴加值 -10\n气感等级 +5 级" },
         },
         ["LunHui_Kong_106"] = {
-            Desc = { originalLength = 254, originalChecksum = 2212177321, refined = "经过几番穿越，来自万妖之世的神速征伐第一人。\\n此人自小就好勇斗狠，惹了不少仇家。但是先天的神力加上娴熟的拳脚功法，无人能与之匹敌，以一胜十也是常有之事，战狂之名由此传开。\n\n【实际影响】\n神识 -1 点\n根骨 +3 点\n魅力 -1 点\n天谴加值 -10\n战斗等级 +5 级" },
+            Desc = { originalLength = 254, originalChecksum = 2212177321, label = "天生战狂", refined = "经过几番穿越，来自万妖之世的神速征伐第一人。\\n此人自小就好勇斗狠，惹了不少仇家。但是先天的神力加上娴熟的拳脚功法，无人能与之匹敌，以一胜十也是常有之事，战狂之名由此传开。\n\n【实际影响】\n神识 -1 点\n根骨 +3 点\n魅力 -1 点\n天谴加值 -10\n战斗等级 +5 级" },
         },
         ["LunHui_Kong_107"] = {
-            Desc = { originalLength = 260, originalChecksum = 1130386989, refined = "经过几番穿越，来自万妖之世的斩妖除魔第一人。\\n由于脑中偶尔闪过一些模糊的前世光景，使此人幼年时便立志要成为剑仙，斩尽妖魔。得益于此，此人对于御物斗法之术总有一种莫名地熟悉感。\n\n【实际影响】\n神识 -1 点\n根骨 +1 点\n机缘 +1 点\n天谴加值 -10\n斗法等级 +5 级" },
+            Desc = { originalLength = 260, originalChecksum = 1130386989, label = "妖魔猎人", refined = "经过几番穿越，来自万妖之世的斩妖除魔第一人。\\n由于脑中偶尔闪过一些模糊的前世光景，使此人幼年时便立志要成为剑仙，斩尽妖魔。得益于此，此人对于御物斗法之术总有一种莫名地熟悉感。\n\n【实际影响】\n神识 -1 点\n根骨 +1 点\n机缘 +1 点\n天谴加值 -10\n斗法等级 +5 级" },
         },
         ["LunHui_Kong_13"] = {
-            Desc = { originalLength = 96, originalChecksum = 2956603866, localizedLength = 171, localizedChecksum = 3033943362, refined = "此人拥有万里无一偷天换日之命格，他似乎被老天遗忘，天生寿元极长。\n\n【实际影响】\n寿元 +80 年" },
+            Desc = { originalLength = 96, originalChecksum = 2956603866, localizedLength = 171, localizedChecksum = 3033943362, label = "偷天换日", refined = "此人拥有万里无一偷天换日之命格，他似乎被老天遗忘，天生寿元极长。\n\n【实际影响】\n寿元 +80 年" },
         },
         ["LunHui_Kong_4"] = {
-            Desc = { originalLength = 42, originalChecksum = 2685214992, localizedLength = 171, localizedChecksum = 2703074564, refined = "此人十分狡猾，对谁都不信任。\n\n【实际影响】\n好感度变化速度（倍率） -50%" },
+            Desc = { originalLength = 42, originalChecksum = 2685214992, localizedLength = 171, localizedChecksum = 2703074564, label = "狡猾", refined = "此人十分狡猾，对谁都不信任。\n\n【实际影响】\n好感度变化速度（倍率） -50%" },
         },
         ["LunHui_Kong_8"] = {
-            Desc = { originalLength = 36, originalChecksum = 3508209765, localizedLength = 117, localizedChecksum = 1021205466, refined = "此人长期自闭，不善交际。\n\n【实际影响】\n社交倾向（倍率） -50%" },
+            Desc = { originalLength = 36, originalChecksum = 3508209765, localizedLength = 117, localizedChecksum = 1021205466, label = "不善交际", refined = "此人长期自闭，不善交际。\n\n【实际影响】\n社交倾向（倍率） -50%" },
         },
         ["NoHair"] = {
-            Desc = { originalLength = 21, originalChecksum = 379448607, localizedLength = 108, localizedChecksum = 520590493, refined = "此人没有头发。\n\n【实际影响】\n心境稳定程度（倍率） -30%" },
+            Desc = { originalLength = 21, originalChecksum = 379448607, localizedLength = 108, localizedChecksum = 520590493, label = "光头", refined = "此人没有头发。\n\n【实际影响】\n心境稳定程度（倍率） -30%" },
         },
         ["Numbness"] = {
-            Desc = { originalLength = 109, originalChecksum = 2508716355, localizedLength = 255, localizedChecksum = 754690819, refined = "奔波于生活让这个人的精神已经麻木，[IT]不会思考，也不会因为情绪过低而怠工。\n\n【实际影响】\n悟性 -5 点\n情绪放大系数（倍率） -30%" },
+            Desc = { originalLength = 109, originalChecksum = 2508716355, localizedLength = 255, localizedChecksum = 754690819, label = "麻木", refined = "奔波于生活让这个人的精神已经麻木，[IT]不会思考，也不会因为情绪过低而怠工。\n\n【实际影响】\n悟性 -5 点\n情绪放大系数（倍率） -30%" },
         },
         ["Panda1"] = {
-            Desc = { originalLength = 72, originalChecksum = 277751537, localizedLength = 448, localizedChecksum = 3164265978, refined = "既懒惰又调皮，做事情慢且粗心，但却让人喜爱万分。\n\n【实际影响】\n魅力 +1 点\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） -20%\n治疗成功率（倍率） -20%\n烹饪成功率（倍率） -20%\n建筑成功率（倍率） -20%\n制作品质加值（倍率） -20%\n产物预期品质（倍率） -20%\n救灾成功率（倍率） -20%" },
+            Desc = { originalLength = 72, originalChecksum = 277751537, localizedLength = 448, localizedChecksum = 3164265978, label = "懒惰调皮", refined = "既懒惰又调皮，做事情慢且粗心，但却让人喜爱万分。\n\n【实际影响】\n魅力 +1 点\n全局工作速度（倍率） -20%\n治疗预期效果（倍率） -20%\n治疗成功率（倍率） -20%\n烹饪成功率（倍率） -20%\n建筑成功率（倍率） -20%\n制作品质加值（倍率） -20%\n产物预期品质（倍率） -20%\n救灾成功率（倍率） -20%" },
         },
         ["Panda2"] = {
-            Desc = { originalLength = 75, originalChecksum = 2429784050, localizedLength = 219, localizedChecksum = 3460171402, refined = "身体为阴阳造化之物，淬体速度和学习速度均得到提高。\n\n【实际影响】\n悟性 +1 点\n学习速度（基础倍率） +30%\n淬体速度（基础倍率） +30%" },
+            Desc = { originalLength = 75, originalChecksum = 2429784050, localizedLength = 219, localizedChecksum = 3460171402, label = "阴阳躯体", refined = "身体为阴阳造化之物，淬体速度和学习速度均得到提高。\n\n【实际影响】\n悟性 +1 点\n学习速度（基础倍率） +30%\n淬体速度（基础倍率） +30%" },
         },
         ["Rabbit_Fast"] = {
-            Desc = { originalLength = 63, originalChecksum = 321845922, localizedLength = 300, localizedChecksum = 2574248796, refined = "跑步速度很快，学习速度也很快，但心态急躁。\n\n【实际影响】\n移动速度（倍率） +50%\n历练飞行速度加成（倍率） +100%\n情绪放大系数（倍率） +10%\n学习速度（基础倍率） +10%" },
+            Desc = { originalLength = 63, originalChecksum = 321845922, localizedLength = 300, localizedChecksum = 2574248796, label = "迅捷", refined = "跑步速度很快，学习速度也很快，但心态急躁。\n\n【实际影响】\n移动速度（倍率） +50%\n历练飞行速度加成（倍率） +100%\n情绪放大系数（倍率） +10%\n学习速度（基础倍率） +10%" },
         },
         ["Rabbit_Hear"] = {
-            Desc = { originalLength = 36, originalChecksum = 416861829, localizedLength = 104, localizedChecksum = 2539243011, refined = "听觉非常灵敏，感知很高。\n\n【实际影响】\n根骨 +1 点" },
+            Desc = { originalLength = 36, originalChecksum = 416861829, localizedLength = 104, localizedChecksum = 2539243011, label = "警觉", refined = "听觉非常灵敏，感知很高。\n\n【实际影响】\n根骨 +1 点" },
         },
         ["Reader"] = {
-            Desc = { originalLength = 66, originalChecksum = 1786111578, localizedLength = 344, localizedChecksum = 18119923, refined = "此人受过良好的教育，能很好的理解艰涩的内容。\n\n【实际影响】\n修炼速度加成（倍率） +30%\n领悟悟性倍率（倍率） +30%\n心境基础值 +5\n历练型瓶颈时间放大系数（倍率） -15%\n学习速度（倍率） +15%\n潜力加值 +0.8" },
+            Desc = { originalLength = 66, originalChecksum = 1786111578, localizedLength = 344, localizedChecksum = 18119923, label = "读书人", refined = "此人受过良好的教育，能很好的理解艰涩的内容。\n\n【实际影响】\n修炼速度加成（倍率） +30%\n领悟悟性倍率（倍率） +30%\n心境基础值 +5\n历练型瓶颈时间放大系数（倍率） -15%\n学习速度（倍率） +15%\n潜力加值 +0.8" },
         },
         ["Realization"] = {
-            Desc = { originalLength = 145, originalChecksum = 1060102275, localizedLength = 262, localizedChecksum = 2424658533, refined = "虽然此人无法察觉自己是轮回者的事实，但[IT]依然拥有一种与生俱来的觉悟，这让他更好的专注眼下的生活。\n\n【实际影响】\n全局工作速度（倍率） +20%\n学习速度（倍率） +20%" },
+            Desc = { originalLength = 145, originalChecksum = 1060102275, localizedLength = 262, localizedChecksum = 2424658533, label = "觉悟", refined = "虽然此人无法察觉自己是轮回者的事实，但[IT]依然拥有一种与生俱来的觉悟，这让他更好的专注眼下的生活。\n\n【实际影响】\n全局工作速度（倍率） +20%\n学习速度（倍率） +20%" },
         },
         ["Rugged"] = {
-            Desc = { originalLength = 61, originalChecksum = 315412183, localizedLength = 414, localizedChecksum = 3457132710, refined = "[IT]做事大大咧咧，总是很快做完，不求细节。\n\n【实际影响】\n全局工作速度（倍率） +20%\n治疗预期效果（倍率） -30%\n治疗成功率（倍率） -30%\n烹饪成功率（倍率） -30%\n建筑成功率（倍率） -30%\n制作品质加值（倍率） -30%\n产物预期品质（倍率） -30%\n救灾成功率（倍率） -30%" },
+            Desc = { originalLength = 61, originalChecksum = 315412183, localizedLength = 414, localizedChecksum = 3457132710, label = "粗心", refined = "[IT]做事大大咧咧，总是很快做完，不求细节。\n\n【实际影响】\n全局工作速度（倍率） +20%\n治疗预期效果（倍率） -30%\n治疗成功率（倍率） -30%\n烹饪成功率（倍率） -30%\n建筑成功率（倍率） -30%\n制作品质加值（倍率） -30%\n产物预期品质（倍率） -30%\n救灾成功率（倍率） -30%" },
         },
         ["RunFast"] = {
-            Desc = { originalLength = 36, originalChecksum = 2323974253, localizedLength = 115, localizedChecksum = 4148359661, refined = "此人腿脚轻便，步履如飞。\n\n【实际影响】\n移动速度（倍率） +40%" },
+            Desc = { originalLength = 36, originalChecksum = 2323974253, localizedLength = 115, localizedChecksum = 4148359661, label = "步履如飞", refined = "此人腿脚轻便，步履如飞。\n\n【实际影响】\n移动速度（倍率） +40%" },
         },
         ["Sensitive"] = {
-            Desc = { originalLength = 67, originalChecksum = 3520466275, localizedLength = 188, localizedChecksum = 2991441858, refined = "[IT]对世界充满好奇，对乏味的生活尤其不能容忍。\n\n【实际影响】\n情绪放大系数（倍率） +30%" },
+            Desc = { originalLength = 67, originalChecksum = 3520466275, localizedLength = 188, localizedChecksum = 2991441858, label = "敏感", refined = "[IT]对世界充满好奇，对乏味的生活尤其不能容忍。\n\n【实际影响】\n情绪放大系数（倍率） +30%" },
         },
         ["ShallowSleep"] = {
-            Desc = { originalLength = 21, originalChecksum = 3601810119, localizedLength = 144, localizedChecksum = 3362897830, refined = "此人睡不踏实。\n\n【实际影响】\n精力恢复倍率（倍率） -40%" },
+            Desc = { originalLength = 21, originalChecksum = 3601810119, localizedLength = 144, localizedChecksum = 3362897830, label = "浅睡眠", refined = "此人睡不踏实。\n\n【实际影响】\n精力恢复倍率（倍率） -40%" },
         },
         ["Slovenly"] = {
-            Desc = { originalLength = 21, originalChecksum = 1952195137, localizedLength = 102, localizedChecksum = 425868205, refined = "此人十分邋遢。\n\n【实际影响】\n清洁速度（倍率） -50%" },
+            Desc = { originalLength = 21, originalChecksum = 1952195137, localizedLength = 102, localizedChecksum = 425868205, label = "邋遢", refined = "此人十分邋遢。\n\n【实际影响】\n清洁速度（倍率） -50%" },
         },
         ["Snake"] = {
-            Desc = { originalLength = 30, originalChecksum = 2040719383, localizedLength = 98, localizedChecksum = 1197982127, refined = "天生具有很强的灵性。\n\n【实际影响】\n悟性 +1 点" },
+            Desc = { originalLength = 30, originalChecksum = 2040719383, localizedLength = 98, localizedChecksum = 1197982127, label = "灵性", refined = "天生具有很强的灵性。\n\n【实际影响】\n悟性 +1 点" },
         },
         ["Snake_Progenitor"] = {
-            Desc = { originalLength = 216, originalChecksum = 2155458915, localizedLength = 369, localizedChecksum = 2357607657, refined = "远古时期，蛇妖炼体者欲淬炼身体化形为龙，遭到龙族打压，因此几乎灭绝，并没有流传下什么炼体奥义。但这也让他们先天拥有超越常人的对灵气的感知与天赋。\n\n【实际影响】\n情绪放大系数（倍率） +30%\n灵气最大值（基础值） +100\n气感额外等级 +5 级" },
+            Desc = { originalLength = 216, originalChecksum = 2155458915, localizedLength = 369, localizedChecksum = 2357607657, label = "断代之族", refined = "远古时期，蛇妖炼体者欲淬炼身体化形为龙，遭到龙族打压，因此几乎灭绝，并没有流传下什么炼体奥义。但这也让他们先天拥有超越常人的对灵气的感知与天赋。\n\n【实际影响】\n情绪放大系数（倍率） +30%\n灵气最大值（基础值） +100\n气感额外等级 +5 级" },
         },
         ["SonOfDestiny"] = {
-            Desc = { originalLength = 63, originalChecksum = 1701317198, localizedLength = 412, localizedChecksum = 1016395458, refined = "此人钟天地气运而生，是不折不扣的命运之子。\n\n【实际影响】\n外门攻击命中 +40 个百分点\n炼体战斗闪避 +20 个百分点\n瓶颈突破概率加成系数（倍率） +20%\n领悟悟性倍率（倍率） +100%\n历练型瓶颈时间放大系数（倍率） -50%\n法宝炼制成功率加值 +25 个百分点\n炼丹技能炼制成功率 +25 个百分点\n在琼楼触发「琼楼探秘」时可进入天命阁，领取坤元乾坤刀。该奖励每个存档限领一次。" },
+            Desc = { originalLength = 63, originalChecksum = 1701317198, localizedLength = 412, localizedChecksum = 1016395458, label = "命运之子", refined = "此人钟天地气运而生，是不折不扣的命运之子。\n\n【实际影响】\n外门攻击命中 +40 个百分点\n炼体战斗闪避 +20 个百分点\n瓶颈突破概率加成系数（倍率） +20%\n领悟悟性倍率（倍率） +100%\n历练型瓶颈时间放大系数（倍率） -50%\n法宝炼制成功率加值 +25 个百分点\n炼丹技能炼制成功率 +25 个百分点\n在琼楼触发「琼楼探秘」时可进入天命阁，领取坤元乾坤刀。该奖励每个存档限领一次。" },
         },
         ["Strong"] = {
-            Desc = { originalLength = 49, originalChecksum = 1076282550, localizedLength = 159, localizedChecksum = 3087290154, refined = "[IT]的意志十分坚定，更能忍耐痛苦。\n\n【实际影响】\n疼痛极限 +50 个百分点" },
+            Desc = { originalLength = 49, originalChecksum = 1076282550, localizedLength = 159, localizedChecksum = 3087290154, label = "坚强", refined = "[IT]的意志十分坚定，更能忍耐痛苦。\n\n【实际影响】\n疼痛极限 +50 个百分点" },
         },
         ["Tiger_Pier"] = {
-            Desc = { originalLength = 69, originalChecksum = 3741941104, localizedLength = 246, localizedChecksum = 3066795785, refined = "非常凶猛，擅长搏斗。其进攻性对御剑也大有帮助。\n\n【实际影响】\n外门攻击命中 +15 个百分点\n炼体战斗闪避 +15 个百分点\n战斗额外等级 +4 级\n御器额外等级 +4 级" },
+            Desc = { originalLength = 69, originalChecksum = 3741941104, localizedLength = 246, localizedChecksum = 3066795785, label = "凶猛", refined = "非常凶猛，擅长搏斗。其进攻性对御剑也大有帮助。\n\n【实际影响】\n外门攻击命中 +15 个百分点\n炼体战斗闪避 +15 个百分点\n战斗额外等级 +4 级\n御器额外等级 +4 级" },
         },
         ["Tor_Def"] = {
-            Desc = { originalLength = 30, originalChecksum = 2571108806, localizedLength = 110, localizedChecksum = 1137907743, refined = "乌龟天生防御力极强。\n\n【实际影响】\n护体额外等级 +4 级" },
+            Desc = { originalLength = 30, originalChecksum = 2571108806, localizedLength = 110, localizedChecksum = 1137907743, label = "龟壳", refined = "乌龟天生防御力极强。\n\n【实际影响】\n护体额外等级 +4 级" },
         },
         ["Tor_Longevity"] = {
-            Desc = { originalLength = 24, originalChecksum = 422078585, localizedLength = 100, localizedChecksum = 529208203, refined = "长寿，寿元很长。\n\n【实际影响】\n寿元 +200 年" },
+            Desc = { originalLength = 24, originalChecksum = 422078585, localizedLength = 100, localizedChecksum = 529208203, label = "长寿", refined = "长寿，寿元很长。\n\n【实际影响】\n寿元 +200 年" },
         },
         ["Tor_Slow"] = {
-            Desc = { originalLength = 72, originalChecksum = 694274108, localizedLength = 430, localizedChecksum = 417022687, refined = "乌龟速度很慢，但心态很好，食物与饮水消耗也较慢。\n\n【实际影响】\n移动速度（倍率） -10%\n历练飞行速度加成 -30 个百分点\n心境稳定程度（倍率） -40%\n心境基础值 +30\n食物消耗加成（倍率） -95%\n饮水消耗加成（倍率） -95%" },
+            Desc = { originalLength = 72, originalChecksum = 694274108, localizedLength = 430, localizedChecksum = 417022687, label = "龟速", refined = "乌龟速度很慢，但心态很好，食物与饮水消耗也较慢。\n\n【实际影响】\n移动速度（倍率） -10%\n历练飞行速度加成 -30 个百分点\n心境稳定程度（倍率） -40%\n心境基础值 +30\n食物消耗加成（倍率） -95%\n饮水消耗加成（倍率） -95%" },
         },
         ["UglyFace1"] = {
-            Desc = { originalLength = 36, originalChecksum = 234760957, localizedLength = 106, localizedChecksum = 2373380872, refined = "此人长的很丑，让人厌恶。\n\n【实际影响】\n魅力 -1 点" },
+            Desc = { originalLength = 36, originalChecksum = 234760957, localizedLength = 106, localizedChecksum = 2373380872, label = "面相丑陋", refined = "此人长的很丑，让人厌恶。\n\n【实际影响】\n魅力 -1 点" },
         },
         ["UglyFace2"] = {
-            Desc = { originalLength = 48, originalChecksum = 1788062882, localizedLength = 118, localizedChecksum = 3204761902, refined = "此人长的不成人形，让人望而生畏。\n\n【实际影响】\n魅力 -2 点" },
+            Desc = { originalLength = 48, originalChecksum = 1788062882, localizedLength = 118, localizedChecksum = 3204761902, label = "丑陋至极", refined = "此人长的不成人形，让人望而生畏。\n\n【实际影响】\n魅力 -2 点" },
         },
         ["Warrior"] = {
-            Desc = { originalLength = 79, originalChecksum = 2050541246, localizedLength = 373, localizedChecksum = 1846590849, refined = "此人是天生的战士，[IT]能忍耐痛苦，并时刻保持沉着冷静。\n\n【实际影响】\n疼痛极限（倍率） +100%\n外门攻击命中 +15 个百分点\n炼体战斗闪避 +15 个百分点\n筑基速度加成（倍率） +20%\n心境稳定程度（倍率） -20%\n情绪放大系数（倍率） -20%\n潜力加值 +0.5" },
+            Desc = { originalLength = 79, originalChecksum = 2050541246, localizedLength = 373, localizedChecksum = 1846590849, label = "战士", refined = "此人是天生的战士，[IT]能忍耐痛苦，并时刻保持沉着冷静。\n\n【实际影响】\n疼痛极限（倍率） +100%\n外门攻击命中 +15 个百分点\n炼体战斗闪避 +15 个百分点\n筑基速度加成（倍率） +20%\n心境稳定程度（倍率） -20%\n情绪放大系数（倍率） -20%\n潜力加值 +0.5" },
         },
         ["Weak"] = {
-            Desc = { originalLength = 68, originalChecksum = 2920565547, localizedLength = 180, localizedChecksum = 622305292, refined = "[IT]从没吃过什么苦，轻微的疼痛都让[IT]无法忍受。\n\n【实际影响】\n疼痛极限 -50 个百分点" },
+            Desc = { originalLength = 68, originalChecksum = 2920565547, localizedLength = 180, localizedChecksum = 622305292, label = "柔弱", refined = "[IT]从没吃过什么苦，轻微的疼痛都让[IT]无法忍受。\n\n【实际影响】\n疼痛极限 -50 个百分点" },
         },
         ["Wolf"] = {
-            Desc = { originalLength = 57, originalChecksum = 2027151927, localizedLength = 137, localizedChecksum = 1119220232, refined = "群居和协作使得其很擅长与他人默契合作。\n\n【实际影响】\n处世额外等级 +5 级" },
+            Desc = { originalLength = 57, originalChecksum = 2027151927, localizedLength = 137, localizedChecksum = 1119220232, label = "群居", refined = "群居和协作使得其很擅长与他人默契合作。\n\n【实际影响】\n处世额外等级 +5 级" },
         },
         ["Wolf_Calm"] = {
-            Desc = { originalLength = 69, originalChecksum = 3175636220, localizedLength = 290, localizedChecksum = 2655024009, refined = "是天生的战士，这种天赋其战斗能力突破人之极限。\n\n【实际影响】\n疼痛极限（倍率） +100%\n外门攻击命中 +15 个百分点\n炼体战斗闪避 +15 个百分点\n筑基速度加成（基础倍率） +10%\n战斗额外等级 +5 级" },
+            Desc = { originalLength = 69, originalChecksum = 3175636220, localizedLength = 290, localizedChecksum = 2655024009, label = "残忍冷静", refined = "是天生的战士，这种天赋其战斗能力突破人之极限。\n\n【实际影响】\n疼痛极限（倍率） +100%\n外门攻击命中 +15 个百分点\n炼体战斗闪避 +15 个百分点\n筑基速度加成（基础倍率） +10%\n战斗额外等级 +5 级" },
         },
         ["YangBody"] = {
-            Desc = { originalLength = 108, originalChecksum = 2504833352, localizedLength = 307, localizedChecksum = 3579328411, refined = "此人体质纯阳，寿命悠长，天生好斗且极富魅力。但是他却很难控制自己的心境。\n\n【实际影响】\n根骨 +1 点\n魅力 +3 点\n悟性 -1 点\n寿元 +40 年\n心境稳定程度（倍率） +60%\n战斗等级 +6 级" },
+            Desc = { originalLength = 108, originalChecksum = 2504833352, localizedLength = 307, localizedChecksum = 3579328411, label = "纯阳之体", refined = "此人体质纯阳，寿命悠长，天生好斗且极富魅力。但是他却很难控制自己的心境。\n\n【实际影响】\n根骨 +1 点\n魅力 +3 点\n悟性 -1 点\n寿元 +40 年\n心境稳定程度（倍率） +60%\n战斗等级 +6 级" },
         },
         ["YinBody"] = {
-            Desc = { originalLength = 93, originalChecksum = 2684143083, localizedLength = 256, localizedChecksum = 2758966662, refined = "此人体质纯阴，寿命很短。但是却极有魅力，且拥有极佳的修行天赋。\n\n【实际影响】\n根骨 -1 点\n魅力 +3 点\n悟性 +1 点\n寿元 -40 年\n气感等级 +6 级" },
+            Desc = { originalLength = 93, originalChecksum = 2684143083, localizedLength = 256, localizedChecksum = 2758966662, label = "纯阴之体", refined = "此人体质纯阴，寿命很短。但是却极有魅力，且拥有极佳的修行天赋。\n\n【实际影响】\n根骨 -1 点\n魅力 +3 点\n悟性 +1 点\n寿元 -40 年\n气感等级 +6 级" },
         },
     },
     Experience = {
         ["Experiences10"] = {
-            Desc = { originalLength = 274, originalChecksum = 1002567428, localizedLength = 269, localizedChecksum = 2968246560, refined = "你加入太一门后，负责看守藏经阁。近水楼台之下，倒也抄写记录了一些入门秘籍参阅。\\n\\n\\n[size=10][color=#D06508]悟性[/color]提升。\\n初始物资增添[color=#D06508]秘籍：《太平符箓要册》《真丹要略》[/color]。[/size]\n\n【实际影响】\n悟性 +2 点" },
+            Desc = { originalLength = 274, originalChecksum = 1002567428, localizedLength = 269, localizedChecksum = 2968246560, label = "藏经阁弟子", refined = "你加入太一门后，负责看守藏经阁。近水楼台之下，倒也抄写记录了一些入门秘籍参阅。\\n\\n\\n[size=10][color=#D06508]悟性[/color]提升。\\n初始物资增添[color=#D06508]秘籍：《太平符箓要册》《真丹要略》[/color]。[/size]\n\n【实际影响】\n悟性 +2 点" },
         },
         ["Experiences11"] = {
-            Desc = { originalLength = 341, originalChecksum = 284424822, localizedLength = 347, localizedChecksum = 2509244098, refined = "你加入太一门后，在一次下山历练中获得一柄名剑。你对它爱不释手，时刻随身佩带，希望将来能将此剑炼为法宝。为此，你常常向师兄长辈们请教御器之法的诀窍。\\n\\n\\n[size=10][color=#D06508]御物[/color]技能提升。\\n初始物资增添[color=#D06508]神兵-剑[/color]。[/size]\n\n【实际影响】\n御器等级 +5 级" },
+            Desc = { originalLength = 341, originalChecksum = 284424822, localizedLength = 347, localizedChecksum = 2509244098, label = "神剑择主", refined = "你加入太一门后，在一次下山历练中获得一柄名剑。你对它爱不释手，时刻随身佩带，希望将来能将此剑炼为法宝。为此，你常常向师兄长辈们请教御器之法的诀窍。\\n\\n\\n[size=10][color=#D06508]御物[/color]技能提升。\\n初始物资增添[color=#D06508]神兵-剑[/color]。[/size]\n\n【实际影响】\n御器等级 +5 级" },
         },
         ["Experiences12"] = {
-            Desc = { originalLength = 292, originalChecksum = 4099852758, localizedLength = 286, localizedChecksum = 1867656196, refined = "你加入太一门后，在一次借阅藏经阁术法藏书时，书中突然射出一道灵光进入你识海。从那以后，你就展示出术法方面的绝佳天赋。\\n\\n\\n[size=10][color=#D06508]术法[/color]技能提升。\\n初始[color=#D06508]术法威力[/color]增加。[/size]\n\n【实际影响】\n术法威力加成（基础倍率） +20%\n术法等级 +5 级" },
+            Desc = { originalLength = 292, originalChecksum = 4099852758, localizedLength = 286, localizedChecksum = 1867656196, label = "灵光淬神", refined = "你加入太一门后，在一次借阅藏经阁术法藏书时，书中突然射出一道灵光进入你识海。从那以后，你就展示出术法方面的绝佳天赋。\\n\\n\\n[size=10][color=#D06508]术法[/color]技能提升。\\n初始[color=#D06508]术法威力[/color]增加。[/size]\n\n【实际影响】\n术法威力加成（基础倍率） +20%\n术法等级 +5 级" },
         },
         ["Experiences13"] = {
-            Desc = { originalLength = 268, originalChecksum = 2250493882, localizedLength = 256, localizedChecksum = 1575252772, refined = "你加入太一门后，在一次历练中误服异果。经过师长检测，发现此果改善了你的气脉，能使你护体灵气倍增。\\n\\n\\n[size=10][color=#D06508]护体[/color]技能提升。\\n初始[color=#D06508]灵气护盾强度[/color]增加。[/size]\n\n【实际影响】\n护盾强度加值（基础倍率） +20%\n护体等级 +5 级" },
+            Desc = { originalLength = 268, originalChecksum = 2250493882, localizedLength = 256, localizedChecksum = 1575252772, label = "金刚之体", refined = "你加入太一门后，在一次历练中误服异果。经过师长检测，发现此果改善了你的气脉，能使你护体灵气倍增。\\n\\n\\n[size=10][color=#D06508]护体[/color]技能提升。\\n初始[color=#D06508]灵气护盾强度[/color]增加。[/size]\n\n【实际影响】\n护盾强度加值（基础倍率） +20%\n护体等级 +5 级" },
         },
         ["Experiences14"] = {
-            Desc = { originalLength = 354, originalChecksum = 2750937920, localizedLength = 324, localizedChecksum = 152274773, refined = "你加入太一门后，被分到药庐当值。你随身携带各种灵药，以便随时为炼丹的师兄长辈递送。\\n\\n\\n[size=10][color=#D06508]岐黄[/color]技能提升。\\n[color=#D06508]丹器[/color]技能提升。\\n初始[color=#D06508]药材类物资[/color]大幅提升。\\n初始物资增添[color=#D06508]稀有灵药[/color]。[/size]\n\n【实际影响】\n岐黄等级 +5 级\n丹器等级 +5 级" },
+            Desc = { originalLength = 354, originalChecksum = 2750937920, localizedLength = 324, localizedChecksum = 152274773, label = "药庐童子", refined = "你加入太一门后，被分到药庐当值。你随身携带各种灵药，以便随时为炼丹的师兄长辈递送。\\n\\n\\n[size=10][color=#D06508]岐黄[/color]技能提升。\\n[color=#D06508]丹器[/color]技能提升。\\n初始[color=#D06508]药材类物资[/color]大幅提升。\\n初始物资增添[color=#D06508]稀有灵药[/color]。[/size]\n\n【实际影响】\n岐黄等级 +5 级\n丹器等级 +5 级" },
         },
         ["Experiences15"] = {
-            Desc = { originalLength = 351, originalChecksum = 2723606860, localizedLength = 343, localizedChecksum = 3565703660, refined = "你加入太一门后，被分器庐当值。你随身携带各种物资，以便随时为炼器的师兄长辈递送。\\n\\n\\n[size=10][color=#D06508]巧匠[/color]技能提升。\\n[color=#D06508]丹器[/color]技能提升。\\n初始[color=#D06508]材料类物资[/color]大幅提升。\\n初始物资增添[color=#D06508]稀有材料[/color]。[/size]\n\n【实际影响】\n巧匠等级 +5 级\n丹器等级 +5 级" },
+            Desc = { originalLength = 351, originalChecksum = 2723606860, localizedLength = 343, localizedChecksum = 3565703660, label = "器庐童子", refined = "你加入太一门后，被分器庐当值。你随身携带各种物资，以便随时为炼器的师兄长辈递送。\\n\\n\\n[size=10][color=#D06508]巧匠[/color]技能提升。\\n[color=#D06508]丹器[/color]技能提升。\\n初始[color=#D06508]材料类物资[/color]大幅提升。\\n初始物资增添[color=#D06508]稀有材料[/color]。[/size]\n\n【实际影响】\n巧匠等级 +5 级\n丹器等级 +5 级" },
         },
         ["Experiences6"] = {
-            Desc = { originalLength = 225, originalChecksum = 563606810, localizedLength = 221, localizedChecksum = 924124387, refined = "你自入门起就只想打好修行的基础，对去太一门五峰中的哪个峰修炼并没有很强的目的心，随遇而安的听从命运的安排就好。\\n\\n\\n[size=10][color=#D06508]五维[/color]提升。[/size]\n\n【实际影响】\n神识 +1 点\n根骨 +1 点\n魅力 +1 点\n悟性 +1 点\n机缘 +1 点" },
+            Desc = { originalLength = 225, originalChecksum = 563606810, localizedLength = 221, localizedChecksum = 924124387, label = "随遇而安", refined = "你自入门起就只想打好修行的基础，对去太一门五峰中的哪个峰修炼并没有很强的目的心，随遇而安的听从命运的安排就好。\\n\\n\\n[size=10][color=#D06508]五维[/color]提升。[/size]\n\n【实际影响】\n神识 +1 点\n根骨 +1 点\n魅力 +1 点\n悟性 +1 点\n机缘 +1 点" },
         },
         ["Experiences7"] = {
-            Desc = { originalLength = 299, originalChecksum = 3363870095, localizedLength = 299, localizedChecksum = 2792284839, refined = "你一直认为修仙就是为了享受生活，因此在进入太一门后，你常常利用仙家弟子的身份下山逍遥享乐。\\n\\n\\n[size=10][color=#D06508]魅力[/color]提升。\\n[color=#D06508]处世[/color]技能提升。\\n初始装备增添[color=#D06508]衣物饰品[/color]。[/size]\n\n【实际影响】\n魅力 +2 点\n处世等级 +5 级" },
+            Desc = { originalLength = 299, originalChecksum = 3363870095, localizedLength = 299, localizedChecksum = 2792284839, label = "享受生活", refined = "你一直认为修仙就是为了享受生活，因此在进入太一门后，你常常利用仙家弟子的身份下山逍遥享乐。\\n\\n\\n[size=10][color=#D06508]魅力[/color]提升。\\n[color=#D06508]处世[/color]技能提升。\\n初始装备增添[color=#D06508]衣物饰品[/color]。[/size]\n\n【实际影响】\n魅力 +2 点\n处世等级 +5 级" },
         },
         ["Experiences8"] = {
-            Desc = { originalLength = 317, originalChecksum = 463783743, localizedLength = 291, localizedChecksum = 3155096793, refined = "你加入太一门后，在一次历练中被阵法困了一个月。被饥饿折磨过后，你就有了随身携带足够干粮的习惯。\\n\\n\\n[size=10][color=#D06508]根骨[/color]提升。\\n初始[color=#D06508]饮食类物资[/color]大幅提升。\\n初始物资增添[color=#D06508]辟谷丹[/color]。[/size]\n\n【实际影响】\n根骨 +2 点" },
+            Desc = { originalLength = 317, originalChecksum = 463783743, localizedLength = 291, localizedChecksum = 3155096793, label = "储备粮", refined = "你加入太一门后，在一次历练中被阵法困了一个月。被饥饿折磨过后，你就有了随身携带足够干粮的习惯。\\n\\n\\n[size=10][color=#D06508]根骨[/color]提升。\\n初始[color=#D06508]饮食类物资[/color]大幅提升。\\n初始物资增添[color=#D06508]辟谷丹[/color]。[/size]\n\n【实际影响】\n根骨 +2 点" },
         },
         ["Experiences9"] = {
-            Desc = { originalLength = 317, originalChecksum = 3630897284, localizedLength = 316, localizedChecksum = 3011184710, refined = "你加入太一门后，负责外门建设的工作。随身携带各种物资，奔波于门派之中是你每日工作的常态。\\n\\n\\n[size=10][color=#D06508]神识[/color]提升。\\n初始[color=#D06508]建设类物资[/color]大幅提升。\\n初始物资增添部分[color=#D06508]稀有材料[/color]。[/size]\n\n【实际影响】\n神识 +2 点" },
+            Desc = { originalLength = 317, originalChecksum = 3630897284, localizedLength = 316, localizedChecksum = 3011184710, label = "建设弟子", refined = "你加入太一门后，负责外门建设的工作。随身携带各种物资，奔波于门派之中是你每日工作的常态。\\n\\n\\n[size=10][color=#D06508]神识[/color]提升。\\n初始[color=#D06508]建设类物资[/color]大幅提升。\\n初始物资增添部分[color=#D06508]稀有材料[/color]。[/size]\n\n【实际影响】\n神识 +2 点" },
         },
     },
 }
