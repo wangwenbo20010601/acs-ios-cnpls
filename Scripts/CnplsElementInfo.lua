@@ -8,10 +8,23 @@ local function number(value)
     if value~=nil then return Lib.ToNumber(value) end
 end
 
+local function withoutAura(old)
+    local text=old.field.text
+    if text==old.painted then return old.original end
+    if text and old.added then
+        local start,last=text:find(old.added,1,true)
+        if start then return text:sub(1,start-1)..text:sub(last+1) end
+    end
+    return text
+end
+
 local function restore()
     local old=frame
     frame=nil
-    if old and not old.field.isDisposed and old.field.text==old.painted then old.field.text=old.original end
+    if old and old.added and not old.field.isDisposed then
+        local clean=withoutAura(old)
+        if clean~=old.field.text then old.field.text=clean end
+    end
 end
 
 local function card()
@@ -48,19 +61,19 @@ end
 
 local function insert(original,line)
     if original:find(line,1,true) then return original end
-    local display="[color=#FAF4C0]"..line.."[/color]"
+    local display="\n[color=#FAF4C0]"..line.."[/color]"
     for record,to in original:gmatch("([^\n]+)()") do
         if record:find("聚灵：",1,true) or record:find("聚灵:",1,true) then
-            return original:sub(1,to-1).."\n"..display..original:sub(to)
+            return original:sub(1,to-1)..display..original:sub(to),display
         end
     end
-    return original.."\n"..display
+    return original..display,display
 end
 
 local function refresh()
     local language=CS.TFMgr and CS.TFMgr.Instance
-    local locale=language and (language.Language or language.lan)
-    if locale~="cn" and locale~="cnpls" then restore();return end
+    local locale=language and (language.Language~="" and language.Language or language.lan)
+    if locale~="cn" and locale~="cnpls" and locale~="cnpls_easy" then restore();return end
     local pane,item=card()
     if not pane or not item or not item.IsValid then restore();return end
     local title=pane:GetChild("n3")
@@ -71,10 +84,10 @@ local function refresh()
     local line=aura(item)
     if not field or not field.visible or not line or not field.text or field.text=="" then restore();return end
     if frame and frame.field~=field then restore() end
-    local original=frame and frame.painted==field.text and frame.original or field.text
-    local painted=insert(original,line)
+    local original=frame and withoutAura(frame) or field.text
+    local painted,added=insert(original,line)
     if field.text~=painted then field.text=painted end
-    frame={field=field,original=original,painted=painted}
+    frame={field=field,original=original,painted=painted,added=added}
 end
 
 function mod:OnEnter()
